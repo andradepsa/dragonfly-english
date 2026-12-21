@@ -1,25 +1,382 @@
 {
   "approved": [
     {
-      "slug": "museum-label-english-local-craft-review",
-      "title": "Choosing Words for Visitors Who Read in a Second Language",
+      "slug": "accent-bias-native-speakerism-hiring-english-teachers",
+      "title": "Accent bias and native-speakerism: how listening prejudice shapes hiring of English teachers",
       "discipline": "English",
       "bncc": "EM13LGG403",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:40:00Z",
-      "published_long": "21 December 2026, 12:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how wording choices beside a handmade object can welcome readers who use English as an additional language without reducing makers to decoration. The method draws on research about exhibit text, attention, heritage interpretation and visual communication, analysing sentence length, technical vocabulary, naming of techniques, and the order in which material, maker and use are introduced. The results show that concrete verbs, brief glosses for local terms, and respect for makers' own categories improve comprehension more than generic praise. The conclusion proposes a revision routine in which makers, guides and visitors test drafts together before printing, so that access, accuracy and dignity are checked in the same pass. It also considers label placement, type size, lighting and the time visitors actually spend reading, because a well-written text that cannot be seen or finished in the gallery fails its purpose. Examples of revised wording show how specificity and welcome can reinforce each other rather than compete.",
+      "published_at": "2026-12-21T18:26:00Z",
+      "published_long": "21 December 2026, 18:26 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how accent bias and native-speakerism shape hiring of English teachers worldwide. The approach is a critical review of research on native-speaker ideology, accent stigma, credibility judgements and recruitment discourse. The review found that listeners downgrade accented speakers even when intelligibility is complete. Evidence also shows that job advertisements request native speakers as a proxy for race, nationality and prestige rather than teaching skill. A further finding is that qualified multilingual teachers outperform the native-speaker myth in explaining grammar, modelling learning strategies and understanding students. The article therefore concludes that hiring should assess teaching demonstration, intelligibility and pedagogical knowledge while banning native-speaker requirements. This contribution connects social psychology with language education policy. It speaks to every school choosing teachers by ear instead of evidence, and to platforms and ministries whose rules encode the same prejudice in their rules and recruitment advertisements in many countries, school systems, language centres and online platforms worldwide today, where qualified multilingual teachers still face accent filters before anyone watches them teach.",
       "keywords": [
-        "museum label",
-        "local craft",
-        "English mediation",
-        "heritage",
-        "visitor reading",
-        "global communication"
+        "native-speakerism",
+        "accent bias",
+        "teacher hiring",
+        "listening prejudice",
+        "english teachers",
+        "discrimination"
       ],
-      "code": "OWRBTGSP30pa"
+      "code": "WNc48tDjV2H2"
+    },
+    {
+      "slug": "analytic-rubrics-english-speaking-assessment-school-learners",
+      "title": "Analytic Rubrics for English Speaking Assessment: Separating Fluency, Accuracy and Interaction",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:04:00Z",
+      "published_long": "21 December 2026, 18:04 UTC (GMT)",
+      "abstract": "The objective of this article is to design analytic rubrics for English speaking assessment that separate fluency, accuracy, pronunciation, vocabulary, and interaction. The method is an educational design analysis grounded in speaking assessment research, rubric validity studies, and classroom rating practice. The evidence shows that a single impression mark hides the very information learners and teachers need for the next lesson. Analytic criteria make judgement visible, but only when descriptors name observable behaviour and raters are trained with benchmark performances. The article distinguishes monologue tasks from paired interaction, because turn-taking, repair, and responsiveness cannot be judged from a memorised speech. Worked descriptors illustrate four performance levels for school learners and show how borderline cases should be discussed rather than averaged away. The conclusion is that analytic rubrics improve fairness and feedback when criteria stay few, language stays plain, and scores remain linked to teaching decisions. Therefore, rubric design contributes to speaking assessment as a validity practice, not as paperwork after the test.",
+      "keywords": [
+        "analytic rubrics",
+        "speaking assessment",
+        "fluency",
+        "interaction",
+        "rater judgement",
+        "english learners"
+      ],
+      "code": "KikLRPa1dFFp"
+    },
+    {
+      "slug": "asean-english-lingua-franca-meetings-southeast-asia-intelligibility",
+      "title": "English as the working language of ASEAN: lingua franca practices in Southeast Asian meetings",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:23:00Z",
+      "published_long": "21 December 2026, 18:23 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how English functions as the working language of ASEAN meetings among multilingual Southeast Asian professionals. The approach is a critical review of research on ASEAN lingua franca practices, intelligibility and regional English varieties. The review found that ASEAN English works through accommodation, explicitness and shared regional norms rather than native-speaker imitation. Evidence also shows that pronunciation features from local varieties rarely block understanding when speakers monitor comprehension. A further finding is that schools still teach British or American targets while workplaces reward regional intelligibility. The article therefore concludes that curricula should teach ASEAN English awareness, accommodation strategies and listening across regional accents. This contribution connects lingua franca research with Southeast Asian education policy. It speaks to every region where English serves neighbours before natives, and where schools must decide whose voices count as models for students learning English for their regional futures in tourism, trade, technology, diplomacy and everyday neighbourly communication across Southeast Asia in schools, universities, workplaces and public institutions of every member state.",
+      "keywords": [
+        "asean english",
+        "lingua franca",
+        "southeast asia",
+        "intelligibility",
+        "accommodation",
+        "regional varieties"
+      ],
+      "code": "lifBgG5JtCQn"
+    },
+    {
+      "slug": "china-english-chinglish-endonormative-variety-debate",
+      "title": "China English or Chinglish: the debate over an endonormative Chinese variety of English",
+      "discipline": "English",
+      "bncc": "EM13LGG403",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:29:00Z",
+      "published_long": "21 December 2026, 18:29 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the debate between China English as an emerging endonormative variety and Chinglish as a label for error. The approach is a critical review of research on Chinese pragmatic norms, language attitudes, learner English and variety formation. The review found that educated Chinese users of English display systematic features shaped by Chinese languages and culture. Evidence also shows that attitudes remain divided between pride in local identity and anxiety about international intelligibility. A further finding is that distinguishing variety features from genuine errors improves teaching and assessment fairness. The article therefore concludes that schools should describe China English accurately, teach register awareness and assess intelligibility rather than native imitation. This contribution clarifies naming, norms and pedagogy for the world's largest English-learning population. It speaks to every expanding-circle society negotiating ownership of English in classrooms, examinations, universities and workplaces across China in coming years for students, teachers, examiners, employers, families and policymakers who decide whose English counts as legitimate.",
+      "keywords": [
+        "china english",
+        "chinglish",
+        "endonormative variety",
+        "world englishes",
+        "language attitudes",
+        "chinese english"
+      ],
+      "code": "INQtRXAfEICi"
+    },
+    {
+      "slug": "english-teacher-action-research-classroom-inquiry-professional-learning",
+      "title": "English Teacher Action Research: Classroom Inquiry as Professional Learning",
+      "discipline": "English",
+      "bncc": "EM13LGG103",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:20:00Z",
+      "published_long": "21 December 2026, 18:20 UTC (GMT)",
+      "abstract": "The objective of this article is to explain English teacher action research as classroom inquiry and professional learning rather than small-scale imitation of university research. The method is an educational design analysis of language teacher education, reflective practice, and action research literature. The evidence shows that teachers learn powerfully when they identify a classroom problem, gather focused evidence, try a change, and examine consequences with colleagues. Action research strengthens English teaching when questions are narrow, data are manageable, ethics protect learners, and findings alter subsequent lessons. The article distinguishes exploratory action research, reflective practice, and formal research, then specifies a one-term inquiry cycle for busy teachers. Worked inquiries on speaking participation, feedback uptake, and reading homework show how observation, learner work, and short surveys can answer practical questions. The conclusion is that schools should timetable inquiry, mentor question design, and value local evidence alongside published research. Therefore, action research contributes to English teacher education by turning classroom problems into disciplined professional knowledge.",
+      "keywords": [
+        "action research",
+        "english teachers",
+        "classroom inquiry",
+        "professional learning",
+        "reflection",
+        "evidence"
+      ],
+      "code": "N7wprUFqQKJz"
+    },
+    {
+      "slug": "indian-english-retroflex-articles-endonormative-standard",
+      "title": "Indian English sounds and grammar: retroflex consonants, article use and an endonormative standard",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:14:00Z",
+      "published_long": "21 December 2026, 18:14 UTC (GMT)",
+      "abstract": "The objective of this article is to describe how Indian English sounds and grammar form a systematic endonormative standard. The approach is a critical review of research on retroflex consonants, rhythm, article use, tense and spoken syntax. The review found that Indian English reorganises English sounds around Indic language patterns while remaining internationally intelligible. Evidence also shows that article and tense usage follow local regularities rather than random error. A further finding is that educated Indian usage, codified in newspapers, courts and universities, already functions as a national standard. The article therefore concludes that teachers should describe Indian English accurately, teach register awareness and assess intelligibility rather than British imitation. This contribution helps learners everywhere distinguish variety features from mistakes. It also shows how a postcolonial variety matures into ownership of English, with implications for examinations, teacher training and international intelligibility in multilingual societies across Asia, Africa and their worldwide diasporas, where schools must decide daily whether local English features are resources to build on or errors to erase from student speech and writing.",
+      "keywords": [
+        "indian english",
+        "retroflex consonants",
+        "article use",
+        "endonormative standard",
+        "world englishes",
+        "speech rhythm"
+      ],
+      "code": "TgC3LUMs0HDb"
+    },
+    {
+      "slug": "kenyan-english-idiom-english-medium-schooling-east-africa",
+      "title": "Kenyan English idiom and English-medium schooling in East Africa",
+      "discipline": "English",
+      "bncc": "EM13LGG101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:20:00Z",
+      "published_long": "21 December 2026, 18:20 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Kenyan English idiom and grammar inside a school system that teaches through English from early grades. The approach is a critical review of descriptive research on Kenyan English and studies of language choice in East African education. The review found that Kenyan English has systematic idiom, grammar and pronunciation shaped by Kiswahili and other Kenyan languages. Evidence also shows that early English-medium instruction often outruns children's English proficiency, weakening learning across subjects. A further finding is that mother-tongue foundations plus explicit Kenyan English description produce stronger outcomes than immersion by decree. The article therefore concludes that policy should sequence languages realistically, describe Kenyan English respectfully and assess content separately from accent. This contribution connects variety description with education policy in East Africa. It speaks to every multilingual society choosing a medium of instruction for children who arrive at school speaking Kiswahili or other home languages with family, neighbours and friends in their own communities, markets, places of worship and playgrounds every day.",
+      "keywords": [
+        "kenyan english",
+        "english-medium instruction",
+        "east africa",
+        "idiom",
+        "mother tongue education",
+        "world englishes"
+      ],
+      "code": "RdimQ5ZU7mGR"
+    },
+    {
+      "slug": "learner-autonomy-english-out-of-class-practice-planning",
+      "title": "Learner Autonomy in English Beyond the Classroom: Planning, Monitoring and Evaluating Practice",
+      "discipline": "English",
+      "bncc": "EM13LGG403",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:08:00Z",
+      "published_long": "21 December 2026, 18:08 UTC (GMT)",
+      "abstract": "The objective of this article is to explain learner autonomy in English beyond the classroom as planning, monitoring, and evaluating practice rather than studying alone. The method is an educational design analysis of autonomy theory, motivation research, and studies of out-of-class and extramural English learning. The evidence shows that access to songs, series, games, and applications does not by itself produce sustained language development. Autonomy grows when learners set specific goals, choose resources at a suitable level, record evidence, review progress, and revise plans with teacher guidance. The article distinguishes autonomy from independence, compliance, and mere choice, because learners can choose entertainment without learning from it or complete homework without owning it. Worked weekly plans illustrate how secondary learners can combine extensive input, deliberate practice, interaction, and reflection within realistic time limits. The conclusion is that schools should teach autonomy explicitly and assess the quality of plans and reviews, not only hours logged. Therefore, autonomy contributes to English learning when freedom is structured by judgement, feedback, and evidence.",
+      "keywords": [
+        "learner autonomy",
+        "out-of-class learning",
+        "self-regulation",
+        "english practice",
+        "learning plans",
+        "reflection"
+      ],
+      "code": "R9jmMONMcOYa"
+    },
+    {
+      "slug": "lingua-franca-core-intelligibility-jenkins-pronunciation-priorities",
+      "title": "The Lingua Franca Core: which pronunciation features protect intelligibility between non-native speakers of English",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:05:00Z",
+      "published_long": "21 December 2026, 18:05 UTC (GMT)",
+      "abstract": "The objective of this article is to explain which pronunciation features matter most when non-native speakers of English talk to each other. The approach is a critical review of Jenkins's Lingua Franca Core and later research on intelligibility, comprehensibility and accent. The review found that consonant contrasts, vowel length, nuclear stress and consonant clusters protect understanding far more than native-like vowel quality. Evidence also shows that features teachers often drill, such as dental fricatives and weak forms, rarely cause breakdown between lingua franca users. A further finding is that listeners judge accents harshly even when they understand every word, so pronunciation teaching must separate clarity from prestige. The article therefore concludes that schools should teach a small intelligibility core, train accommodation and assess whether audiences actually understand. This contribution gives teachers a defensible priority list for limited classroom time, together with listener training and fairer assessment. It is written for schools where English is learned mainly for communication with other additional-language users.",
+      "keywords": [
+        "lingua franca core",
+        "intelligibility",
+        "pronunciation teaching",
+        "english as a lingua franca",
+        "nuclear stress",
+        "accent"
+      ],
+      "code": "nb5S3c0qQIuE"
+    },
+    {
+      "slug": "metacognitive-listening-strategies-english-comprehension-instruction",
+      "title": "Metacognitive Listening Strategies in English: Teaching Learners to Plan, Monitor and Repair Comprehension",
+      "discipline": "English",
+      "bncc": "EM13LGG103",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:10:00Z",
+      "published_long": "21 December 2026, 18:10 UTC (GMT)",
+      "abstract": "The objective of this article is to explain metacognitive listening strategies in English and how teachers can teach learners to plan, monitor, and repair comprehension. The method is an educational design analysis of listening research, strategy instruction evidence, and classroom task sequences. The evidence shows that listening difficulty often comes from weak prediction, unnoticed breakdowns, and panic after unknown words, not only from limited vocabulary. Metacognitive instruction helps learners set purposes, anticipate content, check understanding while listening, and choose repair moves when meaning collapses. The article distinguishes planning, monitoring, problem-solving, and evaluation, then links each process to brief routines before, during, and after audio or video texts. Worked sequences for announcements, interviews, and short lectures show how transcripts should be used after listening rather than as a substitute for listening. The conclusion is that strategy instruction works when it is explicit, repeated across text types, and combined with language knowledge development. Therefore, metacognitive listening teaching contributes to English comprehension by making invisible mental work visible and practicable.",
+      "keywords": [
+        "metacognitive strategies",
+        "listening comprehension",
+        "english learners",
+        "strategy instruction",
+        "comprehension monitoring",
+        "repair"
+      ],
+      "code": "NnH0ox0axNfH"
+    },
+    {
+      "slug": "nigerian-english-lexical-innovation-waec-standard-norms",
+      "title": "Nigerian English lexical innovation between local creativity and the examination standard",
+      "discipline": "English",
+      "bncc": "EM13LGG403",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:11:00Z",
+      "published_long": "21 December 2026, 18:11 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Nigerian English creates new words and meanings while examinations still reward an external standard. The approach is a critical review of research on lexical innovation, semantic shift and norm orientation in Nigeria. The review found that Nigerian English systematically extends English vocabulary for local institutions, foods, kinship and social life. Evidence also shows that writers and journalists use these innovations confidently, while school examinations often mark them wrong. A further finding is that the tension is not between correctness and error but between two legitimate norms with different audiences. The article therefore concludes that teaching should distinguish Nigerian standard usage, colloquial innovation and examination register explicitly. This contribution gives teachers a framework for honouring local creativity without sacrificing examination success. It also speaks to every postcolonial society negotiating the same double standard in its classrooms, examinations, publishing houses and teacher training colleges, where local usage and external prestige compete for authority over students' futures every single school day.",
+      "keywords": [
+        "nigerian english",
+        "lexical innovation",
+        "examination standard",
+        "world englishes",
+        "semantic shift",
+        "endonormative norms"
+      ],
+      "code": "ZMFpOBIfE5lJ"
+    },
+    {
+      "slug": "project-based-english-learning-public-products-audiences",
+      "title": "Project-Based English Learning with Public Products: Audience, Inquiry and Language Scaffolding",
+      "discipline": "English",
+      "bncc": "EM13LGG101",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:14:00Z",
+      "published_long": "21 December 2026, 18:14 UTC (GMT)",
+      "abstract": "The objective of this article is to explain project-based English learning with public products, where audience, inquiry, and language scaffolding determine whether projects teach language or merely decorate it. The method is an educational design analysis of project-based learning research and English language teaching applications. The evidence shows that projects motivate learners when questions are genuine, products reach real audiences, and teachers scaffold language at each stage. Without scaffolding, group work can hide silent learners, home-language planning, and copied text behind attractive posters. The article specifies project architecture: driving question, inquiry sources, language workshops, draft critique, public presentation, and reflection. Worked projects for a neighbourhood guide, a school waste audit, and an oral-history exhibition show how English functions as research tool, drafting medium, and public voice. The conclusion is that public products raise standards only when assessment rewards inquiry quality, language development, collaboration, and revision, not display polish alone. Therefore, project-based English learning contributes most when audience creates purpose and scaffolding creates capability.",
+      "keywords": [
+        "project-based learning",
+        "public product",
+        "english inquiry",
+        "audience",
+        "language scaffolding",
+        "collaboration"
+      ],
+      "code": "lLy8O9ARWnz8"
+    },
+    {
+      "slug": "self-assessment-english-can-do-statements-calibration",
+      "title": "Self-Assessment in English with Can-Do Statements: Calibration Against Evidence of Performance",
+      "discipline": "English",
+      "bncc": "EM13LGG103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:18:00Z",
+      "published_long": "21 December 2026, 18:18 UTC (GMT)",
+      "abstract": "The objective of this review is to explain self-assessment in English with can-do statements and how calibration against evidence of performance improves its value. The method is a structured review of self-assessment research, meta-analyses, framework descriptors, and classroom assessment design. The evidence shows that learner judgements correlate moderately with tested performance, with accuracy depending on criteria clarity, training, skill, and stakes. Can-do statements help when they describe observable actions at suitable grain size and learners must cite evidence before rating themselves. Calibration routines compare predictions with recordings, texts, teacher judgement, and task outcomes, then teach learners to adjust future ratings. The review distinguishes self-assessment for learning, placement, and reporting, because each purpose tolerates different error. Worked examples for listening, speaking, reading, and writing show how vague confidence becomes inspectable judgement. The conclusion is that self-assessment should complement rather than replace teacher assessment in consequential decisions. Therefore, calibrated can-do self-assessment contributes to English learning by building metacognition, goal setting, and honest evidence use.",
+      "keywords": [
+        "self-assessment",
+        "can-do statements",
+        "calibration",
+        "english performance",
+        "metacognition",
+        "formative assessment"
+      ],
+      "code": "Pj3pXxJVEiWm"
+    },
+    {
+      "slug": "singlish-particles-lah-lor-code-switching-singapore-identity",
+      "title": "Lah, lor and meh: Singlish particles, code-switching and identity in Singapore English",
+      "discipline": "English",
+      "bncc": "EM13LGG403",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:08:00Z",
+      "published_long": "21 December 2026, 18:08 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how Singlish particles such as lah, lor, meh and hor carry meaning that standard English leaves to intonation. The approach is a critical review of descriptive research on Singapore English, its grammar, its particles and the Speak Good English Movement. The review found that particles form a rule-governed system marking solidarity, resignation, scepticism and shared knowledge. Evidence also shows that Singaporeans code-switch between Standard Singapore English and Singlish according to audience, setting and identity. A further finding is that campaigns against Singlish have not removed it, because it performs social work the standard cannot. The article therefore concludes that teachers should treat Singlish as a repertoire resource and teach register shifting explicitly. This contribution helps learners everywhere understand code-switching as competence rather than confusion. It also offers teachers a concrete particle inventory, switching contexts and assessment principles drawn from Singapore experience today for multilingual classrooms in many different countries and school systems worldwide today.",
+      "keywords": [
+        "singlish",
+        "singapore english",
+        "discourse particles",
+        "code-switching",
+        "language identity",
+        "world englishes"
+      ],
+      "code": "X6xGQDdHS2nS"
+    },
+    {
+      "slug": "spanglish-code-switching-latino-bilingual-repertoires-united-states",
+      "title": "Spanglish as bilingual repertoire: code-switching rules in Latino communities of the United States",
+      "discipline": "English",
+      "bncc": "EM13LGG403",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:17:00Z",
+      "published_long": "21 December 2026, 18:17 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Spanglish as a rule-governed bilingual repertoire rather than a mixture born of deficiency. The approach is a critical review of code-switching research, raciolinguistic theory and translanguaging scholarship in the United States. The review found that Spanish-English switching follows grammatical constraints and performs precise social functions. Evidence also shows that listeners judge Latino speakers through racialised expectations, hearing disorder where analysis finds system. A further finding is that classrooms honouring the full repertoire improve both Spanish and English development. The article therefore concludes that teachers should study switching rules with students, assess each language fairly and reject deficit labels. This contribution reframes Spanglish as bilingual competence visible in action. It speaks to every multilingual classroom where home language meets school language and where teachers must decide whether bilingual practice is a resource to build on or a problem to correct in front of peers, family members and examiners who may not share their bilingual repertoire or understand its grammatical rules, social functions or identity meanings in everyday bilingual life.",
+      "keywords": [
+        "spanglish",
+        "code-switching",
+        "bilingual repertoire",
+        "translanguaging",
+        "raciolinguistics",
+        "latino communities"
+      ],
+      "code": "0cMlxk3mUL4J"
+    },
+    {
+      "slug": "task-complexity-english-task-based-language-teaching-sequencing",
+      "title": "Task Complexity in English Task-Based Teaching: Sequencing Tasks Without Reducing Communication",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:12:00Z",
+      "published_long": "21 December 2026, 18:12 UTC (GMT)",
+      "abstract": "The objective of this article is to explain task complexity in English task-based teaching and how teachers can sequence tasks without reducing communication to drills. The method is a theoretical synthesis of task-based language teaching, cognitive accounts of attention, and classroom design principles. The evidence shows that making a task harder can push learners towards accuracy and complexity, or can overload them into silence and simplification. Complexity depends on elements to coordinate, reasoning demands, planning time, familiarity, and whether information must be exchanged or merely displayed. The article distinguishes task complexity from task difficulty and conditions, then proposes sequencing moves that raise one demand at a time. Worked sequences for planning a school event, solving a transport problem, and comparing proposals show how support can fade while communicative purpose remains intact. The conclusion is that sequencing should protect meaning first, then stretch language through reasoning, audience, and time pressure in measured steps. Therefore, task complexity contributes to English teaching when difficulty is designed as a ladder rather than imposed as a cliff.",
+      "keywords": [
+        "task complexity",
+        "task-based teaching",
+        "english communication",
+        "task sequencing",
+        "fluency",
+        "accuracy"
+      ],
+      "code": "9kv0taZoFIrp"
+    },
+    {
+      "slug": "washback-english-entrance-examinations-classroom-teaching",
+      "title": "Washback from English Entrance Examinations: How Summative Tests Reshape Classroom Teaching",
+      "discipline": "English",
+      "bncc": "EM13LGG403",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:06:00Z",
+      "published_long": "21 December 2026, 18:06 UTC (GMT)",
+      "abstract": "The objective of this review is to explain washback from English entrance examinations and how summative tests reshape classroom teaching before results are known. The method is a structured review of washback theory, validity argumentation, and recent empirical studies in contrasting examination contexts. The evidence shows that tests influence what teachers teach, what learners practise, which skills disappear, and how success is imagined by families. Washback is neither automatically harmful nor automatically beneficial; its direction depends on test design, stakes, teacher beliefs, materials, and time pressure. Reading-only examinations can narrow English to decoding and grammar recognition, while examinations sampling writing and listening can legitimise broader teaching. The review distinguishes intended washback, unintended narrowing, and strategic adaptation by teachers who protect learning inside constraints. The conclusion is that examination reform must audit classroom consequences, not only score reliability, and schools should timetable skills that examinations under-sample. Therefore, washback analysis contributes a necessary validity lens for English entrance examinations and summative assessment policy.",
+      "keywords": [
+        "washback",
+        "entrance examinations",
+        "summative assessment",
+        "english teaching",
+        "test impact",
+        "validity"
+      ],
+      "code": "1fMKNG3y5cgd"
+    },
+    {
+      "slug": "writing-portfolios-english-assessment-selection-reflection",
+      "title": "Writing Portfolios in English Assessment: Selection, Reflection and Evidence of Growth",
+      "discipline": "English",
+      "bncc": "EM13LGG103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:16:00Z",
+      "published_long": "21 December 2026, 18:16 UTC (GMT)",
+      "abstract": "The objective of this review is to explain writing portfolios in English assessment as selection, reflection, and evidence of growth rather than folders of finished pieces. The method is a structured review of portfolio theory, second language writing assessment, and classroom implementation research. The evidence shows that portfolios capture drafting, genre range, revision decisions, and writer identity in ways timed tests cannot. Their validity depends on clear purpose, constrained selection, reflective commentary, and scoring that rewards growth without ignoring final quality. The review distinguishes showcase, process, and assessment portfolios, then specifies contents for secondary English classes across a term. Worked selection rules show how learners choose best, most improved, and riskiest pieces and justify each choice against criteria. The conclusion is that portfolios improve assessment when teachers moderate judgements, limit volume, and timetable conferences, while uncontrolled collections become storage. Therefore, writing portfolios contribute to English assessment by making development visible and teachable.",
+      "keywords": [
+        "writing portfolios",
+        "english assessment",
+        "selection",
+        "reflection",
+        "growth evidence",
+        "revision"
+      ],
+      "code": "ZxX33lFKO7fJ"
     }
   ],
   "rejected": [
@@ -29,6 +386,13 @@
         "title too similar to published 'subtitled-trailer-action-film-family-story-genre-review' (title word overlap 50%/25%, must be under 50%; shared words: ['an', 'as', 'english', 'genre', 'in']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-book-reviews-evaluative-genre-scholarly-journals | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'subtitled-trailer-action-film-family-story-genre-review' (title word overlap 50%/25%, must be under 50%; shared words: ['an', 'as', 'english', 'genre', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-feedback-literacy-secondary-classrooms-uptake-revision.json",
+      "reasons": [
+        "title too similar to published 'english-peer-review-comments-revision-uptake-student-writers' (title word overlap 50%/29%, must be under 50%; shared words: ['comments', 'english', 'from', 'in', 'revision', 'to']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-feedback-literacy-secondary-classrooms-uptake-revision | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'english-peer-review-comments-revision-uptake-student-writers' (title word overlap 50%/29%, must be under 50%; shared words: ['comments', 'english', 'from', 'in', 'revision', 'to']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "english-future-forms-will-going-to-present-continuous-plans.json",
@@ -43,16 +407,40 @@
         "PDF missing title: expected text \"Voice Notes in English and the Coordination of Delivery Riders' Shifts, Addresse\" not found in extracted PDF text"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-voice-notes-delivery-rider-shift-coordination | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Voice Notes in English and the Coordination of Delivery Riders' Shifts, Addresse\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "kachru-three-circles-pluricentric-norms-world-englishes.json",
+      "reasons": [
+        "PDF missing title: expected text \"Kachru's three circles and pluricentric norms: who owns English when most speake\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: kachru-three-circles-pluricentric-norms-world-englishes | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Kachru's three circles and pluricentric norms: who owns English when most speake\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 176674,
+  "batch_inbox_bytes": 1008473,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OWRBTGSP30pa"
+    "Dragonfly-WNc48tDjV2H2",
+    "Dragonfly-KikLRPa1dFFp",
+    "Dragonfly-lifBgG5JtCQn",
+    "Dragonfly-INQtRXAfEICi",
+    "Dragonfly-N7wprUFqQKJz",
+    "Dragonfly-TgC3LUMs0HDb",
+    "Dragonfly-RdimQ5ZU7mGR",
+    "Dragonfly-R9jmMONMcOYa",
+    "Dragonfly-nb5S3c0qQIuE",
+    "Dragonfly-NnH0ox0axNfH",
+    "Dragonfly-ZMFpOBIfE5lJ",
+    "Dragonfly-lLy8O9ARWnz8",
+    "Dragonfly-Pj3pXxJVEiWm",
+    "Dragonfly-X6xGQDdHS2nS",
+    "Dragonfly-0cMlxk3mUL4J",
+    "Dragonfly-9kv0taZoFIrp",
+    "Dragonfly-1fMKNG3y5cgd",
+    "Dragonfly-ZxX33lFKO7fJ"
   ]
 }
