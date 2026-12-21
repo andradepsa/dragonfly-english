@@ -4,17 +4,14 @@
     {
       "file": "extensive-reading-english-language-learning-vocabulary-fluency-review.json",
       "reasons": [
-        "references must be numbered in first-citation order",
-        "Theoretical Background must cite at least 2 distinct recognized scientific sources (beyond BNCC)",
-        "article too short for 10 pages: 4091 words (min 4900 words, PDF must be 10-15 pages)",
-        "content quality 91.5/100 barred (minimum 85 and every criterion >=80% of its max; weak: depth 11.5/15; hard: words 4091 outside 4900-8600 (10-15 pages)); run program/quality_check.py for the full report"
+        "Theoretical Background must cite at least 2 distinct recognized scientific sources (beyond BNCC)"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 35633,
+  "batch_inbox_bytes": 44511,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": ""
 }
