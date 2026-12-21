@@ -1,35 +1,80 @@
 {
   "approved": [
     {
-      "slug": "extensive-reading-english-language-learning-vocabulary-fluency-review",
-      "title": "Extensive Reading in English Language Learning: Vocabulary Growth, Reading Fluency and Motivation",
+      "slug": "english-in-online-game-chat-emojis-abbreviations-and-teamwork",
+      "title": "English in Online Game Chat: Emojis, Abbreviations, and Teamwork as a Learnable Register",
       "discipline": "English",
       "bncc": "EM13LGG103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T07:50:00Z",
-      "published_long": "21 December 2026, 07:50 UTC (GMT)",
-      "abstract": "Extensive reading, the sustained reading of large amounts of easy, self-selected text, is widely recommended for English language learners, yet its effects vary with text difficulty, program duration, and outcome measures. The objective of this article is to synthesize the evidence on how extensive reading affects vocabulary growth, reading fluency, comprehension, and motivation, and to identify the conditions under which benefits are largest. The approach is a structured narrative review of foundational books, measurement studies, and meta-analyses, with explicit search strings, databases, inclusion criteria, and a fixed extraction protocol. The findings show consistent positive effects: meta-analytic effect sizes of roughly d = 0.46 to 0.71 for reading proficiency, measurable gains in reading rate, and gradual vocabulary enhancement that depends on frequency of encounter and retention support. Benefits shrink when texts are too difficult, programs are brief, or assessment relies only on immediate recall of word meanings. The conclusion is that extensive reading works best as a long-term, well-matched, choice-rich component of English instruction rather than as a stand-alone cure. Therefore, the article contributes an evidence-based framework for teachers and curriculum designers, including Brazilian secondary schools, that links text selection, reading volume, and motivation to measurable language gains.",
+      "published_at": "2026-12-21T15:49:47Z",
+      "published_long": "21 December 2026, 15:49 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how English is actually used in online game chat, where short written phrases mix with emojis, abbreviations, numbers, and game-specific terms, and to ask what this mixture can teach learners of English as an additional language. The approach is a structured review and discourse-oriented synthesis of research on digital games and language learning, extramural English, and computer-mediated communication. The review compares findings across studies of massively multiplayer games, classroom game-based learning, out-of-school exposure, and graphicon use in messaging. The main result is that game chat is not broken English but a purposeful register: abbreviations compress time-critical coordination, emojis and emoticons carry tone and repair, and repeated formulaic phrases support teamwork under pressure. The same features also create risks, including exclusion of newcomers, ambiguity across cultures, and transfer of informal spelling into formal writing. The conclusion is that teachers and learners can treat game chat as authentic input when it is read critically, glossed, and connected to fuller forms of English, rather than copied uncritically or dismissed as noise.",
       "keywords": [
-        "extensive reading",
-        "English language learning",
-        "vocabulary growth",
-        "reading fluency",
-        "motivation"
+        "online game chat",
+        "emojis",
+        "abbreviations",
+        "extramural English",
+        "digital game-based learning",
+        "register"
       ],
-      "code": "4fZCvIwLx7r8"
+      "code": "hrfr6Ec0Jl9f"
+    },
+    {
+      "slug": "english-job-interviews-for-hotel-reception-communication",
+      "title": "English job interviews for hotel reception: preparing communication for high-season service encounters",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:16:24Z",
+      "published_long": "21 December 2026, 10:16 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how English job interviews for hotel reception work can be prepared as communication training rather than as memorized self-presentation. The problem is a practical gap: seasonal hiring rewards fluent small talk, while reception work demands precise listening, polite problem solving, and calm repair under time pressure. The approach reviews recognized literature on hospitality language, needs analysis, communicative competence, and curriculum design, then converts that evidence into a replicable preparation framework. The main result is a five-part framework that links interview tasks to real front-desk encounters, observable language functions, and transparent assessment criteria. It specifies what candidates should practise, what interviewers should listen for, and how teachers can sequence rehearsal from formulaic greetings to unpredictable guest requests. The conclusion is that a fair interview in English should sample the communication of the job itself, not accent, confidence theatre, or generic fluency alone. This contribution fills the gap between general interview advice and English for specific purposes by offering a new framework for candidates, teachers, and seasonal employers. It is designed for learners around independent-user level who need usable service English before a short, demanding high season begins.",
+      "keywords": [
+        "hotel reception",
+        "job interview",
+        "English for specific purposes",
+        "hospitality language",
+        "needs analysis",
+        "service encounters"
+      ],
+      "code": "YLLtqGzBj8eB"
+    },
+    {
+      "slug": "english-museum-label-local-craft-global-visitors",
+      "title": "English on a museum label for local craft: making a handmade object legible to global visitors without flattening it",
+      "discipline": "English",
+      "bncc": "EM13LGG403",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:26:47Z",
+      "published_long": "21 December 2026, 14:26 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how an English museum label for a piece of local craft can make a handmade object legible to global visitors without flattening the knowledge, labour and belonging that produced it. The problem is practical and linguistic at once: a label has perhaps 60 to 120 words, a visitor may give it less than half a minute, and the English used is often read by people for whom English is an additional language rather than a mother tongue. Drawing on museum communication research, exhibit-label practice, linguistic-landscape studies and work on English as a lingua franca, the article proposes a five-move label architecture: name the object in plain English while keeping its local name, point to one visible feature, explain one step of making, state one use or meaning in community life, and close with an invitation to look again. The method is a literature synthesis tested against a worked example, a woven basket, with explicit criteria for vocabulary, sentence length, cultural terms and layout. Results show that clarity and respect are not opposites: short sentences, concrete verbs and a retained local term with a brief gloss serve global visitors better than either literal translation or decorative exoticism. The contribution is a replicable checklist that small museums and school exhibitions can apply, translate back, and evaluate with five visitors before printing. Therefore, the article concludes that plain international English and local naming strengthen, rather than weaken, each other.",
+      "keywords": [
+        "museum label",
+        "local craft",
+        "English as a lingua franca",
+        "global visitors",
+        "plain English",
+        "handmade object"
+      ],
+      "code": "GMhe38F6WhWi"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46775,
+  "batch_inbox_bytes": 130180,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-4fZCvIwLx7r8"
+    "Dragonfly-hrfr6Ec0Jl9f",
+    "Dragonfly-YLLtqGzBj8eB",
+    "Dragonfly-GMhe38F6WhWi"
   ]
 }
