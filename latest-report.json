@@ -1,14 +1,27 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "extensive-reading-english-language-learning-vocabulary-fluency-review.json",
-      "reasons": [
-        "paper page off-pattern: missing class=\"trophy\""
+      "slug": "extensive-reading-english-language-learning-vocabulary-fluency-review",
+      "title": "Extensive Reading in English Language Learning: Vocabulary Growth, Reading Fluency and Motivation",
+      "discipline": "English",
+      "bncc": "EM13LGG103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T07:50:00Z",
+      "published_long": "21 December 2026, 07:50 UTC (GMT)",
+      "abstract": "Extensive reading, the sustained reading of large amounts of easy, self-selected text, is widely recommended for English language learners, yet its effects vary with text difficulty, program duration, and outcome measures. The objective of this article is to synthesize the evidence on how extensive reading affects vocabulary growth, reading fluency, comprehension, and motivation, and to identify the conditions under which benefits are largest. The approach is a structured narrative review of foundational books, measurement studies, and meta-analyses, with explicit search strings, databases, inclusion criteria, and a fixed extraction protocol. The findings show consistent positive effects: meta-analytic effect sizes of roughly d = 0.46 to 0.71 for reading proficiency, measurable gains in reading rate, and gradual vocabulary enhancement that depends on frequency of encounter and retention support. Benefits shrink when texts are too difficult, programs are brief, or assessment relies only on immediate recall of word meanings. The conclusion is that extensive reading works best as a long-term, well-matched, choice-rich component of English instruction rather than as a stand-alone cure. Therefore, the article contributes an evidence-based framework for teachers and curriculum designers, including Brazilian secondary schools, that links text selection, reading volume, and motivation to measurable language gains.",
+      "keywords": [
+        "extensive reading",
+        "English language learning",
+        "vocabulary growth",
+        "reading fluency",
+        "motivation"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: extensive-reading-english-language-learning-vocabulary-fluency-review | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. paper page off-pattern: missing class=\"trophy\"\n=== END OF CORRECTION REPORT ==="
+      "code": "4fZCvIwLx7r8"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
@@ -16,5 +29,7 @@
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-4fZCvIwLx7r8"
+  ]
 }
