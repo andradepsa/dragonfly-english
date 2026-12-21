@@ -1,134 +1,134 @@
 {
   "approved": [
     {
-      "slug": "english-academic-blog-posts-public-scholarship-genre-conventions",
-      "title": "From Journal Article to Academic Blog Post: English Genre Conventions for Public Scholarship",
+      "slug": "english-bus-station-announcements-delays-platforms",
+      "title": "Bus Station Announcements in English: Delays, Platform Changes and Finding the Right Coach",
+      "discipline": "English",
+      "bncc": "EM13LGG103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:10:00Z",
+      "published_long": "21 December 2026, 19:10 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how bus station announcements in English help or hinder passengers who face delays, platform changes and the task of finding the right coach. The method synthesises second language listening research, intelligibility studies and public address acoustics, then applies the findings to the wording, timing and repetition of announcements. The analysis separates what passengers must catch, such as destinations, departure times and bay numbers, from what they can safely miss. Results show that comprehension collapses less from unknown vocabulary than from numbers heard once, place names swallowed by connected speech, and changes announced without cancelling the earlier instruction. Evidence indicates that chunked delivery, spelled destinations, repeated times and explicit contrast between old and new platforms raise understanding for additional-language listeners. Findings also show that visual displays help only when spoken and written information agree. The conclusion is that announcement design should treat listening under noise as the normal case, not as an exception. Therefore, stations that script announcements for calm, fluent listeners will keep losing the passengers who most need them.",
+      "keywords": [
+        "bus station announcements",
+        "listening comprehension",
+        "delays",
+        "platform changes",
+        "intelligibility",
+        "travel english"
+      ],
+      "code": "a0cfBAaT2QF2"
+    },
+    {
+      "slug": "english-complaint-calls-apologies-refunds-repair",
+      "title": "Complaint Calls in English: Apologies, Refund Requests and Repairing Trust with Customers",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:05:00Z",
+      "published_long": "21 December 2026, 19:05 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how complaint calls in English succeed or fail when customers seek apologies, refund requests are negotiated, and repairing trust becomes the real task of the conversation. The method combines service recovery research with pragmatics, comparing what callers ask for, what agents can offer, and which wording makes an offer believable. The analysis follows a call from its opening complaint through apology, explanation, remedy, confirmation and follow-up, treating each stage as a separate communicative job. Results show that a fast refund rarely repairs trust by itself when the apology sounds scripted, the explanation blames the customer, or the promised date stays vague. Evidence from the reviewed studies indicates that perceived fairness, a chance to be heard, clear amounts, named deadlines and a verifiable reference number matter as much as money. Findings also show that callers judge sincerity from specific acknowledgement of their loss, not from repeated formulas of regret. The conclusion is that training for complaint calls should teach agents to sequence listening, responsibility, remedy and confirmation in plain English. Therefore, companies that script only politeness, without authority to act, will keep producing polite calls that customers remember as evasive.",
+      "keywords": [
+        "complaint calls",
+        "apologies",
+        "refund requests",
+        "service recovery",
+        "trust repair",
+        "english pragmatics"
+      ],
+      "code": "YWwEYOW0UOPJ"
+    },
+    {
+      "slug": "english-live-sports-commentary-radio-excitement",
+      "title": "Live Sports Commentary in English: Present Tenses, Speed and Excitement on Radio and Streams",
       "discipline": "English",
       "bncc": "EM13LGG102",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The objective of this article is to explain English academic blog posts as a genre of public scholarship. The method is a structured literature review with invented worked examples. It compares genre theory with research on recontextualisation, stance, engagement, and blog audiences. The results show a six-move sequence linking headline, opening, explanation, evidence, limits, and closure. Findings also show that personal voice, hyperlinks, and reader address can support rigour when they are labelled and calibrated. A blog post fails when it merely shortens a journal article or promotes a claim beyond its evidence. Audience honesty matters because many academic blogs still address peers rather than public readers. The conclusion is that public scholarship must pass a double test. Readers should be able to grasp the claim and check it. This contribution offers writers and teachers a practical audit for headlines, explanation, stance, links, corrections, and accessible English. It therefore extends genre teaching from recognition toward responsible production.",
+      "published_at": "2026-12-21T19:00:00Z",
+      "published_long": "21 December 2026, 19:00 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how English live sports commentary creates speed and excitement without losing clarity. The method compares radio play-by-play, television talk, and written live text from streams and match centres. It examines present tenses, shortened clauses, naming routines, pauses, repetition, and evaluative adjectives as connected choices. The results show a layered system. A present simple or present continuous core reports the unfolding action. Around that core, commentators place score checks, spatial orientation, player history, and bursts of feeling. Radio usually needs more explicit location because listeners cannot see the field. Streams add chat, graphics, and replays, so commentary can leave some information to the screen. The conclusion is that excitement is not produced by shouting alone. It grows from timing, contrast, precise verbs, and a controlled return to calm description. Learners of English can study these patterns as practical grammar in use. They can also notice how commentary may include or marginalise athletes. Careful listening therefore supports both language development and critical media literacy.",
       "keywords": [
-        "academic blogging",
-        "public scholarship",
-        "genre conventions",
-        "recontextualisation",
-        "stance",
-        "english for academic purposes"
+        "sports commentary",
+        "present tense",
+        "radio",
+        "live streaming",
+        "register",
+        "media literacy"
       ],
-      "code": "ty5RBXCn1INi"
+      "code": "UEiDzgDhMVsx"
     },
     {
-      "slug": "english-annotation-marginalia-comprehension-monitoring-reading",
-      "title": "Writing in the Margins: Annotation and Marginalia as Comprehension Monitoring in English Reading",
-      "discipline": "English",
-      "bncc": "EM13LGG401",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T19:08:00Z",
-      "published_long": "21 December 2026, 19:08 UTC (GMT)",
-      "abstract": "The objective of this article is to explain annotation and marginalia as comprehension monitoring in English reading, rather than as decoration or highlighting. The method is a structured literature review of annotation research, metacognition studies, note taking meta analyses, and social annotation scholarship. Sources were selected for evidence about monitoring accuracy, regulation of study, and the functions of marks beside text, then compared across paper and digital margins. The main result is a four move margin protocol, anchor, question, connect, and check, that turns marginal writing into a visible record of understanding and doubt. Evidence shows that highlighting alone is a low utility technique, while notes that generate questions, keywords, and retrieval cues support calibration. The conclusion is that margins should be taught as a monitoring instrument, with private drafting protected before any public sharing, so that annotation improves comprehension instead of performing it. The protocol is designed for classroom English reading across paper and digital texts, with assessment that reads margins diagnostically and rewards honest doubt over decorative marking.",
-      "keywords": [
-        "annotation",
-        "marginalia",
-        "comprehension monitoring",
-        "english reading",
-        "metacognition",
-        "note taking"
-      ],
-      "code": "wEB2eslTGbx6"
-    },
-    {
-      "slug": "english-citation-integration-paraphrase-versus-quotation-academic-prose",
-      "title": "Citation Integration in English Academic Prose: When Paraphrase Serves Better Than Quotation",
+      "slug": "english-market-stall-bargaining-prices-quantities",
+      "title": "Bargaining at a Market Stall in English: Prices, Quantities and Polite Refusal",
       "discipline": "English",
       "bncc": "EM13LGG402",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T19:05:00Z",
-      "published_long": "21 December 2026, 19:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain citation integration in English academic prose and to decide when paraphrase serves better than quotation. The method is a structured literature review combined with a four test protocol covering purpose, wording value, synthesis need, and risk. Sources on attribution, rhetorical function, patchwriting, textual borrowing, reading support, and digital paraphrasing tools were selected from recognised journals and synthesised against three questions about quotation, paraphrase, and teaching. The main result is that paraphrase should be the default in English academic prose because it shows understanding, preserves writer voice, and enables synthesis, while quotation should be reserved for definitions, contested wording, participant voices, and text under analysis. Evidence also shows that framing sentences, reporting verbs, reading comprehension support, and fidelity checking prevent patchwriting and distortion. The conclusion is that citation integration should be taught as a decision craft, rewarding faithful transformation and synthesis rather than citation count, so student writers quote precisely, paraphrase honestly, and build an authorial voice.",
-      "keywords": [
-        "citation integration",
-        "paraphrase",
-        "quotation",
-        "academic prose",
-        "source use",
-        "patchwriting"
-      ],
-      "code": "tvJEfobqzohM"
-    },
-    {
-      "slug": "english-conference-poster-abstracts-visual-verbal-argument",
-      "title": "Conference Poster Abstracts in English: Visual-Verbal Argument on a Single Page",
-      "discipline": "English",
-      "bncc": "EM13LGG103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T19:00:00Z",
       "published_long": "21 December 2026, 19:00 UTC (GMT)",
-      "abstract": "The objective of this article is to explain conference poster abstracts in English as visual-verbal argument. The method is a structured literature review with invented worked examples. It combines genre research, visual semiotics, abstract move analysis, and practical poster guidance. The results show a layered model in which titles and figures promise, abstracts and evidence boxes prove, and talk or handouts extend. Findings also show that numbers, captions, colour, typography, and accessibility shape whether a claim can be grasped and questioned. A poster fails when it becomes a shrunken article, an advertisement, or a data dump. The conclusion is that abstract and poster must be designed together for different reading distances. This contribution offers presenters, teachers, and judges a practical audit for moves, hierarchy, evidence, limits, and spoken interaction. It therefore treats the conference poster as a distinct genre of scholarship rather than a lesser publication for presenters and readers alike.",
+      "abstract": "The objective of this article is to explain how English bargaining at a market stall joins prices, quantities, quality claims, and polite refusal into one short negotiation. The method is a structured review of bazaar studies, negotiation research, pragmatics, and English for specific purposes, combined with analysis of model exchanges at fruit, cloth, spice, and craft stalls. Sources were selected for evidence about information search, speech acts, face, shared understanding, and teachable workplace language. The main result is a six move sequence: greet and inspect, ask the unit price, anchor quantity, offer with a reason, trade concessions across price or amount, and close or refuse with thanks. Findings also show that numbers need repetition, unit checks, and visible calculation because similar sounding amounts create costly errors. The conclusion is that learners should practise bargaining as respectful information exchange rather than as a contest. Clear units, calm counteroffers, and a graceful exit protect both the bargain and the relationship.",
       "keywords": [
-        "conference posters",
-        "poster abstracts",
-        "visual-verbal argument",
-        "genre analysis",
-        "academic english",
-        "multimodality"
+        "bargaining",
+        "market stall",
+        "prices",
+        "quantities",
+        "polite refusal",
+        "english pragmatics"
       ],
-      "code": "6MQ82IkkTlr0"
+      "code": "Hpkb3H2uXxcT"
     },
     {
-      "slug": "english-grant-proposal-summaries-structure-moves",
-      "title": "Structure and Moves of English Grant Proposal Summaries for Competitive Research Funding",
-      "discipline": "English",
-      "bncc": "EM13LGG403",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T19:06:00Z",
-      "published_long": "21 December 2026, 19:06 UTC (GMT)",
-      "abstract": "The objective of this article is to explain the structure and moves of English grant proposal summaries written for competitive research funding. The method combines genre analysis, appraisal research, and studies of proposal writing support into a comparative synthesis. Sources were selected for their evidence about rhetorical moves, promotional stance, disciplinary variation, and the social system surrounding funding decisions. The main result is a five part architecture linking territory, gap, goal, means, and value, with competence and compliance woven through the closing sentences. Successful summaries make importance and outcomes explicit rather than leaving reviewers to infer them. They also balance confident promise with credible limits, named methods, and feasible timing. The conclusion is that a grant summary should be taught as compressed persuasion under scarcity. Its contribution is a novel checklist that joins move structure, evaluative language, and equity aware coaching. Writers who state the problem, the advance, the procedure, and the benefit in that order give busy panels a faster route to judgement. Reviewers, in turn, should reward clarity about value instead of mistaking ornamental certainty for scientific strength.",
-      "keywords": [
-        "grant proposal summaries",
-        "move analysis",
-        "academic English",
-        "research funding",
-        "genre pedagogy",
-        "evaluative stance"
-      ],
-      "code": "oLHfRDuYKhEf"
-    },
-    {
-      "slug": "english-peer-review-comments-revision-uptake-student-writers",
-      "title": "Peer Review Comments in English and Revision Uptake by Student Writers: From Noticing to Rewriting",
+      "slug": "english-neighbourhood-meetings-interpretation-decisions",
+      "title": "Neighbourhood Meetings with Interpretation: Turn Taking, Summaries and Decisions in English",
       "discipline": "English",
       "bncc": "EM13LGG401",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T19:05:00Z",
       "published_long": "21 December 2026, 19:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how peer review comments in English produce revision uptake by student writers. The method is a structured literature review combined with a four stage coding protocol covering comment quality, writer noticing, evaluative judgement, and textual action. Sources on feedback, peer response, training, dialogue, and engagement were selected from recognised journals and synthesised against three questions about usable comments, writer processes, and classroom design. The main result is that specific, located, and explained peer review comments, supported by training and short dialogue, lead student writers to deeper revision uptake than vague praise or surface correction. Evidence also shows that giving comments builds evaluative judgement in reviewers, while trust, affect, and English resources shape whether writers accept, adapt, or reject suggestions. The conclusion is that peer review should be taught and assessed as a chain from noticing to rewriting, rewarding reasoned revision decisions rather than compliance, so that student writers develop feedback literacy and independent judgement over repeated cycles.",
+      "abstract": "The objective of this review is to explain how neighbourhood meetings in English can include residents who need interpretation. The method compares research on meeting talk, turn taking, and dialogue interpreting. It examines agendas, chairing, summaries, first-person rendition, repair, and decision wording. The results show that inclusion depends on sequence design rather than goodwill alone. Short turns, named speakers, visible agenda items, and checked summaries protect participation. Interpretation works best when the interpreter can signal clarification without becoming the decision maker. Decisions become safer when proposals, objections, and actions are read back in both languages. The conclusion is that a bilingual meeting needs a public rhythm that everyone can follow. English learners can study this rhythm as civic language in use. Residents, chairs, and interpreters share responsibility for making each voice count before a vote is taken. The review also offers chair phrases, resident phrases, and observation categories for rehearsal in classrooms, tenants associations, school councils, and local forums where English is shared unevenly.",
       "keywords": [
-        "peer review",
-        "revision uptake",
-        "student writers",
-        "feedback literacy",
-        "English writing",
-        "evaluative judgement"
+        "neighbourhood meetings",
+        "interpretation",
+        "turn taking",
+        "summaries",
+        "decisions",
+        "civic English"
       ],
-      "code": "FlOJcY12KrHF"
+      "code": "bNQYV3pKQw6n"
     },
     {
-      "slug": "english-skimming-scanning-timed-academic-reading-triage",
-      "title": "Skimming and Scanning under Time Pressure: Strategic Triage in Academic Reading in English",
+      "slug": "english-pharmacy-counter-dosage-allergy-checks",
+      "title": "At the Pharmacy Counter in English: Dosage Instructions, Allergy Checks and Safe Confirmation",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:00:00Z",
+      "published_long": "21 December 2026, 19:00 UTC (GMT)",
+      "abstract": "The objective of this article is to describe the English that a traveller, migrant, or patient needs at a pharmacy counter. The focus falls on three linked jobs: understanding dosage instructions, answering allergy checks, and confirming the plan before leaving. The method is a structured narrative review of health literacy, pharmacist counselling, teach-back, and second-language interaction research. That literature is then converted into a teachable sequence of counter moves, model phrases, and classroom tasks. The results show that safe understanding rarely comes from vocabulary alone. Numbers, timing expressions, food instructions, and warnings must be heard, written down, and repeated back accurately. Allergy talk also needs more than a drug name, because staff may ask what reaction happened and how serious it was. Confirmation routines such as teach-back, spelling a medicine name aloud, and pointing to the printed label reduce silent misunderstanding. The article concludes that pharmacy English should be taught as a safety routine rather than as a shopping dialogue. Learners who practise asking, checking, and restating in English are better prepared for a real counter encounter. The approach also gives teachers observable criteria for judging whether a learner could leave the pharmacy with the right medicine and the right schedule.",
+      "keywords": [
+        "pharmacy English",
+        "dosage instructions",
+        "allergy checks",
+        "health literacy",
+        "teach-back",
+        "confirmation"
+      ],
+      "code": "U5nQYEYYYkmv"
+    },
+    {
+      "slug": "english-podcast-interviews-stance-evidence-listening",
+      "title": "Listening to Podcast Interviews in English: Stance, Hedging and Evidence in Spoken Argument",
       "discipline": "English",
       "bncc": "EM13LGG103",
       "article_type": "review",
@@ -136,58 +136,79 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T19:05:00Z",
       "published_long": "21 December 2026, 19:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain skimming and scanning as strategic triage for academic reading in English under time pressure. The method is a structured literature review of second language reading research, eye movement studies, metacognition experiments, and meta analyses of reading media. Sources were selected for direct evidence about purpose, attention allocation, comprehension, and calibration, then compared across timed and untimed conditions. The main result is a three pass protocol that separates mapping, locating, and verifying, with explicit stopping rules for each pass. Evidence shows that skimming protects memory for important ideas when time is halved, while scanning serves targeted retrieval rather than understanding. The review also shows that screens invite shallower regulation under pressure, so timed academic reading needs external checkpoints. The conclusion is that speed should be taught as allocation of attention, not as faster eye movement, and that triage succeeds only when readers verify what the first passes merely promised.",
+      "abstract": "The objective of this article is to explain how listeners can track stance, hedging, and evidence in English podcast interviews. The method is a structured review of stance research, modality and evidentiality studies, broadcast interview analysis, podcast studies, and second language listening research. Illustrative interview turns were then analysed with a four question listening protocol. The main result is a protocol that separates claim, commitment, source, and challenge in spoken argument. The review shows that hedges such as probably, I think, and in some cases do not simply weaken claims. They calibrate responsibility, invite correction, and mark the limits of personal knowledge. Evidence markers such as studies show, a friend told me, and I saw it myself assign different weights to the same proposition. The conclusion is that podcast interviews are valuable listening material when learners are taught to hear calibration, not only content. Such listening supports critical comprehension without turning every hedge into suspicion.",
       "keywords": [
-        "skimming",
-        "scanning",
-        "academic reading",
-        "time pressure",
-        "reading strategies",
-        "comprehension monitoring"
-      ],
-      "code": "LdW3cUiU9eGt"
-    },
-    {
-      "slug": "hedging-language-authorial-stance-english-research-abstracts",
-      "title": "Hedging Language and Authorial Stance in English Research Abstracts: Calibrating Certainty Without Losing Claims",
-      "discipline": "English",
-      "bncc": "EM13LGG403",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T19:05:00Z",
-      "published_long": "21 December 2026, 19:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how hedging language and authorial stance calibrate certainty in English research abstracts. The method is a structured review of hedging, stance, and abstract rhetoric research, combined with constructed model sentences. Sources were selected for relevance to academic stance and checked against publisher and database records. The main result is a four-step calibration sequence covering claim type, evidence strength, linguistic form, and overall balance. Boosters anchor observations that deserve confidence, while hedges govern interpretation and generalisation. Self-mention and impersonal constructions distribute responsibility for claims. Disciplinary and cultural norms set the baseline for acceptable certainty. The conclusion is that hedging should be taught as professional judgement matching form to evidence, not as weakness or as a list of cautious words. Worked examples contrast overclaimed, foggy, and calibrated versions of the same findings. Teaching and assessment implications follow for writers across disciplines and language backgrounds.",
-      "keywords": [
+        "podcast interviews",
+        "stance",
         "hedging",
-        "authorial stance",
-        "research abstracts",
-        "academic writing",
-        "metadiscourse",
-        "certainty"
+        "evidence",
+        "listening comprehension",
+        "spoken argument"
       ],
-      "code": "VbFh7JYhotNn"
+      "code": "bWNhDU5nsHsy"
     },
     {
-      "slug": "topic-sentences-paragraph-coherence-english-academic-writing",
-      "title": "Topic Sentences and Paragraph Coherence in English Academic Writing: Signalling Claims Readers Can Follow",
+      "slug": "english-taxi-rides-fares-routes-receipts",
+      "title": "Taking a Taxi in English: Agreeing Fares, Checking Routes and Asking for a Receipt",
       "discipline": "English",
-      "bncc": "EM13LGG401",
-      "article_type": "research",
+      "bncc": "EM13LGG402",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T19:00:00Z",
       "published_long": "21 December 2026, 19:00 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how topic sentences create paragraph coherence in English academic writing. The method is a structured review of coherence, cohesion, genre, and writing process research, combined with constructed model paragraphs. Sources were selected for relevance to paragraph organisation and checked against publisher and database records. The main result is a five-move contract model covering claim, grounding, explanation, limit, and closure. A claim-bearing topic sentence promises scope and direction, unlike a topic label that permits drift. Lexical chains, honest connectives, and information order make relations visible to readers. Genre families and disciplinary habits reshape the pattern while preserving its logic. The conclusion is that coherence should be taught and assessed as a kept promise, not as a count of linking words. Worked examples show how scope words, explanation sentences, and closing handovers turn lists of information into arguments. Assessment questions reward claim control and sentence fit rather than connector frequency. Teachers can therefore give revision feedback that names the broken move instead of merely calling a paragraph unclear.",
+      "abstract": "The objective of this article is to explain the English needed to take a taxi with confidence and without dispute. Three jobs structure the journey: agreeing the fare, checking the route, and asking for a receipt at the end. The method is a structured narrative review of service-encounter discourse, request pragmatics, and English as a lingua franca research. Findings from that literature are converted into stage-by-stage phrases, classroom simulations, and an assessment rubric. The results show that a taxi ride is a predictable spoken genre with a clear sequence of moves. Trouble usually begins when one move is skipped, especially the fare agreement before the car moves. Explicit confirmation of price, currency, route, and payment method prevents most end-of-ride arguments. Polite request forms matter, but clarity matters more when money and directions are at stake. The receipt request, often forgotten by learners, closes the transaction and protects the passenger afterwards. The article concludes that taxi English should be taught as a complete transaction rather than as isolated phrases for directions. Learners who rehearse the whole journey, including a polite disagreement, are better prepared for real streets, airports, and late-night arrivals.",
       "keywords": [
-        "topic sentences",
-        "paragraph coherence",
-        "academic writing",
-        "cohesion",
-        "genre",
-        "metadiscourse"
+        "taxi English",
+        "service encounters",
+        "fare negotiation",
+        "request pragmatics",
+        "lingua franca",
+        "receipts"
       ],
-      "code": "Q4OgzmJjaVh0"
+      "code": "5PAVnqWoQSJJ"
+    },
+    {
+      "slug": "english-video-call-openings-remote-team-meetings",
+      "title": "Opening a Video Call in English: Greetings, Sound Checks and Turn Taking in Remote Teams",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:00:00Z",
+      "published_long": "21 December 2026, 19:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how English openings organise remote team video calls. The method is a structured review of conversation analysis, video interaction research, business lingua franca studies, and research on virtual meeting fatigue. Model openings were then built and tested against criteria for audibility, identification, agenda setting, and fair turn allocation. The main result is a six move opening sequence covering greeting, identification, sound check, agenda, speaking order, and a closing check for late joiners. The review shows that small formulas such as can you hear me do serious organisational work. They test the channel, display availability, and invite the next speaker without forcing an immediate substantive answer. Explicit naming and visible queues reduce the overlap and silence that latency creates. The conclusion is that openings should be taught as interactional infrastructure for remote teams. A predictable first minute protects attention, includes additional language users, and leaves more energy for the decisions that follow.",
+      "keywords": [
+        "video calls",
+        "remote teams",
+        "turn taking",
+        "greetings",
+        "sound checks",
+        "business english"
+      ],
+      "code": "1SR6C5dU9Rb3"
+    },
+    {
+      "slug": "english-weather-forecasts-farmers-fishers-decisions",
+      "title": "English Weather Forecasts for Work Decisions: Rain Chances, Wind Warnings and Timing",
+      "discipline": "English",
+      "bncc": "EM13LGG102",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T19:05:00Z",
+      "published_long": "21 December 2026, 19:05 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how English weather forecasts support work decisions by farmers and fishers through rain chances, wind warnings, and timing language. The method is a structured review of forecast communication research, agricultural climate services, and English for specific purposes, combined with analysis of model forecast messages for planting, spraying, harvesting, launching boats, and returning to harbour. Sources were selected for evidence about probability interpretation, uncertainty, user needs, warnings, and teachable occupational language. The main result is a five part reading routine: identify place and period, translate the rain chance, check wind and sea state, compare thresholds for the task, and set a review time. Findings also show that percentages need plain wording, ranges need decision triggers, and warnings need action verbs with deadlines. The conclusion is that forecast English should be taught as decision language under uncertainty. Clear timing, thresholds, and update habits protect crops, boats, income, and life.",
+      "keywords": [
+        "weather forecasts",
+        "rain chance",
+        "wind warnings",
+        "farmers",
+        "fishers",
+        "decision making"
+      ],
+      "code": "fakwcgSFczXT"
     }
   ],
   "rejected": [
@@ -223,19 +244,20 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 564676,
+  "batch_inbox_bytes": 601916,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ty5RBXCn1INi",
-    "Dragonfly-wEB2eslTGbx6",
-    "Dragonfly-tvJEfobqzohM",
-    "Dragonfly-6MQ82IkkTlr0",
-    "Dragonfly-oLHfRDuYKhEf",
-    "Dragonfly-FlOJcY12KrHF",
-    "Dragonfly-LdW3cUiU9eGt",
-    "Dragonfly-VbFh7JYhotNn",
-    "Dragonfly-Q4OgzmJjaVh0"
+    "Dragonfly-a0cfBAaT2QF2",
+    "Dragonfly-YWwEYOW0UOPJ",
+    "Dragonfly-UEiDzgDhMVsx",
+    "Dragonfly-Hpkb3H2uXxcT",
+    "Dragonfly-bNQYV3pKQw6n",
+    "Dragonfly-U5nQYEYYYkmv",
+    "Dragonfly-bWNhDU5nsHsy",
+    "Dragonfly-5PAVnqWoQSJJ",
+    "Dragonfly-1SR6C5dU9Rb3",
+    "Dragonfly-fakwcgSFczXT"
   ]
 }
