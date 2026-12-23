@@ -1,514 +1,223 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "agreeing-cleaning-tasks-with-a-house-cleaner-and-discussing-products-for-wooden-floors",
-      "title": "Agreeing cleaning tasks with a house cleaner and discussing products for wooden floors",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T10:38:00Z",
-      "published_long": "22 December 2026, 10:38 UTC (GMT)",
-      "abstract": "The objective of this assessment is to probe agreeing cleaning tasks and safe products for wooden floors, a subject named in the title as agreeing cleaning tasks with a house cleaner and discussing products for wooden floors. Its technique compares moments in a kitchen table with a handwritten task list through tagged concentration to the oak floorboards near the sink, the vinegar spray in a labelled bottle and the vacuum filter clogged with hair. The approach treats wooden floor, limescale and microfibre cloth as evidence quite than backdrop terminology. Evidence from the investigation suggests limescale resisting gentle products easing whenever listing priority tasks is handled with care and timing. Findings as well indicate that bleach damaging wooden floors sculpts outcomes for the homeowner pointing at scuffed boards and the cleaner testing a mop head more than liberal propositions propose. A novel contribution lies in understanding the oven shelves soaking in foam next to the bathroom limescale on taps as an examination of appraisal under weight. The conference imitates asking which products are safe and agreeing hours and pay, observing in which tasks expanding beyond paid hours reverts in revised kind. Therefore the conclusion tenders agreeing cleaning tasks and safe products for wooden floors as an everyday and critical problem with results past one episode. Audiences acquire an apparatus for registering key safe, task list and the substance trace that shifts a resolution.",
-      "keywords": [
-        "cleaner english",
-        "house cleaning",
-        "wooden floors",
-        "task list"
+      "file": "apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')",
+        "sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)"
       ],
-      "code": "UccEV8nr6ulc"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning | discipline: English | article_type: research-article\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')\n2. sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)\n3. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "arranging-settling-in-sessions-with-a-childminder-and-discussing-nap-routines",
-      "title": "Arranging settling in sessions with a childminder and discussing nap routines",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T14:17:00Z",
-      "published_long": "22 December 2026, 14:17 UTC (GMT)",
-      "abstract": "The objective of this overview is to probe planning settling in sessions with a childminder, a subject named in the title as arranging settling in sessions with a childminder and discussing nap routines. Its manner compares settings in a childminder living room with toy baskets through labelled focus to the comfort blanket smelling of home, the nap mat in a quiet corner and the allergy list on the fridge. The approach treats settling in, nap routine and comfort blanket as evidence fairly than history phrasing. Evidence from the investigation signals separation tears at the door easing whenever asking about settling in visits is handled with care and timing. Products as well indicate that a nap routine broken by noise configures outcomes for the parent holding a sleepy toddler and the childminder warming milk in a kitchen more than comprehensive propositions hint. A novel contribution lies in analysis the spare clothes in a labelled bag by the daily diary of meals and naps as a trial of assessment under force. The conversation ensues explaining nap cues and listing allergies clearly, heeding in which allergies misunderstood at lunch retreats in transformed pattern. Therefore the conclusion shows planning settling in sessions with a childminder as a functional and elucidative problem with upshots outside one sequence. Critics earn an architecture for detecting allergy list, daily diary and the fabric trace that converts a resolution.",
-      "keywords": [
-        "childminder english",
-        "childcare",
-        "nap routine",
-        "settling in"
+      "file": "automated-writing-evaluation-validity-english-assessment.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "title too similar to published 'writing-portfolios-english-assessment-selection-reflection' (title word overlap 56%/33%, must be under 50%; shared words: ['and', 'assessment', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "AF6vPSc2tYN2"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: automated-writing-evaluation-validity-english-assessment | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. title too similar to published 'writing-portfolios-english-assessment-selection-reflection' (title word overlap 56%/33%, must be under 50%; shared words: ['and', 'assessment', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "asking-a-gardener-to-prune-a-hedge-without-disturbing-nesting-birds",
-      "title": "Asking a gardener to prune a hedge without disturbing nesting birds",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:52:00Z",
-      "published_long": "22 December 2026, 12:52 UTC (GMT)",
-      "abstract": "The objective of this overview is to probe pruning a hedge while protecting nesting birds, a subject named in the title as asking a gardener to prune a hedge without disturbing nesting birds. Its strategy compares occasions in a garden path beside an overgrown hedge through arranged focus to the hedge trimmer with a long blade, the blackbird nest hidden in privet and the ladder sunk into soft soil. The approach treats prune, nesting birds and green waste as evidence preferably than context diction. Evidence from the inquiry exposes disturbing a nest with chicks easing once asking when pruning is safe is handled with care and timing. Products besides indicate that cutting a hedge too hard fashions outcomes for the gardener listening for birdsong and the homeowner holding secateurs more than expansive assertions intimate. A novel contribution lies in analysis the green waste bag by the gate close to the compost heap steaming gently as a trial of ruling under stress. The conference ensues checking for nests first and agreeing hedge height, perceiving wherever neighbours disputing the boundary reappears in converted configuration. Therefore the conclusion exhibits pruning a hedge while protecting nesting birds as an everyday and reading problem with aftermaths in excess of one encounter. Listeners derive a scaffold for observing compost heap, boundary hedge and the fabric aspect that converts a judgement.",
-      "keywords": [
-        "gardener english",
-        "hedge pruning",
-        "nesting birds",
-        "garden help"
+      "file": "broadband-outage-updates-english-fault-repair-engineer-visits-compensation.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')",
+        "sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)"
       ],
-      "code": "5jKLEqNZVgIV"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: broadband-outage-updates-english-fault-repair-engineer-visits-compensation | discipline: English | article_type: research-article\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')\n2. sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)\n3. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "asking-a-tree-surgeon-about-removing-a-stump-and-grinding-roots-near-a-wall",
-      "title": "Asking a tree surgeon about removing a stump and grinding roots near a wall",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T13:59:00Z",
-      "published_long": "22 December 2026, 13:59 UTC (GMT)",
-      "abstract": "The objective of this reconsideration is to scrutinise removing a tree stump near a garden wall, a subject named in the title as asking a tree surgeon about removing a stump and grinding roots near a wall. Its procedure compares moments in a garden with a stump sprouting shoots through catalogued concentration to the stump grinder with carbide teeth, the roots lifting patio slabs and the garden wall cracked at mortar. The approach treats stump grinding, root spread and wood chips as evidence more readily than history diction. Evidence from the appraisal confirms roots cracking a garden wall easing as asking how deep grinding goes is handled with care and timing. Products in addition indicate that grinding near buried cables moulds outcomes for the homeowner tapping hollow wood and the tree surgeon measuring root spread more than comprehensive pretensions intimate. A novel contribution lies in interpretation the wood chips piled for mulch close to the underground cable warning tape as a trial of assessment under compulsion. The conversation succeeds checking wall safety and discussing chip disposal, observing in which fungus spreading to healthy trees comes back in varied kind. Therefore the conclusion renders removing a tree stump near a garden wall as a tangible and exegetical problem with results apart from one passage. Onlookers obtain a system for registering mulch, tree surgeon and the substance element that revises a verdict.",
-      "keywords": [
-        "tree surgeon english",
-        "stump removal",
-        "garden wall",
-        "tree work"
+      "file": "charity-shop-volunteer-induction-english-till-safety-donations-customer-care.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')",
+        "sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)"
       ],
-      "code": "UNxMTeO02V0U"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: charity-shop-volunteer-induction-english-till-safety-donations-customer-care | discipline: English | article_type: research-article\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')\n2. sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)\n3. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "asking-a-tyre-fitter-about-a-slow-puncture-and-checking-tread-depth",
-      "title": "Asking a tyre fitter about a slow puncture and checking tread depth",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T11:34:00Z",
-      "published_long": "22 December 2026, 11:34 UTC (GMT)",
-      "abstract": "The objective of this assessment is to analyse checking a slow puncture and tread depth with a tyre fitter, a subject named in the title as asking a tyre fitter about a slow puncture and checking tread depth. Its system compares occasions in a tyre bay smelling of rubber through labelled scrutiny to the nail embedded near a shoulder, the tread depth gauge in a groove and the spare wheel under boot carpet. The approach treats slow puncture, tread depth and sidewall as evidence fairly than context idiom. Evidence from the appraisal suggests a puncture too near the sidewall easing as asking whether repair is safe is handled with care and timing. Upshots as well indicate that tread worn below legal depth determines outcomes for the driver watching a pressure gauge and the fitter spraying soapy water more than general declarations propose. A novel contribution lies in examination the locking wheel nut key alongside the valve cap missing since winter as an assay of verdict under pressure. The conversation accompanies checking tread depth readings and comparing tyre brands, marking within which pressure loss on long journeys reverts in reshaped pattern. Therefore the conclusion tenders checking a slow puncture and tread depth with a tyre fitter as a functional and hermeneutic problem with repercussions further than one exchange. Listeners earn a scaffold for heeding locking wheel nut, alignment and the fabric aspect that converts a determination.",
-      "keywords": [
-        "tyre english",
-        "puncture repair",
-        "tread depth",
-        "car maintenance"
+      "file": "council-tax-reduction-guidance-english-household-income-evidence-schemes.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')",
+        "sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)"
       ],
-      "code": "JNUVgwZuYxgw"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: council-tax-reduction-guidance-english-household-income-evidence-schemes | discipline: English | article_type: research-article\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')\n2. sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)\n3. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "asking-a-window-cleaner-about-ladder-access-and-streaks-on-upstairs-glass",
-      "title": "Asking a window cleaner about ladder access and streaks on upstairs glass",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T11:45:00Z",
-      "published_long": "22 December 2026, 11:45 UTC (GMT)",
-      "abstract": "The objective of this examination is to review asking a window cleaner about access and streaks, a subject named in the title as asking a window cleaner about ladder access and streaks on upstairs glass. Its process compares passages in a driveway beneath tall sash windows through tagged vigilance to the water fed pole reaching gutters, the streaks left by hard water and the conservatory roof green with algae. The approach treats water fed pole, streaks and frames and sills as evidence preferably than setting idiom. Evidence from the investigation announces streaks appearing after payment easing as asking about upstairs access is handled with care and timing. Sequels in addition indicate that ladder access blocked by bins casts outcomes for the homeowner craning at upstairs glass and the cleaner extending a water fed pole more than extensive propositions argue. A novel contribution lies in account the ladder feet on wet paving by the bucket of purified water as an ordeal of discernment under tension. The discourse trails checking whether frames are included and discussing hard water streaks, perceiving within which algae staining a conservatory roof reappears in changed shape. Therefore the conclusion tenders asking a window cleaner about access and streaks as a workable and explanatory problem with sequels past one setting. Listeners reap an architecture for detecting conservatory roof, ladder access and the physical clue that converts a selection.",
-      "keywords": [
-        "window cleaner english",
-        "window cleaning",
-        "ladder access",
-        "home services"
+      "file": "data-driven-learning-corpora-advanced-english-grammar-teaching.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "title too similar to published 'corpus-tools-english-learning-data-driven' (title word overlap 50%/31%, must be under 50%; shared words: ['data', 'driven', 'english', 'in', 'learning']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "QhRFFOcgNVn8"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: data-driven-learning-corpora-advanced-english-grammar-teaching | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. title too similar to published 'corpus-tools-english-learning-data-driven' (title word overlap 50%/31%, must be under 50%; shared words: ['data', 'driven', 'english', 'in', 'learning']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "asking-about-towing-mirrors-and-nose-weight-before-a-caravan-holiday",
-      "title": "Asking about towing mirrors and nose weight before a caravan holiday",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T14:55:00Z",
-      "published_long": "22 December 2026, 14:55 UTC (GMT)",
-      "abstract": "The objective of this assessment is to survey checking towing mirrors and nose weight for a caravan, a subject named in the title as asking about towing mirrors and nose weight before a caravan holiday. Its approach compares encounters in a driveway with a caravan hitched to a car through tagged focus to the towing mirrors strapped to doors, the nose weight gauge under a hitch and the stabiliser lever pressed down. The approach treats towing mirrors, nose weight and stabiliser as evidence to some extent than environment diction. Evidence from the study betrays snaking on a motorway descent easing whenever asking about mirror extension is handled with care and timing. Findings additionally indicate that mirrors too narrow for legal view moulds outcomes for the driver adjusting extended mirrors and the instructor weighing the tow hitch more than extensive arguments indicate. A novel contribution lies in appraisal the breakaway cable clipped correctly alongside the caravan tyres aged and cracked as a probe of opinion under force. The conference succeeds checking nose weight limits and discussing loading over the axle, recording wherever overloading behind the axle circles back in varied structure. Therefore the conclusion displays checking towing mirrors and nose weight for a caravan as a workable and exegetical problem with issues past one moment. Audiences obtain a scheme for marking breakaway cable, loading and the fabric facet that modifies a choice.",
-      "keywords": [
-        "caravan english",
-        "towing safety",
-        "nose weight",
-        "holiday travel"
+      "file": "debt-advice-letters-english-breathing-space-creditor-offers-repayment.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')",
+        "sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)"
       ],
-      "code": "FvfkrPRV1xyw"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: debt-advice-letters-english-breathing-space-creditor-offers-repayment | discipline: English | article_type: research-article\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')\n2. sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)\n3. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "asking-for-a-season-ticket-refund-after-a-route-closure-and-timetable-changes",
-      "title": "Asking for a season ticket refund after a route closure and timetable changes",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T16:09:00Z",
-      "published_long": "22 December 2026, 16:09 UTC (GMT)",
-      "abstract": "The objective of this inspection is to study claiming a season ticket refund after route closure, a subject named in the title as asking for a season ticket refund after a route closure and timetable changes. Its approach compares moments in a station ticket office with a long queue through sorted focus to the season ticket in a plastic wallet, the replacement bus timetable and the refund form with bank details. The approach treats season ticket, refund and route closure as evidence preferably than history terminology. Evidence from the scrutiny announces refunds calculated by remaining days easing whenever explaining the route closure is handled with care and timing. Outcomes besides indicate that replacement buses doubling journey time sculpts outcomes for the commuter holding a season ticket and the clerk checking closure notices more than liberal arguments signal. A novel contribution lies in appraisal the photocard number on a screen close to the route closure poster as a trial of verdict under stress. The debate accompanies asking how refunds are calculated and checking required documents, observing wherever forms rejected for missing details circles back in varied pattern. Therefore the conclusion renders claiming a season ticket refund after route closure as a concrete and elucidative problem with repercussions further than one occasion. Listeners earn a structure for observing replacement bus, delay compensation and the concrete clue that revises a ruling.",
-      "keywords": [
-        "season ticket english",
-        "refund claim",
-        "train travel",
-        "ticket office"
+      "file": "dentist-appointment-reminder-messages-english-cancellations-charges.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "EARNX4obdX3S"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dentist-appointment-reminder-messages-english-cancellations-charges | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "booking-a-boiler-service-and-asking-about-pressure-loss-and-bleeding-radiators",
-      "title": "Booking a boiler service and asking about pressure loss and bleeding radiators",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:13:00Z",
-      "published_long": "22 December 2026, 15:13 UTC (GMT)",
-      "abstract": "The objective of this examination is to probe booking a boiler service for pressure loss, a subject named in the title as booking a boiler service and asking about pressure loss and bleeding radiators. Its manner compares episodes in an utility cupboard humming with pipes through catalogued scrutiny to the pressure gauge needle near red, the filling loop under the boiler and the radiator cold at the top. The approach treats boiler service, pressure gauge and bleed a radiator as evidence quite than environment lexicon. Evidence from the dissection signals pressure dropping every week easing while describing pressure loss is handled with care and timing. Findings additionally indicate that air trapped in upstairs radiators configures outcomes for the homeowner watching a pressure gauge and the engineer carrying a flue analyser more than sweeping arguments hint. A novel contribution lies in analysis the bleed key on a keyring adjacent to the condensate pipe freezing outside as an ordeal of verdict under weight. The deliberation tracks asking how to bleed radiators and checking service intervals, registering in which a frozen condensate pipe reappears in transformed shape. Therefore the conclusion displays booking a boiler service for pressure loss as a realistic and exegetical problem with aftermaths in excess of one episode. Listeners win a structure for registering filling loop, condensate pipe and the fabric point that alters a ruling.",
-      "keywords": [
-        "boiler english",
-        "boiler service",
-        "radiators",
-        "heating repair"
+      "file": "diagnostic-listening-assessment-decoding-meaning-building-english.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')"
       ],
-      "code": "tMC1rX9lpnE2"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: diagnostic-listening-assessment-decoding-meaning-building-english | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "booking-a-tennis-court-and-asking-what-happens-when-rain-stops-play",
-      "title": "Booking a tennis court and asking what happens when rain stops play",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T11:56:00Z",
-      "published_long": "22 December 2026, 11:56 UTC (GMT)",
-      "abstract": "The objective of this critique is to scrutinise booking a tennis court with a rain policy, a subject named in the title as booking a tennis court and asking what happens when rain stops play. Its system compares passages in a clubhouse overlooking wet clay courts through labelled focus to the booking sheet for Saturday morning, the floodlight tokens in a jar and the net strap hanging loose. The approach treats book a court, floodlights and guest fee as evidence fairly than environment idiom. Evidence from the examination suggests rain cancelling a paid booking easing while asking about rain refunds is handled with care and timing. Consequences moreover indicate that courts double booked by mistake moulds outcomes for the player carrying a racket bag and the coach dragging a court brush more than wide arguments indicate. A novel contribution lies in view the clay court puddles after rain alongside the guest fee envelope as an assay of evaluation under weight. The conversation succeeds booking floodlights for evening play and checking guest fees, perceiving wherever floodlight costs after dark circles back in adjusted genre. Therefore the conclusion renders booking a tennis court with a rain policy as a tangible and analytical problem with effects outside one exchange. Witnesses derive a model for heeding clay court, rain check and the tangible clue that revises a determination.",
-      "keywords": [
-        "tennis english",
-        "court booking",
-        "rain policy",
-        "sports club"
+      "file": "energy-meter-reading-prompts-english-estimated-bills-smart-meters.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "vasRiVDXC82m"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: energy-meter-reading-prompts-english-estimated-bills-smart-meters | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "briefing-a-cat-sitter-about-litter-trays-medication-and-shy-hiding-places",
-      "title": "Briefing a cat sitter about litter trays medication and shy hiding places",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T16:31:00Z",
-      "published_long": "22 December 2026, 16:31 UTC (GMT)",
-      "abstract": "The objective of this inspection is to investigate briefing a cat sitter about medication and hiding places, a subject named in the title as briefing a cat sitter about litter trays medication and shy hiding places. Its approach compares encounters in a quiet flat with scratching posts through sorted vigilance to the litter tray behind a screen, the thyroid tablet hidden in food and the hiding place under a wardrobe. The approach treats litter tray, medication and hiding place as evidence somewhat than milieu idiom. Evidence from the review betrays a shy cat refusing food easing once showing hiding places is handled with care and timing. Products as well indicate that medication spat onto the carpet casts outcomes for the owner packing a suitcase by the door and the sitter shaking a treat packet more than wide assertions intimate. A novel contribution lies in examination the water fountain bubbling softly close to the scratching post wrapped in sisal as an evaluation of verdict under force. The discourse obeys explaining tablet routines and checking litter disposal, detecting within which a litter tray left too long comes back in reshaped shape. Therefore the conclusion provides briefing a cat sitter about medication and hiding places as an everyday and exegetical problem with sequels past one occasion. Observers secure a system for marking water fountain, feeding mat and the tangible element that revises a determination.",
-      "keywords": [
-        "cat sitter english",
-        "pet sitting",
-        "cat medication",
-        "home visits"
+      "file": "general-practice-referral-letters-english-patient-copies-triage-choice.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')",
+        "sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)"
       ],
-      "code": "SwWWrl3qmaJw"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-practice-referral-letters-english-patient-copies-triage-choice | discipline: English | article_type: research-article\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')\n2. sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)\n3. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "buying-a-ferry-ticket-as-a-foot-passenger-and-asking-about-cabin-upgrades",
-      "title": "Buying a ferry ticket as a foot passenger and asking about cabin upgrades",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:02:00Z",
-      "published_long": "22 December 2026, 15:02 UTC (GMT)",
-      "abstract": "The objective of this critique is to analyse buying a foot passenger ferry ticket with cabin options, a subject named in the title as buying a ferry ticket as a foot passenger and asking about cabin upgrades. Its mode compares sequences in a ferry terminal before dawn boarding through labelled concentration to the foot passenger boarding ramp, the cabin key card in an envelope and the reclining seat in a quiet lounge. The approach treats foot passenger, cabin upgrade and boarding time as evidence fairly than environment lexicon. Evidence from the inquiry confirms missing boarding cut off times easing once asking about cabin upgrades is handled with care and timing. Upshots likewise indicate that cabins selling out on night crossings fashions outcomes for the traveller wheeling a suitcase and the check in clerk scanning passports more than general demands signal. A novel contribution lies in interpretation the duty free shop opening after sailing next to the life jacket demonstration on screens as an evaluation of opinion under urgency. The exchange imitates checking boarding cut off and confirming luggage allowance, remarking in which seasickness ruining a holiday start reappears in reshaped mould. Therefore the conclusion introduces buying a foot passenger ferry ticket with cabin options as a workable and critical problem with results apart from one occasion. Witnesses derive a system for perceiving check in, reclining seat and the concrete particular that transforms a choice.",
-      "keywords": [
-        "ferry english",
-        "foot passenger",
-        "cabin upgrade",
-        "travel booking"
+      "file": "gp-appointment-triage-calls-english-symptoms-urgency-callbacks.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "iA24650sBybk"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gp-appointment-triage-calls-english-symptoms-urgency-callbacks | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "calling-an-electrician-about-a-fuse-box-that-trips-at-night",
-      "title": "Calling an electrician about a fuse box that trips at night",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T10:00:00Z",
-      "published_long": "22 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this inspection is to probe explaining repeated fuse box trips to an electrician, a subject named in the title as calling an electrician about a fuse box that trips at night. Its approach compares moments in a narrow hallway cupboard beside the meter through arranged awareness to the consumer unit with labelled switches, the kettle that trips the ring main and the torch beam on scorched plastic. The approach treats trip the switch, isolate the circuit and earth wire as evidence fairly than backdrop phrasing. Evidence from the investigation announces a fault that vanishes before inspection easing once listing the appliances in use is handled with care and timing. Consequences additionally indicate that fear of a hidden fire risk determines outcomes for the tenant who keeps a torch by the bed and the electrician tracing circuits by phone more than extensive arguments propose. A novel contribution lies in appraisal the shower pump on a shared circuit near the handwritten note of trip times as an ordeal of evaluation under compulsion. The deliberation imitates noting the exact trip times and asking what to switch off first, perceiving within which uncertainty about which appliance is blamed revisits in varied kind. Therefore the conclusion tenders explaining repeated fuse box trips to an electrician as a realistic and analytical problem with outcomes further than one sequence. Witnesses win a structure for discerning live terminal, overload and the concrete clue that converts a choice.",
-      "keywords": [
-        "electrician english",
-        "fuse box",
-        "home repair",
-        "telephone repair"
+      "file": "hearing-aid-fitting-instructions-english-batteries-feedback-cleaning.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "MyBn11gicUyU"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hearing-aid-fitting-instructions-english-batteries-feedback-cleaning | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "describing-a-faulty-oven-element-and-asking-about-repair-or-replacement",
-      "title": "Describing a faulty oven element and asking about repair or replacement",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T16:20:00Z",
-      "published_long": "22 December 2026, 16:20 UTC (GMT)",
-      "abstract": "The objective of this survey is to review deciding repair or replacement for a faulty oven, a subject named in the title as describing a faulty oven element and asking about repair or replacement. Its procedure compares occasions in a kitchen with a cold oven and raw pastry through tagged regard to the fan oven element glowing unevenly, the thermostat clicking without heat and the door seal split at a corner. The approach treats heating element, thermostat and door seal as evidence more readily than backdrop wordstock. Evidence from the examination suggests an element failing before a celebration easing whenever describing uneven heating is handled with care and timing. Consequences moreover indicate that repair costs nearing replacement price casts outcomes for the cook holding an oven thermometer and the repairer testing an element with a meter more than wide demands signal. A novel contribution lies in account the grill pan stored underneath by the model number behind the door as a measure of assessment under strain. The debate tracks reading the model number and comparing repair and replacement, recording at which wrong parts ordered by model number recurs in varied kind. Therefore the conclusion offers deciding repair or replacement for a faulty oven as an applied and explanatory problem with outcomes past one encounter. Interpreters secure an apparatus for heeding model number, callout fee and the concrete facet that reshapes a ruling.",
-      "keywords": [
-        "oven repair english",
-        "oven element",
-        "appliance repair",
-        "kitchen english"
+      "file": "household-insurance-claim-calls-english-excess-accidental-damage-proof.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "41yyRhiNE9Ne"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: household-insurance-claim-calls-english-excess-accidental-damage-proof | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "discussing-progress-at-a-parent-teacher-meeting-and-agreeing-reading-targets",
-      "title": "Discussing progress at a parent teacher meeting and agreeing reading targets",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T13:10:00Z",
-      "published_long": "22 December 2026, 13:10 UTC (GMT)",
-      "abstract": "The objective of this assessment is to analyse agreeing reading targets at a parent teacher meeting, a subject named in the title as discussing progress at a parent teacher meeting and agreeing reading targets. Its system compares encounters in a classroom with tiny chairs after school through sorted awareness to the reading record signed nightly, the phonics chart above the board and the target card inside a folder. The approach treats reading target, phonics and fluency as evidence more readily than milieu glossary. Evidence from the scrutiny suggests reading aloud causing anxiety easing as asking what progress looks like is handled with care and timing. Consequences additionally indicate that targets set too high for home moulds outcomes for the parent holding a reading record and the teacher spreading exercise books more than wide propositions imply. A novel contribution lies in analysis the handwriting sample with reversals near the library book chosen for dragons as a challenge of opinion under urgency. The debate accompanies agreeing a nightly reading routine and checking phonics stage expectations, recording at which screen time crowding out books comes back in modified shape. Therefore the conclusion renders agreeing reading targets at a parent teacher meeting as an useful and elucidative problem with repercussions further than one encounter. Students attain a structure for marking comprehension, reading record and the substance facet that transforms a conclusion.",
-      "keywords": [
-        "parent teacher english",
-        "reading targets",
-        "school progress",
-        "education meeting"
+      "file": "linking-english-tests-cefr-standard-setting-procedures.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')"
       ],
-      "code": "9XxmzthSPmxS"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: linking-english-tests-cefr-standard-setting-procedures | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "explaining-a-brake-noise-to-a-car-mechanic-and-asking-about-courtesy-cars",
-      "title": "Explaining a brake noise to a car mechanic and asking about courtesy cars",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T10:27:00Z",
-      "published_long": "22 December 2026, 10:27 UTC (GMT)",
-      "abstract": "The objective of this assessment is to analyse explaining brake noise and asking about a courtesy car, a subject named in the title as explaining a brake noise to a car mechanic and asking about courtesy cars. Its mode compares episodes in a garage forecourt with cars on ramps through registered awareness to the brake pads worn to metal, the disc scored with grooves and the courtesy car with a full tank. The approach treats brake pads, brake disc and courtesy car as evidence somewhat than backdrop idiom. Evidence from the study exposes brakes failing on a motorway easing while describing when noise happens is handled with care and timing. Upshots besides indicate that repair bills rising after inspection forms outcomes for the driver mimicking a grinding sound and the mechanic spinning a raised wheel more than expansive pretensions imply. A novel contribution lies in appraisal the warning light on a dashboard by the estimate printed at reception as a probe of assessment under stress. The dialogue tracks asking for a written estimate and checking courtesy car insurance, remarking wherever no courtesy car for work travel retreats in modified format. Therefore the conclusion shows explaining brake noise and asking about a courtesy car as a realistic and reading problem with upshots further than one encounter. Listeners earn a system for marking warning light, estimate and the fabric facet that shifts a choice.",
-      "keywords": [
-        "mechanic english",
-        "brake noise",
-        "car repair",
-        "courtesy car"
+      "file": "marriage-notice-register-office-english-documents-witnesses-ceremonies.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "f16A8tuIyuU4"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: marriage-notice-register-office-english-documents-witnesses-ceremonies | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "hiring-a-dog-walker-and-handing-over-keys-leads-and-feeding-notes",
-      "title": "Hiring a dog walker and handing over keys leads and feeding notes",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:24:00Z",
-      "published_long": "22 December 2026, 15:24 UTC (GMT)",
-      "abstract": "The objective of this reconsideration is to probe briefing a dog walker about keys and feeding, a subject named in the title as hiring a dog walker and handing over keys leads and feeding notes. Its mode compares episodes in a front doorstep with muddy paw prints through catalogued awareness to the house key on a coloured ring, the harness fitted over a thick coat and the treat pouch clipped to a belt. The approach treats lead, harness and recall as evidence to some extent than history diction. Evidence from the appraisal suggests a dog slipping its collar easing whenever explaining recall commands is handled with care and timing. Issues too indicate that keys lost on a busy street frames outcomes for the owner holding a retractable lead and the walker clipping on a harness more than extensive arguments intimate. A novel contribution lies in view the feeding note on the fridge near the towel for muddy paws as an evaluation of evaluation under force. The conversation pursues handing over keys safely and checking group walk size, marking at which feeding the wrong amount recurs in transformed genre. Therefore the conclusion shows briefing a dog walker about keys and feeding as a tangible and explanatory problem with sequels further than one episode. Students secure an architecture for marking feeding notes, house key and the fabric clue that shifts a ruling.",
-      "keywords": [
-        "dog walker english",
-        "pet care",
-        "house keys",
-        "feeding notes"
+      "file": "mobile-contract-upgrade-offers-english-data-allowances-roaming-charges.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "Wd6l85gyoi1B"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mobile-contract-upgrade-offers-english-data-allowances-roaming-charges | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "opening-a-bank-account-and-questioning-monthly-charges-and-overdraft-fees",
-      "title": "Opening a bank account and questioning monthly charges and overdraft fees",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:35:00Z",
-      "published_long": "22 December 2026, 15:35 UTC (GMT)",
-      "abstract": "The objective of this assessment is to review questioning bank charges while opening an account, a subject named in the title as opening a bank account and questioning monthly charges and overdraft fees. Its process compares episodes in a bank branch with numbered waiting chairs through tagged scrutiny to the proof of address letter, the debit card arriving by post and the overdraft limit in small print. The approach treats current account, overdraft fee and direct debit as evidence instead than environment diction. Evidence from the study reveals fees that erode a small balance easing as asking what the monthly fee covers is handled with care and timing. Consequences likewise indicate that an overdraft used by accident fashions outcomes for the new resident with a folder of documents and the adviser scrolling through account options more than comprehensive demands signal. A novel contribution lies in study the monthly fee for packaged benefits next to the mobile app login code as an examination of reading under urgency. The conversation accompanies comparing free and packaged accounts and checking overdraft charges, heeding in which documents rejected for a date reverts in adjusted genre. Therefore the conclusion introduces questioning bank charges while opening an account as a functional and hermeneutic problem with aftermaths past one moment. Audiences earn a scheme for registering proof of address, interest rate and the physical particular that alters a ruling.",
-      "keywords": [
-        "bank account english",
-        "bank charges",
-        "overdraft fees",
-        "opening an account"
+      "file": "passport-photo-rejection-notices-english-glare-shadows-retakes.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "QQA9QUWzXKaW"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: passport-photo-rejection-notices-english-glare-shadows-retakes | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "ordering-a-wedding-bouquet-from-a-florist-and-discussing-seasonal-stems",
-      "title": "Ordering a wedding bouquet from a florist and discussing seasonal stems",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T11:07:00Z",
-      "published_long": "22 December 2026, 11:07 UTC (GMT)",
-      "abstract": "The objective of this examination is to study choosing seasonal wedding flowers with a florist, a subject named in the title as ordering a wedding bouquet from a florist and discussing seasonal stems. Its approach compares passages in a flower shop smelling of eucalyptus and rain through registered regard to the ivory ribbon matched to a dress, the ranunculus heads in a bucket and the peony season ending in June. The approach treats seasonal stem, buttonhole and posy as evidence to some extent than surroundings lexicon. Evidence from the investigation announces flowers that wilt before photographs easing as asking what is in season is handled with care and timing. Findings likewise indicate that a colour that clashes with dresses forms outcomes for the bride carrying a fabric swatch and the florist wiring stems at the counter more than comprehensive arguments contend. A novel contribution lies in account the buttonholes pinned to a board adjacent to the delivery van route across town as a measure of assessment under stress. The dialogue imitates comparing two ribbon shades and setting a firm stem budget, recording in which a budget stretched by imported stems recurs in converted shape. Therefore the conclusion displays choosing seasonal wedding flowers with a florist as a realistic and critical problem with sequels further than one occasion. Interpreters attain a scheme for spotting wiring a stem, conditioning flowers and the corporeal aspect that transforms a ruling.",
-      "keywords": [
-        "florist english",
-        "wedding bouquet",
-        "seasonal flowers",
-        "ordering flowers"
+      "file": "pragmatics-instruction-speech-act-development-english-learners.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "title too similar to published 'interlanguage-fossilisation-english-learners' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'development', 'english', 'in', 'learners']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "4IrkwxB8pc6e"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pragmatics-instruction-speech-act-development-english-learners | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. title too similar to published 'interlanguage-fossilisation-english-learners' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'development', 'english', 'in', 'learners']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "renewing-a-library-card-and-asking-about-reserving-books-from-another-branch",
-      "title": "Renewing a library card and asking about reserving books from another branch",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T16:42:00Z",
-      "published_long": "22 December 2026, 16:42 UTC (GMT)",
-      "abstract": "The objective of this overview is to survey renewing a library card and reserving branch books, a subject named in the title as renewing a library card and asking about reserving books from another branch. Its mode compares exchanges in a public library with self service machines through registered care to the expired card in a wallet, the reservation slip inside a novel and the interlibrary loan form. The approach treats reserve a title, renew a loan and overdue fine as evidence quite than environment wordstock. Evidence from the study confirms a reserved book collected by mistake easing once asking to renew a card is handled with care and timing. Findings moreover indicate that fines for a book under a bed casts outcomes for the reader carrying a tote bag of novels and the librarian checking a reservations shelf more than expansive demands contend. A novel contribution lies in analysis the reading room desk by a window alongside the overdue notice on a screen as an assay of reading under force. The conference succeeds reserving a book from another branch and checking the fine balance, heeding at which a title held at a distant branch recurs in changed pattern. Therefore the conclusion displays renewing a library card and reserving branch books as a concrete and explanatory problem with results further than one sequence. Interpreters derive an apparatus for discerning large print, reading room and the tangible aspect that transforms a resolution.",
-      "keywords": [
-        "library english",
-        "library card",
-        "reserving books",
-        "public library"
+      "file": "retrieval-practice-interleaving-durable-english-grammar-learning.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')"
       ],
-      "code": "fCjNxqX5vQ1k"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: retrieval-practice-interleaving-durable-english-grammar-learning | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "reporting-a-windscreen-chip-and-asking-whether-resin-repair-will-pass-inspection",
-      "title": "Reporting a windscreen chip and asking whether resin repair will pass inspection",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:41:00Z",
-      "published_long": "22 December 2026, 12:41 UTC (GMT)",
-      "abstract": "The objective of this survey is to review asking whether windscreen chip repair passes inspection, a subject named in the title as reporting a windscreen chip and asking whether resin repair will pass inspection. Its technique compares sequences in a car park beside a repair van through labelled scrutiny to the star chip in the driver eyeline, the resin injector sealed to glass and the ultraviolet lamp curing repair. The approach treats windscreen chip, resin repair and driver eyeline as evidence more readily than history phrasing. Evidence from the investigation suggests a chip spreading into a crack easing whenever describing chip size and position is handled with care and timing. Upshots furthermore indicate that repair failing an inspection fashions outcomes for the driver pointing at a star shaped chip and the technician cleaning glass with resin more than sweeping assertions hint. A novel contribution lies in study the insurance excess on a form next to the wiper blade smearing rain as a measure of assessment under stress. The deliberation ensues asking about inspection rules and checking insurance excess, remarking at which insurance excess costing more than repair reverts in changed structure. Therefore the conclusion offers asking whether windscreen chip repair passes inspection as a tangible and explanatory problem with effects in excess of one occasion. Witnesses earn a scaffold for registering insurance excess, inspection and the corporeal trace that shifts a ruling.",
-      "keywords": [
-        "windscreen english",
-        "chip repair",
-        "car glass",
-        "insurance"
+      "file": "return-to-work-interviews-english-sickness-absence-phased-duties-adjustments.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')",
+        "sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)"
       ],
-      "code": "fbFR1pnXgbXP"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: return-to-work-interviews-english-sickness-absence-phased-duties-adjustments | discipline: English | article_type: research-article\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')\n2. sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)\n3. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "reporting-slipped-roof-tiles-and-asking-a-roofer-about-scaffolding-costs",
-      "title": "Reporting slipped roof tiles and asking a roofer about scaffolding costs",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T14:06:00Z",
-      "published_long": "22 December 2026, 14:06 UTC (GMT)",
-      "abstract": "The objective of this reconsideration is to scrutinise reporting slipped tiles and scaffolding costs to a roofer, a subject named in the title as reporting slipped roof tiles and asking a roofer about scaffolding costs. Its technique compares episodes in a street looking up at a steep roof through arranged concentration to the slipped tiles above a gutter, the scaffold tower against brickwork and the lead flashing around a chimney. The approach treats slipped tiles, scaffolding and lead flashing as evidence to some extent than history phrasing. Evidence from the appraisal displays rain entering through torn felt easing as describing where water enters is handled with care and timing. Consequences furthermore indicate that scaffolding costing more than tiles casts outcomes for the homeowner pointing at slipped tiles and the roofer photographing the ridge more than general assertions contend. A novel contribution lies in study the felt torn beneath battens alongside the bucket catching attic drips as an examination of ruling under demand. The exchange accompanies asking whether scaffolding is needed and comparing repair and replacement, registering wherever chimney flashing leaking unseen reappears in modified genre. Therefore the conclusion shows reporting slipped tiles and scaffolding costs to a roofer as a concrete and analytical problem with issues apart from one occasion. Critics obtain a model for discerning ridge tiles, tarpaulin and the fabric facet that transforms a resolution.",
-      "keywords": [
-        "roofer english",
-        "roof repair",
-        "scaffolding",
-        "slipped tiles"
+      "file": "school-absence-messages-english-illness-appointments-authorised-leave.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')",
+        "sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)",
+        "title too similar to published 'air-quality-index-messages-english-school-sport-particles-ozone-pupils' (title word overlap 50%/26%, must be under 50%; shared words: ['and', 'english', 'in', 'messages', 'school']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'blood-donation-eligibility-messages-english-deferral-iron-appointments' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'appointments', 'english', 'in', 'messages']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'school-closure-snow-day-messages-english-timing-care' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'english', 'in', 'messages', 'school']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "O5TQNtqv8gsA"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: school-absence-messages-english-illness-appointments-authorised-leave | discipline: English | article_type: research-article\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got 'research-article')\n2. sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Method > Results and Discussion > Conclusion)\n3. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Method', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='research-article': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections)\n4. title too similar to published 'air-quality-index-messages-english-school-sport-particles-ozone-pupils' (title word overlap 50%/26%, must be under 50%; shared words: ['and', 'english', 'in', 'messages', 'school']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'blood-donation-eligibility-messages-english-deferral-iron-appointments' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'appointments', 'english', 'in', 'messages']); choose a genuinely different topic/title, do not rename a repeated paper\n6. title too similar to published 'school-closure-snow-day-messages-english-timing-care' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'english', 'in', 'messages', 'school']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "sending-a-parcel-abroad-at-the-post-office-and-completing-a-customs-form",
-      "title": "Sending a parcel abroad at the post office and completing a customs form",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T14:28:00Z",
-      "published_long": "22 December 2026, 14:28 UTC (GMT)",
-      "abstract": "The objective of this examination is to scrutinise posting a parcel abroad with a customs declaration, a subject named in the title as sending a parcel abroad at the post office and completing a customs form. Its manner compares encounters in a post office queue near closing time through classified notice to the customs form with tiny boxes, the declared value in pounds and the lithium battery warning label. The approach treats customs declaration, declared value and tracked delivery as evidence fairly than surroundings lexicon. Evidence from the review reveals a parcel refused for a battery easing once declaring the contents honestly is handled with care and timing. Upshots as well indicate that a wrong value causing duty charges moulds outcomes for the sender holding a taped cardboard box and the clerk weighing parcels behind glass more than general arguments imply. A novel contribution lies in examination the tracked label with a barcode near the fragile sticker on one corner as an ordeal of assessment under stress. The debate pursues asking about battery rules and comparing tracked and standard post, heeding in which handwriting misread by scanners retreats in converted shape. Therefore the conclusion renders posting a parcel abroad with a customs declaration as an applied and analytical problem with outcomes in excess of one sequence. Onlookers obtain a scheme for registering prohibited items, fragile and the physical element that transforms a selection.",
-      "keywords": [
-        "post office english",
-        "parcel abroad",
-        "customs form",
-        "posting parcels"
+      "file": "school-admissions-appeal-letters-english-catchment-siblings-waiting-lists.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "m2s0JrVomTct"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: school-admissions-appeal-letters-english-catchment-siblings-waiting-lists | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. abstract too similar to published 'council-tax-reminder-letters-english-arrears-payment-plans-enforcement' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "speaking-to-a-school-secretary-about-a-child-absence-and-a-late-bus",
-      "title": "Speaking to a school secretary about a child absence and a late bus",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:03:00Z",
-      "published_long": "22 December 2026, 12:03 UTC (GMT)",
-      "abstract": "The objective of this inspection is to survey explaining a child absence to a school secretary, a subject named in the title as speaking to a school secretary about a child absence and a late bus. Its process compares episodes in a school office during morning registration through arranged care to the absence note folded in a bag, the late bus idling at lights and the register closing at nine. The approach treats authorised absence, registration and pickup time as evidence more readily than history diction. Evidence from the study confirms an absence marked unauthorised easing while explaining the late bus is handled with care and timing. Issues too indicate that a child arriving hungry and late determines outcomes for the parent phoning from a bus stop and the secretary marking an attendance screen more than vast declarations argue. A novel contribution lies in study the packed lunch left at home adjacent to the inhaler stored in the office as an ordeal of evaluation under urgency. The deliberation imitates asking how to record absence and checking lunch arrangements, marking wherever medicine locked away from class revisits in adjusted kind. Therefore the conclusion renders explaining a child absence to a school secretary as a concrete and hermeneutic problem with upshots outside one sequence. Students win an architecture for perceiving packed lunch, inhaler and the concrete element that revises a conclusion.",
-      "keywords": [
-        "school english",
-        "child absence",
-        "school secretary",
-        "parent communication"
+      "file": "source-based-integrated-writing-assessment-academic-english.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')",
+        "title too similar to published 'topic-sentences-paragraph-coherence-english-academic-writing' (title word overlap 50%/22%, must be under 50%; shared words: ['academic', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'english-make-do-take-collocations-academic-everyday-writing' (title word overlap 50%/24%, must be under 50%; shared words: ['academic', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'writing-portfolios-english-assessment-selection-reflection' (title word overlap 50%/27%, must be under 50%; shared words: ['assessment', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'many-facet-rasch-rater-severity-english-writing-assessment' (title word overlap 50%/27%, must be under 50%; shared words: ['assessment', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "znWHU3DZnhej"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: source-based-integrated-writing-assessment-academic-english | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n2. title too similar to published 'topic-sentences-paragraph-coherence-english-academic-writing' (title word overlap 50%/22%, must be under 50%; shared words: ['academic', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'english-make-do-take-collocations-academic-everyday-writing' (title word overlap 50%/24%, must be under 50%; shared words: ['academic', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'writing-portfolios-english-assessment-selection-reflection' (title word overlap 50%/27%, must be under 50%; shared words: ['assessment', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'many-facet-rasch-rater-severity-english-writing-assessment' (title word overlap 50%/27%, must be under 50%; shared words: ['assessment', 'english', 'in', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "talking-to-a-greengrocer-about-ripe-avocados-and-storing-soft-fruit",
-      "title": "Talking to a greengrocer about ripe avocados and storing soft fruit",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T13:21:00Z",
-      "published_long": "22 December 2026, 13:21 UTC (GMT)",
-      "abstract": "The objective of this inspection is to probe judging ripeness and storage with a greengrocer, a subject named in the title as talking to a greengrocer about ripe avocados and storing soft fruit. Its approach compares episodes in a market stall stacked with crates through sorted regard to the avocado yielding under a thumb, the brown paper bag for bananas and the punnet of bruised plums. The approach treats ripe, underripe and bruised as evidence more readily than environment wordstock. Evidence from the scrutiny suggests fruit ripening all at once easing whenever asking how to test ripeness is handled with care and timing. Consequences furthermore indicate that bruises hidden under smooth skin sculpts outcomes for the shopper squeezing fruit too hard and the greengrocer turning pears by hand more than vast propositions signal. A novel contribution lies in examination the melon tapped for a hollow sound close to the herbs wilting in afternoon heat as a measure of appraisal under demand. The deliberation tracks requesting fruit for later in the week and comparing local and imported crates, remarking at which waste from buying too much comes back in reshaped mould. Therefore the conclusion displays judging ripeness and storage with a greengrocer as a functional and analytical problem with sequels outside one exchange. Critics acquire a structure for heeding windfall, punnet and the tangible particular that transforms a judgement.",
-      "keywords": [
-        "greengrocer english",
-        "ripe fruit",
-        "market shopping",
-        "food storage"
+      "file": "teacher-assessment-literacy-classroom-english-assessment.json",
+      "reasons": [
+        "article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')"
       ],
-      "code": "3vshebcVGN4a"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: teacher-assessment-literacy-classroom-english-assessment | discipline: English | article_type: \nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. article_type must be one of: case-study, educational, game-design, research, review, science-communication, theoretical (got '')\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1157726,
+  "batch_inbox_bytes": 1152376,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-UccEV8nr6ulc",
-    "Dragonfly-AF6vPSc2tYN2",
-    "Dragonfly-5jKLEqNZVgIV",
-    "Dragonfly-UNxMTeO02V0U",
-    "Dragonfly-JNUVgwZuYxgw",
-    "Dragonfly-QhRFFOcgNVn8",
-    "Dragonfly-FvfkrPRV1xyw",
-    "Dragonfly-EARNX4obdX3S",
-    "Dragonfly-tMC1rX9lpnE2",
-    "Dragonfly-vasRiVDXC82m",
-    "Dragonfly-SwWWrl3qmaJw",
-    "Dragonfly-iA24650sBybk",
-    "Dragonfly-MyBn11gicUyU",
-    "Dragonfly-41yyRhiNE9Ne",
-    "Dragonfly-9XxmzthSPmxS",
-    "Dragonfly-f16A8tuIyuU4",
-    "Dragonfly-Wd6l85gyoi1B",
-    "Dragonfly-QQA9QUWzXKaW",
-    "Dragonfly-4IrkwxB8pc6e",
-    "Dragonfly-fCjNxqX5vQ1k",
-    "Dragonfly-fbFR1pnXgbXP",
-    "Dragonfly-O5TQNtqv8gsA",
-    "Dragonfly-m2s0JrVomTct",
-    "Dragonfly-znWHU3DZnhej",
-    "Dragonfly-3vshebcVGN4a"
-  ]
+  "code_check": []
 }
