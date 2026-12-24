@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "book-reviews-plot-summary-and-evaluative-adjectives",
-      "title": "Book Reviews, Plot Summary and Evaluative Adjectives",
+      "slug": "colour-terms-metaphor-and-evaluation-in-fashion-journalism",
+      "title": "Colour Terms, Metaphor and Evaluation in Fashion Journalism",
       "discipline": "English",
       "bncc": "EM13LGG701",
       "article_type": "review",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:30:00Z",
       "published_long": "24 December 2026, 21:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine book reviews, plot summary and evaluative adjectives and to explain how book reviews, plot summary and evaluative adjectives affects more precise professional language for doctoral candidates. The method is a synthesis of intervention studies drawing on assessment scripts, eye-tracking studies and established work on book reviews, summary and evaluation. Key terms including adjectives and criticism are treated as connected choices rather than isolated forms. The results show that revision against criteria links exposure to durable control, especially in library reading groups. Evidence also indicates that assessment and materials shape what learners notice about book reviews. A further finding is that context, audience and identity alter the value of apparently similar forms. The article contributes a novel framework joining linguistic description, learning mechanisms and classroom practice. Therefore, teachers and assessors should design tasks in which summary is noticed, practised and reviewed. The conclusion argues that book reviews, plot summary and evaluative adjectives expands the choices available to speakers and writers of English. Implications are drawn for curriculum design, materials development and fair assessment in library reading groups, in related professional settings and beyond the immediate classroom context.",
+      "abstract": "The objective of this article is to examine colour terms, metaphor and evaluation in fashion journalism and to explain how colour terms and metaphor in fashion journalism affects richer vocabulary use for doctoral candidates. The method is a practitioner-oriented review drawing on pronunciation ratings, writing drafts and established work on colour vocabulary, metaphor and evaluation. Key terms including fashion writing and connotation are treated as connected choices rather than isolated forms. The results show that retrieval practice links exposure to durable control, especially in secondary school classrooms. Evidence also indicates that assessment and materials shape what learners notice about colour vocabulary. A further finding is that context, audience and identity alter the value of apparently similar forms. The article contributes a novel framework joining linguistic description, learning mechanisms and classroom practice. Therefore, teachers and assessors should design tasks in which metaphor is noticed, practised and reviewed. The conclusion argues that colour terms and metaphor in fashion journalism expands the choices available to speakers and writers of English. Implications are drawn for curriculum design, materials development and fair assessment in secondary school classrooms, in related professional settings and beyond the immediate classroom context.",
       "keywords": [
-        "book reviews",
-        "summary",
+        "colour vocabulary",
+        "metaphor",
         "evaluation",
-        "adjectives",
-        "criticism"
+        "fashion writing",
+        "connotation"
       ],
-      "code": "49EazTYf5Hol"
+      "code": "FH35JrcZMiub"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45927,
+  "batch_inbox_bytes": 45740,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-49EazTYf5Hol"
+    "Dragonfly-FH35JrcZMiub"
   ]
 }
