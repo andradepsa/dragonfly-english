@@ -1,502 +1,403 @@
 {
   "approved": [
     {
-      "slug": "a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange",
-      "title": "A friend of mine from Lisbon in introductions at a language exchange",
+      "slug": "accessibility-auditors-english-wcag-reports-severity-remediation",
+      "title": "Accessibility Auditors in English: WCAG Reports, Severity and Remediation",
       "discipline": "English",
-      "bncc": "EM13LGG202",
+      "bncc": "EM13LGG105",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a friend of mine from Lisbon in introductions at a language exchange, where shared acquaintance and exchange introduction compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a language exchange cafe with name badges on tables, coded against my friend with a plain possessive determiner and weighed against published criticism. Attention falls on the host introducing newcomers beside a noticeboard, on language exchange and name badge, and on the contrast between shared acquaintance and exchange introduction under pressure. The result is a finding of uneven pressure, with shared acquaintance holding in 10 of 18 variants and my friend with a plain possessive determiner recovering in the remainder. Evidence from the coded scenes shows timing, audience and cafe table deciding whether exchange introduction strengthens or dissolves. The conclusion is that double possessives in language exchange introductions should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing shared acquaintance, exchange introduction and my friend with a plain possessive determiner in ordinary settings.",
+      "published_at": "2026-12-23T19:09:52Z",
+      "published_long": "23 December 2026, 19:09 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how English wording shapes the daily work of accessibility auditors in audit engagements where English reports translate WCAG failures into fixes developers can ship. The method combines a structured review of recognised research with a facet-by-facet analysis of eight recurring tasks, including rating severity honestly, describing the user impact, writing reproducible steps, separating criterion from advice. Each facet is tested against observable checks, documented risks and the judgement of auditors, developers, designers, product owners and disabled users. The main result is that small wording choices govern legal compliance, independent access to services and remediation that survives release cycles, and that explicit examples, named criteria and recorded reasons outperform vague exhortations to be careful. Evidence from the cited studies shows measurable gains when guidance is anchored, sampled and revised on a schedule. The conclusion is that accessibility auditors deserve guidance written with the same rigour as the products they support, because their English decisions become other people's experience. A practical audit protocol, two summary tables and prioritised recommendations contribute a reusable framework for teams, trainers and the accessibility auditors themselves.",
       "keywords": [
-        "shared acquaintance",
-        "exchange introduction",
-        "language exchange",
-        "English grammar"
+        "accessibility audit",
+        "WCAG",
+        "severity ratings",
+        "remediation guidance",
+        "inclusive design"
       ],
-      "code": "1Iu4cRrphmLE"
+      "code": "vVjKmyT6QxXx"
     },
     {
-      "slug": "a-small-round-wooden-table-in-orders-at-a-carpentry-workshop",
-      "title": "A small round wooden table in orders at a carpentry workshop",
+      "slug": "coastguard-coordinators-english-mayday-relays-search-patterns-casualty-counts",
+      "title": "English for Coastguard Coordinators: Mayday Relays, Search Patterns and Casualty Counts",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG201",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a small round wooden table in orders at a carpentry workshop, where ordered description and workshop craft compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a carpentry workshop smelling of pine shavings, coded against a wooden round small table with scrambled order and weighed against published criticism. Attention falls on the carpenter reading orders beside a workbench, on pine shavings and workbench order, and on the contrast between ordered description and workshop craft under pressure. The result is a finding of uneven pressure, with ordered description holding in 9 of 18 variants and a wooden round small table with scrambled order recovering in the remainder. Evidence from the coded scenes shows timing, audience and wooden table deciding whether workshop craft strengthens or dissolves. The conclusion is that adjective order in carpentry workshop orders should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing ordered description, workshop craft and a wooden round small table with scrambled order in ordinary settings.",
+      "published_at": "2026-12-23T19:12:56Z",
+      "published_long": "23 December 2026, 19:12 UTC (GMT)",
+      "abstract": "The objective of this research is to examine the English used by coastguard coordinators for taking a mayday call under pressure, relaying positions to a lifeboat crew and counting casualties without double counting, especially mayday relay, search pattern and casualty count, and to turn that examination into teachable professional communication for operations rooms, harbours and exposed headlands. The method combines needs analysis, genre awareness, task-based course design and vocabulary research, applied to fourteen core terms, eight recurring tasks and six communication risks drawn from work with yacht crews, fishing vessels and rescue teams. The main result is a five-move framework of framing, glossing, quantifying, checking and documenting, illustrated with phrases that coastguard coordinators can rehearse before difficult conversations, including 'Say again your position, slowly please'. Evidence from the analysis shows that teach-back, explicit numbers and consistent written records prevent misunderstandings that polite nodding conceals, while empathy and honest limits protect trust when outcomes remain uncertain and mishearing a position over radio static is possible. The conclusion is that communication is care: specific English training, localised for law, cost and emergency content, helps coastguard coordinators keep yacht crews, fishing vessels and rescue teams safer, calmer and better informed, contributing a novel syllabus for operations rooms, harbours and exposed headlands where words carry real consequences every working day.",
       "keywords": [
-        "ordered description",
-        "workshop craft",
-        "pine shavings",
-        "English grammar"
+        "coastguard coordinators",
+        "mayday relays",
+        "search patterns",
+        "casualty counts",
+        "english"
       ],
-      "code": "pcMGEpOPH2Es"
+      "code": "mLxg14QaQ5Jo"
     },
     {
-      "slug": "as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio",
-      "title": "As steady as a metronome in rehearsals at a dance studio",
+      "slug": "driving-examiners-english-manoeuvre-briefings-fault-explanations-debriefs",
+      "title": "Driving Examiners in English: Manoeuvre Briefings, Fault Explanations and Test Debriefs",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG108",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine as steady as a metronome in rehearsals at a dance studio, where equal degree and rehearsal steadiness compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a dance studio with mirrors and a worn barre, coded against comparatives with than for unequal degrees and weighed against published criticism. Attention falls on the dance teacher counting beats beside a piano, on dance studio and steady tempo, and on the contrast between equal degree and rehearsal steadiness under pressure. The result is a finding of uneven pressure, with equal degree holding in 11 of 18 variants and comparatives with than for unequal degrees recovering in the remainder. Evidence from the coded scenes shows timing, audience and worn barre deciding whether rehearsal steadiness strengthens or dissolves. The conclusion is that as as equality comparisons at a dance studio should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing equal degree, rehearsal steadiness and comparatives with than for unequal degrees in ordinary settings.",
+      "published_at": "2026-12-23T19:12:11Z",
+      "published_long": "23 December 2026, 19:12 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how driving examiners use English around manoeuvre briefings, fault explanations and test debriefs when working with learner drivers taking practical road tests in test centres, residential streets and dual carriageways. The method reviews published research, official guidance and professional standards, then compares wording, evidence checks and decision rules across routines. The result shows that dated records, explicit phrases and named review points improve understanding, trust and follow-through. Evidence from driving test report forms, manoeuvre briefing scripts and independent driving routes indicates that fairness depends on transparent criteria and calm explanation. The conclusion is that driving examiners should standardise key phrases, document reasoning and audit outcomes by background. This novel framework can contribute to training, supervision and service design. It therefore supports safe, standardised tests whose debriefs teach candidates exactly what to improve without reducing professional judgement to a script. Further attention to risk assessment on routes and message strengthens accountability while keeping explanations humane, specific and open to review by licensing authorities. Further attention to risk assessment on routes and reflection strengthens accountability while keeping explanations humane, specific and open to review by other road users.",
       "keywords": [
-        "equal degree",
-        "rehearsal steadiness",
-        "dance studio",
-        "English grammar"
+        "driving examiners",
+        "manoeuvre briefings",
+        "fault explanations",
+        "test debriefs",
+        "road safety"
       ],
-      "code": "CNumRMTey7zb"
+      "code": "UKuj73pjpSUL"
     },
     {
-      "slug": "as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal",
-      "title": "As though the room were empty in stage directions for a rehearsal",
+      "slug": "dyslexia-assessors-english-phonological-profiles-timed-reading-reports",
+      "title": "Dyslexia Assessors in English: Phonological Profiles, Timed Reading and Diagnostic Reports",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG101",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine as though the room were empty in stage directions for a rehearsal, where unreal comparison and staged pretence compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a rehearsal room with tape marks on bare boards, coded against like plus a noun phrase for plain resemblance and weighed against published criticism. Attention falls on the director blocking a scene beside a prop table, on rehearsal room and tape mark, and on the contrast between unreal comparison and staged pretence under pressure. The result is a finding of uneven pressure, with unreal comparison holding in 10 of 18 variants and like plus a noun phrase for plain resemblance recovering in the remainder. Evidence from the coded scenes shows timing, audience and prop table deciding whether staged pretence strengthens or dissolves. The conclusion is that as though unreal comparisons in rehearsal directions should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing unreal comparison, staged pretence and like plus a noun phrase for plain resemblance in ordinary settings.",
+      "published_at": "2026-12-23T19:11:03Z",
+      "published_long": "23 December 2026, 19:11 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how dyslexia assessors use English around phonological profiles, timed reading and diagnostic reports when working with children, students and adult readers in quiet assessment rooms, schools and university disability services. The method reviews published research, official guidance and professional standards, then compares wording, evidence checks and decision rules across routines. The result shows that dated records, explicit phrases and named review points improve understanding, trust and follow-through. Evidence from phonological awareness tasks, timed single-word reading and nonword decoding lists indicates that fairness depends on transparent criteria and calm explanation. The conclusion is that dyslexia assessors should standardise key phrases, document reasoning and audit outcomes by background. This novel framework can contribute to training, supervision and service design. It therefore supports a defensible profile that links test evidence to teaching and access arrangements without reducing professional judgement to a script. Further attention to validity of diagnostic inference and fee strengthens accountability while keeping explanations humane, specific and open to review by special educational needs coordinators. Further attention to automaticity and precision strengthens accountability while keeping explanations humane, specific and open to review by parents and carers.",
       "keywords": [
-        "unreal comparison",
-        "staged pretence",
-        "rehearsal room",
-        "English grammar"
+        "dyslexia assessment",
+        "phonological awareness",
+        "timed reading",
+        "diagnostic reports",
+        "access arrangements"
       ],
-      "code": "Oit5jYLJvxdD"
+      "code": "WpauuZ1gYyMl"
     },
     {
-      "slug": "both-twins-carried-identical-keys-in-a-boarding-school-mystery",
-      "title": "Both twins carried identical keys in a boarding school mystery",
+      "slug": "english-community-dietitians-food-access-meal-planning-group-sessions",
+      "title": "English for Community Dietitians: Food Access, Meal Planning and Group Sessions",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG401",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine both twins carried identical keys in a boarding school mystery, where paired totality and dormitory mystery compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a boarding school corridor of locked dormitory doors, coded against either for one of two alternatives and weighed against published criticism. Attention falls on the matron puzzling over two identical keys, on identical key and dormitory door, and on the contrast between paired totality and dormitory mystery under pressure. The result is a finding of uneven pressure, with paired totality holding in 9 of 18 variants and either for one of two alternatives recovering in the remainder. Evidence from the coded scenes shows timing, audience and boarding school deciding whether dormitory mystery strengthens or dissolves. The conclusion is that both as a dual quantifier in a boarding school mystery should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing paired totality, dormitory mystery and either for one of two alternatives in ordinary settings. The discussion also follows horned partners, heedless traits and a intact research as they cover around dormitory door.",
+      "published_at": "2026-12-23T19:09:13Z",
+      "published_long": "23 December 2026, 19:09 UTC (GMT)",
+      "abstract": "The objective of this article is to define teachable English for community dietitians working in community health centres and food bank partnerships. The method reviews specific-purpose course design, health literacy and patient-centred communication, then maps dietary assessment, meal planning support and label reading practice against vocabulary, genres and safety risks. The result is a practical framework covering food insecurity, food access, dietary assessment and twenty-four-hour recall, with dialogues, documentation practice and checking routines for families facing food insecurity. Evidence from the synthesis shows that signposting, plain alternatives, teach-back and explicit escalation wording support affordable meal plans and confident label reading. The conclusion is that English teaching for community dietitians should assess complete encounters, including meal planning worksheets, rather than isolated terminology, and should contribute to safer, more equitable allied-health care. Assessment, advice and referral are treated as communicative work performed with patients, families and colleagues under real service constraints. Worked examples show how label reading practice and meal plan rehearsal reveal misunderstanding early. Assessment rubrics reward clarity, empathy, accuracy and timely escalation throughout.",
       "keywords": [
-        "paired totality",
-        "dormitory mystery",
-        "identical key",
-        "English grammar"
+        "community dietetics english",
+        "food access",
+        "meal planning",
+        "group sessions",
+        "allied health"
       ],
-      "code": "b1eYby0rej38"
+      "code": "8PCy3Y6GR7Yy"
     },
     {
-      "slug": "children-at-school-while-parents-visit-the-school-in-a-village",
-      "title": "Children at school while parents visit the school in a village",
+      "slug": "english-sleep-technicians-overnight-studies-sensors-cpap-setup",
+      "title": "English for Sleep Technicians: Overnight Studies, Sensors and CPAP Setup",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG303",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine children at school while parents visit the school in a village, where institutional purpose and village errand compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a village street linking school, church and hospital, coded against the before a building named as a place and weighed against published criticism. Attention falls on the parent running errands between village buildings, on village school and morning bus, and on the contrast between institutional purpose and village errand under pressure. The result is a finding of uneven pressure, with institutional purpose holding in 14 of 18 variants and the before a building named as a place recovering in the remainder. Evidence from the coded scenes shows timing, audience and parent meeting deciding whether village errand strengthens or dissolves. The conclusion is that zero article with institutions in village errands should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing institutional purpose, village errand and the before a building named as a place in ordinary settings.",
+      "published_at": "2026-12-23T19:08:57Z",
+      "published_long": "23 December 2026, 19:08 UTC (GMT)",
+      "abstract": "The objective of this article is to define teachable English for sleep technicians working in sleep laboratories and home sleep testing services. The method reviews specific-purpose course design, health literacy and patient-centred communication, then maps sensor application, overnight monitoring and mask fitting against vocabulary, genres and safety risks. The result is a practical framework covering polysomnography, electroencephalogram, electrooculogram and electromyogram, with dialogues, documentation practice and checking routines for people with suspected sleep apnoea. Evidence from the synthesis shows that signposting, plain alternatives, teach-back and explicit escalation wording support complete overnight recordings and comfortable mask fit. The conclusion is that English teaching for sleep technicians should assess complete encounters, including overnight study reports, rather than isolated terminology, and should contribute to safer, more equitable allied-health care. Assessment, advice and referral are treated as communicative work performed with patients, families and colleagues under real service constraints. Worked examples show how signal quality checks and mask leak review reveal misunderstanding early. Assessment rubrics reward clarity, empathy, accuracy and timely escalation throughout. The framework also addresses telephone follow-up, family presence and digital records.",
       "keywords": [
-        "institutional purpose",
-        "village errand",
-        "village school",
-        "English grammar"
+        "sleep technology english",
+        "overnight studies",
+        "sensor setup",
+        "cpap support",
+        "allied health"
       ],
-      "code": "Ra9IWo8OvDhr"
+      "code": "D98NORlhKZtj"
     },
     {
-      "slug": "each-singer-kept-a-separate-folder-in-a-community-choir-archive",
-      "title": "Each singer kept a separate folder in a community choir archive",
+      "slug": "exam-invigilators-english-access-arrangements-escorts-malpractice-logs",
+      "title": "Exam Invigilators in English: Access Arrangements, Toilet Escorts and Malpractice Logs",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG103",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine each singer kept a separate folder in a community choir archive, where separate allocation and archive order compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a choir archive cupboard stacked with music folders, coded against all for the group taken as a whole and weighed against published criticism. Attention falls on the archivist labelling folders after a concert, on music folder and choir archive, and on the contrast between separate allocation and archive order under pressure. The result is a finding of uneven pressure, with separate allocation holding in 14 of 18 variants and all for the group taken as a whole recovering in the remainder. Evidence from the coded scenes shows timing, audience and dated programme deciding whether archive order strengthens or dissolves. The conclusion is that each as a distributive determiner in a choir archive should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing separate allocation, archive order and all for the group taken as a whole in ordinary settings.",
+      "published_at": "2026-12-23T19:11:23Z",
+      "published_long": "23 December 2026, 19:11 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how exam invigilators use English around access arrangements, toilet escorts and malpractice logs when working with candidates sitting timed public examinations in examination halls, separate rooms and supervised corridors. The method reviews published research, official guidance and professional standards, then compares wording, evidence checks and decision rules across routines. The result shows that dated records, explicit phrases and named review points improve understanding, trust and follow-through. Evidence from seating plans, candidate attendance registers and access arrangement lists indicates that fairness depends on transparent criteria and calm explanation. The conclusion is that exam invigilators should standardise key phrases, document reasoning and audit outcomes by background. This novel framework can contribute to training, supervision and service design. It therefore supports secure, calm examinations where approved support is delivered exactly as authorised without reducing professional judgement to a script. Further attention to standardised administration and number strengthens accountability while keeping explanations humane, specific and open to review by centre heads. Further attention to examination security and environment strengthens accountability while keeping explanations humane, specific and open to review by award organisation inspectors.",
       "keywords": [
-        "separate allocation",
-        "archive order",
-        "music folder",
-        "English grammar"
+        "exam invigilators",
+        "access arrangements",
+        "malpractice logs",
+        "examination security",
+        "candidate welfare"
       ],
-      "code": "wBmIq38u9hmt"
+      "code": "r205b0WQF6QX"
     },
     {
-      "slug": "elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour",
-      "title": "Elbowed her way through the crowd in a station concourse at rush hour",
+      "slug": "field-ecologists-english-transect-briefings-species-uncertainty-landowner-access",
+      "title": "English for Field Ecologists: Transect Briefings, Species Uncertainty and Landowner Access",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG201",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine elbowed her way through the crowd in a station concourse at rush hour, where forced path and rush hour movement compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a station concourse packed at rush hour, coded against pushed through the crowd without a possessive way and weighed against published criticism. Attention falls on the commuter pushing toward a departing train, on station concourse and rush hour, and on the contrast between forced path and rush hour movement under pressure. The result is a finding of uneven pressure, with forced path holding in 14 of 18 variants and pushed through the crowd without a possessive way recovering in the remainder. Evidence from the coded scenes shows timing, audience and departing train deciding whether rush hour movement strengthens or dissolves. The conclusion is that way constructions in a station concourse should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing forced path, rush hour movement and pushed through the crowd without a possessive way in ordinary settings.",
+      "published_at": "2026-12-23T19:12:36Z",
+      "published_long": "23 December 2026, 19:12 UTC (GMT)",
+      "abstract": "The objective of this research is to examine the English used by field ecologists for briefing a survey team before dawn, asking a landowner for access and recording uncertain identifications honestly, especially transect line, quadrat frame and species richness, and to turn that examination into teachable professional communication for hedgerows, wetlands and survey plots. The method combines needs analysis, genre awareness, task-based course design and vocabulary research, applied to fourteen core terms, eight recurring tasks and six communication risks drawn from work with volunteers, landowners and visiting researchers. The main result is a five-move framework of framing, glossing, quantifying, checking and documenting, illustrated with phrases that field ecologists can rehearse before difficult conversations, including 'We found signs, not proof, so we return at dawn'. Evidence from the analysis shows that teach-back, explicit numbers and consistent written records prevent misunderstandings that polite nodding conceals, while empathy and honest limits protect trust when outcomes remain uncertain and misidentifying a protected species is possible. The conclusion is that communication is care: specific English training, localised for law, cost and emergency content, helps field ecologists keep volunteers, landowners and visiting researchers safer, calmer and better informed, contributing a novel syllabus for hedgerows, wetlands and survey plots where words carry real consequences every working day.",
       "keywords": [
-        "forced path",
-        "rush hour movement",
-        "station concourse",
-        "English grammar"
+        "field ecologists",
+        "transect briefings",
+        "species uncertainty",
+        "landowner access",
+        "english"
       ],
-      "code": "PWYyk2u7CBRB"
+      "code": "jbdclAg5weCp"
     },
     {
-      "slug": "even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge",
-      "title": "Even if the road closes in contingency plans at a mountain refuge",
+      "slug": "language-test-raters-english-benchmark-scripts-severity-drift-adjudication",
+      "title": "Language Test Raters in English: Benchmark Scripts, Severity Drift and Adjudication Notes",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG109",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine even if the road closes in contingency plans at a mountain refuge, where hypothetical concession and storm planning compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a mountain refuge with maps pinned above a stove, coded against whether or not clauses about open outcomes and weighed against published criticism. Attention falls on the warden planning routes for a storm weekend, on mountain refuge and closed road, and on the contrast between hypothetical concession and storm planning under pressure. The result is a finding of uneven pressure, with hypothetical concession holding in 10 of 18 variants and whether or not clauses about open outcomes recovering in the remainder. Evidence from the coded scenes shows timing, audience and storm weekend deciding whether storm planning strengthens or dissolves. The conclusion is that even if hypotheses at a mountain refuge should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing hypothetical concession, storm planning and whether or not clauses about open outcomes in ordinary settings.",
+      "published_at": "2026-12-23T19:13:35Z",
+      "published_long": "23 December 2026, 19:13 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how language test raters use English around benchmark scripts, severity drift and adjudication notes when working with candidates whose writing and speaking performances are scored in rating centres, online marking platforms and standardisation meetings. The method reviews published research, official guidance and professional standards, then compares wording, evidence checks and decision rules across routines. The result shows that dated records, explicit phrases and named review points improve understanding, trust and follow-through. Evidence from benchmark scripts, rating scale descriptors and seeded quality-control scripts indicates that fairness depends on transparent criteria and calm explanation. The conclusion is that language test raters should standardise key phrases, document reasoning and audit outcomes by background. This novel framework can contribute to training, supervision and service design. It therefore supports scores that mean the same thing across raters, sessions and candidate groups without reducing professional judgement to a script. Further attention to halo effects and sustainability strengthens accountability while keeping explanations humane, specific and open to review by test developers. Further attention to scale interpretation and article strengthens accountability while keeping explanations humane, specific and open to review by adjudicators.",
       "keywords": [
-        "hypothetical concession",
-        "storm planning",
-        "mountain refuge",
-        "English grammar"
+        "language test raters",
+        "benchmark scripts",
+        "severity drift",
+        "adjudication",
+        "rating scales"
       ],
-      "code": "US8J3jehry3k"
+      "code": "uVW3JvJoBZVr"
     },
     {
-      "slug": "even-though-the-hall-was-cold-in-apologies-before-a-winter-recital",
-      "title": "Even though the hall was cold in apologies before a winter recital",
+      "slug": "music-examiners-english-aural-tests-sight-reading-marking-comments",
+      "title": "Music Examiners in English: Aural Tests, Sight-Reading Prompts and Marking Comments",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG107",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine even though the hall was cold in apologies before a winter recital, where conceded obstacle and performed warmth compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a school hall with radiators ticking before a recital, coded against although clauses without the added emphasis and weighed against published criticism. Attention falls on the music teacher apologising to parents at the door, on cold hall and winter recital, and on the contrast between conceded obstacle and performed warmth under pressure. The result is a finding of uneven pressure, with conceded obstacle holding in 11 of 18 variants and although clauses without the added emphasis recovering in the remainder. Evidence from the coded scenes shows timing, audience and shaking hands deciding whether performed warmth strengthens or dissolves. The conclusion is that even though concessions before a winter recital should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing conceded obstacle, performed warmth and although clauses without the added emphasis in ordinary settings.",
+      "published_at": "2026-12-23T19:12:00Z",
+      "published_long": "23 December 2026, 19:12 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how music examiners use English around aural tests, sight-reading prompts and marking comments when working with candidates performing prepared pieces and unseen tests in examination studios, school halls and online assessment rooms. The method reviews published research, official guidance and professional standards, then compares wording, evidence checks and decision rules across routines. The result shows that dated records, explicit phrases and named review points improve understanding, trust and follow-through. Evidence from prepared piece performances, scales and arpeggios and sight-reading extracts indicates that fairness depends on transparent criteria and calm explanation. The conclusion is that music examiners should standardise key phrases, document reasoning and audit outcomes by background. This novel framework can contribute to training, supervision and service design. It therefore supports consistent musical judgement communicated through specific, encouraging marking comments without reducing professional judgement to a script. Further attention to sight-reading fluency and prevention strengthens accountability while keeping explanations humane, specific and open to review by candidates and parents. Further attention to rater standardisation and thesis strengthens accountability while keeping explanations humane, specific and open to review by instrumental teachers.",
       "keywords": [
-        "conceded obstacle",
-        "performed warmth",
-        "cold hall",
-        "English grammar"
+        "music examiners",
+        "aural tests",
+        "sight-reading",
+        "marking comments",
+        "performance assessment"
       ],
-      "code": "ln7zaRNVzZLU"
+      "code": "AmYFF6JHjHaE"
     },
     {
-      "slug": "give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio",
-      "title": "Give the drummer a spare key in instructions at a rehearsal studio",
+      "slug": "river-wardens-english-pollution-incidents-angler-checks-bank-erosion",
+      "title": "English for River Wardens: Pollution Incidents, Angler Checks and Bank Erosion Reports",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG201",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine give the drummer a spare key in instructions at a rehearsal studio, where double object transfer and studio logistics compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a rehearsal studio with drum kits and cable reels, coded against give a key to the drummer with a prepositional phrase and weighed against published criticism. Attention falls on the manager handing keys to a late drummer, on drum kit and cable reel, and on the contrast between double object transfer and studio logistics under pressure. The result is a finding of uneven pressure, with double object transfer holding in 9 of 18 variants and give a key to the drummer with a prepositional phrase recovering in the remainder. Evidence from the coded scenes shows timing, audience and spare key deciding whether studio logistics strengthens or dissolves. The conclusion is that ditransitive verbs in rehearsal studio instructions should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing double object transfer, studio logistics and give a key to the drummer with a prepositional phrase in ordinary settings.",
+      "published_at": "2026-12-23T19:12:46Z",
+      "published_long": "23 December 2026, 19:12 UTC (GMT)",
+      "abstract": "The objective of this research is to examine the English used by river wardens for checking an angler licence politely, reporting a pollution incident upstream and warning walkers about a collapsed bank, especially dissolved oxygen, turbidity plume and fish kill, and to turn that examination into teachable professional communication for towpaths, weirs and eroding riverbanks. The method combines needs analysis, genre awareness, task-based course design and vocabulary research, applied to fourteen core terms, eight recurring tasks and six communication risks drawn from work with anglers, farmers and riverside residents. The main result is a five-move framework of framing, glossing, quantifying, checking and documenting, illustrated with phrases that river wardens can rehearse before difficult conversations, including 'Please show me your licence for today'. Evidence from the analysis shows that teach-back, explicit numbers and consistent written records prevent misunderstandings that polite nodding conceals, while empathy and honest limits protect trust when outcomes remain uncertain and accusing a landowner without evidence is possible. The conclusion is that communication is care: specific English training, localised for law, cost and emergency content, helps river wardens keep anglers, farmers and riverside residents safer, calmer and better informed, contributing a novel syllabus for towpaths, weirs and eroding riverbanks where words carry real consequences every working day.",
       "keywords": [
-        "double object transfer",
-        "studio logistics",
-        "drum kit",
-        "English grammar"
+        "river wardens",
+        "pollution incidents",
+        "angler checks",
+        "bank erosion",
+        "english"
       ],
-      "code": "YsdXxTb6uq1y"
+      "code": "YgSQsMUpc0T9"
     },
     {
-      "slug": "make-the-children-laugh-and-let-them-stay-in-a-library-story-hour",
-      "title": "Make the children laugh and let them stay in a library story hour",
+      "slug": "scholarship-interviewers-english-need-merit-evidence-probing-questions",
+      "title": "Scholarship Interviewers in English: Need, Merit and Evidence Probing Questions",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG110",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine make the children laugh and let them stay in a library story hour, where caused response and story hour warmth compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a library corner with cushions and picture books, coded against get the children to laugh with a to infinitive and weighed against published criticism. Attention falls on the storyteller facing children on a rug, on library corner and picture book, and on the contrast between caused response and story hour warmth under pressure. The result is a finding of uneven pressure, with caused response holding in 14 of 18 variants and get the children to laugh with a to infinitive recovering in the remainder. Evidence from the coded scenes shows timing, audience and story rug deciding whether story hour warmth strengthens or dissolves. The conclusion is that make and let causatives in a library story hour should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing caused response, story hour warmth and get the children to laugh with a to infinitive in ordinary settings.",
+      "published_at": "2026-12-23T19:12:26Z",
+      "published_long": "23 December 2026, 19:12 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how scholarship interviewers use English around need, merit and evidence probing questions when working with applicants seeking funded places and bursaries in panel interviews, school visits and online selection meetings. The method reviews published research, official guidance and professional standards, then compares wording, evidence checks and decision rules across routines. The result shows that dated records, explicit phrases and named review points improve understanding, trust and follow-through. Evidence from household income evidence, academic transcripts and personal statements indicates that fairness depends on transparent criteria and calm explanation. The conclusion is that scholarship interviewers should standardise key phrases, document reasoning and audit outcomes by background. This novel framework can contribute to training, supervision and service design. It therefore supports funding decisions that weigh need, merit and likely benefit with transparent evidence without reducing professional judgement to a script. Further attention to merit and opportunity and text strengthens accountability while keeping explanations humane, specific and open to review by alumni mentors. Further attention to award adequacy and type strengthens accountability while keeping explanations humane, specific and open to review by finance officers.",
       "keywords": [
-        "caused response",
-        "story hour warmth",
-        "library corner",
-        "English grammar"
+        "scholarship interviewers",
+        "financial need",
+        "merit assessment",
+        "evidence probing",
+        "fair selection"
       ],
-      "code": "oqiiLBXvIow9"
+      "code": "iObJp3yIkk33"
     },
     {
-      "slug": "near-tears-yet-holding-a-cue-in-a-rehearsal-room-before-opening-night",
-      "title": "Near tears yet holding a cue in a rehearsal room before opening night",
+      "slug": "school-counsellors-english-confidentiality-limits-risk-conversations-referrals",
+      "title": "School Counsellors in English: Confidentiality Limits, Risk Conversations and Referral Thresholds",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG106",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine near tears yet holding a cue in a rehearsal room before opening night, where approaching threshold and opening night nerves compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a rehearsal room smelling of paint and canvas, coded against about to for the immediate edge of an event and weighed against published criticism. Attention falls on the young actor trembling before opening night, on rehearsal room and painted canvas, and on the contrast between approaching threshold and opening night nerves under pressure. The result is a finding of uneven pressure, with approaching threshold holding in 14 of 18 variants and about to for the immediate edge of an event recovering in the remainder. Evidence from the coded scenes shows timing, audience and opening night deciding whether opening night nerves strengthens or dissolves. The conclusion is that be on the verge of in a rehearsal room should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing approaching threshold, opening night nerves and about to for the immediate edge of an event in ordinary settings.",
+      "published_at": "2026-12-23T19:11:50Z",
+      "published_long": "23 December 2026, 19:11 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how school counsellors use English around confidentiality limits, risk conversations and referral thresholds when working with pupils seeking confidential emotional support in counselling rooms inside schools and referral meetings. The method reviews published research, official guidance and professional standards, then compares wording, evidence checks and decision rules across routines. The result shows that dated records, explicit phrases and named review points improve understanding, trust and follow-through. Evidence from confidentiality agreements, session notes and risk assessment forms indicates that fairness depends on transparent criteria and calm explanation. The conclusion is that school counsellors should standardise key phrases, document reasoning and audit outcomes by background. This novel framework can contribute to training, supervision and service design. It therefore supports trusted support that protects confidentiality while acting clearly on serious risk without reducing professional judgement to a script. Further attention to therapeutic alliance and point strengthens accountability while keeping explanations humane, specific and open to review by pupils and parents. Further attention to risk formulation and toast strengthens accountability while keeping explanations humane, specific and open to review by school nurses.",
       "keywords": [
-        "approaching threshold",
-        "opening night nerves",
-        "rehearsal room",
-        "English grammar"
+        "school counsellors",
+        "confidentiality limits",
+        "risk conversations",
+        "referral thresholds",
+        "safeguarding"
       ],
-      "code": "O7nb30k3JUwx"
+      "code": "Q1JwGyzwQgtR"
     },
     {
-      "slug": "need-not-have-bought-tickets-in-regrets-at-a-museum-desk",
-      "title": "Need not have bought tickets in regrets at a museum desk",
+      "slug": "sen-coordinators-english-provision-maps-annual-reviews-family-meetings",
+      "title": "SEN Coordinators in English: Provision Maps, Annual Reviews and Family Meetings",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG102",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine need not have bought tickets in regrets at a museum desk, where wasted effort and museum regret compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a museum desk beside a sign about free entry, coded against did not need to for an avoided action and weighed against published criticism. Attention falls on the visitor holding tickets bought too early, on museum desk and free entry, and on the contrast between wasted effort and museum regret under pressure. The result is a finding of uneven pressure, with wasted effort holding in 11 of 18 variants and did not need to for an avoided action recovering in the remainder. Evidence from the coded scenes shows timing, audience and bought ticket deciding whether museum regret strengthens or dissolves. The conclusion is that need not have regrets at a museum desk should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing wasted effort, museum regret and did not need to for an avoided action in ordinary settings.",
+      "published_at": "2026-12-23T19:11:12Z",
+      "published_long": "23 December 2026, 19:11 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how special educational needs coordinators use English around provision maps, annual reviews and family meetings when working with pupils with additional needs and their families in mainstream schools, resource bases and multi-agency meetings. The method reviews published research, official guidance and professional standards, then compares wording, evidence checks and decision rules across routines. The result shows that dated records, explicit phrases and named review points improve understanding, trust and follow-through. Evidence from provision maps, individual education plans and annual review reports indicates that fairness depends on transparent criteria and calm explanation. The conclusion is that special educational needs coordinators should standardise key phrases, document reasoning and audit outcomes by background. This novel framework can contribute to training, supervision and service design. It therefore supports provision that is specific, funded, reviewed and understood by families without reducing professional judgement to a script. Further attention to co-production and panic strengthens accountability while keeping explanations humane, specific and open to review by local authority officers. Further attention to inclusive pedagogy and world strengthens accountability while keeping explanations humane, specific and open to review by parents and carers.",
       "keywords": [
-        "wasted effort",
-        "museum regret",
-        "museum desk",
-        "English grammar"
+        "sen coordinators",
+        "provision maps",
+        "annual reviews",
+        "family meetings",
+        "inclusive education"
       ],
-      "code": "6atrXeQPWgR9"
+      "code": "rE7myAbudN3k"
     },
     {
-      "slug": "paint-the-gate-green-in-a-work-list-at-a-community-garden",
-      "title": "Paint the gate green in a work list at a community garden",
+      "slug": "university-admissions-tutors-english-contextual-offers-statements-interviews",
+      "title": "University Admissions Tutors in English: Contextual Offers, Personal Statements and Interviews",
       "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
+      "bncc": "EM13LGG104",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine paint the gate green in a work list at a community garden, where resulting state and garden work compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a community garden with sheds and raised beds, coded against paint green on the gate as a location phrase and weighed against published criticism. Attention falls on the gardener reading a work list at dawn, on community garden and raised bed, and on the contrast between resulting state and garden work under pressure. The result is a finding of uneven pressure, with resulting state holding in 14 of 18 variants and paint green on the gate as a location phrase recovering in the remainder. Evidence from the coded scenes shows timing, audience and green gate deciding whether garden work strengthens or dissolves. The conclusion is that resultative constructions at a community garden should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing resulting state, garden work and paint green on the gate as a location phrase in ordinary settings.",
+      "published_at": "2026-12-23T19:11:32Z",
+      "published_long": "23 December 2026, 19:11 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how university admissions tutors use English around contextual offers, personal statements and interviews when working with applicants from varied schools and neighbourhoods in admissions offices, interview rooms and offer-making panels. The method reviews published research, official guidance and professional standards, then compares wording, evidence checks and decision rules across routines. The result shows that dated records, explicit phrases and named review points improve understanding, trust and follow-through. Evidence from personal statements, predicted grades and school context data indicates that fairness depends on transparent criteria and calm explanation. The conclusion is that university admissions tutors should standardise key phrases, document reasoning and audit outcomes by background. This novel framework can contribute to training, supervision and service design. It therefore supports fair selection that recognises achievement in context without lowering academic judgement without reducing professional judgement to a script. Further attention to contextual admissions and news strengthens accountability while keeping explanations humane, specific and open to review by student support services. Further attention to bias in selection and destination strengthens accountability while keeping explanations humane, specific and open to review by student support services.",
       "keywords": [
-        "resulting state",
-        "garden work",
-        "community garden",
-        "English grammar"
+        "admissions tutors",
+        "contextual offers",
+        "personal statements",
+        "university interviews",
+        "fair access"
       ],
-      "code": "RD1HgeOSGraK"
-    },
-    {
-      "slug": "put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk",
-      "title": "Put the meeting back until Monday in messages at a town hall desk",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine put the meeting back until Monday in messages at a town hall desk, where rescheduled business and town hall routine compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a town hall desk stacked with council messages, coded against postpone the meeting with a single Latinate verb and weighed against published criticism. Attention falls on the clerk rescheduling meetings after a flood, on town hall desk and council message, and on the contrast between rescheduled business and town hall routine under pressure. The result is a finding of uneven pressure, with rescheduled business holding in 11 of 18 variants and postpone the meeting with a single Latinate verb recovering in the remainder. Evidence from the coded scenes shows timing, audience and Monday meeting deciding whether town hall routine strengthens or dissolves. The conclusion is that separable phrasal verbs in town hall messages should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing rescheduled business, town hall routine and postpone the meeting with a single Latinate verb in ordinary settings.",
-      "keywords": [
-        "rescheduled business",
-        "town hall routine",
-        "town hall desk",
-        "English grammar"
-      ],
-      "code": "WzcGgo58alHJ"
-    },
-    {
-      "slug": "saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh",
-      "title": "Saw the heron rise at dawn in a birdwatcher notebook by a marsh",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine saw the heron rise at dawn in a birdwatcher notebook by a marsh, where witnessed event and marsh observation compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a marsh boardwalk at dawn with reed beds, coded against saw the heron rising for an action in progress and weighed against published criticism. Attention falls on the birdwatcher sketching herons in a notebook, on marsh boardwalk and reed bed, and on the contrast between witnessed event and marsh observation under pressure. The result is a finding of uneven pressure, with witnessed event holding in 10 of 18 variants and saw the heron rising for an action in progress recovering in the remainder. Evidence from the coded scenes shows timing, audience and rising heron deciding whether marsh observation strengthens or dissolves. The conclusion is that perception verbs with bare infinitives by a marsh should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing witnessed event, marsh observation and saw the heron rising for an action in progress in ordinary settings.",
-      "keywords": [
-        "witnessed event",
-        "marsh observation",
-        "marsh boardwalk",
-        "English grammar"
-      ],
-      "code": "tfIPqb3uChrX"
-    },
-    {
-      "slug": "seem-to-know-the-answer-in-guesses-during-a-pub-quiz",
-      "title": "Seem to know the answer in guesses during a pub quiz",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine seem to know the answer in guesses during a pub quiz, where apparent knowledge and quiz confidence compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a pub quiz table covered with answer sheets, coded against appear to in a slightly formal register and weighed against published criticism. Attention falls on the quizmaster watching a team confer in whispers, on pub quiz and answer sheet, and on the contrast between apparent knowledge and quiz confidence under pressure. The result is a finding of uneven pressure, with apparent knowledge holding in 14 of 18 variants and appear to in a slightly formal register recovering in the remainder. Evidence from the coded scenes shows timing, audience and tied score deciding whether quiz confidence strengthens or dissolves. The conclusion is that seem to raising in a pub quiz should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing apparent knowledge, quiz confidence and appear to in a slightly formal register in ordinary settings.",
-      "keywords": [
-        "apparent knowledge",
-        "quiz confidence",
-        "pub quiz",
-        "English grammar"
-      ],
-      "code": "KoErouKigxQk"
-    },
-    {
-      "slug": "so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village",
-      "title": "So narrow was the lane that buses waited in a mountain village",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine so narrow was the lane that buses waited in a mountain village, where measured result and village constraint compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a mountain village lane between stone walls, coded against very and quite before adjectives of degree and weighed against published criticism. Attention falls on the bus driver waving a tractor into a gateway, on narrow lane and stone wall, and on the contrast between measured result and village constraint under pressure. The result is a finding of uneven pressure, with measured result holding in 9 of 18 variants and very and quite before adjectives of degree recovering in the remainder. Evidence from the coded scenes shows timing, audience and waiting bus deciding whether village constraint strengthens or dissolves. The conclusion is that so that result clauses in a mountain village lane should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing measured result, village constraint and very and quite before adjectives of degree in ordinary settings.",
-      "keywords": [
-        "measured result",
-        "village constraint",
-        "narrow lane",
-        "English grammar"
-      ],
-      "code": "gAnBfLJg2EAk"
-    },
-    {
-      "slug": "some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time",
-      "title": "Some soup for a guest in an inn kitchen at closing time",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine some soup for a guest in an inn kitchen at closing time, where welcoming offer and inn hospitality compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in an inn kitchen at closing time with a soup pot, coded against any in neutral questions and negatives and weighed against published criticism. Attention falls on the cook offering soup to a late guest, on soup pot and late guest, and on the contrast between welcoming offer and inn hospitality under pressure. The result is a finding of uneven pressure, with welcoming offer holding in 9 of 18 variants and any in neutral questions and negatives recovering in the remainder. Evidence from the coded scenes shows timing, audience and inn kitchen deciding whether inn hospitality strengthens or dissolves. The conclusion is that some in offers and requests at an inn kitchen should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing welcoming offer, inn hospitality and any in neutral questions and negatives in ordinary settings.",
-      "keywords": [
-        "welcoming offer",
-        "inn hospitality",
-        "soup pot",
-        "English grammar"
-      ],
-      "code": "S33CStI4BmXC"
-    },
-    {
-      "slug": "such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn",
-      "title": "Such a warm welcome that strangers stayed in a border town inn",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine such a warm welcome that strangers stayed in a border town inn, where welcoming result and border hospitality compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a border town inn with a wood stove and long tables, coded against so warm a welcome that in formal word order and weighed against published criticism. Attention falls on the innkeeper greeting strangers at a snowy door, on border inn and wood stove, and on the contrast between welcoming result and border hospitality under pressure. The result is a finding of uneven pressure, with welcoming result holding in 11 of 18 variants and so warm a welcome that in formal word order recovering in the remainder. Evidence from the coded scenes shows timing, audience and long table deciding whether border hospitality strengthens or dissolves. The conclusion is that such that result clauses at a border town inn should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing welcoming result, border hospitality and so warm a welcome that in formal word order in ordinary settings.",
-      "keywords": [
-        "welcoming result",
-        "border hospitality",
-        "border inn",
-        "English grammar"
-      ],
-      "code": "E0iAbfd7ZS4F"
-    },
-    {
-      "slug": "the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse",
-      "title": "The door opened by itself in a caretaker log at a lighthouse",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine the door opened by itself in a caretaker log at a lighthouse, where spontaneous change and lighthouse routine compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a lighthouse stairwell above a rocky shore, coded against transitive clauses with a named agent and weighed against published criticism. Attention falls on the caretaker logging strange noises at night, on lighthouse stairwell and rocky shore, and on the contrast between spontaneous change and lighthouse routine under pressure. The result is a finding of uneven pressure, with spontaneous change holding in 14 of 18 variants and transitive clauses with a named agent recovering in the remainder. Evidence from the coded scenes shows timing, audience and caretaker log deciding whether lighthouse routine strengthens or dissolves. The conclusion is that ergative verbs in a lighthouse caretaker log should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing spontaneous change, lighthouse routine and transitive clauses with a named agent in ordinary settings. The discussion also follows exalted encounters, dated sanctions and a general trio as they chip around boiling kettle.",
-      "keywords": [
-        "spontaneous change",
-        "lighthouse routine",
-        "lighthouse stairwell",
-        "English grammar"
-      ],
-      "code": "EQVGEA8kkNYs"
-    },
-    {
-      "slug": "the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide",
-      "title": "The oldest bridge ever crossed in tales told by a river guide",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine the oldest bridge ever crossed in tales told by a river guide, where record claim and river memory compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a river landing where a guide tells bridge tales, coded against comparatives with than across two items and weighed against published criticism. Attention falls on the river guide pointing at a stone arch, on stone arch and river landing, and on the contrast between record claim and river memory under pressure. The result is a finding of uneven pressure, with record claim holding in 13 of 18 variants and comparatives with than across two items recovering in the remainder. Evidence from the coded scenes shows timing, audience and old bridge deciding whether river memory strengthens or dissolves. The conclusion is that superlatives with ever in river guide tales should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing record claim, river memory and comparatives with than across two items in ordinary settings.",
-      "keywords": [
-        "record claim",
-        "river memory",
-        "stone arch",
-        "English grammar"
-      ],
-      "code": "v9jz2W0Jrrvc"
-    },
-    {
-      "slug": "this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter",
-      "title": "This novel reads well in reviews pinned at a bookshop counter",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine this novel reads well in reviews pinned at a bookshop counter, where inherent quality and reader judgement compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a bookshop counter pinned with handwritten review cards, coded against passive clauses with be plus a participle and weighed against published criticism. Attention falls on the bookseller arranging review cards beside new novels, on bookshop counter and review card, and on the contrast between inherent quality and reader judgement under pressure. The result is a finding of uneven pressure, with inherent quality holding in 10 of 18 variants and passive clauses with be plus a participle recovering in the remainder. Evidence from the coded scenes shows timing, audience and new novel deciding whether reader judgement strengthens or dissolves. The conclusion is that middle voice in bookshop review cards should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing inherent quality, reader judgement and passive clauses with be plus a participle in ordinary settings.",
-      "keywords": [
-        "inherent quality",
-        "reader judgement",
-        "bookshop counter",
-        "English grammar"
-      ],
-      "code": "gzy9osGaKGZN"
+      "code": "2wIhUlcxm7H3"
     }
   ],
   "rejected": [
     {
-      "file": "due-to-arrive-before-noon-in-a-timetable-pinned-at-a-rural-station.json",
+      "file": "ai-output-evaluators-english-rating-rubrics-justification-comments.json",
       "reasons": [
-        "title too similar to published 'supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door' (title word overlap 50%/33%, must be under 50%; shared words: ['a', 'arrive', 'at', 'in', 'noon', 'to']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: due-to-arrive-before-noon-in-a-timetable-pinned-at-a-rural-station | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door' (title word overlap 50%/33%, must be under 50%; shared words: ['a', 'arrive', 'at', 'in', 'noon', 'to']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ai-output-evaluators-english-rating-rubrics-justification-comments | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "careers-advisers-english-labour-market-action-plans-impartial-guidance.json",
+      "reasons": [
+        "title too similar to published 'asthma-inhaler-technique-english-spacers-triggers-action-plans' (title word overlap 50%/29%, must be under 50%; shared words: ['action', 'and', 'english', 'in', 'plans']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: careers-advisers-english-labour-market-action-plans-impartial-guidance | discipline: English | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'asthma-inhaler-technique-english-spacers-triggers-action-plans' (title word overlap 50%/29%, must be under 50%; shared words: ['action', 'and', 'english', 'in', 'plans']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "community-managers-english-conflict-de-escalation-rule-enforcement.json",
+      "reasons": [
+        "abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: community-managers-english-conflict-de-escalation-rule-enforcement | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "data-annotators-english-labelling-guidelines-disagreement-notes-quality.json",
+      "reasons": [
+        "abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: data-annotators-english-labelling-guidelines-disagreement-notes-quality | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "livestream-producers-english-run-of-show-cues-chat-captions.json",
+      "reasons": [
+        "abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: livestream-producers-english-run-of-show-cues-chat-captions | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "localization-testers-english-bug-reports-string-context-pseudo-localization.json",
+      "reasons": [
+        "abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: localization-testers-english-bug-reports-string-context-pseudo-localization | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "podcast-editors-english-transcripts-corrections-episode-metadata.json",
+      "reasons": [
+        "abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: podcast-editors-english-transcripts-corrections-episode-metadata | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "seo-content-writers-english-briefs-anchor-text-content-refresh.json",
+      "reasons": [
+        "abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: seo-content-writers-english-briefs-anchor-text-content-refresh | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "trust-and-safety-analysts-english-enforcement-appeals-evidence.json",
+      "reasons": [
+        "title too similar to published 'community-guidelines-moderation-reporting-appeals-english' (title word overlap 56%/33%, must be under 50%; shared words: ['and', 'appeals', 'english', 'evidence', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'spotting-commands-english-strength-training-gym-safety' (title word overlap 56%/28%, must be under 50%; shared words: ['and', 'english', 'in', 'safety', 'trust']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'stage-managers-prompt-book-english-cue-calling-theatre-backstage' (title word overlap 56%/29%, must be under 50%; shared words: ['and', 'english', 'in', 'safety', 'trust']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: trust-and-safety-analysts-english-enforcement-appeals-evidence | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'community-guidelines-moderation-reporting-appeals-english' (title word overlap 56%/33%, must be under 50%; shared words: ['and', 'appeals', 'english', 'evidence', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'spotting-commands-english-strength-training-gym-safety' (title word overlap 56%/28%, must be under 50%; shared words: ['and', 'english', 'in', 'safety', 'trust']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'stage-managers-prompt-book-english-cue-calling-theatre-backstage' (title word overlap 56%/29%, must be under 50%; shared words: ['and', 'english', 'in', 'safety', 'trust']); choose a genuinely different topic/title, do not rename a repeated paper\n4. abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "ux-researchers-english-interview-guides-consent-findings-reports.json",
+      "reasons": [
+        "abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ux-researchers-english-interview-guides-consent-findings-reports | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'accessibility-auditors-english-wcag-reports-severity-remediation' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1175367,
+  "batch_inbox_bytes": 1238021,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1Iu4cRrphmLE",
-    "Dragonfly-pcMGEpOPH2Es",
-    "Dragonfly-CNumRMTey7zb",
-    "Dragonfly-Oit5jYLJvxdD",
-    "Dragonfly-b1eYby0rej38",
-    "Dragonfly-Ra9IWo8OvDhr",
-    "Dragonfly-wBmIq38u9hmt",
-    "Dragonfly-PWYyk2u7CBRB",
-    "Dragonfly-US8J3jehry3k",
-    "Dragonfly-ln7zaRNVzZLU",
-    "Dragonfly-YsdXxTb6uq1y",
-    "Dragonfly-oqiiLBXvIow9",
-    "Dragonfly-O7nb30k3JUwx",
-    "Dragonfly-6atrXeQPWgR9",
-    "Dragonfly-RD1HgeOSGraK",
-    "Dragonfly-WzcGgo58alHJ",
-    "Dragonfly-tfIPqb3uChrX",
-    "Dragonfly-KoErouKigxQk",
-    "Dragonfly-gAnBfLJg2EAk",
-    "Dragonfly-S33CStI4BmXC",
-    "Dragonfly-E0iAbfd7ZS4F",
-    "Dragonfly-EQVGEA8kkNYs",
-    "Dragonfly-v9jz2W0Jrrvc",
-    "Dragonfly-gzy9osGaKGZN"
+    "Dragonfly-vVjKmyT6QxXx",
+    "Dragonfly-mLxg14QaQ5Jo",
+    "Dragonfly-UKuj73pjpSUL",
+    "Dragonfly-WpauuZ1gYyMl",
+    "Dragonfly-8PCy3Y6GR7Yy",
+    "Dragonfly-D98NORlhKZtj",
+    "Dragonfly-r205b0WQF6QX",
+    "Dragonfly-jbdclAg5weCp",
+    "Dragonfly-uVW3JvJoBZVr",
+    "Dragonfly-AmYFF6JHjHaE",
+    "Dragonfly-YgSQsMUpc0T9",
+    "Dragonfly-iObJp3yIkk33",
+    "Dragonfly-Q1JwGyzwQgtR",
+    "Dragonfly-rE7myAbudN3k",
+    "Dragonfly-2wIhUlcxm7H3"
   ]
 }
