@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "cover-letters-achievement-verbs-and-the-selling-of-experience",
-      "title": "Cover Letters, Achievement Verbs and the Selling of Experience",
+      "slug": "refusals-postponement-and-softeners-in-invitations-between-friends",
+      "title": "Refusals, Postponement and Softeners in Invitations Between Friends",
       "discipline": "English",
       "bncc": "EM13LGG701",
-      "article_type": "educational",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:30:00Z",
       "published_long": "24 December 2026, 21:30 UTC (GMT)",
-      "abstract": "This article examines cover letters, achievement verbs and the selling of experience, asking how cover letters and achievement verbs in job applications influences better organised writing among multilingual school pupils. Its objective is to connect cover letters with achievement verbs, self-presentation and job applications in a single account. The approach reviews pronunciation ratings alongside eye-tracking studies, giving weight to studies from adult evening courses. Findings show that evidence selection matters more than exposure alone when learners must use evidence under real communicative pressure. The evidence further suggests that feedback, task design and audience expectations redirect attention towards cover letters. A novel contribution lies in treating identity and register as part of learning rather than background variables. The conclusion therefore recommends short cycles of noticing, guided practice and reflection for achievement verbs. Such cycles support clearer public information while respecting the varieties that multilingual school pupils already command. Examples involving cover letters and self-presentation illustrate how small linguistic choices redirect interpretation, social response and subsequent choices by speakers and writers.",
+      "abstract": "The objective of this article is to examine refusals, postponement and softeners in invitations between friends and to explain how refusals and softeners in invitations between friends affects greater willingness to participate for beginner learners. The method is a practitioner-oriented review drawing on think-aloud protocols, think-aloud protocols and established work on refusals, softeners and invitations. Key terms including face-saving and indirectness are treated as connected choices rather than isolated forms. The results show that repair of misunderstanding links exposure to durable control, especially in exam preparation classes. Evidence also indicates that assessment and materials shape what learners notice about refusals. A further finding is that context, audience and identity alter the value of apparently similar forms. The article contributes a novel framework joining linguistic description, learning mechanisms and classroom practice. Therefore, teachers and assessors should design tasks in which softeners is noticed, practised and reviewed. The conclusion argues that refusals and softeners in invitations between friends expands the choices available to speakers and writers of English. Implications are drawn for curriculum design, materials development and fair assessment in exam preparation classes, in related professional settings and beyond the immediate classroom context.",
       "keywords": [
-        "cover letters",
-        "achievement verbs",
-        "self-presentation",
-        "job applications",
-        "evidence"
+        "refusals",
+        "softeners",
+        "invitations",
+        "face-saving",
+        "indirectness"
       ],
-      "code": "1XfSjWh9EOF2"
+      "code": "ghre355TQBIP"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45851,
+  "batch_inbox_bytes": 46058,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1XfSjWh9EOF2"
+    "Dragonfly-ghre355TQBIP"
   ]
 }
