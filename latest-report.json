@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "colour-terms-metaphor-and-evaluation-in-fashion-journalism",
-      "title": "Colour Terms, Metaphor and Evaluation in Fashion Journalism",
+      "slug": "cover-letters-achievement-verbs-and-the-selling-of-experience",
+      "title": "Cover Letters, Achievement Verbs and the Selling of Experience",
       "discipline": "English",
       "bncc": "EM13LGG701",
-      "article_type": "review",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:30:00Z",
       "published_long": "24 December 2026, 21:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine colour terms, metaphor and evaluation in fashion journalism and to explain how colour terms and metaphor in fashion journalism affects richer vocabulary use for doctoral candidates. The method is a practitioner-oriented review drawing on pronunciation ratings, writing drafts and established work on colour vocabulary, metaphor and evaluation. Key terms including fashion writing and connotation are treated as connected choices rather than isolated forms. The results show that retrieval practice links exposure to durable control, especially in secondary school classrooms. Evidence also indicates that assessment and materials shape what learners notice about colour vocabulary. A further finding is that context, audience and identity alter the value of apparently similar forms. The article contributes a novel framework joining linguistic description, learning mechanisms and classroom practice. Therefore, teachers and assessors should design tasks in which metaphor is noticed, practised and reviewed. The conclusion argues that colour terms and metaphor in fashion journalism expands the choices available to speakers and writers of English. Implications are drawn for curriculum design, materials development and fair assessment in secondary school classrooms, in related professional settings and beyond the immediate classroom context.",
+      "abstract": "This article examines cover letters, achievement verbs and the selling of experience, asking how cover letters and achievement verbs in job applications influences better organised writing among multilingual school pupils. Its objective is to connect cover letters with achievement verbs, self-presentation and job applications in a single account. The approach reviews pronunciation ratings alongside eye-tracking studies, giving weight to studies from adult evening courses. Findings show that evidence selection matters more than exposure alone when learners must use evidence under real communicative pressure. The evidence further suggests that feedback, task design and audience expectations redirect attention towards cover letters. A novel contribution lies in treating identity and register as part of learning rather than background variables. The conclusion therefore recommends short cycles of noticing, guided practice and reflection for achievement verbs. Such cycles support clearer public information while respecting the varieties that multilingual school pupils already command. Examples involving cover letters and self-presentation illustrate how small linguistic choices redirect interpretation, social response and subsequent choices by speakers and writers.",
       "keywords": [
-        "colour vocabulary",
-        "metaphor",
-        "evaluation",
-        "fashion writing",
-        "connotation"
+        "cover letters",
+        "achievement verbs",
+        "self-presentation",
+        "job applications",
+        "evidence"
       ],
-      "code": "FH35JrcZMiub"
+      "code": "1XfSjWh9EOF2"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45740,
+  "batch_inbox_bytes": 45851,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-FH35JrcZMiub"
+    "Dragonfly-1XfSjWh9EOF2"
   ]
 }
