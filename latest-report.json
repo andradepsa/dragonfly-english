@@ -1,64 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "accent-variety-call-centre-agents-listener-competence-english",
-      "title": "Accent variety among call centre agents and listener judgements of competence in English",
-      "discipline": "English",
-      "bncc": "EM13LGG401",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:30:00Z",
-      "published_long": "25 December 2026, 19:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how accent variety among call centre agents shapes listener judgements of competence in English during service calls. The method is a structured analysis of sociophonetics, language attitude research and lingua franca studies, organised around intelligibility, familiarity and the scripts that constrain agents. The result is a separation between understanding an agent and rating an agent, since listeners often report low competence for accents they transcribed accurately minutes earlier. The findings show that familiarity predicts judgement more strongly than measured intelligibility, and that scripted openings in a prestige variety raise ratings without improving problem resolution. The conclusion is that call centre training should target clarity of information structure rather than accent imitation, and that learners of English should study listener judgement as part of the language itself. This contribution reframes the call centre as a laboratory where the geopolitics of English becomes audible in the first ten seconds of a call.",
-      "keywords": [
-        "call centre accent",
-        "listener judgement",
-        "English varieties",
-        "linguistic prejudice",
-        "intelligibility"
-      ],
-      "code": "BzoGTI1Klh1V"
-    },
-    {
-      "slug": "bilingual-airport-signs-decision-points-missed-turn-cost",
-      "title": "Bilingual airport signs at decision points and the cost of a missed turn",
-      "discipline": "English",
-      "bncc": "EM13LGG101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:30:00Z",
-      "published_long": "25 December 2026, 19:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how bilingual airport signs placed at decision points shape the cost of a missed turn for travellers reading English as an additional language. The method is a structured analysis of linguistic landscape research, wayfinding studies and sign design guidance, organised around placement, wording order, pictograms and confirmation after a turn. The result is a distinction between signs that merely translate a destination and signs that support a decision under time pressure, with evidence that confirmation signs and consistent language order reduce backtracking more than additional translated text. The findings show that a missed turn is rarely caused by unknown vocabulary alone, since hesitation clusters where two corridors look alike and no sign confirms the choice already made. The conclusion is that bilingual airport signs should be audited as a sequence of decisions rather than as isolated translations, and that learners of English can use that sequence to read public space critically. This contribution extends classroom reading of signs toward the geography of movement, where a word in the wrong place can cost more than a word unknown.",
-      "keywords": [
-        "bilingual signs",
-        "airport wayfinding",
-        "decision point",
-        "linguistic landscape",
-        "English reading"
-      ],
-      "code": "20QJh8trDjG5"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "icons-colours-words-disagree-english-recycling-infographics.json",
-      "reasons": [
-        "title too similar to published 'double-marking-english-adjudication-marker-disagreement' (title word overlap 50%/29%, must be under 50%; shared words: ['disagree', 'english', 'in', 'when']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: icons-colours-words-disagree-english-recycling-infographics | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'double-marking-english-adjudication-marker-disagreement' (title word overlap 50%/29%, must be under 50%; shared words: ['disagree', 'english', 'in', 'when']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 131961,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-BzoGTI1Klh1V",
-    "Dragonfly-20QJh8trDjG5"
-  ]
+  "code_check": []
 }
