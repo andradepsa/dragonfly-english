@@ -1,0 +1,255 @@
+{
+  "abstract": "The objective of this article is to examine how English works during runway inspection and foreign object debris reporting, where airfield operations officers, vehicle drivers, and tower controllers coordinate an inspection vehicle entering a live runway between aircraft movements under time pressure, noise, and physical risk. It focuses on requesting runway entry, entering and scanning and finding and removing debris, and then on reporting surface condition, vacating the runway and recording and handing over, because each stage changes what must be said and confirmed before action becomes safe. The method combines a needs analysis of the six operational phases with a review of safety communication research, an analysis of standard phrases, and a comparison of confirmation checks used by experienced teams. The result is a phase-by-phase communication framework that links every operational step to explicit phrases, closed-loop confirmation, and repair moves for moments when understanding fails. Evidence from the analysis shows that hazards such as runway incursion, misheard runway designator and debris blown back onto the surface become more dangerous when warnings are vague, delayed, softened by politeness, or separated from the physical check they were meant to trigger. The framework therefore treats vocabulary, listening under noise, number discipline, and the courage to challenge an unsafe instruction as one integrated safety skill. The conclusion is that training for runway inspection and foreign object debris reporting should rehearse complete exchanges in realistic conditions, assess observable behaviour, and refresh emergency phrases before skills decay.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English for Specific Purposes",
+    "Aviation Safety Communication"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available through the publishers and databases named there.",
+    "ethics": "No human participants, animals or personal data were involved in this article. Worked examples are illustrative training material and must be checked against local procedures before operational use.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "English",
+  "equations": [],
+  "keywords": [
+    "runway inspection",
+    "foreign object debris",
+    "airfield driving",
+    "vehicle clearance",
+    "aviation safety english",
+    "fod reports"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-23T13:50:00Z",
+  "references": [
+    {
+      "authors": "International Civil Aviation Organization",
+      "database": "icao",
+      "source": "International Civil Aviation Organization",
+      "source_site": "https://www.icao.int/",
+      "title": "Manual on the Implementation of ICAO Language Proficiency Requirements (Doc 9835)",
+      "url": "https://www.icao.int/",
+      "year": 2010
+    },
+    {
+      "authors": "Helmreich, R. L.; Merritt, A. C.; Wilhelm, J. A.",
+      "database": "taylor francis",
+      "source": "The International Journal of Aviation Psychology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Evolution of Crew Resource Management Training in Commercial Aviation",
+      "url": "https://www.tandfonline.com/",
+      "year": 1999
+    },
+    {
+      "authors": "Hutchinson, T.; Waters, A.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "English for Specific Purposes: A Learning-Centred Approach",
+      "url": "https://www.cambridge.org/",
+      "year": 1987
+    },
+    {
+      "authors": "Ellis, R.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Task-Based Language Learning and Teaching",
+      "url": "https://academic.oup.com/",
+      "year": 2003
+    },
+    {
+      "authors": "Endsley, M. R.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Toward a Theory of Situation Awareness in Dynamic Systems",
+      "url": "https://journals.sagepub.com/",
+      "year": 1995
+    },
+    {
+      "authors": "Clark, H. H.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Using Language",
+      "url": "https://www.cambridge.org/",
+      "year": 1996
+    },
+    {
+      "authors": "Eraut, M.",
+      "database": "taylor francis",
+      "source": "Studies in Continuing Education",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Informal Learning in the Workplace",
+      "url": "https://www.tandfonline.com/",
+      "year": 2004
+    },
+    {
+      "authors": "Anthony, L.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Introducing English for Specific Purposes",
+      "url": "https://www.tandfonline.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Alderson, J. C.",
+      "database": "cambridge university press",
+      "source": "Annual Review of Applied Linguistics",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Air Safety, Language Assessment Policy, and Policy Implementation: The Case of Aviation English",
+      "url": "https://www.cambridge.org/",
+      "year": 2009
+    },
+    {
+      "authors": "Nunan, D.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Task-Based Language Teaching",
+      "url": "https://www.cambridge.org/",
+      "year": 2004
+    },
+    {
+      "authors": "Molesworth, B. R. C.; Estival, D.",
+      "database": "elsevier",
+      "source": "Safety Science",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Miscommunication in General Aviation: The Influence of External Factors on Communication Errors",
+      "url": "https://www.elsevier.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Hollnagel, E.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Safety-II in Practice: Developing the Resilience Potentials",
+      "url": "https://www.tandfonline.com/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A runway inspection vehicle waits at a holding point while an aircraft climbs away and the next arrival turns onto final approach. The driver has perhaps ninety seconds to enter, scan the surface, remove debris, and vacate before the runway is needed again. Foreign object debris ranges from a loose bolt to a strip of tyre rubber, each capable of damaging an engine or airframe. Every movement depends on a clearance that must be requested, understood, read back, and obeyed without improvisation. A vehicle on a runway without clearance, or debris left unreported, can destroy an aircraft and everyone aboard it. Because the work is international and mobile, English often becomes the shared working language even when nobody present grew up speaking it [1]. That shared language must carry precise instructions about runway edge lights and markings, debris collection containers and vehicle radios and call signs, while wind, machinery, alarms, or crowd noise compete with every spoken word.\n\nThe central problem is a gap between general English ability and the narrow, high-consequence exchanges that runway inspection and foreign object debris reporting demands. A learner may hold a friendly conversation yet still hesitate over holding point, mishear a number, or soften a warning until it sounds like a suggestion. What makes the task hard is not knowing words, but confirming meaning in time and challenging a message that contradicts the evidence [2]. How should training sequence phrases, checks, and repair strategies so that a multilingual team stays coordinated when conditions deteriorate? This question matters because the most dangerous misunderstanding is usually silent: each person believes the other has understood, so nobody asks for clarification. Uncertainty that remains hidden cannot be corrected, whereas uncertainty spoken aloud early is cheap, quick, and often decisive for safety.\n\nThis article follows the work through six phases: requesting runway entry, entering and scanning, finding and removing debris, reporting surface condition, vacating the runway and recording and handing over. Each phase has a different communication shape, moving from preparation and mutual briefing toward command, monitoring, exception handling, and final confirmation. Early phases allow longer sentences, questions, and negotiation about roles, limits, and abort criteria before anyone is exposed to danger. Later phases compress language into short calls, repeated numbers, and unmistakable stop words that must survive noise and stress. Treating all six phases as one generic conversation hides this shift and leaves learners unprepared for the moment when talk must become terse. The phase structure also gives instructors observable points where a check either happened, happened late, or never happened at all.\n\nLearners are typically airfield operations staff and drivers who must use radiotelephony with the control tower. Many drive the airfield confidently, yet formal phraseology, call signs, and readback discipline are separate skills. Aerodrome certification rules require runway inspections, debris control, and trained drivers authorised for the manoeuvring area. Formal rules, however, rarely specify the exact English wording for every local variation, crew mix, equipment type, and weather condition. Instructors must therefore translate regulatory intent into speakable routines that learners can remember, pronounce, and adapt without changing the safety meaning. That translation work is linguistic and operational at the same time, because a phrase that is grammatically correct can still be operationally ambiguous. Examples in this article are illustrative training material, designed to be checked against local procedures before any operational use.\n\nThe contribution of this article is a new framework that binds each phase of runway inspection and foreign object debris reporting to its phrases, hazards, checks, and repair moves. Where phrase lists stop at wording, this framework adds purpose, ownership, physical proof, and the response owed to a missing answer. It also extends needs analysis beyond target vocabulary toward listening conditions, authority gradients, fatigue, and the social cost of challenging a senior colleague. This original synthesis is intended for instructors, safety managers, and experienced practitioners who coach colleagues from other language backgrounds. It offers a practical bridge between classroom English, simulator practice, toolbox talks, and supervised performance in the real workplace. The aim is not fluency in the abstract, but dependable coordination when a wrong word can move heavy equipment or people into danger.\n\nThe article first reviews theory on specific-purpose English, situation awareness, grounding, repair, and workplace learning. It then describes the approach used to build the framework from operational phases, hazard analysis, and communication research. The development section works through all six phases, the main hazards, common error patterns, training activities, and assessment evidence. Two tables summarise the phase framework and the hazard controls so that instructors can adapt them into lesson plans and checklists. The conclusion returns to the objective, method, and result, and states the limits of a desk-based synthesis without live observation. Readers should adapt every example to their own equipment, procedures, and regulatory environment before teaching or assessing it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "English for specific purposes begins from the target situation rather than from a general syllabus, asking what learners must do with language [3]. For runway inspection and foreign object debris reporting, that means identifying who speaks to whom, through which channel, under what noise, and with what consequence for error. Needs analysis must reach beyond nouns to the verbs that move people, the hedges that signal doubt, and the words that halt work. It also misses receptive needs, because hearing a distorted call correctly can matter more than producing an elegant sentence. Target-situation analysis must therefore record speech acts, timing, channel constraints, and the physical evidence that accompanies each exchange [3]. When those elements are visible, course design can prioritise the exchanges whose failure would hurt people first.\n\nGenre and task perspectives add a second lens, because safety exchanges follow recognisable moves with expected openings, confirmations, and closings [4]. A briefing that omits limits, a call that omits identity, or a confirmation that omits the number each breaks the genre in a predictable place. Teaching the move structure helps learners notice missing information instead of assuming that a confident tone equals completeness. Task-based practice then rehearses the whole exchange under gradually harder conditions, rather than drilling isolated sentences without consequence [4]. Learners need both accuracy in fixed phrases and flexibility when reality departs from the script, because emergencies rarely follow rehearsed wording. The balance between script and improvisation is the central design tension in safety-critical language training.\n\nSituation awareness theory explains why communication must continually update a shared picture of the operation [5]. Team members perceive cues, comprehend what they mean together, and project what will happen next if nothing changes. Spoken updates support all three levels when they name the cue, state its meaning, and announce the intended action. When experts say nothing, the rest of the team keeps acting on a picture that events may have overtaken. In runway inspection and foreign object debris reporting, a changed reading, a new sound, or a shifted load only protects the team once somebody verbalises it. Training should therefore reward early, incomplete warnings that invite checking, not only polished reports delivered after the event.\n\nGrounding theory shows that understanding is built turn by turn, through presentation, acceptance, and repair when acceptance is doubtful [6]. Closed-loop communication applies this insight by requiring the receiver to repeat the critical content and the sender to confirm it. Repair is not a sign of weak English; it is the mechanism that keeps a shared picture honest under noise and stress. Learners need polite but firm repair formulas for asking again, slowing down, spelling a name, or requesting the number digit by digit. They also need permission to use those formulas across rank differences, because hierarchy can suppress exactly the question that prevents an accident. A team that treats clarification as competence will hear about problems while they are still small and reversible.\n\nWorkplace learning research warns that competence grows through participation in real practice, guided by experienced colleagues and shared artefacts [7]. Newcomers first observe briefings, then perform supervised parts, and only later lead an exchange while others monitor and intervene. Far from decoration, checklists and marked safe positions hold the words steady when stress makes memory unreliable. When instructors connect phrases to those artefacts, learners remember the words together with the hand movement, glance, or check that accompanies them. Communities of practice also transmit local shortcuts, which may be efficient or may quietly erode the standard phraseology that outsiders rely on. Training must therefore honour local expertise while protecting the common core that makes mobile, multilingual teams intelligible to each other.\n\nRecent specific-purpose course design emphasises evidence about learners, contexts, and outcomes rather than inherited textbook sequences [8]. That evidence should include the languages learners already use, their literacy in procedures, and the channels through which instructions actually reach them. In on a live airfield where aircraft movements compress every decision into seconds, instructions may arrive by radio, hand signal, written permit, alarm, or shouted warning across a short distance. Each channel distorts language differently, so a phrase that works face to face may fail through a respirator, helmet, or poor radio. Designers should test intelligibility in the real channel, with the real protective equipment, before declaring a phrase fit for training [8]. Standard phrases from international bodies provide a starting core, but local validation decides whether that core survives local conditions [1].\n\nVocabulary teaching for this domain should organise words by function and physical referent, not alphabetically or by textbook unit. Terms such as holding point, runway designator, threshold, touchdown zone, centreline lights and taxiway intersection belong to preparation and inspection, while foreign object debris, tyre rubber deposit, standing water, braking action, bird strike risk and jet blast matter most when the operation is moving. Later vocabulary, including call sign, readback, vacated report, inspection log, defect number and escort vehicle, supports exception handling, stopping, securing, and reporting after an incident or near miss. Learners remember such sets better when each word is tied to an object they can touch, a gauge they can read, or a position they must occupy. Pronunciation work should target the contrasts that change meaning in noise, especially numbers, negatives, and similar-sounding equipment names. A short, high-frequency core rehearsed to automaticity protects working memory for judgement when conditions become difficult.\n\nNon-technical skills research connects communication with leadership, teamwork, decision making, and management of fatigue and stress [2]. Authority gradients shape whether a junior person will challenge a senior person whose instruction looks wrong from a different vantage point. Teams speak earlier when leaders invite challenge explicitly, honour stop words, and answer without blame. Leaders must also close the loop after a challenge, explaining the decision so that the challenger learns when intervention helps. Without that feedback, teams drift toward silence, and silence is easily mistaken for agreement by a busy leader [5]. The framework below therefore specifies not only what to say, but who may say it, when, and what response is owed."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach used here is a structured synthesis rather than a live field study, and its method should be read with that limit in mind. Step one defined the target operation as six phases, from preparation to final confirmation, using the sequence that experienced practitioners would recognise. Step two listed the hazards of each phase and asked what language must prevent, detect, or recover from each hazard. Step three drafted standard phrases for those language functions, keeping each call short enough to survive noise and interruption. Step four added confirmation checks and repair moves, because a phrase without an expected answer cannot prove that understanding occurred. Step five converted the result into training activities and assessment evidence that an instructor can observe and record.\n\nSource selection followed explicit criteria: recognised research on specific-purpose English, human factors, teamwork, and workplace learning was included first. Operational guidance from international and national bodies was used to anchor terminology, while commercial phrase lists without evidence were excluded. The search compared how different safety domains structure briefings, closed-loop calls, challenge phrases, and emergency stop words. Inclusion required a clear link to communication behaviour; exclusion removed material about equipment design that carried no language implication. Sample phrases were treated as illustrative data, not as quotations from live operations or as substitutes for local procedures [9]. This protocol keeps the synthesis honest about what desk research can and cannot prove about real teams.\n\nAnalysis coded every phase for actors, channel, speech acts, critical numbers, physical checks, and failure consequences. The contrast between opening and closing phases is instructive: expansive negotiation narrows into short, watched exchanges. Hazards were coded separately so that a danger could be traced to the exact phrase, check, or silence that should control it. Error patterns were derived from known mechanisms such as misheard numbers, omitted negatives, ambiguous pronouns, and assumed confirmation. Each pattern was paired with a repair move that a learner can perform without needing advanced grammar or a long explanation. The review method therefore produces teachable behaviour, not only commentary about why communication matters [9].\n\nTraining design follows task-based principles: learners first hear a model exchange, then perform it with support, then under harder conditions [10]. Noise, time pressure, protective equipment, and an unexpected fault are added one at a time so that difficulty stays instructive. Criteria for progression are behavioural, such as correct readback, timely challenge, and a complete final confirmation without prompting. Instructors compare performance against those criteria rather than against accent, speed of speech, or general conversational confidence. Short frequent rehearsals are preferred to rare long sessions, because emergency phrases decay when they are not used. Local procedure owners should review every phrase before adoption, since equipment and regulation differ between sites and fleets.\n\nAssessment evidence combines observed simulation, checklist completion, recorded readbacks, and a short oral explanation of limits and abort criteria. A learner who can recite phrases but cannot detect a wrong readback has not yet met the safety standard. Operational safety may favour the learner who halts work and clarifies, over the fluent learner who never questions. The procedure therefore scores communication behaviour and physical verification together, never language form alone [10]. No human participants, recordings, or personal data were involved in building this framework, and no operational trial is claimed. Future work should pilot the framework with instructors and practitioners, then revise phrases that prove unintelligible in real channels.\n\nValidation should proceed in three rounds, each round testing a different claim made by the framework. The first round asks practitioners whether the six phases, hazards, and checks match the operation as they actually perform it. The second round tests intelligibility, playing recorded calls through the real channel to listeners who did not write them. The third round observes trained learners in simulation and scores confirmation, challenge, and repair behaviour against the criteria. Data from each round feed back into phrase wording, because a call that experts respect but learners cannot pronounce will fail. This staged protocol separates operational accuracy, acoustic intelligibility, and learning effectiveness instead of confusing them in one trial. Each round also produces a short revision log, so later instructors can see why a phrase changed and what evidence forced the change. That traceability matters when crews rotate, because new instructors inherit reasons rather than unexplained wording that they may casually alter."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first phase, requesting runway entry, is where the team calls the tower with call sign, position, and intention, and waits for clearance. The defining call is \"Request enter runway for inspection\", spoken by the inspection driver and answered by the person who will act on it [11]. The reply matters as much as the call, since it is the only proof that the message survived the channel intact. The physical check paired with this phase is a readback of clearance, runway designator, and any limit, and the evidence that it happened is the tower confirming the readback is correct. If the check is skipped, the specific risk is a vehicle entering a live runway without authority, which may only become visible when recovery is already difficult. Coaches can stop the drill at this boundary and test whether everyone shares the same picture of the operation. When learners articulate the picture aloud, gaps become discussable instead of remaining private and dangerous.\n\nThe second phase, entering and scanning, is where the team enters as cleared, scans the surface in sections, and reports progress by position. The defining call is \"Entering runway, inspecting from threshold\", spoken by the inspection driver and answered by the person who will act on it. Confirmation must echo the operative words, because a nod or a grunt cannot reveal a misheard instruction. The physical check paired with this phase is a section-by-section scan from threshold to stop end, and the evidence that it happened is position reports that match the cleared inspection plan. If the check is skipped, the specific risk is debris missed because the scan had no structure or report, which may only become visible when recovery is already difficult. This boundary is a natural assessment point, because the next action depends entirely on the check just completed. Assessment at this point is cheap; discovering the same gap during the real operation may be impossible.\n\nThe third phase, finding and removing debris, is where the team stops safely, removes the object, and reports its nature and location. The defining call is \"Debris found, removing now, runway occupied\", spoken by the inspection driver and answered by the person who will act on it. Whoever acts must first say back what they will do, so errors surface before hands move equipment. The physical check paired with this phase is debris photographed, bagged, and described by material and size, and the evidence that it happened is a report naming location by distance or taxiway intersection. If the check is skipped, the specific risk is an object left behind or a vehicle stopped without warning, which may only become visible when recovery is already difficult. Debriefing this moment immediately, while memory is fresh, shows learners how small omissions grow into later danger. Immediate feedback also protects motivation, because learners see exactly which behaviour kept the team coordinated.\n\nThe fourth phase, reporting surface condition, is where the team reports standing water, rubber deposits, bird activity, or damaged lights. The defining call is \"Standing water reported, braking action unknown\", spoken by the inspection driver and answered by the person who will act on it [12]. The closing reply completes the loop and gives the leader a final chance to catch a wrong assumption. The physical check paired with this phase is surface observations compared with the last reported condition, and the evidence that it happened is a condition report passed before the next movement. If the check is skipped, the specific risk is pilots landing without warning of a slippery surface, which may only become visible when recovery is already difficult. Ending the phase with an explicit secured report teaches learners that operations finish with confirmation, not with relief. A logged completion report then becomes evidence for managers, auditors, and the next crew taking over.\n\nThe fifth phase, vacating the runway, is where the team leaves by the cleared exit, reports vacated, and confirms the runway is clear. The defining call is \"Vacating runway, runway clear\", spoken by the inspection driver and answered by the person who will act on it [5]. That answer must repeat the critical content, not merely acknowledge receipt, because acknowledgement hides misunderstanding behind politeness. The physical check paired with this phase is a vacated report only after the vehicle passes the holding point, and the evidence that it happened is the tower acknowledging runway clear in reply. If the check is skipped, the specific risk is the tower believing the runway is free while it is occupied, which may only become visible when recovery is already difficult. Instructors should freeze the exercise at this point and ask learners what they heard, what they saw, and what remains uncertain. That pause converts a routine call into conscious monitoring, and it reveals whether the shared picture is real or assumed.\n\nThe final phase, recording and handing over, is where the team logs findings, photographs damage, and briefs the next shift on open items. The defining call is \"Inspection complete, findings logged, defects reported\", spoken by the inspection driver and answered by the person who will act on it. A bare acknowledgement is not enough here; the reply has to carry the number, state, or limit back to the sender. The physical check paired with this phase is a written log entry with time, findings, and defect numbers, and the evidence that it happened is the next shift repeating open items back at handover. If the check is skipped, the specific risk is a known defect forgotten between shifts and rediscovered by an aircraft, which may only become visible when recovery is already difficult. A useful teaching move is to pause here and ask each learner to state the current situation in one sentence. Such questioning turns passive listening into active monitoring, which is the habit that catches drift and omission.\n\nThree hazards dominate the early and middle phases, and each one has a distinct language control. Runway incursion develops when a vehicle or person enters the runway without clearance in front of an aircraft; the language control is to stop at the holding point and request again rather than assuming permission. Misheard runway designator develops when similar numbers send a vehicle toward the wrong runway or exit; the language control is to read back every designator digit by digit and query any doubt. Debris blown back onto the surface develops when jet blast or wind returns removed material to the movement area; the language control is to bag debris immediately and report anything that cannot be secured. The finding from this hazard analysis is that warnings must name the danger, the location, and the required action together. A warning that omits any one of those three elements forces listeners to guess under time pressure [11].\n\nThree further hazards appear when the operation is moving, finishing, or recovering from a fault. Bird flock on the runway develops when birds rise into an aircraft path during take-off or landing; the language control is to report species, number, and location so the tower can warn or delay. Radio failure on the runway develops when the driver cannot receive instructions while occupying the surface; the language control is to vacate by the safest route and use light signals or escort as briefed. Low visibility disorientation develops when fog hides signs and markings until the driver no longer knows the position; the language control is to stop, report uncertainty honestly, and request guidance instead of guessing. A second finding is that recovery language must be rehearsed before it is needed, because improvisation under alarm conditions is unreliable. Evidence from safety research indicates that vague warnings are discounted, especially when they have cried wolf before [2].\n\nThe phrase set for runway inspection and foreign object debris reporting contains 8 core calls, each tied to one function so that meaning stays stable under stress. \"Request enter runway\" asks for authority before crossing the holding point, while \"Cleared to enter, report vacated\" grants entry while fixing the expected closing report. \"Debris on runway, removing\" warns the tower that the surface is occupied and obstructed, and \"Bird activity on the runway\" gives pilots and controllers a chance to delay movement. Later calls include \"Standing water, centreline\", which locates a surface hazard where aircraft tyres will run, and \"Vacating via taxiway Bravo\", which names the exit so the tower can protect that route. \"Runway vacated and clear\" releases the runway for the next aircraft movement, whereas \"Unable to comply, request instructions\" refuses an unsafe or unclear instruction without argument. Learners should practise these calls at realistic volume and distance, because a phrase whispered in a classroom may vanish outdoors. The result aimed for is automatic production with conscious monitoring: fast enough for the operation, deliberate enough to catch a wrong reply.\n\nFive error patterns recur across multilingual teams, and each pattern has a teachable repair. First, a clearance is acknowledged but not read back, which can cause the tower never hearing the driver's misunderstanding; the repair is to read back runway, limit, and exit every time. Second, position is reported by vague landmarks, risking the tower picturing the vehicle in the wrong place; learners should instead report position by designator, intersection, or distance. Third, debris is described only as something small, a pattern that leads to maintenance unable to judge the damage risk to aircraft unless the team will name material, size, and likely source of the object. Fourth, vacated is reported while still crossing the strip, which produces an aircraft cleared to land onto an occupied runway; the counter-habit is to report vacated only after passing the holding point. Fifth, uncertainty about position is hidden from embarrassment, after which a lost vehicle wandering into a live movement area becomes likely, so instructors train learners to stop and declare uncertainty as a trained, respected call. Repair moves show that competence includes recovering from misunderstanding, not only avoiding it in ideal conditions [6].\n\nTraining begins with a map exercise of runways, exits, and holding points, which focuses attention on naming every designator and route before driving them before learners must perform under pressure. It continues with simulated tower calls in a classroom or simulator, where the learning target is request, readback, and vacated reports without time pressure and errors can be replayed without operational risk. The third activity, debris identification practice with sample objects, shifts attention to describing material, size, and location in report language, because listening accuracy decides whether commands help or harm. Every learner needs speaking time in every session; silent observation leaves emergency wording fragile. Short drills of five to ten minutes, repeated across a course, outperform a single long workshop for retention of emergency wording. Each drill ends with one question about uncertainty, so that asking for clarification becomes a habit rather than an admission of failure.\n\nLater training uses escorted inspections between live movements to develop matching phraseology to real clearances and traffic gaps under conditions that resemble the real channel and workload. Radio-failure and lost-position scenarios then targets stop, declare, and follow light-signal or escort procedures, including the moment when a learner must challenge an instruction that looks unsafe. Finally, a full inspection cycle from request to log entry integrates complete exchanges including defects and shift handover into a complete run from briefing to final confirmation without instructor prompting. Difficulty should rise by one variable at a time: noise first, then time pressure, then an injected fault or missing reply. Debriefing compares what was said, what was heard, and what the physical evidence showed, which makes invisible misunderstandings discussable [12]. The result is a training ladder that managers can audit, because each rung has observable behaviour attached to it.\n\nAssessment should sample at least 6 checks across the six phases, with two independent observations before a learner leads an exchange unsupervised. Assessment should combine a phraseology test, an observed live inspection, and a written log entry checked against actual findings. Scoring separates three questions: was the phrase intelligible, was the reply correct, and was the physical check actually performed? Separate scores matter, because a merged mark cannot show if the fault was hearing, speaking, procedure, or omission. Numbers, negatives, and stop words deserve pass-or-fail weight, because a single misheard digit can defeat an otherwise fluent performance. Refresher intervals of three to six months suit rarely used emergency calls, with immediate retraining after any relevant incident or near miss. Records should name the scenario, conditions, and observed behaviours, so that competence claims remain traceable to evidence."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how English works during runway inspection and foreign object debris reporting, where airfield operations officers, vehicle drivers, and tower controllers coordinate an inspection vehicle entering a live runway between aircraft movements under time pressure, noise, and physical risk. The method combined a needs analysis of six operational phases with a review of safety communication research and an analysis of standard phrases and confirmation checks. The result is a phase-by-phase communication framework that links every operational step to explicit phrases, closed-loop confirmation, visible signals, and repair moves. Evidence from the analysis shows that hazards such as runway incursion, misheard runway designator and debris blown back onto the surface grow more dangerous when warnings are vague, delayed, or softened by politeness. The conclusion is that training should rehearse complete exchanges in realistic conditions and assess observable communication behaviour, not isolated vocabulary. That conclusion returns language teaching to its safety purpose: dependable coordination when a wrong word can cause physical harm.\n\nAcross requesting runway entry, entering and scanning and finding and removing debris, language is comparatively expansive, because briefing, inspection, and preparation allow questions and negotiation. Across reporting surface condition, vacating the runway and recording and handing over, language compresses into monitored calls, exception reports, and final confirmation that nothing remains unsecured or unaccounted for. Instructors who teach that compression explicitly help learners understand why brevity is a safety feature rather than rudeness. They also protect the repair moves that must survive compression, especially requests to repeat, spell, slow down, or stop. A team that can move between expansive briefing and terse execution without losing confirmation discipline is communicating as one system. The six phases therefore form both an operational sequence and a language syllabus with a clear internal logic.\n\nFor training managers, the framework implies short frequent rehearsals, realistic channels, and assessment that joins words to physical checks. Vocabulary, listening under noise, number discipline, and the courage to challenge an unsafe instruction form one integrated safety skill. Leaders carry special responsibility, because their response to the first challenge teaches the team whether speaking up is welcome. When stop words are agreed and debriefs are blameless, courage stops being individual and becomes procedural. Refresher training before skills decay matters most for emergency phrases that competent teams may not use for months. These are inexpensive interventions compared with equipment, yet they protect the human coordination on which equipment safety depends.\n\nThe limits of this synthesis should be stated plainly, because no live observation, recording, or operational trial supports it yet. Local procedures, equipment variants, regulation, and crew languages will change some phrases, checks, and abort criteria in every setting. Future work should pilot the framework with instructors and practitioners, measure intelligibility in real channels, and revise weak phrases. Whether phase-based teaching outlasts phrase lists under injected faults is a testable question for comparative studies. Research on fatigue, night work, and protective equipment would further show where communication breaks first and which supports help. Until such evidence exists, the framework should be treated as a structured starting point for local validation, not as a rulebook.\n\nIn the end, English for runway inspection and foreign object debris reporting is neither general conversation nor a memorised script, but a disciplined team practice. Its phrases are short because time is short, its confirmations are explicit because assumptions are dangerous, and its repair moves are rehearsed because misunderstanding is normal. When airfield operations officers, vehicle drivers, and tower controllers share that practice, warnings arrive earlier, checks become visible, and uncertainty is spoken while it is still cheap to resolve. Training that builds this practice protects people, equipment, and the environment in ways that vocabulary lists alone cannot. The objective, method, result, and conclusion of this article all point to the same practical priority for instructors and safety managers. Teach the complete exchange, in the real channel, with its checks and challenges, and refresh it before silence replaces skill.\n\nThat priority is practical enough to start in the next drill, lesson, or toolbox talk without new equipment or funding. Choose one phase, teach its defining call and paired check, rehearse the repair move, and observe whether confirmation really happens. Then add the neighbouring phases until the complete exchange from briefing to final confirmation runs without prompting. Small, audited improvements of this kind accumulate into the dependable coordination that the objective of this article set out to explain. The method and result therefore end where they began: with teams whose English keeps people safe under pressure, noise, and risk."
+    }
+  ],
+  "slug": "runway-inspection-english-debris-reports-vehicle-clearances",
+  "tables": [
+    {
+      "caption": "Six-phase communication framework for runway inspection and foreign object debris reporting: defining call, paired check, and risk controlled. Qualitative synthesis by the author.",
+      "rows": [
+        [
+          "Phase",
+          "Defining call",
+          "Paired check",
+          "Risk controlled"
+        ],
+        [
+          "Requesting runway entry",
+          "Request enter runway for inspection",
+          "a readback of clearance, runway designator, and any limit",
+          "a vehicle entering a live runway without authority"
+        ],
+        [
+          "Entering and scanning",
+          "Entering runway, inspecting from threshold",
+          "a section-by-section scan from threshold to stop end",
+          "debris missed because the scan had no structure or report"
+        ],
+        [
+          "Finding and removing debris",
+          "Debris found, removing now, runway occupied",
+          "debris photographed, bagged, and described by material and size",
+          "an object left behind or a vehicle stopped without warning"
+        ],
+        [
+          "Reporting surface condition",
+          "Standing water reported, braking action unknown",
+          "surface observations compared with the last reported condition",
+          "pilots landing without warning of a slippery surface"
+        ],
+        [
+          "Vacating the runway",
+          "Vacating runway, runway clear",
+          "a vacated report only after the vehicle passes the holding point",
+          "the tower believing the runway is free while it is occupied"
+        ],
+        [
+          "Recording and handing over",
+          "Inspection complete, findings logged, defects reported",
+          "a written log entry with time, findings, and defect numbers",
+          "a known defect forgotten between shifts and rediscovered by an aircraft"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [5] and [11]."
+    },
+    {
+      "caption": "Hazards in runway inspection and foreign object debris reporting and the language control for each hazard. Qualitative synthesis by the author.",
+      "rows": [
+        [
+          "Hazard",
+          "How it develops",
+          "Language control"
+        ],
+        [
+          "Runway incursion",
+          "A vehicle or person enters the runway without clearance in front of an aircraft",
+          "Stop at the holding point and request again rather than assuming permission"
+        ],
+        [
+          "Misheard runway designator",
+          "Similar numbers send a vehicle toward the wrong runway or exit",
+          "Read back every designator digit by digit and query any doubt"
+        ],
+        [
+          "Debris blown back onto the surface",
+          "Jet blast or wind returns removed material to the movement area",
+          "Bag debris immediately and report anything that cannot be secured"
+        ],
+        [
+          "Bird flock on the runway",
+          "Birds rise into an aircraft path during take-off or landing",
+          "Report species, number, and location so the tower can warn or delay"
+        ],
+        [
+          "Radio failure on the runway",
+          "The driver cannot receive instructions while occupying the surface",
+          "Vacate by the safest route and use light signals or escort as briefed"
+        ],
+        [
+          "Low visibility disorientation",
+          "Fog hides signs and markings until the driver no longer knows the position",
+          "Stop, report uncertainty honestly, and request guidance instead of guessing"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [12]."
+    }
+  ],
+  "title": "Runway Inspection English: Foreign Object Debris Reports and Vehicle Escort Clearances"
+}
