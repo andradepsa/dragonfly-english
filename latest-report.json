@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "tide-pool-guide-english-warnings-slippery-rocks-children-exploring",
-      "title": "English warnings from a tide pool guide and the slippery rocks children cross",
+      "slug": "ethernet-cable-faults-english-link-lights-patch-panels-continuity-testing",
+      "title": "Ethernet Cable Faults in English: Link Lights, Patch Panels and Continuity Testing",
       "discipline": "English",
-      "bncc": "EM13LGG103",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:16:00Z",
-      "published_long": "25 December 2026, 19:16 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a tide pool guide warning children about slippery rocks in English. The method reviews research on embodied instruction, multimodal warning and intelligibility under noise, then applies a declared protocol to a composite scene built from ordinary encounters. The result is that short verbs paired with pointing and a visible safe path prevent more slips than long printed rules. Evidence shows that people read voices, gestures, objects and places together rather than words alone. The conclusion is that guides should rehearse warnings as movement, name the safe stone aloud and repeat the verb before each crossing. Therefore practitioners should treat this everyday scene as designed communication, not background noise. This contribution offers a new framework for gesture and speech together in ordinary settings. It links tide pool guide, English warnings and slippery rocks through observed hesitations, repairs and counterexamples where people decide quickly. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
+      "published_at": "2026-12-23T14:19:00Z",
+      "published_long": "23 December 2026, 14:19 UTC (GMT)",
+      "abstract": "The objective of this educational study is to explain ethernet Cable Faults in English, including link lights, patch panels and continuity testing, for the local network technician working across office comms rooms, school classrooms and warehouse benches. The method combines specific-purpose course design, workplace communication research and a twelve-duty task analysis covering reading link lights at both ends, checking for crushed or kinked cable, confirming negotiated speed after repair and keeping cables clear of power runs. Each duty was mapped for spoken phrases, written records, numerical reporting, warning language and confirmation routines used with office staff, teachers, facilities teams and network managers. The result is a sequenced programme moving from recognition of tools, settings and risks through guided production and supervised performance toward independent explanation. Findings show that confirmation routines, read-back of numbers and rehearsed caution phrases matter as much as technical vocabulary itself. Assessment therefore uses observed demonstrations, completed records such as patching schedules, port maps, test results and fault tickets, and measures including cable faults found, mis-patched ports and repeat connectivity calls. The conclusion is that English for the local network technician should be taught duty by duty, assessed in performance, and refreshed whenever devices, software or procedures change. This contribution gives trainers a practical new framework linking language objectives directly to safer digital support and documented competence.",
       "keywords": [
-        "tide pool guide",
-        "English warnings",
-        "slippery rocks",
-        "children exploring",
-        "shore safety"
+        "ethernet faults",
+        "link lights",
+        "patch panels",
+        "continuity testing",
+        "network english"
       ],
-      "code": "Z4JXL5koWZfb"
+      "code": "zjA2WFCsdYGT"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44690,
+  "batch_inbox_bytes": 50849,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Z4JXL5koWZfb"
+    "Dragonfly-zjA2WFCsdYGT"
   ]
 }
