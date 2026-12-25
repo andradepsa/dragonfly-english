@@ -1,35 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "verb-first-safety-instructions-english-cabin-noise-comprehension",
-      "title": "Verb first safety instructions in English and passenger comprehension under cabin noise",
-      "discipline": "English",
-      "bncc": "EM13LGG403",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:30:00Z",
-      "published_long": "25 December 2026, 19:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how verb first safety instructions in English support passenger comprehension under cabin noise before takeoff. The method is a structured analysis of plain language research, procedural discourse studies and aviation English scholarship, organised around sentence openings, negation, numbers and demonstration gestures. The result is that verb first instructions survive noise better than noun heavy announcements, because the action word arrives before the masking roar of engines and conversation can erase it. The findings show that negation and embedded conditions fail first under noise, while short commands paired with gesture and a pictured card remain recoverable for listeners with modest English. The conclusion is that safety English should be written for the ear in a noisy cabin rather than for the eye in a quiet office, and that learners can test competing wordings with recorded noise. This contribution treats the preflight announcement as a global English text where grammar, acoustics and choreography jointly decide whether an instruction exists at all.",
-      "keywords": [
-        "safety instructions",
-        "verb first commands",
-        "cabin noise",
-        "passenger comprehension",
-        "plain English"
+      "file": "last-speech-bubble-english-comic-strip-picture-completes-joke.json",
+      "reasons": [
+        "title too similar to published 'english-comic-strip-drawing-punchline-review' (title word overlap 60%/33%, must be under 50%; shared words: ['an', 'comic', 'english', 'joke', 'strip', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "FzfzBxZrZEQp"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: last-speech-bubble-english-comic-strip-picture-completes-joke | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'english-comic-strip-drawing-punchline-review' (title word overlap 60%/33%, must be under 50%; shared words: ['an', 'comic', 'english', 'joke', 'strip', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44897,
+  "batch_inbox_bytes": 46654,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-FzfzBxZrZEQp"
-  ]
+  "code_check": []
 }
