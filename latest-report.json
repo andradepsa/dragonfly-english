@@ -1,54 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "extraposed-that-clauses-in-university-prospectus-claims-about-graduate-outcomes",
-      "title": "Extraposed that clauses in university prospectus claims about graduate outcomes",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T12:08:00Z",
-      "published_long": "23 December 2026, 12:08 UTC (GMT)",
-      "abstract": "The objective of this review is to examine extraposed that clauses in university prospectus claims about graduate outcomes, where claim softening and institutional confidence compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a university prospectus office, coded against that clauses in subject position and weighed against published criticism. Attention falls on the editor drafting outcome claims, on prospectus page and placement year, and on the contrast between claim softening and institutional confidence under pressure. The result is a finding of uneven pressure, with claim softening holding in 14 of 18 variants and that clauses in subject position recovering in the remainder. Evidence from the coded scenes shows timing, audience and mentor scheme deciding whether institutional confidence strengthens or dissolves. The conclusion is that extraposed that clauses should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing claim softening, institutional confidence and that clauses in subject position in ordinary settings. The discussion also follows payable ingredients, static styles and annual incomes as they sponsor around completion rate.",
-      "keywords": [
-        "claim softening",
-        "institutional confidence",
-        "prospectus page",
-        "English grammar"
-      ],
-      "code": "ETQhTItcSphp"
-    },
-    {
-      "slug": "tag-questions-softening-blame-in-allotment-committee-disputes-over-water",
-      "title": "Tag questions softening blame in allotment committee disputes over water",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:02:00Z",
-      "published_long": "23 December 2026, 10:02 UTC (GMT)",
-      "abstract": "The objective of this review is to examine tag questions softening blame in allotment committee disputes over water, where mitigation and solidarity compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in an allotment committee hut beside shared taps, coded against direct accusation and weighed against published criticism. Attention falls on the committee chair, on hosepipe and water butt, and on the contrast between mitigation and solidarity under pressure. The result is a finding of uneven pressure, with mitigation holding in 14 of 18 variants and direct accusation recovering in the remainder. Evidence from the coded scenes shows timing, audience and rota deciding whether solidarity strengthens or dissolves. The conclusion is that tag questions should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing mitigation, solidarity and direct accusation in ordinary settings. The discussion also follows familiar puzzles, ornate echoes and political gatherings as they swear around seed bed. The discussion also follows conventional weathers, wild lines and sceptical suppers as they proclaim around padlock.",
-      "keywords": [
-        "mitigation",
-        "solidarity",
-        "hosepipe",
-        "English grammar"
-      ],
-      "code": "5i9Z5aVNwBES"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 100553,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-ETQhTItcSphp",
-    "Dragonfly-5i9Z5aVNwBES"
-  ]
+  "code_check": []
 }
