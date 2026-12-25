@@ -1,43 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "recipe-exchanges-english-cup-measures-oven-temperatures-travel",
-      "title": "Recipe exchanges in English when cup measures and oven temperatures do not travel",
-      "discipline": "English",
-      "bncc": "EM13LGG403",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how recipe exchanges in English succeed or fail when cup measures and oven temperatures do not travel between kitchens. The method is a structured analysis of food studies, measurement science and online community research, organised around volume versus weight, Fahrenheit and Celsius conversion, ingredient substitution and the repair comments that follow failed bakes. The result is that the most dangerous recipe words are the smallest ones, because cup, spoon and moderate oven hide national standards that writers assume are universal. The findings show that forums develop conversion tables, weighed equivalents and warning comments that function as a folk metrology for global English. The conclusion is that recipe English should be taught with units, densities and oven behaviour as core vocabulary rather than kitchen trivia. This contribution treats the amateur cooking forum as a site where global English meets physics, geography and dinner.",
-      "keywords": [
-        "recipe exchange",
-        "cup measures",
-        "oven temperature",
-        "English forum",
-        "conversion"
-      ],
-      "code": "HyuPvM577rSr"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "subject-lines-greetings-english-emails-professor-more-time.json",
-      "reasons": [
-        "title too similar to published 'email-etiquette-professional-english' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'english', 'in', 'lines', 'subject']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: subject-lines-greetings-english-emails-professor-more-time | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'email-etiquette-professional-english' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'english', 'in', 'lines', 'subject']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94511,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-HyuPvM577rSr"
-  ]
+  "code_check": []
 }
