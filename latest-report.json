@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "busker-hat-sign-english-song-requests-coins-pavement",
-      "title": "A busker hat sign in English and the song requests coins negotiate on the pavement",
+      "slug": "observatory-dome-queue-english-red-light-instructions-visitors",
+      "title": "English instructions in an observatory dome queue and the red light visitors obey",
       "discipline": "English",
-      "bncc": "EM13LGG401",
+      "bncc": "EM13LGG103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:26:00Z",
-      "published_long": "25 December 2026, 21:26 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a busker hat sign in English and the song requests that coins negotiate on the pavement. The method reviews linguistic landscape research, performance studies and the economics of tipping, then applies a declared protocol to a composite street corner with a hat, a handwritten sign and passing crowds. The result is that three handwritten lines do the work of a contract, a menu and a thank you note at once. Evidence shows that wording about requests changes who stops, who pays and who feels entitled to interrupt. The conclusion is that busker signs deserve the same close reading as shopfronts and menus. Therefore cities and performers should treat the hat sign as public writing with consequences. This contribution offers a new framework for reading pavement performance texts. It links English wording, coin behaviour, crowd flow and the dignity of street work. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
+      "published_at": "2026-12-25T21:22:00Z",
+      "published_long": "25 December 2026, 21:22 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English instructions in an observatory dome queue and the red light visitors obey before reaching the telescope. The method reviews linguistic landscape research, multimodal design and science communication, then applies a declared protocol to a composite open night with stairs, ladders, torches and whispered guidance. The result is that darkness changes reading completely, because red light protects night vision while destroying colour cues and small print. Evidence shows that visitors follow bodies, rails and voices more than signs once the dome door closes. The conclusion is that observatory English should be spoken, sequenced and touchable, not merely printed. Therefore volunteers should rehearse instructions as choreography for feet, hands and eyes. This contribution offers a new framework for reading in deliberate darkness. It treats the queue as part of the instrument, not as waiting outside science. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
       "keywords": [
-        "busker sign",
-        "song requests",
-        "street performance",
-        "English wording",
-        "public space"
+        "observatory queue",
+        "red light",
+        "English instructions",
+        "night vision",
+        "visitor safety"
       ],
-      "code": "kltMu7pQ281H"
-    },
-    {
-      "slug": "medicine-blister-expiry-dates-english-month-numbers-patients-misread",
-      "title": "Expiry dates on medicine blister packs and the English month numbers patients misread",
-      "discipline": "English",
-      "bncc": "EM13LGG101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:20:00Z",
-      "published_long": "25 December 2026, 21:20 UTC (GMT)",
-      "abstract": "The objective of this review is to examine expiry dates printed on medicine blister packs and the English month numbers patients misread at home. The method reviews global English, visual grammar and patient safety communication, then applies a declared protocol to composite blister foils with abbreviated months, numeric dates and embossed batch codes. The result is that the smallest print carries the largest risk, because month abbreviations, day month order and foil glare combine against older eyes and hurried hands. Evidence shows that a date read as March can be June, and a valid pack can be discarded while an expired one is kept. The conclusion is that blister dates should spell the month, repeat the year and survive being cut apart. Therefore manufacturers and pharmacists should test foils with patients who wear glasses, shake slightly and read in kitchen light. This contribution offers a new framework for date legibility on the medicine people actually touch daily. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
-      "keywords": [
-        "medicine blister",
-        "expiry date",
-        "English labels",
-        "patient safety",
-        "month numbers"
-      ],
-      "code": "wfhhR7b4PUsJ"
+      "code": "8tHHwQhLGnrL"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94541,
+  "batch_inbox_bytes": 46934,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-kltMu7pQ281H",
-    "Dragonfly-wfhhR7b4PUsJ"
+    "Dragonfly-8tHHwQhLGnrL"
   ]
 }
