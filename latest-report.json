@@ -1,54 +1,26 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "degree-modifiers-in-reviews-of-chamber-music-performed-in-a-stone-chapel",
-      "title": "Degree modifiers in reviews of chamber music performed in a stone chapel",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T22:25:00Z",
-      "published_long": "22 December 2026, 22:25 UTC (GMT)",
-      "abstract": "The objective of this review is to examine degree modifiers in reviews of chamber music performed in a stone chapel, asking how evaluation and nuance organise its meaning. Its method is comparative analysis: the quartet tuning against a cello note is coded against gradable adjectives accepting 'very' where absolute ones refuse, and both are weighed against published criticism. Throughout, criticism and taste in a stone chapel hosting chamber concerts serve as controls on claims about evaluation. The result is a finding of uneven pressure: a verdict delivered without shade held in 10 of 18 variants, while a verdict graded in fine degrees held in 9 of 14. Evidence from 'deeply' grading emotion in a string quartet review shows evaluation arriving through concrete detail rather than declaration, a pattern the counts confirm. In conclusion, the review offers a novel mediation: nuance negotiates between a verdict delivered without shade and a verdict graded in fine degrees in degree modifiers. The review therefore extends debate by making criticism the hinge joining evaluation, nuance and taste. Such a reading keeps faith with the quartet tuning against a cello note while refusing to let one example stand for the whole.",
-      "keywords": [
-        "evaluation",
-        "nuance",
-        "degree modifiers",
-        "criticism"
-      ],
-      "code": "3c5nbAWpYQ3p"
+      "file": "anchor-handling-english-offshore-vessels-wire-tension-clearance.json",
+      "reasons": [
+        "already published as Dragonfly-7euRtRzZkm1g; redundant inbox copy removed"
+      ]
     },
     {
-      "slug": "tag-imperatives-in-first-aid-posters-beside-a-climbing-wall",
-      "title": "Tag imperatives in first aid posters beside a climbing wall",
-      "discipline": "English",
-      "bncc": "EM13LGG202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T22:24:00Z",
-      "published_long": "22 December 2026, 22:24 UTC (GMT)",
-      "abstract": "The objective of this review is to examine tag imperatives in first aid posters beside a climbing wall, asking how directive and politeness organise its meaning. Its method is comparative analysis: a poster curling at the corners is coded against 'don't let go, will you' urging without barking, and both are weighed against published criticism. Attention falls on a climbing wall reception area, where urgency and teamwork test every general claim the review proposes. Results show uneven pressure, with a bare command barked in panic holding in 10 of 18 variants and a command softened for cooperation in 9 of 14. Evidence from harnesses hanging in numbered rows by the mats shows directive arriving through concrete detail rather than declaration, a pattern the counts confirm. The conclusion contributes a novel account of tag imperatives in which politeness mediates between a bare command barked in panic and a command softened for cooperation. Therefore urgency, usually background, is treated here as the mechanism linking directive to teamwork. Readers of tag imperatives gain a map of where directive gathers force and where it deliberately dissipates. It also explains why urgency, often treated as background, carries the argument at decisive moments.",
-      "keywords": [
-        "directive",
-        "politeness",
-        "tag imperatives",
-        "urgency"
+      "file": "bunkering-operation-english-ships-hose-flow-spill-stop.json",
+      "reasons": [
+        "abstract too similar to published 'anchor-handling-english-offshore-vessels-wire-tension-clearance' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "wmdhMuXRtgDd"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bunkering-operation-english-ships-hose-flow-spill-stop | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'anchor-handling-english-offshore-vessels-wire-tension-clearance' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90025,
+  "batch_inbox_bytes": 93615,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-3c5nbAWpYQ3p",
-    "Dragonfly-wmdhMuXRtgDd"
-  ]
+  "code_check": []
 }
