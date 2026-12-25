@@ -1,56 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "mascot-eyes-prize-promises-english-cereal-box-child-height",
-      "title": "Mascot eyes and prize promises on an English cereal box at child height",
-      "discipline": "English",
-      "bncc": "EM13LGG101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how mascot eyes, prize promises and English wording on a cereal box work at child height in a supermarket aisle. The method is a structured analysis of packaging design, child directed food marketing and multimodal reading research, organised around gaze direction, shelf placement, collectible offers and the small print that adults must decode. The result is that the box speaks twice at once, inviting the child through a friendly face and a game while addressing the paying adult through nutrition language placed elsewhere. The findings show that eye contact, bright contrast and verbs such as collect and win carry the persuasive load before any ingredient is read. The conclusion is that reading English packaging means reading height, gaze and reward together, not words alone. This contribution offers a shelf level account of how a breakfast product recruits a young reader who cannot yet pay.",
-      "keywords": [
-        "cereal box",
-        "mascot",
-        "prize promise",
-        "child height",
-        "English packaging"
-      ],
-      "code": "FJw20VaXXbJx"
-    },
-    {
-      "slug": "sponsored-hotel-posts-english-followers-asking-who-paid-breakfast",
-      "title": "Sponsored hotel posts in English and followers asking who paid for breakfast",
-      "discipline": "English",
-      "bncc": "EM13LGG102",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine sponsored hotel posts in English and the followers who ask who paid for breakfast. The method is a structured analysis of influencer marketing, advertising disclosure and online comment research, organised around captions, hashtags, images of luxury and questions in the comment thread. The result is that disclosure labels alone do not settle trust, because followers read timing, tone and evasive replies as evidence. The findings show that a direct question about payment can become a public audit of authenticity. The conclusion is that English sponsored posts should answer who paid, what was given and what the creator could not say. This contribution treats comment questions as media literacy in action rather than as noise beneath an advertisement, and it links a small breakfast bill to wider questions of class, labour and trust in travel media for ordinary readers who must decide whether praise deserves trust before booking.",
-      "keywords": [
-        "sponsored post",
-        "hotel influencer",
-        "disclosure",
-        "followers",
-        "English comments"
-      ],
-      "code": "88kSav0UzEJC"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 88522,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-FJw20VaXXbJx",
-    "Dragonfly-88kSav0UzEJC"
-  ]
+  "code_check": []
 }
