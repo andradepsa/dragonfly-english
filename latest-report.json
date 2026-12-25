@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "timestamped-corrections-english-cooking-video-recipe-readers-rebuild",
+      "title": "Timestamped corrections under an English cooking video and the recipe readers rebuild",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine timestamped corrections under an English cooking video and how readers rebuild the recipe from them. The method is a structured analysis of online comments, instructional language and food studies research, organised around time markers, ingredient substitutions, technique warnings and creator replies. The result is that the comment thread becomes a second recipe, sometimes clearer than the video itself. The findings show that corrections succeed when they name the minute, the problem and a tested alternative in plain English. The conclusion is that cooking videos should treat comments as repair work that improves safety, access and flavour. This contribution reads a timestamp as a citation that lets strangers cook together across kitchens, languages and ingredient shortages, dietary needs and different ovens, pans, altitudes, measures, budgets and food memories, while preserving credit for the strangers whose tested corrections made the dish work in real kitchens.",
+      "keywords": [
+        "cooking video",
+        "timestamped comments",
+        "recipe correction",
+        "substitution",
+        "English instructions"
+      ],
+      "code": "UgvgfyPYZIsD"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 45493,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-UgvgfyPYZIsD"
+  ]
 }
