@@ -1,20 +1,34 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "tourism-hospitality-english-service.json",
-      "reasons": [
-        "title too similar to published 'hospitality-english-complaint-handling-service-recovery-guests' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'english', 'for', 'hospitality', 'service']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "pronoun-case-variation-in-song-lyrics-addressed-to-absent-lovers",
+      "title": "Pronoun case variation in song lyrics addressed to absent lovers",
+      "discipline": "English",
+      "bncc": "EM13LGG202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:58:00Z",
+      "published_long": "23 December 2026, 10:58 UTC (GMT)",
+      "abstract": "The objective of this review is to examine pronoun case variation in song lyrics addressed to absent lovers, where vernacular identity and intimacy compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a recording studio with a lone vocalist, coded against standard case marking and weighed against published criticism. Attention falls on the singer addressing an absent lover, on vocal booth and lyric sheet, and on the contrast between vernacular identity and intimacy under pressure. The result is a finding of uneven pressure, with vernacular identity holding in 14 of 18 variants and standard case marking recovering in the remainder. Evidence from the coded scenes shows timing, audience and harbour light deciding whether intimacy strengthens or dissolves. The conclusion is that pronoun case variation should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing vernacular identity, intimacy and standard case marking in ordinary settings. The discussion also follows impatient palaces, dignified profits and porous ribbons as they step around chorus hook. The discussion also follows wordy openings, ignorant prices and pragmatic performances as they decay around chorus hook.",
+      "keywords": [
+        "vernacular identity",
+        "intimacy",
+        "vocal booth",
+        "English grammar"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tourism-hospitality-english-service | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'hospitality-english-complaint-handling-service-recovery-guests' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'english', 'for', 'hospitality', 'service']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "Kwc9IMbjy8cR"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47362,
+  "batch_inbox_bytes": 47573,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Kwc9IMbjy8cR"
+  ]
 }
