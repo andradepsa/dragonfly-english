@@ -1,43 +1,35 @@
 {
   "approved": [
     {
-      "slug": "english-warnings-beach-flag-chart-colours-swimmers-misread",
-      "title": "English warnings on a beach flag chart and colours swimmers misread",
+      "slug": "bicycle-dock-english-instructions-return-slot-riders-misread",
+      "title": "English instructions on a bicycle dock and the return slot riders misread",
       "discipline": "English",
       "bncc": "EM13LGG103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:07:00Z",
-      "published_long": "25 December 2026, 21:07 UTC (GMT)",
-      "abstract": "The objective of this review is to examine English warnings on a beach flag chart and the colours swimmers misread at the water edge. The method reviews English as a lingua franca, linguistic landscape research and water safety communication, then applies a declared protocol to a composite beach flag chart. The result is that colour alone carries too much meaning, while short English verbs, symbols and flag position together prevent the most dangerous misreadings. Evidence shows that visitors confuse red with caution, yellow with safety and green with permission even when currents are strong. The conclusion is that charts should pair every colour with an action, a symbol and a local language equivalent. Therefore lifeguards and councils should test charts with tired, wet and hurried readers. This contribution offers a new framework for multilingual safety signs at beaches. The chart succeeds when a tired parent, holding a child and a bag, can act correctly after one glance in bright sun.",
+      "published_at": "2026-12-25T21:24:00Z",
+      "published_long": "25 December 2026, 21:24 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English instructions on a shared bicycle dock and the return slot riders misread when ending a trip. The method reviews multimodal design, linguistic landscape research and urban mobility studies, then applies a declared protocol to a composite docking station with screens, lights, sounds and locking bars. The result is that returning a bicycle is a reading test disguised as a mechanical act, because confirmation depends on beeps, colours and verbs that disagree. Evidence shows that riders walk away from unlocked bicycles believing the trip has ended. The conclusion is that docks should confirm return through body, sound, light and text together. Therefore cities should test docks with tired, gloved and hurried riders. This contribution offers a new framework for confirmation design in shared mobility. It treats the final beep as a sentence the whole station must speak clearly. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
       "keywords": [
-        "beach flags",
-        "English warnings",
-        "rip currents",
-        "linguistic landscape",
-        "water safety"
+        "bicycle dock",
+        "English instructions",
+        "return slot",
+        "urban mobility",
+        "multimodal signs"
       ],
-      "code": "8PteFPkYBbrf"
+      "code": "OK0fAqQJ5GLX"
     }
   ],
-  "rejected": [
-    {
-      "file": "english-dry-cleaner-counter-stain-words-fabric-warnings-collection-times.json",
-      "reasons": [
-        "title too similar to published 'birthday-cake-preorders-bakery-english-servings-fillings-deposit-terms' (title word overlap 54%/33%, must be under 50%; shared words: ['and', 'at', 'collection', 'counter', 'english', 'the', 'times']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-dry-cleaner-counter-stain-words-fabric-warnings-collection-times | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'birthday-cake-preorders-bakery-english-servings-fillings-deposit-terms' (title word overlap 54%/33%, must be under 50%; shared words: ['and', 'at', 'collection', 'counter', 'english', 'the', 'times']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90367,
+  "batch_inbox_bytes": 47255,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-8PteFPkYBbrf"
+    "Dragonfly-OK0fAqQJ5GLX"
   ]
 }
