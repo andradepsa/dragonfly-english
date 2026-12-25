@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "depend-on-the-tide-in-advice-given-to-kayakers-at-a-launch-ramp",
-      "title": "Depend on the tide in advice given to kayakers at a launch ramp",
+      "slug": "easy-to-please-and-hard-to-read-in-notes-on-two-hotel-guests",
+      "title": "Easy to please and hard to read in notes on two hotel guests",
       "discipline": "English",
       "bncc": "EM13LGG202",
       "article_type": "review",
@@ -10,25 +10,53 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T10:00:00Z",
       "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine depend on the tide in advice given to kayakers at a launch ramp, where fixed preposition and kayak safety compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a launch ramp where kayakers check tide tables, coded against rely upon the tide in formal advice and weighed against published criticism. Attention falls on the instructor warning kayakers about currents, on launch ramp and tide table, and on the contrast between fixed preposition and kayak safety under pressure. The result is a finding of uneven pressure, with fixed preposition holding in 9 of 18 variants and rely upon the tide in formal advice recovering in the remainder. Evidence from the coded scenes shows timing, audience and strong current deciding whether kayak safety strengthens or dissolves. The conclusion is that prepositional verbs in advice to kayakers should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing fixed preposition, kayak safety and rely upon the tide in formal advice in ordinary settings.",
+      "abstract": "The objective of this review is to examine easy to please and hard to read in notes on two hotel guests, where judged difficulty and hotel observation compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a hotel desk with a guest book and brass keys, coded against easy for guests to please with an explicit subject and weighed against published criticism. Attention falls on the receptionist noting habits of two guests, on hotel desk and guest book, and on the contrast between judged difficulty and hotel observation under pressure. The result is a finding of uneven pressure, with judged difficulty holding in 14 of 18 variants and easy for guests to please with an explicit subject recovering in the remainder. Evidence from the coded scenes shows timing, audience and brass key deciding whether hotel observation strengthens or dissolves. The conclusion is that tough movement adjectives in hotel guest notes should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing judged difficulty, hotel observation and easy for guests to please with an explicit subject in ordinary settings.",
       "keywords": [
-        "fixed preposition",
-        "kayak safety",
-        "launch ramp",
+        "judged difficulty",
+        "hotel observation",
+        "hotel desk",
         "English grammar"
       ],
-      "code": "UpLcq3AB2ony"
+      "code": "IrCzaLHW5B5J"
+    },
+    {
+      "slug": "unless-the-ferry-leaves-early-in-warnings-at-a-tidal-jetty",
+      "title": "Unless the ferry leaves early in warnings at a tidal jetty",
+      "discipline": "English",
+      "bncc": "EM13LGG202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine unless the ferry leaves early in warnings at a tidal jetty, where negative condition and tidal deadline compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a tidal jetty with ropes coiled beside a ferry ramp, coded against if not clauses with the same condition spelled out and weighed against published criticism. Attention falls on the ferryman warning passengers about a falling tide, on tidal jetty and ferry ramp, and on the contrast between negative condition and tidal deadline under pressure. The result is a finding of uneven pressure, with negative condition holding in 13 of 18 variants and if not clauses with the same condition spelled out recovering in the remainder. Evidence from the coded scenes shows timing, audience and dry channel deciding whether tidal deadline strengthens or dissolves. The conclusion is that unless clauses in warnings at a tidal jetty should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing negative condition, tidal deadline and if not clauses with the same condition spelled out in ordinary settings.",
+      "keywords": [
+        "negative condition",
+        "tidal deadline",
+        "tidal jetty",
+        "English grammar"
+      ],
+      "code": "3j86VbIVr7gB"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "the-young-and-the-old-in-notices-at-a-neighbourhood-clinic.json",
+      "reasons": [
+        "title too similar to published 'national-park-trail-signage-english-symbols-review' (title word overlap 50%/24%, must be under 50%; shared words: ['a', 'and', 'at', 'in', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: the-young-and-the-old-in-notices-at-a-neighbourhood-clinic | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'national-park-trail-signage-english-symbols-review' (title word overlap 50%/24%, must be under 50%; shared words: ['a', 'and', 'at', 'in', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46621,
+  "batch_inbox_bytes": 140660,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UpLcq3AB2ony"
+    "Dragonfly-IrCzaLHW5B5J",
+    "Dragonfly-3j86VbIVr7gB"
   ]
 }
