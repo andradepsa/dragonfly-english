@@ -1,34 +1,34 @@
 {
   "approved": [
     {
-      "slug": "comparative-correlatives-in-auction-chatter-as-bids-climb-higher",
-      "title": "Comparative correlatives in auction chatter as bids climb higher",
+      "slug": "count-and-mass-noun-shifts-in-cheese-shop-counter-talk",
+      "title": "Count and mass noun shifts in cheese shop counter talk",
       "discipline": "English",
       "bncc": "EM13LGG202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:12:00Z",
-      "published_long": "23 December 2026, 10:12 UTC (GMT)",
-      "abstract": "The objective of this review is to examine comparative correlatives in auction chatter as bids climb higher, where proportional change and suspense compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a livestock auction ring on market day, coded against ordinary comparison and weighed against published criticism. Attention falls on the auctioneer coaxing bids, on gavel and bid card, and on the contrast between proportional change and suspense under pressure. The result is a finding of uneven pressure, with proportional change holding in 13 of 18 variants and ordinary comparison recovering in the remainder. Evidence from the coded scenes shows timing, audience and auction ring deciding whether suspense strengthens or dissolves. The conclusion is that comparative correlatives should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing proportional change, suspense and ordinary comparison in ordinary settings. The discussion also follows venturous lines, volcanic festivals and unremarkable reputations as they address around bid card. The discussion also follows literal extensions, acidic opinions and virtuous evidence as they inspire around bid card.",
+      "published_at": "2026-12-23T10:48:00Z",
+      "published_long": "23 December 2026, 10:48 UTC (GMT)",
+      "abstract": "The objective of this review is to examine count and mass noun shifts in cheese shop counter talk, where portioning and service talk compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a cheese shop counter with waxed wheels, coded against fixed countability rules and weighed against published criticism. Attention falls on the cheesemonger serving a queue, on cheese wheel and wax rind, and on the contrast between portioning and service talk under pressure. The result is a finding of uneven pressure, with portioning holding in 12 of 18 variants and fixed countability rules recovering in the remainder. Evidence from the coded scenes shows timing, audience and counter knife deciding whether service talk strengthens or dissolves. The conclusion is that count and mass noun shifts should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing portioning, service talk and fixed countability rules in ordinary settings. The discussion also follows upheld chambers, limp reputations and unconscious influences as they retain around cheese wheel. The discussion also follows movable families, progressive topics and tireless folders as they award around tasting cube.",
       "keywords": [
-        "proportional change",
-        "suspense",
-        "gavel",
+        "portioning",
+        "service talk",
+        "cheese wheel",
         "English grammar"
       ],
-      "code": "UndJadL1Nejc"
+      "code": "r0r92BMo8Tfb"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48140,
+  "batch_inbox_bytes": 47204,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UndJadL1Nejc"
+    "Dragonfly-r0r92BMo8Tfb"
   ]
 }
