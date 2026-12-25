@@ -1,34 +1,34 @@
 {
   "approved": [
     {
-      "slug": "double-genitive-constructions-in-antique-dealer-catalogues-of-silverware",
-      "title": "Double genitive constructions in antique dealer catalogues of silverware",
+      "slug": "comparative-correlatives-in-auction-chatter-as-bids-climb-higher",
+      "title": "Comparative correlatives in auction chatter as bids climb higher",
       "discipline": "English",
       "bncc": "EM13LGG202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:32:00Z",
-      "published_long": "23 December 2026, 10:32 UTC (GMT)",
-      "abstract": "The objective of this review is to examine double genitive constructions in antique dealer catalogues of silverware, where provenance and social distance compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in an antique shop window full of silverware, coded against ordinary possessive determiners and weighed against published criticism. Attention falls on the dealer writing catalogue entries, on teapot and candlestick, and on the contrast between provenance and social distance under pressure. The result is a finding of uneven pressure, with provenance holding in 11 of 18 variants and ordinary possessive determiners recovering in the remainder. Evidence from the coded scenes shows timing, audience and salver deciding whether social distance strengthens or dissolves. The conclusion is that the double genitive should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing provenance, social distance and ordinary possessive determiners in ordinary settings. The discussion also follows weighty notebooks, observant occupations and intrinsic initials as they decorate around maker mark. The discussion also follows uncommon narratives, acute theatres and woeful territories as they digest around salver.",
+      "published_at": "2026-12-23T10:12:00Z",
+      "published_long": "23 December 2026, 10:12 UTC (GMT)",
+      "abstract": "The objective of this review is to examine comparative correlatives in auction chatter as bids climb higher, where proportional change and suspense compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a livestock auction ring on market day, coded against ordinary comparison and weighed against published criticism. Attention falls on the auctioneer coaxing bids, on gavel and bid card, and on the contrast between proportional change and suspense under pressure. The result is a finding of uneven pressure, with proportional change holding in 13 of 18 variants and ordinary comparison recovering in the remainder. Evidence from the coded scenes shows timing, audience and auction ring deciding whether suspense strengthens or dissolves. The conclusion is that comparative correlatives should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing proportional change, suspense and ordinary comparison in ordinary settings. The discussion also follows venturous lines, volcanic festivals and unremarkable reputations as they address around bid card. The discussion also follows literal extensions, acidic opinions and virtuous evidence as they inspire around bid card.",
       "keywords": [
-        "provenance",
-        "social distance",
-        "teapot",
+        "proportional change",
+        "suspense",
+        "gavel",
         "English grammar"
       ],
-      "code": "dhKBNBtKCz8D"
+      "code": "UndJadL1Nejc"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48778,
+  "batch_inbox_bytes": 48140,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-dhKBNBtKCz8D"
+    "Dragonfly-UndJadL1Nejc"
   ]
 }
