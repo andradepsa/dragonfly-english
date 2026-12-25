@@ -1,35 +1,43 @@
 {
   "approved": [
     {
-      "slug": "ethernet-cable-faults-english-link-lights-patch-panels-continuity-testing",
-      "title": "Ethernet Cable Faults in English: Link Lights, Patch Panels and Continuity Testing",
+      "slug": "home-router-placement-english-signal-dead-zones-channel-choice-cable-runs",
+      "title": "Home Router Placement in English: Signal Dead Zones, Channel Choice and Cable Runs",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:19:00Z",
-      "published_long": "23 December 2026, 14:19 UTC (GMT)",
-      "abstract": "The objective of this educational study is to explain ethernet Cable Faults in English, including link lights, patch panels and continuity testing, for the local network technician working across office comms rooms, school classrooms and warehouse benches. The method combines specific-purpose course design, workplace communication research and a twelve-duty task analysis covering reading link lights at both ends, checking for crushed or kinked cable, confirming negotiated speed after repair and keeping cables clear of power runs. Each duty was mapped for spoken phrases, written records, numerical reporting, warning language and confirmation routines used with office staff, teachers, facilities teams and network managers. The result is a sequenced programme moving from recognition of tools, settings and risks through guided production and supervised performance toward independent explanation. Findings show that confirmation routines, read-back of numbers and rehearsed caution phrases matter as much as technical vocabulary itself. Assessment therefore uses observed demonstrations, completed records such as patching schedules, port maps, test results and fault tickets, and measures including cable faults found, mis-patched ports and repeat connectivity calls. The conclusion is that English for the local network technician should be taught duty by duty, assessed in performance, and refreshed whenever devices, software or procedures change. This contribution gives trainers a practical new framework linking language objectives directly to safer digital support and documented competence.",
+      "published_at": "2026-12-23T14:14:00Z",
+      "published_long": "23 December 2026, 14:14 UTC (GMT)",
+      "abstract": "The objective of this educational study is to explain home Router Placement in English, including signal dead zones, channel choice and cable runs, for the home network installer working across flats, terraced houses, garden offices and student rentals. The method combines specific-purpose course design, workplace communication research and a twelve-duty task analysis covering mapping where the signal dies, keeping clear of thick walls and foil, running cable to the garden office and securing the network name and password. Each duty was mapped for spoken phrases, written records, numerical reporting, warning language and confirmation routines used with householders, remote workers, landlords and broadband providers. The result is a sequenced programme moving from recognition of tools, settings and risks through guided production and supervised performance toward independent explanation. Findings show that confirmation routines, read-back of numbers and rehearsed caution phrases matter as much as technical vocabulary itself. Assessment therefore uses observed demonstrations, completed records such as floor plans, signal readings, channel scans and installation notes, and measures including dead-zone complaints, video-call dropouts and repeat engineer visits. The conclusion is that English for the home network installer should be taught duty by duty, assessed in performance, and refreshed whenever devices, software or procedures change. This contribution gives trainers a practical new framework linking language objectives directly to safer digital support and documented competence.",
       "keywords": [
-        "ethernet faults",
-        "link lights",
-        "patch panels",
-        "continuity testing",
-        "network english"
+        "router placement",
+        "signal dead zones",
+        "channel choice",
+        "cable runs",
+        "home network english"
       ],
-      "code": "zjA2WFCsdYGT"
+      "code": "tUwUNYkoSYbS"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "first-line-help-desk-calls-english-symptom-questions-impact-checks-ticket-summaries.json",
+      "reasons": [
+        "title too similar to published 'new-starter-buddy-english-first-week-questions-routines' (title word overlap 50%/26%, must be under 50%; shared words: ['and', 'english', 'first', 'in', 'questions']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: first-line-help-desk-calls-english-symptom-questions-impact-checks-ticket-summaries | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'new-starter-buddy-english-first-week-questions-routines' (title word overlap 50%/26%, must be under 50%; shared words: ['and', 'english', 'first', 'in', 'questions']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50849,
+  "batch_inbox_bytes": 101750,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-zjA2WFCsdYGT"
+    "Dragonfly-tUwUNYkoSYbS"
   ]
 }
