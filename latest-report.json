@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "verb-first-safety-instructions-english-cabin-noise-comprehension",
+      "title": "Verb first safety instructions in English and passenger comprehension under cabin noise",
+      "discipline": "English",
+      "bncc": "EM13LGG403",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:30:00Z",
+      "published_long": "25 December 2026, 19:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how verb first safety instructions in English support passenger comprehension under cabin noise before takeoff. The method is a structured analysis of plain language research, procedural discourse studies and aviation English scholarship, organised around sentence openings, negation, numbers and demonstration gestures. The result is that verb first instructions survive noise better than noun heavy announcements, because the action word arrives before the masking roar of engines and conversation can erase it. The findings show that negation and embedded conditions fail first under noise, while short commands paired with gesture and a pictured card remain recoverable for listeners with modest English. The conclusion is that safety English should be written for the ear in a noisy cabin rather than for the eye in a quiet office, and that learners can test competing wordings with recorded noise. This contribution treats the preflight announcement as a global English text where grammar, acoustics and choreography jointly decide whether an instruction exists at all.",
+      "keywords": [
+        "safety instructions",
+        "verb first commands",
+        "cabin noise",
+        "passenger comprehension",
+        "plain English"
+      ],
+      "code": "FzfzBxZrZEQp"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 44897,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-FzfzBxZrZEQp"
+  ]
 }
