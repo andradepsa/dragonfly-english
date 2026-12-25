@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "wearing-english-cannot-read-slogans-market-t-shirts-prestige",
+      "title": "Wearing English you cannot read slogans on market T shirts and borrowed prestige",
+      "discipline": "English",
+      "bncc": "EM13LGG401",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine why market T shirts carry English slogans that many wearers cannot read, and what borrowed prestige those slogans perform. The method is a structured analysis of global English scholarship, linguistic landscape research and consumption studies, organised around slogan grammar, brand imitation, price signals and the social settings where shirts are worn. The result is that unread English still communicates, because the script itself indexes modernity, youth and connection to a wider world even when its literal meaning stays opaque. The findings show that errors in slogan English rarely reduce sales, while accurate but dull wording often does, revealing that aura outranks semantics at the market stall. The conclusion is that slogan shirts should be read as wearable linguistic landscapes where English functions as emblem before it functions as message. This contribution treats the clothing market as a classroom where global English is priced, displayed and negotiated daily.",
+      "keywords": [
+        "T shirt slogans",
+        "global English",
+        "borrowed prestige",
+        "market fashion",
+        "linguistic landscape"
+      ],
+      "code": "9GyViVec3Krf"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 46909,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-9GyViVec3Krf"
+  ]
 }
