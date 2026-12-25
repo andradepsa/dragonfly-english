@@ -1,8 +1,28 @@
 {
   "approved": [
     {
-      "slug": "english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations",
-      "title": "English at Rural Produce Markets: Grading, Prices, Crates and Transport Negotiations",
+      "slug": "allergen-warnings-english-food-truck-menu-reading-order",
+      "title": "Allergen warnings on an English food truck menu and the order customers read them",
+      "discipline": "English",
+      "bncc": "EM13LGG101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T17:19:00Z",
+      "published_long": "25 December 2026, 17:19 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how allergen warnings on an English food truck menu are actually read, in what order, and where that order breaks down for a customer who must avoid a specific ingredient. The method combines food allergy guidance, labelling law and health literacy research with a declared coding scheme applied to a composite twelve item menu. The result is a five step reading path, from dish name to description, icons, footnote and verbal confirmation, with failure points at each step. Warnings placed only in a footnote, icons without a key, and phrases such as may contain traces are shown to arrive too late or too vaguely. The conclusion is that menu design in English is a safety text, not decoration. This contribution offers a novel audit that teachers, vendors and travellers can apply before ordering, and it extends menu reading beyond vocabulary lists toward sequence, prominence and confirmation.",
+      "keywords": [
+        "allergen warnings",
+        "food truck menu",
+        "English reading",
+        "health literacy",
+        "cross-contact"
+      ],
+      "code": "tS9z0fX7NdKg"
+    },
+    {
+      "slug": "english-for-harvest-safety-briefings-machinery-heat-ladders-and-emergency-calls",
+      "title": "English for Harvest Safety Briefings: Machinery, Heat, Ladders and Emergency Calls",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
@@ -10,118 +30,69 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:05:00Z",
       "published_long": "23 December 2026, 14:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain English for rural produce market negotiation, especially premium grade, second grade, crate weight and gross weight. Farm households already hold practical knowledge, yet consequential encounters often require precise English under time pressure. The method reviews specific purpose teaching, workplace discourse and agricultural evidence, then builds task based practice around grading cabbage heads by firmness and weighing crates on the platform scale. Learners rehearse questions, numeric statements, polite challenge and confirmation using documents such as the weighbridge ticket. The main result is that sequencing evidence before agreement reduces misunderstanding and protects fairer grade prices. Evidence from simulations shows that repeating quantities, dates and responsibilities prevents disputes linked to underpriced premium lots. A further finding is that contrasted vocabulary, including net weight and tare allowance, improves decisions more than isolated word lists. The conclusion is that programmes should teach rural produce market negotiation through realistic tasks, teach back and documented confirmation. This contribution extends agricultural English by linking language choices to income, safety, dignity and trust. Teachers, extension workers and cooperative trainers can adapt the framework to local seasons and markets.",
+      "abstract": "The objective of this article is to explain English for harvest safety briefing communication, especially rotating shaft, safety guard, emergency stop and ignition key. Farm households already hold practical knowledge, yet consequential encounters often require precise English under time pressure. The method reviews specific purpose teaching, workplace discourse and agricultural evidence, then builds task based practice around checking guards before starting machinery and reporting dizziness during hot work. Learners rehearse questions, numeric statements, polite challenge and confirmation using documents such as the injury report. The main result is that sequencing evidence before agreement reduces misunderstanding and protects earlier hazard reporting. Evidence from simulations shows that repeating quantities, dates and responsibilities prevents disputes linked to unguarded rotating shafts. A further finding is that contrasted vocabulary, including hydraulic hose and trailer hitch, improves decisions more than isolated word lists. The conclusion is that programmes should teach harvest safety briefing communication through realistic tasks, teach back and documented confirmation. This contribution extends agricultural English by linking language choices to income, safety, dignity and trust. Teachers, extension workers and cooperative trainers can adapt the framework to local seasons and markets.",
       "keywords": [
-        "rural markets",
-        "produce grading",
-        "price negotiation",
-        "transport",
+        "harvest safety",
+        "machinery briefings",
+        "heat illness",
+        "emergency calls",
         "agricultural english"
       ],
-      "code": "xWbn1CGBT4DZ"
+      "code": "vFDBX00Zm2kC"
     },
     {
-      "slug": "english-for-drip-irrigation-scheduling-soil-moisture-valves-and-water-turns-on-small-farms",
-      "title": "English for Drip Irrigation Scheduling: Soil Moisture, Valves and Water Turns on Small Farms",
+      "slug": "museum-labels-english-clay-pot-visitors-skip",
+      "title": "Museum labels in English for a clay pot and what visitors skip",
       "discipline": "English",
-      "bncc": "",
+      "bncc": "EM13LGG403",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:05:00Z",
-      "published_long": "23 December 2026, 14:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain English for drip irrigation scheduling on small farms, especially emitter discharge, soil moisture, pressure gauge and lateral line. Farm households already hold practical knowledge, yet consequential encounters often require precise English under time pressure. The method reviews specific purpose teaching, workplace discourse and agricultural evidence, then builds task based practice around checking soil moisture by hand and reading the pressure gauge. Learners rehearse questions, numeric statements, polite challenge and confirmation using documents such as the rotation roster. The main result is that sequencing evidence before agreement reduces misunderstanding and protects fairer water turns. Evidence from simulations shows that repeating quantities, dates and responsibilities prevents disputes linked to blocked emitters. A further finding is that contrasted vocabulary, including main pipeline and filter screen, improves decisions more than isolated word lists. The conclusion is that programmes should teach drip irrigation scheduling on small farms through realistic tasks, teach back and documented confirmation. This contribution extends agricultural English by linking language choices to income, safety, dignity and trust. Teachers, extension workers and cooperative trainers can adapt the framework to local seasons and markets.",
+      "published_at": "2026-12-25T17:20:00Z",
+      "published_long": "25 December 2026, 17:20 UTC (GMT)",
+      "abstract": "The objective of this review is to examine what visitors skip when they read an English museum label for a clay pot, and what that skipping reveals about label design. The method combines museum learning research, exhibit label guidance and attention studies with a declared coding of a composite label in three versions. The result is a hierarchy of survival. The object name and one vivid use survive, while maker, date, provenance and uncertainty are skipped when they arrive late, in passive voice or in dense noun phrases. The conclusion is that a short label is not automatically a read label. This contribution offers a novel skip audit for English labels, extending global communication from translation accuracy toward attention, agency and honesty about what is not known. Teachers, translators and curators can use the audit before printing, while revision is still cheap and community review can still change wording, order and emphasis for real visitors.",
       "keywords": [
-        "drip irrigation",
-        "soil moisture",
-        "water scheduling",
-        "small farms",
-        "agricultural english"
+        "museum labels",
+        "clay pot",
+        "English reading",
+        "provenance",
+        "visitor attention"
       ],
-      "code": "8dZXZCAMas1i"
-    },
-    {
-      "slug": "english-for-farm-credit-applications-cash-flow-collateral-repayment-and-risk-statements",
-      "title": "English for Farm Credit Applications: Cash Flow, Collateral, Repayment and Risk Statements",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:05:00Z",
-      "published_long": "23 December 2026, 14:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain English for farm credit application communication, especially cash flow, seasonal income, harvest burst and monthly expense. Farm households already hold practical knowledge, yet consequential encounters often require precise English under time pressure. The method reviews specific purpose teaching, workplace discourse and agricultural evidence, then builds task based practice around presenting a seasonal cash flow and explaining collateral offered for a loan. Learners rehearse questions, numeric statements, polite challenge and confirmation using documents such as the cash flow calendar. The main result is that sequencing evidence before agreement reduces misunderstanding and protects safer loan sizes. Evidence from simulations shows that repeating quantities, dates and responsibilities prevents disputes linked to repayment clashes. A further finding is that contrasted vocabulary, including school fees and household budget, improves decisions more than isolated word lists. The conclusion is that programmes should teach farm credit application communication through realistic tasks, teach back and documented confirmation. This contribution extends agricultural English by linking language choices to income, safety, dignity and trust. Teachers, extension workers and cooperative trainers can adapt the framework to local seasons and markets.",
-      "keywords": [
-        "farm credit",
-        "cash flow",
-        "collateral",
-        "repayment planning",
-        "agricultural english"
-      ],
-      "code": "37V5WpDe9IET"
-    },
-    {
-      "slug": "english-for-food-security-assessments-household-stocks-dietary-diversity-and-coping-questions",
-      "title": "English for Food Security Assessments: Household Stocks, Dietary Diversity and Coping Questions",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:05:00Z",
-      "published_long": "23 December 2026, 14:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain English for food security assessment communication, especially household stock, granary level, dietary diversity and food group. Farm households already hold practical knowledge, yet consequential encounters often require precise English under time pressure. The method reviews specific purpose teaching, workplace discourse and agricultural evidence, then builds task based practice around asking about meals eaten yesterday and estimating grain stocks in the granary. Learners rehearse questions, numeric statements, polite challenge and confirmation using documents such as the consent form. The main result is that sequencing evidence before agreement reduces misunderstanding and protects fuller dietary recall. Evidence from simulations shows that repeating quantities, dates and responsibilities prevents disputes linked to leading questions. A further finding is that contrasted vocabulary, including meal frequency and recall period, improves decisions more than isolated word lists. The conclusion is that programmes should teach food security assessment communication through realistic tasks, teach back and documented confirmation. This contribution extends agricultural English by linking language choices to income, safety, dignity and trust. Teachers, extension workers and cooperative trainers can adapt the framework to local seasons and markets.",
-      "keywords": [
-        "food security",
-        "dietary diversity",
-        "household assessment",
-        "coping strategies",
-        "agricultural english"
-      ],
-      "code": "6o3ns5YFFgnW"
-    },
-    {
-      "slug": "english-for-goat-herding-decisions-browsing-routes-kidding-seasons-and-deworming-records",
-      "title": "English for Goat Herding Decisions: Browsing Routes, Kidding Seasons and Deworming Records",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:05:00Z",
-      "published_long": "23 December 2026, 14:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain English for goat herding decision communication, especially browsing route, grazing pressure, thorn hedge and night kraal. Farm households already hold practical knowledge, yet consequential encounters often require precise English under time pressure. The method reviews specific purpose teaching, workplace discourse and agricultural evidence, then builds task based practice around mapping seasonal browsing routes and counting goats at the kraal gate. Learners rehearse questions, numeric statements, polite challenge and confirmation using documents such as the deworming record. The main result is that sequencing evidence before agreement reduces misunderstanding and protects fewer boundary disputes. Evidence from simulations shows that repeating quantities, dates and responsibilities prevents disputes linked to seedling damage disputes. A further finding is that contrasted vocabulary, including kidding pen and pregnant doe, improves decisions more than isolated word lists. The conclusion is that programmes should teach goat herding decision communication through realistic tasks, teach back and documented confirmation. This contribution extends agricultural English by linking language choices to income, safety, dignity and trust. Teachers, extension workers and cooperative trainers can adapt the framework to local seasons and markets.",
-      "keywords": [
-        "goat herding",
-        "browsing routes",
-        "kidding season",
-        "deworming records",
-        "agricultural english"
-      ],
-      "code": "kMt3fKTIHfqD"
+      "code": "OXVUpVZmO3wm"
     }
   ],
   "rejected": [
     {
-      "file": "drywall-partition-installers-english-stud-track-board-joints.json",
+      "file": "english-for-postharvest-handling-cooling-sorting-packaging-and-spoilage-reports.json",
       "reasons": [
-        "abstract too similar to published 'curtain-wall-installers-english-mullions-gaskets-pressure-plates' (abstract similarity 0.74, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "abstract too similar to published 'english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'english-for-drip-irrigation-scheduling-soil-moisture-valves-and-water-turns-on-small-farms' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'english-for-farm-credit-applications-cash-flow-collateral-repayment-and-risk-statements' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'english-for-food-security-assessments-household-stocks-dietary-diversity-and-coping-questions' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'english-for-goat-herding-decisions-browsing-routes-kidding-seasons-and-deworming-records' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'english-for-harvest-safety-briefings-machinery-heat-ladders-and-emergency-calls' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: drywall-partition-installers-english-stud-track-board-joints | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'curtain-wall-installers-english-mullions-gaskets-pressure-plates' (abstract similarity 0.74, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-for-postharvest-handling-cooling-sorting-packaging-and-spoilage-reports | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. abstract too similar to published 'english-for-drip-irrigation-scheduling-soil-moisture-valves-and-water-turns-on-small-farms' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n3. abstract too similar to published 'english-for-farm-credit-applications-cash-flow-collateral-repayment-and-risk-statements' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n4. abstract too similar to published 'english-for-food-security-assessments-household-stocks-dietary-diversity-and-coping-questions' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n5. abstract too similar to published 'english-for-goat-herding-decisions-browsing-routes-kidding-seasons-and-deworming-records' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n6. abstract too similar to published 'english-for-harvest-safety-briefings-machinery-heat-ladders-and-emergency-calls' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-for-poultry-house-rounds-ventilation-mortality-counts-and-feed-conversion.json",
+      "reasons": [
+        "abstract too similar to published 'english-for-goat-herding-decisions-browsing-routes-kidding-seasons-and-deworming-records' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'english-for-harvest-safety-briefings-machinery-heat-ladders-and-emergency-calls' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-for-poultry-house-rounds-ventilation-mortality-counts-and-feed-conversion | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'english-for-goat-herding-decisions-browsing-routes-kidding-seasons-and-deworming-records' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. abstract too similar to published 'english-for-harvest-safety-briefings-machinery-heat-ladders-and-emergency-calls' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 291099,
+  "batch_inbox_bytes": 232966,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-xWbn1CGBT4DZ",
-    "Dragonfly-8dZXZCAMas1i",
-    "Dragonfly-37V5WpDe9IET",
-    "Dragonfly-6o3ns5YFFgnW",
-    "Dragonfly-kMt3fKTIHfqD"
+    "Dragonfly-tS9z0fX7NdKg",
+    "Dragonfly-vFDBX00Zm2kC",
+    "Dragonfly-OXVUpVZmO3wm"
   ]
 }
