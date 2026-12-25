@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "observatory-dome-queue-english-red-light-instructions-visitors",
-      "title": "English instructions in an observatory dome queue and the red light visitors obey",
+      "slug": "car-wash-menu-board-english-wash-options-drivers-choose-quickly",
+      "title": "An English car wash menu board and the wash options drivers choose quickly",
       "discipline": "English",
-      "bncc": "EM13LGG103",
+      "bncc": "EM13LGG101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:22:00Z",
-      "published_long": "25 December 2026, 21:22 UTC (GMT)",
-      "abstract": "The objective of this review is to examine English instructions in an observatory dome queue and the red light visitors obey before reaching the telescope. The method reviews linguistic landscape research, multimodal design and science communication, then applies a declared protocol to a composite open night with stairs, ladders, torches and whispered guidance. The result is that darkness changes reading completely, because red light protects night vision while destroying colour cues and small print. Evidence shows that visitors follow bodies, rails and voices more than signs once the dome door closes. The conclusion is that observatory English should be spoken, sequenced and touchable, not merely printed. Therefore volunteers should rehearse instructions as choreography for feet, hands and eyes. This contribution offers a new framework for reading in deliberate darkness. It treats the queue as part of the instrument, not as waiting outside science. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
+      "published_at": "2026-12-25T19:19:00Z",
+      "published_long": "25 December 2026, 19:19 UTC (GMT)",
+      "abstract": "The objective of this review is to examine an English car wash menu board where drivers choose wash options quickly. The method reviews research on service encounter language, choice architecture in text and price transparency, then applies a declared protocol to a composite scene built from ordinary encounters. The result is that boards that pair each price with included actions in plain verbs produce faster and calmer choices than boards built on glamorous package names. Evidence shows that people read voices, gestures, objects and places together rather than words alone. The conclusion is that operators should list included actions beside every price, keep extras separate and test the board from a car window. Therefore practitioners should treat this everyday scene as designed communication, not background noise. This contribution offers a new framework for icon and word together in ordinary settings. It links car wash menu, English options and drivers choosing through observed hesitations, repairs and counterexamples where people decide quickly.",
       "keywords": [
-        "observatory queue",
-        "red light",
-        "English instructions",
-        "night vision",
-        "visitor safety"
+        "car wash menu",
+        "English options",
+        "drivers choosing",
+        "price board",
+        "service language"
       ],
-      "code": "8tHHwQhLGnrL"
+      "code": "UgfhckfcJwmT"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46934,
+  "batch_inbox_bytes": 44450,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-8tHHwQhLGnrL"
+    "Dragonfly-UgfhckfcJwmT"
   ]
 }
