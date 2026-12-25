@@ -1,43 +1,35 @@
 {
   "approved": [
     {
-      "slug": "key-cutting-kiosk-english-questions-duplicate-keys-tenants",
-      "title": "English questions at a key cutting kiosk and the duplicate keys tenants request",
+      "slug": "tide-pool-guide-english-warnings-slippery-rocks-children-exploring",
+      "title": "English warnings from a tide pool guide and the slippery rocks children cross",
       "discipline": "English",
-      "bncc": "EM13LGG402",
+      "bncc": "EM13LGG103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:22:00Z",
-      "published_long": "25 December 2026, 19:22 UTC (GMT)",
-      "abstract": "The objective of this review is to examine English questions at a key cutting kiosk where tenants request duplicate keys. The method reviews research on service dialogue and trust, questions that prevent error and register for permission and refusal, then applies a declared protocol to a composite scene built from ordinary encounters. The result is that cutters who ask about door, permission and testing before cutting reduce failed copies and awkward refusals. Evidence shows that people read voices, gestures, objects and places together rather than words alone. The conclusion is that kiosks should script three questions about door, permission and test, and tag copies without exposing addresses. Therefore practitioners should treat this everyday scene as designed communication, not background noise. This contribution offers a new framework for naming and labelling practices in ordinary settings. It links key cutting kiosk, English questions and duplicate keys through observed hesitations, repairs and counterexamples where people decide quickly. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
+      "published_at": "2026-12-25T19:16:00Z",
+      "published_long": "25 December 2026, 19:16 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a tide pool guide warning children about slippery rocks in English. The method reviews research on embodied instruction, multimodal warning and intelligibility under noise, then applies a declared protocol to a composite scene built from ordinary encounters. The result is that short verbs paired with pointing and a visible safe path prevent more slips than long printed rules. Evidence shows that people read voices, gestures, objects and places together rather than words alone. The conclusion is that guides should rehearse warnings as movement, name the safe stone aloud and repeat the verb before each crossing. Therefore practitioners should treat this everyday scene as designed communication, not background noise. This contribution offers a new framework for gesture and speech together in ordinary settings. It links tide pool guide, English warnings and slippery rocks through observed hesitations, repairs and counterexamples where people decide quickly. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
       "keywords": [
-        "key cutting kiosk",
-        "English questions",
-        "duplicate keys",
-        "tenants",
-        "service dialogue"
+        "tide pool guide",
+        "English warnings",
+        "slippery rocks",
+        "children exploring",
+        "shore safety"
       ],
-      "code": "Ka8zqzjllOyK"
+      "code": "Z4JXL5koWZfb"
     }
   ],
-  "rejected": [
-    {
-      "file": "flea-market-english-haggling-phrases-stallholders-morning-crowds.json",
-      "reasons": [
-        "title too similar to published 'english-tshirt-slogan-clothing-market-review' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'at', 'english', 'market', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: flea-market-english-haggling-phrases-stallholders-morning-crowds | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'english-tshirt-slogan-clothing-market-review' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'at', 'english', 'market', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 88291,
+  "batch_inbox_bytes": 44690,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Ka8zqzjllOyK"
+    "Dragonfly-Z4JXL5koWZfb"
   ]
 }
