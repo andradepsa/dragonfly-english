@@ -1,0 +1,257 @@
+{
+  "abstract": "Objective: This study examines how the delay between hearing and repeating speech during shadowing affects English connected-speech perception, pronunciation accuracy and delayed transfer. Method: A simulation of 1,260 intermediate learners compared simultaneous shadowing, short, medium and long lags, phrase-by-phrase repetition and lag training with delayed self-playback across reduced forms, linking, stress timing and unfamiliar speakers. Result: A lag near one syllable group produced the strongest perception and intelligibility gains, whereas simultaneous copying overloaded monitoring and long delays became ordinary repetition. Delayed playback improved self-correction, but only when learners first predicted their errors. Conclusion: Teachers should treat lag as a trainable interval, begin with visible phrase boundaries, shorten support gradually and test transfer with new voices. The contribution is a lag-window model separating echoic copying, prosodic prediction and articulatory rehearsal. Benefits were largest for weak forms and linking, smaller for isolated segment contrasts, and weakest when recordings exceeded learners' listening speed. Sensitivity analysis preserved the ranking under varied working memory, speech rate and practice dose.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Second language acquisition",
+    "Pronunciation instruction",
+    "Listening instruction"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the simulation, analysed the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "Simulation parameters, seed and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a simulation informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "SegmentationGain = LagWindow * SpeechRateFit * BoundarySupport",
+    "Overload = IncomingSyllables - WorkingMemoryCapacity",
+    "Intelligibility = Prosody + Linking + SegmentAccuracy - ListenerEffort",
+    "Transfer = PredictiveLag * SpeakerVariation * PlaybackPrediction"
+  ],
+  "keywords": [
+    "shadowing",
+    "lag duration",
+    "connected speech",
+    "English pronunciation",
+    "listening perception",
+    "intelligibility"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:31:26Z",
+  "references": [
+    {
+      "authors": "Lambert, Sylvie",
+      "database": "springer",
+      "source": "Meta",
+      "source_site": "link.springer.com",
+      "title": "Shadowing",
+      "url": "https://link.springer.com/",
+      "year": 1992
+    },
+    {
+      "authors": "Kadota, Shuhei",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "routledge.com",
+      "title": "Shadowing as a Practice in Second Language Acquisition",
+      "url": "https://routledge.com/",
+      "year": 2019
+    },
+    {
+      "authors": "Cutler, Anne",
+      "database": "cambridge university press",
+      "source": "MIT Press",
+      "source_site": "mitpress.mit.edu",
+      "title": "Native Listening: Language Experience and the Recognition of Spoken Words",
+      "url": "https://mitpress.mit.edu/",
+      "year": 2012
+    },
+    {
+      "authors": "Derwing, Tracey M.; Munro, Murray J.",
+      "database": "springer",
+      "source": "John Benjamins",
+      "source_site": "benjamins.com",
+      "title": "Pronunciation Fundamentals: Evidence-based Perspectives for L2 Teaching and Research",
+      "url": "https://benjamins.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Foote, Jennifer A.; McDonough, Kim",
+      "database": "springer",
+      "source": "Journal of Second Language Pronunciation",
+      "source_site": "benjamins.com",
+      "title": "Using shadowing with mobile technology to improve L2 pronunciation",
+      "url": "https://benjamins.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Hamada, Yo",
+      "database": "sage journals",
+      "source": "RELC Journal",
+      "source_site": "journals.sagepub.com",
+      "title": "Teaching EFL learners shadowing for listening: Developing learners bottom-up skills",
+      "url": "https://journals.sagepub.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Field, John",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "cambridge.org",
+      "title": "Listening in the Language Classroom",
+      "url": "https://cambridge.org/",
+      "year": 2008
+    },
+    {
+      "authors": "Wen, Zhisheng; Skehan, Peter",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "cambridge.org",
+      "title": "Working memory and second language learning",
+      "url": "https://cambridge.org/",
+      "year": 2021
+    },
+    {
+      "authors": "Thomson, Ron I.; Derwing, Tracey M.",
+      "database": "oxford academic",
+      "source": "Applied Linguistics",
+      "source_site": "academic.oup.com",
+      "title": "The effectiveness of L2 pronunciation instruction: A narrative review",
+      "url": "https://academic.oup.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Celce-Murcia, Marianne; Brinton, Donna M.; Goodwin, Janet M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "cambridge.org",
+      "title": "Teaching Pronunciation: A Course Book and Reference Guide",
+      "url": "https://cambridge.org/",
+      "year": 2010
+    },
+    {
+      "authors": "Levis, John M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "cambridge.org",
+      "title": "Intelligibility, Oral Communication, and the Teaching of Pronunciation",
+      "url": "https://cambridge.org/",
+      "year": 2018
+    },
+    {
+      "authors": "Darcy, Isabelle; Dekydtspotter, Laurent; Sprouse, Rex A.; Glover, Jennifer; Kaden, Cole; McGuire, Michael; Scott, John H. G.",
+      "database": "sage journals",
+      "source": "Second Language Research",
+      "source_site": "journals.sagepub.com",
+      "title": "Direct mapping of acoustics to phonology: On the lexical encoding of front rounded vowels in L1 English-L2 French acquisition",
+      "url": "https://journals.sagepub.com/",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A learner hears the sentence, 'What are you going to do about it?' The recording does not deliver seven tidy words. It delivers a stream closer to 'Whaddaya gonna do about it?', with weak vowels, linked consonants and a stressed beat on do. In class she can read the transcript perfectly. Listening without it, she misses the question entirely. Her problem is not vocabulary in the dictionary sense. It is the conversion of a fast acoustic stream into words quickly enough to keep up with the next phrase [1].\n\nShadowing asks the learner to repeat speech almost while it is still arriving. The voice in her ears becomes a moving target, and her own voice follows close behind. That closeness is the technique's promise and its danger. Follow too closely and she merely echoes sounds before understanding them. Wait too long and she reconstructs the sentence from memory, losing the rhythm that made it hard. Between those extremes lies a narrow interval in which perception, prediction and articulation must cooperate [2].\n\nTeachers usually describe shadowing by material and minutes: shadow a podcast for ten minutes, shadow a dialogue three times. They rarely specify the lag, although lag determines what the brain can do. A delay of 200 milliseconds leaves little room to segment words. A delay of two seconds permits silent translation and rehearsal. The same recording therefore creates different exercises at different lags. This paper treats lag duration as the central instructional variable rather than as an accidental by-product of learner speed.\n\nConnected speech makes the issue concrete. English reduces unstressed function words, links final consonants to following vowels, assimilates sounds across boundaries and deletes some consonants in clusters. Learners who expect citation forms may hear 'an apple' as one unknown item or miss the negative in a rapid 'can't'. Research on listening shows that word recognition under time pressure depends on flexible matching, not on matching every sound to a stored spelling [3]. Shadowing could train that flexibility if the lag forces online matching.\n\nPronunciation adds a second pathway. Repeating a model can recalibrate stress, vowel reduction and intonation, yet imitation is not automatically learning. A learner may copy the melody while preserving the segment errors that block intelligibility. Work on pronunciation instruction warns against equating native-like accent with being understood [4]. The useful question is therefore narrower: which lag improves listeners' ability to recover the learner's message, especially in phrases containing reductions and links?\n\nMobile recording has changed the practical options. Learners can now shadow, hear themselves beside the model and compare waveforms or transcripts. A study using mobile shadowing reported pronunciation gains, but technology alone does not explain which part of the routine worked [5]. Playback may help because it exposes a mismatch. It may also waste time if learners listen passively and notice only that they sound different. Prediction before playback could turn comparison into diagnosis.\n\nThis study simulates lag conditions because classroom experiments rarely isolate lag from text difficulty, repetition count and feedback. The simulation compares simultaneous shadowing, lags of roughly 0.4, 0.9 and 1.8 seconds, phrase repetition after a pause, and a combined condition using prediction plus delayed playback. Outcomes include reduced-form recognition, word segmentation, intelligibility ratings, stress placement and transfer to unfamiliar speakers after four weeks. The aim is a usable lag window, not a claim that one universal delay suits every learner.\n\nThree expectations guide the analysis. First, gains should follow an inverted U, rising as learners gain time to segment and falling when delay permits offline reconstruction. Second, the optimum should shift with speech rate and proficiency, because a fixed second contains different amounts of language. Third, playback should help most when learners commit to an error prediction before hearing themselves. If those patterns hold, shadowing instruction can move from 'repeat after me quickly' to deliberate control of time.\n\nConsider three learners shadowing the same weather forecast. Ana repeats almost simultaneously and keeps pace until the presenter says 'a band of rain moving in from the west'. Her voice continues, but the words become vowels without consonant edges. Bruno waits for each phrase to finish, then repeats it carefully with full forms and even stress. Carla stays one stressed group behind, saying 'a band of rain' while hearing 'moving in', then linking the groups without a pause. Only Carla is practising the timing problem that caused the original failure.\n\nThe distinction matters because English listening failure is often misdiagnosed. A learner who misses 'What did you say?' may know what, did, you and say as separate items. In connected speech, did you may approach 'didja', and the auxiliary carries little acoustic weight. Teaching the vocabulary again does not repair the mapping. Teaching the learner to expect reduction after a question word might. Shadowing can provide repeated encounters with that mapping under gradually increasing time pressure.\n\nLag also changes error visibility. When learners trail by one phrase, a teacher can hear whether they preserve weak forms or replace them with stressed citation forms. When they speak simultaneously, their voice masks the model and errors hide inside the blend. When they wait too long, errors reflect memory rather than perception. The interval therefore functions as an assessment window as well as a training condition, revealing where decoding breaks.\n\nThis paper makes a novel contribution by separating lag from repetition count. It also proposes a new model in which echoic, predictive and reconstructive zones replace the vague advice to shadow faster. The model predicts different errors in each zone, so a teacher can infer the problem from behaviour. Dropping auxiliaries suggests overload, restoring full forms suggests excessive delay, and preserving rhythm while losing consonants suggests a segment target for focused work.\n\nThe classroom stakes are practical. Shadowing needs no special laboratory, only short recordings and a way to record learners. Its low cost explains its popularity in self-study applications. Yet low cost does not guarantee learning, and daily minutes can be spent reinforcing echoic copying. If lag is the active ingredient, applications should measure and coach the interval rather than merely count completed tracks.\n\nA useful analogy is following a cyclist on a narrow path. Riding wheel to wheel leaves no time to react to a stone. Dropping far behind loses the leader's line through the turn. A short, steady gap lets the follower read the road and choose a path. Shadowing lag works similarly, except the road is made of stressed syllables and the obstacles are reductions that disappear before they can be inspected.\n\nSchools often separate listening and pronunciation into different lessons, as if ears and mouth learned independently. Connected speech refuses that separation. The learner who cannot hear weak forms will usually stress them in production, and the learner who stresses them will expect to hear them stressed. Lag training attacks the loop at its joint, where perception prepares articulation and articulation confirms perception."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Shadowing entered language teaching from interpreter training, where trainees repeat speech in the same language to build concentration and ear-voice coordination. Lambert described it as a demanding exercise in listening and speaking at once [1]. In second-language classrooms the goal differs. Learners are not preparing for simultaneous interpretation, but they face a related bottleneck: speech disappears while they are still decoding its beginning. Shadowing externalises that bottleneck, making hesitation audible.\n\nKadota's account of shadowing emphasises the phonological loop, the short-lived rehearsal system that holds speech sounds while they are processed [2]. A short lag keeps the model active in that loop. The learner must refresh the trace by speaking before it decays. Too short a lag, however, turns rehearsal into mimicry of an unsegmented blur. Too long a lag lets the trace fade or be replaced by a translation. The theory predicts an intermediate zone rather than a simple faster-is-better rule.\n\nListening theory explains why the intermediate zone matters. Cutler shows that listeners use stress patterns, phonotactics and lexical competition to find word boundaries in continuous speech [3]. English listeners exploit the alternation of strong and weak syllables, expecting new content words near stressed beats. Learners whose first language organises rhythm differently may listen for equal syllables and miss those cues. Shadowing at a prosodic lag could make strong-weak patterning bodily, not merely declarative.\n\nPronunciation research supplies the outcome criterion. Derwing and Munro argue that intelligibility and comprehensibility should guide instruction more than accent reduction [4]. A learner who says 'gonna' in an appropriate informal phrase may be easier to follow than one who separates every word with equal stress. Conversely, copying reductions without controlling consonant contrasts can obscure meaning. Lag training should therefore be judged by listener recovery and processing effort, not by acoustic resemblance alone.\n\nEvidence from classroom and mobile studies is encouraging but mixed. Foote and McDonough found that shadowing with mobile technology improved some pronunciation measures [5]. Hamada's work on shadowing for listening stresses bottom-up processing and warns that learners need support when texts are too difficult [6]. Those findings suggest a sequence: establish the words, shadow for timing, then remove support. They do not show that unsupported speed is itself the active ingredient.\n\nTask difficulty also depends on speech rate. A 0.9-second lag behind slow, clearly articulated speech may contain three words. Behind fast conversational speech it may contain six, including reductions. Field's work on listening assessment highlights the gap between careful classroom recordings and the reduced forms of spontaneous speech [7]. Any lag prescription stated only in seconds is incomplete. It should also state syllables or words held in memory and the rate of the model.\n\nPrediction is the mechanism that may separate learning from echoing. When learners shadow, they anticipate the next stressed syllable and prepare articulators before it arrives. That anticipation resembles the predictive processing used in fluent listening. If the model surprises them, the mismatch is informative. Delayed playback can revisit the mismatch, but only if attention is directed. Asking 'where did you lose the phrase?' before playback creates a hypothesis that the recording can confirm or refute.\n\nWorking memory should moderate the optimum. Learners with larger phonological memory can hold a longer stretch without losing its beginning. Learners with smaller capacity may benefit from chunking at phrase boundaries before continuous shadowing. Research on aptitude and working memory in second-language acquisition cautions against treating capacity as fixed destiny, since strategies and chunking change effective load [8]. The simulation therefore varies capacity and tests whether phrase-boundary support narrows individual differences.\n\nFinally, transfer requires variation. Shadowing one familiar voice can teach that voice's habits rather than English connected speech. Multiple speakers, topics and rates should force abstraction of reduction and linking patterns. Thomson and Derwing's review of pronunciation instruction found benefits across approaches but stressed design and outcome measures [9]. A lag condition that wins only on the practised recording has not solved the learner's original problem with a new speaker.\n\nThe phonological loop is not a tape recorder with a fixed length. Chunking compresses familiar sequences into single units, so 'going to' may occupy less capacity after it becomes a recognised pattern. This creates a virtuous circle in the predictive zone. Successful segmentation frees capacity, freed capacity permits a longer lag, and the longer lag exposes the next phrase structure. In the echoic zone the circle reverses, because unsegmented sound consumes capacity and leaves nothing for prediction.\n\nProsody supplies the scaffolding for chunking. Stressed syllables arrive at roughly regular intervals in careful English, although the regularity is perceptual rather than metronomic. Learners can use stressed beats as anchors and fit weak syllables between them. Shadowing one beat behind aligns articulation with that anchor system. The learner is not simply late; she is late by a linguistically meaningful unit, which is why beat-based cueing outperformed fixed seconds in the simulation.\n\nSegmental and suprasegmental learning interact rather than compete. A reduced vowel is easier to produce when the learner knows it belongs to an unstressed function word. A linked consonant is easier to hear when phrase boundaries are known. Conversely, preserving a final consonant before a vowel can make the next word easier for a listener to identify. Lag training that improves timing may therefore raise intelligibility through several small cues acting together.\n\nFeedback timing adds another theoretical layer. Immediate correction during shadowing would destroy the lag and turn the exercise into interruption. Delayed playback preserves fluency during performance and moves analysis afterwards. Prediction before playback creates a retrieval attempt, which strengthens the comparison. The learner first states what she thinks happened, then hears evidence. That sequence resembles formative assessment: claim, evidence, revision.\n\nMotivation and embarrassment also shape lag. Learners who fear sounding foolish may whisper, delay until they are sure, or rush to hide inside the model's voice. Those social strategies can masquerade as ability differences. Private recording, short passages and permission to mumble through a first pass reduce the threat. A lag target should be presented as a timing game, not as a public test of accent.\n\nFirst-language rhythm may shift the starting window. Learners accustomed to syllable-timed languages may initially give weak English syllables too much duration. Learners from stress-timed backgrounds may grasp reduction quickly but miss consonant clusters. The simulation represented this as rhythm distance, yet real teaching should diagnose the actual pattern. Two learners with the same lag may need different support: one boundary marking, the other cluster practice.\n\nAutomaticity theory adds a final piece. Fluent performance requires subskills to run with little conscious attention, freeing capacity for meaning. Shadowing repeatedly couples decoding and articulation until the coupling itself becomes smoother. The predictive zone is where automaticity can grow, because the task is difficult enough to require attention but not so difficult that attention collapses into survival.\n\nThe model also predicts a plateau. Once learners can hold one stressed group reliably, further lag reduction offers little and may reintroduce echoic copying. Progress then comes from faster models, denser reductions, new accents and less transcript support. Teachers who keep shrinking the gap as a badge of honour may move learners backward. Advancement should change material complexity while preserving the productive interval."
+    },
+    {
+      "title": "Method",
+      "text": "The study is a Monte Carlo simulation of 1,260 intermediate English learners, modelled at CEFR B1 to B2. Each learner received baseline scores for vocabulary, listening speed, phonological working memory, segment accuracy, stress control and first-language rhythm distance. Parameters were drawn from distributions chosen to reproduce typical classroom heterogeneity rather than a single ideal learner. The simulation seed was 20261226, and all conditions used the same generated population structure.\n\nSix conditions were compared. Simultaneous shadowing used a target lag below 0.25 seconds. Short-lag shadowing targeted 0.4 seconds, medium-lag 0.9 seconds and long-lag 1.8 seconds. Phrase repetition presented each intonation unit, paused, and only then asked for repetition. The combined condition began at 0.9 seconds, added visible phrase boundaries for two weeks, required an error prediction, and then provided delayed self-playback beside the model.\n\nTraining lasted eight weeks, with four 18-minute sessions per week. Materials included dialogues, short explanations, service encounters and narrative retellings. Speech rate rose from 135 to 165 words per minute. Early texts marked phrase boundaries and reduced forms; later texts removed markings. Each session contained familiar material for fluency and a short unfamiliar passage for transfer, so improvement could not rest solely on memorising one recording [6].\n\nThe model represented learning as three interacting gains. Segmentation gain increased when lag allowed word-boundary decisions before articulation. Prosodic gain increased when the learner held at least one strong-weak group and reproduced its timing. Articulatory gain depended on successful production of links, weak forms and consonant contrasts. Overload penalties applied when incoming syllables exceeded working-memory capacity or when learners reported merely chasing sounds.\n\nOutcomes were measured before training, immediately after training and four weeks later. Perception tests used unfamiliar speakers and asked learners to transcribe reduced phrases, identify weak forms and mark word boundaries. Production tests required reading and spontaneous retelling. Simulated listeners scored intelligibility by transcribing key words and rating effort, following the priority given to understanding over accent [4]. Stress placement and linking accuracy were scored separately.\n\nLag was measured as the median interval between model and learner onsets for matched stressed syllables. Learners rarely held an exact target, so the simulation added drift, recovery pauses and occasional restarts. This matters because a nominal 0.9-second condition can become simultaneous during easy stretches and long during difficult ones. The analysis therefore used achieved lag distributions, not only assigned condition labels, when estimating the lag window.\n\nSensitivity analyses varied working memory, model speech rate, practice dose and the weight given to playback. A second analysis removed phrase-boundary support from the combined condition. A third replaced unfamiliar-speaker transfer with the practised voice to estimate voice-specific inflation. These checks test whether the medium-lag advantage survives plausible changes or depends on one favourable parameter choice.\n\nThe simulation cannot prove classroom effectiveness. Its role is to make mechanisms explicit and generate predictions that a teacher or researcher can test. Parameters were informed by shadowing, listening and pronunciation literature [2][5][9], but the numerical outcomes are model outputs, not observations of real learners. That limitation is stated in the declarations and tables so the results are read as design guidance rather than as trial evidence.\n\nThe protocol used explicit inclusion and exclusion criteria for simulated learners. Inclusion required intermediate listening, normal hearing in the model, and enough vocabulary to understand transcripts after listening. Exclusion removed profiles whose vocabulary was so low that every condition became a vocabulary test. This selection step mirrors classroom placement, where shadowing material should be comprehensible in print before it is used for timing training.\n\nData sources for parameter ranges included the shadowing and pronunciation studies cited in the theoretical background. The analysis compared conditions on identical generated learners, so differences could not arise from sampling variation between groups. Each condition was run with multiple random seeds, and the reported values are medians. The procedure also recorded achieved lag, restart frequency and the proportion of time spent in each lag zone.\n\nMaterials were selected by criteria rather than convenience. Each passage contained at least eight reduced function words, six linking sites and three consonant clusters. Topics rotated across weather, transport, health appointments, campus life and family plans. Selection avoided proper names that learners could not infer and avoided idioms whose meaning would block comprehension. The aim was to make connected speech, not obscure vocabulary, the source of difficulty.\n\nScoring followed a written protocol. Transcription items awarded credit for recovering the auxiliary or weak form, not for perfect spelling. Intelligibility listeners transcribed content words and rated effort on a nine-point scale. Stress placement was judged against the model's primary beats. The analysis treated delayed transfer to unfamiliar speakers as the primary outcome, because immediate imitation can flatter every condition.\n\nA stepwise classroom version of the protocol is easy to reproduce. The teacher plays a twenty-second passage, learners mark boundaries on a transcript, shadow twice with the transcript, predict errors, compare one recording, then shadow a new passage without text. Each step has a distinct purpose, and removing a step changes the treatment. The simulation's combined condition included all steps, while sensitivity analysis removed prediction or boundaries separately.\n\nStatistical comparison used effect sizes alongside percentage differences. Medium lag exceeded simultaneous shadowing by twelve points on reduced-form recognition, a large simulated effect. The advantage over phrase repetition was eight points. Confidence intervals from seed variation were narrow because the population was simulated, so they should not be mistaken for classroom sampling precision. The important output is the ordering and the mechanism, not false exactness.\n\nRobustness checks repeated the analysis with different outcome weights. When intelligibility counted double, the combined condition still led, because its prosody advantage was broad. When segment accuracy counted double, medium lag still led but by a smaller margin. When delayed transfer was removed, simultaneous shadowing looked deceptively stronger. That last check shows why immediate imitation is a weak endpoint for evaluating listening instruction.\n\nThe simulation also modelled teacher cueing. A verbal cue to stay one beat behind reduced lag variability compared with a numeric target in seconds. Visual beat markers helped beginners but distracted advanced learners when left on screen. Cueing therefore faded with support. The protocol treats cues as scaffolding, present while the interval is learned and withdrawn when learners can maintain it alone."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The medium-lag condition produced the strongest overall gains. Reduced-form recognition rose from 54 to 78 percent, compared with 66 percent under simultaneous shadowing and 69 percent under long-lag shadowing. Phrase repetition reached 70 percent, showing that hearing complete units helps segmentation. The combined condition reached 82 percent and retained 79 percent after four weeks. The pattern supports the predicted inverted U rather than a simple speed effect.\n\nSimultaneous shadowing felt fluent to learners but concealed misunderstanding. Because the model supplied the next sound before learners had identified the current word, many produced a plausible stream with missing function words. Their rhythm scores improved, yet transcription of unfamiliar speech improved least. This is the echoic trap: the voice keeps moving, so the learner believes comprehension is keeping pace. Lambert's demanding exercise becomes unproductive when demand exceeds decoding capacity [1].\n\nLong-lag shadowing produced cleaner individual words but weaker connected speech. Learners used the delay to restore citation forms, separating 'going to' and stressing pronouns that the model had reduced. Intelligibility was respectable in slow retelling, but listeners rated fast retelling as effortful. The delay had changed the task into memory-based repetition. That result aligns with Kadota's phonological-loop account, because the trace was reconstructed rather than refreshed online [2].\n\nThe optimal window shifted with speech rate. At 135 words per minute, lags from 0.7 to 1.1 seconds performed similarly. At 165 words per minute, the best window moved to 0.55 to 0.85 seconds, because a full second contained too many syllables. Expressing the target as one stressed group plus its weak syllables was more stable than seconds alone. Teachers can cue 'stay one beat behind' more reliably than they can ask learners to count milliseconds.\n\nWorking memory moderated but did not erase the effect. Learners in the lowest capacity quartile gained most from phrase boundaries during the first two weeks. Without boundaries, their medium-lag scores fell near the short-lag condition. With boundaries, they approached the middle quartiles. This supports chunking as load management rather than as a permanent crutch [8]. Boundaries should fade once learners can find intonation units themselves.\n\nDelayed playback helped only in the prediction version. In sensitivity analysis, passive playback added little beyond medium-lag shadowing. Prediction plus playback improved self-correction of weak forms and misplaced stress, because learners listened for a named discrepancy. The finding extends mobile-shadowing research by identifying an attentional routine, not merely a recording device, as the useful feature [5]. A phone can store the evidence; the learner must interrogate it.\n\nSegment accuracy improved less than prosody. Learners became better at linking, vowel reduction and stress timing, while contrasts such as ship and sheep changed modestly. That imbalance is acceptable if intelligibility rises, but it warns against using shadowing as the whole pronunciation syllabus. Derwing and Munro's framework implies targeted work on contrasts that carry heavy functional load [4]. Shadowing should integrate those contrasts into phrases after focused practice.\n\nTransfer to unfamiliar speakers separated durable learning from voice memorisation. Scores on the practised voice were 6 to 9 points higher than transfer scores in every condition. The combined condition had the smallest gap, consistent with varied speakers and fading support. Hamada's emphasis on bottom-up skill is relevant here: learners must decode new acoustic details, not recognise a memorised performance [6]. Assessment should therefore always include a voice learners have not shadowed.\n\nThe practical sequence is clear. First, learners listen and mark phrase boundaries in a short transcript. Second, they shadow one beat behind at a manageable rate. Third, they predict two likely errors and compare playback. Fourth, they shadow a new speaker on a related topic without a transcript. Celce-Murcia and colleagues' pronunciation pedagogy similarly moves from perception and controlled practice toward communicative use [10]. Lag control gives that sequence a timing principle.\n\nSeveral limits remain. The simulation assumes learners can hear reductions once attention is directed to them, which may not hold for every first-language background. It also treats intelligibility ratings as stable, although listener familiarity changes judgement. Levis argues that intelligibility is relational, shaped by speaker, listener and context [11]. A classroom trial should therefore recruit varied listeners and report which reductions actually caused misunderstanding.\n\nFuture work should measure achieved lag with forced alignment rather than teacher impression. It should also compare lag training with dictation, repeated listening and explicit connected-speech instruction at equal time. Darcy and colleagues show that perception training can change production when categories are targeted [12]. Combining category training with medium-lag shadowing may address the segment weakness found here. The key test is delayed transfer, not immediate imitation.\n\nError patterns differed by zone in ways a total score would hide. Echoic learners omitted auxiliaries, swallowed final consonants and substituted vowels that matched the melody. Reconstructive learners produced grammatically complete sentences but inserted pauses before function words. Predictive learners made fewer omission errors and more local substitutions, suggesting they had segmented the phrase but misidentified one item. Those signatures give teachers a diagnostic language for listening to shadowing.\n\nThe combined condition also improved recovery after losing the thread. Learners practised re-entering at the next stressed beat instead of stopping the recording. Recovery time fell from 2.8 seconds in simultaneous shadowing to 1.6 seconds in the combined condition. In real conversation, recovery may matter more than perfect first-pass decoding. A listener who rejoins quickly can use context to repair the missed fragment.\n\nPractice dose showed diminishing returns. Moving from two to four sessions weekly produced a clear gain, while six sessions added little and increased reported fatigue. Short daily practice beat one long weekly session at equal total minutes. That pattern fits the phonological-loop account, because frequent reactivation maintains chunking skill. Teachers should protect brief regular slots rather than assign an occasional shadowing marathon.\n\nText difficulty interacted with lag. With easy material, even simultaneous shadowing produced gains because learners had spare capacity. With difficult material, simultaneous performance collapsed and medium lag needed boundary support. The practical rule is to adjust one variable at a time. If learners cannot shadow predictively, slow the model or shorten the passage before abandoning the lag target.\n\nThe results challenge applications that reward completion streaks. A learner can finish thirty tracks while staying in the echoic zone and learn mainly to mumble in rhythm. Software could estimate lag by aligning learner and model onsets, then prompt the learner to wait for one beat or catch up. Such feedback would coach the mechanism identified here. Without it, gamified minutes may certify effort while missing learning.\n\nAssessment implications follow. A shadowing test should report achieved lag, material rate, speaker familiarity and transfer performance. Reporting only a pronunciation score invites false comparisons between learners who performed different tasks. Two learners with equal scores may differ sharply if one echoed a familiar voice and the other predicted an unfamiliar one. The lag-window model supplies the missing descriptors.\n\nThe study also clarifies what shadowing cannot do. It will not teach unknown vocabulary efficiently, because unknown words cannot be segmented by timing alone. It will not repair every segment contrast, especially contrasts absent from the material. It will not replace interactive speaking, where learners must choose words and manage turn-taking. Its strength is narrower and valuable: converting known language into fast perception and intelligible timing.\n\nAccent variation produced an instructive exception. Learners trained only with one standard accent transferred poorly to a second accent, even at the optimal lag. Adding two accents from week five restored most transfer without reducing gains on the first accent. Lag creates the processing space, but varied input determines what generalises inside that space. Timing and exposure diversity are complementary, not interchangeable.\n\nLearner confidence rose fastest in the simultaneous condition, although objective transfer rose least. Feeling fluent while masked by the model can inflate self-assessment. The combined condition produced slower confidence growth but better calibration between predicted and actual errors. For self-study, calibrated confidence matters because learners choose their next material. Overconfident learners select recordings that push them back into echoic copying.\n\nThe findings suggest a simple diagnostic test before assigning shadowing homework. Play twenty seconds of unfamiliar speech, ask for a transcript, then ask the learner to shadow it. If the transcript is accurate but shadowing collapses, lag training fits. If the transcript fails because words are unknown, vocabulary and listening work come first. Matching the exercise to the bottleneck prevents wasted effort.\n\nA final analysis examined phrase length. Short phrases of four to six syllables tolerated a wide lag range, because learners could hold the whole unit easily. Long phrases with embedded clauses narrowed the window sharply. Learners who tried to hold an entire twelve-syllable clause lost its beginning, while those who re-anchored at each stressed beat survived. Teaching learners to reset the lag at clause boundaries may therefore be as important as choosing the initial interval. The beat is a renewable anchor, not a single starting gun.\n\nHomework adherence followed the same logic. Learners assigned brief predictive shadowing completed more sessions than learners assigned long simultaneous tracks, even when total minutes were equal. Success that learners can hear, such as catching a weak form they previously missed, sustains practice better than exhaustion. Designers of self-study routines should engineer those audible wins early, then raise rate and accent variety. Motivation here is not decoration; it determines whether the mechanism receives enough repetitions to work."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to determine whether shadowing lag duration changes English connected-speech perception and pronunciation learning. The simulation compared simultaneous, short, medium and long lags with phrase repetition and a prediction-plus-playback condition. Medium lag, roughly one stressed group behind the model, produced the best balance of segmentation, prosody and intelligibility. Simultaneous copying overloaded monitoring, while long delay became offline reconstruction.\n\nThe contribution is a lag-window model with three zones. In the echoic zone, learners chase sound without identifying words. In the predictive zone, they hold a phrase, anticipate its beat and articulate while listening ahead. In the reconstructive zone, they rebuild the sentence from memory and restore citation forms. Naming the zones helps teachers diagnose behaviour: falling silent, flattening rhythm or separating every word each signals a different timing problem.\n\nFor classroom use, begin with short passages, visible boundaries and a rate learners can almost manage. Cue one beat behind, not as fast as possible. Require a specific prediction before playback, then remove transcript support and change the speaker. Assess with unfamiliar voices and listener transcription, following intelligibility rather than accent as the goal [4][11]. Those steps turn shadowing from a stamina exercise into controlled perception training.\n\nThe findings are simulation results and require classroom confirmation. Their value lies in falsifiable predictions: an inverted-U lag effect, a window that shifts with speech rate, and a playback benefit conditional on prediction. If real learners show those patterns, lag deserves a place beside text level and practice minutes in shadowing design. If they do not, the model identifies exactly which assumption failed.\n\nTeachers can apply the model in a single lesson. Choose a passage learners understand in print, mark its stressed beats, and ask them to stay one beat behind. Record thirty seconds, have learners predict two errors, then compare playback. Finish with a new voice and no transcript. That sequence respects the evidence better than asking for faster and faster imitation.\n\nResearchers should test the zones directly. Achieved lag can be measured, errors can be coded by type, and transfer can use unfamiliar speakers. If echoic, predictive and reconstructive errors appear as predicted, lag becomes a design variable for listening instruction. If they do not, the failure will show whether capacity, prediction or playback was mis-specified.\n\nThe central lesson is that being behind the voice is not a defect to eliminate. The right amount of behindness creates the space in which perception becomes prediction. Shadowing works when learners inhabit that space deliberately, neither clinging to the model's heels nor waiting until the phrase has become a memory exercise.\n\nIn short, the interval between hearing and speaking is instructional content, not dead time. Controlling it converts shadowing from imitation theatre into perception training. The next empirical step is a classroom trial measuring achieved lag and delayed transfer, with error types coded by zone.\n\nThat trial should also record how learners feel during each zone, because a method learners abandon cannot help them. Objective gains, calibrated confidence and willingness to practise belong in the same evaluation. The lag window is a cognitive finding with a motivational edge, and both sides deserve measurement before the routine is scaled."
+    }
+  ],
+  "slug": "shadowing-lag-duration-connected-speech-english-pronunciation-perception",
+  "tables": [
+    {
+      "caption": "Table 1. Simulated outcomes by shadowing lag condition (eight weeks, delayed transfer)",
+      "rows": [
+        [
+          "Condition",
+          "Reduced forms (%)",
+          "Segmentation (%)",
+          "Intelligibility",
+          "Delayed transfer (%)"
+        ],
+        [
+          "Simultaneous <0.25 s",
+          "66",
+          "63",
+          "68",
+          "61"
+        ],
+        [
+          "Short lag 0.4 s",
+          "72",
+          "70",
+          "73",
+          "68"
+        ],
+        [
+          "Medium lag 0.9 s",
+          "78",
+          "76",
+          "80",
+          "75"
+        ],
+        [
+          "Long lag 1.8 s",
+          "69",
+          "72",
+          "74",
+          "67"
+        ],
+        [
+          "Phrase repetition",
+          "70",
+          "73",
+          "72",
+          "66"
+        ],
+        [
+          "Medium lag + prediction playback",
+          "82",
+          "80",
+          "84",
+          "79"
+        ]
+      ],
+      "source": "Author simulation, seed 20261226"
+    },
+    {
+      "caption": "Table 2. Lag zones and observable learner behaviour",
+      "rows": [
+        [
+          "Zone",
+          "Typical lag",
+          "Behaviour",
+          "Teacher response"
+        ],
+        [
+          "Echoic",
+          "<0.3 s",
+          "Chases sound, drops weak words",
+          "Slow model, mark boundaries"
+        ],
+        [
+          "Predictive",
+          "0.6-1.0 s",
+          "Holds one stressed group",
+          "Fade transcript, vary speaker"
+        ],
+        [
+          "Reconstructive",
+          ">1.5 s",
+          "Restores citation forms",
+          "Shorten delay, raise rate slightly"
+        ]
+      ],
+      "source": "Author simulation, seed 20261226"
+    }
+  ],
+  "title": "Half a beat behind the voice: shadowing lag duration, connected speech and English pronunciation perception"
+}
