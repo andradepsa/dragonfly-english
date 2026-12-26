@@ -1,12 +1,121 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "english-adjective-order-size-age-material-descriptive-writing",
+      "title": "English Adjective Order Size Age and Material in Descriptive Writing",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:33:00Z",
+      "published_long": "24 December 2026, 21:33 UTC (GMT)",
+      "abstract": "A big old wooden table sounds natural while a wooden old big table does not, yet learners stacking adjectives before nouns rarely know that English orders opinion, size, age, shape, colour, origin and material. The objective of this review is to explain how adjective order works in descriptive writing and how instruction should respond. The method synthesises grammatical description, corpus research and writing studies, comparing stacked adjectives, comma separated adjectives and postposed phrases across descriptions and product texts. The result shows that learners overstack adjectives when the sequence is taught as a rigid list, while two and three adjective patterns transfer to real description. The conclusion is that teaching should build noun phrases gradually, edit descriptions and choose adjectives by information value. This novel framework contributes a selection-first route from adjective lists to vivid controlled description. Attention to opinion adjectives first, size before age and shape and colour sequence helps intermediate learners avoid stacking every adjective available while pursuing natural adjective sequences and vivid descriptive writing across grammar workshops and comparable settings, where adjective order accuracy provide visible evidence of progress over time.",
+      "keywords": [
+        "adjective order",
+        "size",
+        "age",
+        "material",
+        "descriptive writing"
+      ],
+      "code": "WZZbk7ZZ9v8X"
+    },
+    {
+      "slug": "english-modal-perfect-deduction-past-events-evidence",
+      "title": "English Modal Perfect Deduction about Past Events and Evidence",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:28:00Z",
+      "published_long": "24 December 2026, 21:28 UTC (GMT)",
+      "abstract": "Detectives and everyday speakers reason that someone must have left, cannot have seen it or might have forgotten, yet learners often confuse deduction with obligation when modals combine with perfect infinitives. The objective of this review is to explain how modal perfect forms express deduction about past events from evidence and how instruction should respond. The method synthesises grammatical description, semantics and classroom research, comparing must have, cannot have, may have and should have across mystery tasks and academic caution. The result shows that certainty scales help learners separate evidence strength from moral judgement. The conclusion is that teaching should reconstruct evidence chains, rank certainty and debate alternative explanations. This novel framework contributes an evidence-first route from modal lists to reasoned past deduction. Attention to must have deduction, cannot have impossibility and may and might have possibility helps intermediate learners avoid confusing deduction with obligation while pursuing reasoned past deduction and precise certainty marking across grammar workshops and comparable settings, where deduction accuracy in tasks provide visible evidence of progress over time.",
+      "keywords": [
+        "modal perfect",
+        "deduction",
+        "past events",
+        "evidence",
+        "modality"
+      ],
+      "code": "U9WToUU6ZRVR"
+    },
+    {
+      "slug": "english-zero-article-institutions-routines-transport-expressions",
+      "title": "English Zero Article with Institutions Routines and Transport Expressions",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:28:00Z",
+      "published_long": "24 December 2026, 21:28 UTC (GMT)",
+      "abstract": "Learners ask why people go to school but visit the school, travel by bus yet take the bus, and work at night but in the morning, because the zero article follows purpose and routine rather than simple noun lists. The objective of this review is to explain how zero article expressions with institutions, routines and transport work and how instruction should respond. The method synthesises grammatical description, corpus studies and classroom research, comparing institutional purpose, fixed time phrases and transport means. The result shows that memorised lists collapse when purpose changes, while meaning-based sorting transfers to new expressions. The conclusion is that teaching should contrast purpose and place, map daily routines and edit personal narratives. This novel framework contributes a purpose-first route from article lists to natural routine English. Attention to institutional purpose, place versus purpose and transport means phrases helps intermediate learners avoid adding the to every institution while pursuing natural routine descriptions and precise article omission across grammar workshops and comparable settings, where article accuracy in narratives provide visible evidence of progress over time.",
+      "keywords": [
+        "zero article",
+        "institutions",
+        "routines",
+        "transport",
+        "English grammar"
+      ],
+      "code": "DupOIJNgu3Uw"
+    },
+    {
+      "slug": "generic-you-versus-one-english-norms-resonance-distance-pronoun-choice",
+      "title": "Generic you versus one in English: norms, resonance and distance",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:25:22Z",
+      "published_long": "26 December 2026, 19:25 UTC (GMT)",
+      "abstract": "Objective: this review compares generic you and one in English and explains how pronoun choice shapes norms, resonance, distance, agency and blame. Method: the analysis synthesises experimental work on meaning making and norm endorsement, pragmatics of territory, child development, online persuasion and impersonal constructions. Results: evidence shows that generic you recruits listeners into a general role, expresses norms, supports distancing from negative experience and increases resonance and persuasion. Findings also show that one generalises from a formal, abstract distance and can rank low in spoken moral generalisation, while we, they, I and passives distribute membership and responsibility differently. Conclusion: generic you and one are not interchangeable stylistic variants. Therefore, teaching, editing and research should treat pronoun choice as a stance decision involving scope, territory, simulation, register and risk. This contribution provides a layered framework for English generic you, one, norms, resonance and distance in interaction, writing and public communication today.",
+      "keywords": [
+        "generic you",
+        "impersonal one",
+        "English pronouns",
+        "norms",
+        "resonance",
+        "territory of information"
+      ],
+      "code": "IHEs1GTBHJiE"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "elevator-pitches-for-social-enterprise-founders.json",
+      "reasons": [
+        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: elevator-pitches-for-social-enterprise-founders | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-tag-questions-intonation-confirmation-conversation.json",
+      "reasons": [
+        "theme already published or too similar to published 'tag-questions-with-falling-intonation-in-shopkeeper-greetings' title 'Tag questions with falling intonation in shopkeeper greetings' (title word overlap 50%/33%, must be under 40%; shared words: ['intonation', 'questions', 'tag']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-tag-questions-intonation-confirmation-conversation | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'tag-questions-with-falling-intonation-in-shopkeeper-greetings' title 'Tag questions with falling intonation in shopkeeper greetings' (title word overlap 50%/33%, must be under 40%; shared words: ['intonation', 'questions', 'tag']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-tag-questions-polarity-intonation-prosodic-integration-commitment.json",
+      "reasons": [
+        "theme already published or too similar to published 'tag-questions-with-falling-intonation-in-shopkeeper-greetings' title 'Tag questions with falling intonation in shopkeeper greetings' (title word overlap 50%/30%, must be under 40%; shared words: ['intonation', 'questions', 'tag']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-tag-questions-polarity-intonation-prosodic-integration-commitment | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'tag-questions-with-falling-intonation-in-shopkeeper-greetings' title 'Tag questions with falling intonation in shopkeeper greetings' (title word overlap 50%/30%, must be under 40%; shared words: ['intonation', 'questions', 'tag']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 350247,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-WZZbk7ZZ9v8X",
+    "Dragonfly-U9WToUU6ZRVR",
+    "Dragonfly-DupOIJNgu3Uw",
+    "Dragonfly-IHEs1GTBHJiE"
+  ]
 }
