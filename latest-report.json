@@ -1,43 +1,85 @@
 {
   "approved": [
     {
-      "slug": "organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides",
-      "title": "Organ tuner names English pipe ranks while apprentices hold tuning slides",
+      "slug": "archery-coach-calls-english-scoring-terms-across-a-windy-tournament-field",
+      "title": "Archery coach calls English scoring terms across a windy tournament field",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T14:58:36Z",
-      "published_long": "26 December 2026, 14:58 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how an organ tuner names English pipe ranks while apprentices hold tuning slides inside a crowded organ chamber. The method combines scholarship on plain English, vocabulary learning, functional grammar and organ building with a declared composite case of thirty six tuning visits. The result shows that naming rank, pitch length and pipe position before touching metal prevents wrong adjustments and teaches workshop English safely. Evidence from the composite counts indicates that readback of numbers matters as much as knowledge of stop names. A further finding is that short location phrases reduce reaching, dropping tools and repeating instructions in noisy chambers. The conclusion argues that rank naming is a safety routine, a vocabulary lesson and a map of the instrument. This contribution extends English teaching toward craft settings where words coordinate hands that cannot see each other. It offers tuners, teachers and apprentices a replicable naming protocol for organ chambers.",
+      "published_at": "2026-12-26T15:03:36Z",
+      "published_long": "26 December 2026, 15:03 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how an archery coach calls English scoring terms across a windy tournament field where archers cannot leave the shooting line. The method combines scholarship on plain English, vocabulary learning, functional grammar and archery coaching with a declared composite case of forty eight tournament ends. The result shows that calling target number, arrow value and wind note in fixed order prevents score disputes and teaches field English under pressure. Evidence from the composite counts indicates that readback by the scorer matters as much as loud delivery by the coach. A further finding is that short wind phrases help archers adjust aim without breaking concentration between arrows. The conclusion argues that scoring calls are a fairness routine, a vocabulary lesson and a safety system. This contribution extends English teaching toward outdoor sport where words must cross distance, wind and excitement. It offers coaches, scorers and archers a replicable calling protocol for tournament fields.",
       "keywords": [
-        "organ tuner",
-        "pipe ranks",
-        "tuning slides",
-        "apprentices",
-        "workshop english"
+        "archery coach",
+        "scoring terms",
+        "tournament field",
+        "english calls",
+        "wind language"
       ],
-      "code": "40SSoTpQ1rY4"
+      "code": "sHWsYtPE8GX8"
+    },
+    {
+      "slug": "publishing-in-english-citation-advantage-and-scholars-writing-in-other-languages",
+      "title": "Publishing in English, Citation Advantage and Scholars Writing in Other Languages",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:30:00Z",
+      "published_long": "24 December 2026, 21:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine publishing in english, citation advantage and scholars writing in other languages and to explain how publishing in English and citation advantage for scholars affects more durable memory for forms for nurses in training. The method is a synthesis of intervention studies drawing on textbook analysis, eye-tracking studies and established work on academic publishing, citation and multilingual scholars. Key terms including gatekeeping and visibility are treated as connected choices rather than isolated forms. The results show that institutional gatekeeping links exposure to durable control, especially in adult evening courses. Evidence also indicates that assessment and materials shape what learners notice about academic publishing. A further finding is that context, audience and identity alter the value of apparently similar forms. The article contributes a novel framework joining linguistic description, learning mechanisms and classroom practice. Therefore, teachers and assessors should design tasks in which citation is noticed, practised and reviewed. The conclusion argues that publishing in English and citation advantage for scholars expands the choices available to speakers and writers of English. Implications are drawn for curriculum design, materials development and fair assessment in adult evening courses, in related professional settings and beyond the immediate classroom context.",
+      "keywords": [
+        "academic publishing",
+        "citation",
+        "multilingual scholars",
+        "gatekeeping",
+        "visibility"
+      ],
+      "code": "5MoUwwKTXY1B"
     }
   ],
   "rejected": [
     {
-      "file": "english-waste-sorting-infographic-colour-only-coding-greyscale-audit.json",
+      "file": "advice-giving-suggestion-formulas-and-the-risk-of-sounding-superior.json",
       "reasons": [
-        "theme already published or too similar to published 'waste-sorting-infographic-english-icons-review' title 'Which Bin, Which Word: An English Waste-Sorting Infographic of Colours, Icons and Decisions' (title word overlap 44%/27%, must be under 40%; shared words: ['english', 'infographic', 'sorting', 'waste']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-waste-sorting-infographic-colour-only-coding-greyscale-audit | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'waste-sorting-infographic-english-icons-review' title 'Which Bin, Which Word: An English Waste-Sorting Infographic of Colours, Icons and Decisions' (title word overlap 44%/27%, must be under 40%; shared words: ['english', 'infographic', 'sorting', 'waste']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: advice-giving-suggestion-formulas-and-the-risk-of-sounding-superior | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-email-foreign-professor-deadline-extension-subject-date-audit.json",
+      "reasons": [
+        "theme already published or too similar to published 'email-foreign-teacher-deadline-extension-english-review' title 'Writing an English Email That Asks for More Time Without Demanding' (title word overlap 44%/25%, must be under 40%; shared words: ['email', 'english', 'more', 'time']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-email-foreign-professor-deadline-extension-subject-date-audit | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'email-foreign-teacher-deadline-extension-english-review' title 'Writing an English Email That Asks for More Time Without Demanding' (title word overlap 44%/25%, must be under 40%; shared words: ['email', 'english', 'more', 'time']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "radiotelephony-at-sea-and-in-the-air-fixed-phrases-for-emergency-communication.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: radiotelephony-at-sea-and-in-the-air-fixed-phrases-for-emergency-communication | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "teacher-talk-wait-time-and-the-distribution-of-student-turns.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: teacher-talk-wait-time-and-the-distribution-of-student-turns | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 88600,
+  "batch_inbox_bytes": 270461,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-40SSoTpQ1rY4"
+    "Dragonfly-sHWsYtPE8GX8",
+    "Dragonfly-5MoUwwKTXY1B"
   ]
 }
