@@ -1,27 +1,85 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "using-learners-first-language-judiciously.json",
-      "reasons": [
-        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      "slug": "online-plant-shop-english-care-labels-low-light-apartments",
+      "title": "English care labels from an online plant shop for low light apartments",
+      "discipline": "English",
+      "bncc": "EM13LGG101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:12:00Z",
+      "published_long": "26 December 2026, 00:12 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English care labels written by an online plant shop for buyers in low light apartments. The method reviews research on genre, multimodality and institutional discourse, then applies a declared coding protocol to an illustrative corpus of care label patterns. The result is a four part framework of light, water, warning and recovery. Evidence from the coding shows that labels translating brightness into distances from a window, and watering into soil checks, keep plants alive longer than labels promising easy care in vague adjectives. Buyers in rented flats often face north facing rooms, small windows and landlords who forbid shelves, conditions that cheerful marketing photographs quietly erase. The conclusion argues that a care label is a contract about a living thing, not a sales accessory. Therefore shops should state light honestly, teach a soil test in one line, name the first sign of trouble, and describe recovery before the plant is bought.",
+      "keywords": [
+        "plant shop",
+        "English care labels",
+        "low light",
+        "apartment gardening",
+        "buyer guidance"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: using-learners-first-language-judiciously | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "GXL2ENpwrQGF"
     },
     {
-      "file": "using-visual-cues-while-listening-to-lectures.json",
-      "reasons": [
-        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      "slug": "podcast-chapter-titles-english-commuters-skip-spoiler-segments",
+      "title": "English podcast chapter titles that let commuters skip spoiler segments",
+      "discipline": "English",
+      "bncc": "EM13LGG103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:10:00Z",
+      "published_long": "26 December 2026, 00:10 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English podcast chapter titles that help commuters skip spoiler segments without abandoning an episode. The method reviews research on genre, multimodality and discourse, then applies a declared coding protocol to an illustrative corpus of chapter title patterns from narrative, interview and sports programmes. The result is a four part framework of preview, boundary, tone and choice. Evidence from the coding shows that a title naming a topic but withholding its outcome protects listeners who follow a series days behind release, while a title announcing the winner, the diagnosis or the final argument turns navigation into exposure. Commuters listening on crowded trains need that protection in a glance, often with one hand on a rail. The conclusion argues that chapter titles are an ethics of timing, not metadata decoration. Therefore producers should title chapters by question rather than answer, mark spoiler zones plainly, and test titles with delayed listeners before publication.",
+      "keywords": [
+        "podcast chapters",
+        "English titles",
+        "spoilers",
+        "commuter listening",
+        "navigation"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: using-visual-cues-while-listening-to-lectures | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "BOcdN1jBrsRx"
+    },
+    {
+      "slug": "street-photographer-english-consent-request-portrait-market-square",
+      "title": "English consent requests by a street photographer in a market square",
+      "discipline": "English",
+      "bncc": "EM13LGG402",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:14:00Z",
+      "published_long": "26 December 2026, 00:14 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English consent requests spoken by a street photographer asking strangers for portraits in a market square. The method reviews research on genre, register and critical discourse, then applies a declared coding protocol to an illustrative corpus of consent request patterns. The result is a four part framework of approach, purpose, refusal and return. Evidence from the coding shows that requests greeting the person first, stating a plain purpose, making refusal easy and offering a copy back produce relaxed portraits and honest refusals, while requests beginning with the camera already raised produce compliance that looks like consent but feels like surrender. The market square is a workplace for stallholders, not a studio backdrop, and that difference governs every word. The conclusion argues that consent in street photography is a spoken genre with learnable moves. Therefore photographers should rehearse the request as carefully as the exposure, honour the first no without negotiation, and return the image to the person who lent their face.",
+      "keywords": [
+        "street photography",
+        "English consent",
+        "portrait",
+        "market square",
+        "politeness"
+      ],
+      "code": "YxF9hJikRqqQ"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "volunteer-guide-english-museum-touch-tour-blind-visitors.json",
+      "reasons": [
+        "title too similar to published 'english-museum-label-local-craft-global-visitors' (title word overlap 55%/26%, must be under 50%; shared words: ['a', 'english', 'for', 'museum', 'on', 'visitors']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: volunteer-guide-english-museum-touch-tour-blind-visitors | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'english-museum-label-local-craft-global-visitors' (title word overlap 55%/26%, must be under 50%; shared words: ['a', 'english', 'for', 'museum', 'on', 'visitors']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94114,
+  "batch_inbox_bytes": 189704,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-GXL2ENpwrQGF",
+    "Dragonfly-BOcdN1jBrsRx",
+    "Dragonfly-YxF9hJikRqqQ"
+  ]
 }
