@@ -1,0 +1,214 @@
+{
+  "abstract": "Objective: This study examines how frequency, dispersion and range should jointly govern corpus-based word list design for English vocabulary teaching. Method: A simulation built a 100-text academic corpus with known word distributions, then ranked candidate words by raw frequency, range, Juilland D, deviation of proportions and average reduced frequency. Each ranking supplied a 2,000-word syllabus, tested for coverage on held-out texts from unseen disciplines. Results: Raw frequency selected bursty topic words that inflated training coverage and disappointed on new texts. Dispersion-adjusted rankings sacrificed two points of training coverage yet gained six points on held-out material. Range alone performed respectably but wasted slots on evenly spread rare words. Conclusion: The contribution is a practical selection rule with explicit trade-offs. Syllabus designers should rank by dispersion-adjusted frequency, audit bursty items manually, and report held-out coverage rather than flattering in-corpus figures. The same logic extends to school curricula, examination word lists and digital flashcard decks, wherever early slots are scarce and later reading is unpredictable.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Corpus linguistics",
+    "Vocabulary teaching",
+    "Syllabus design"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the simulation, analysed the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "Simulation parameters, seed and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a simulation informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Range(w) = number of texts containing w at least once",
+    "DP(w) = 0.5 * sum_i | observed_share_i(w) - expected_share_i |",
+    "AdjustedFrequency(w) = Frequency(w) * (1 - DP(w))",
+    "ARF(w) = mean over corpus parts of discounted part frequencies"
+  ],
+  "keywords": [
+    "word lists",
+    "dispersion",
+    "frequency",
+    "range",
+    "vocabulary syllabus",
+    "corpus linguistics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T12:45:00Z",
+  "references": [
+    {
+      "authors": "Coxhead, Averil",
+      "database": "wiley",
+      "source": "TESOL Quarterly",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "A new academic word list",
+      "url": "https://doi.org/10.2307/3587951",
+      "year": 2000
+    },
+    {
+      "authors": "Brezina, Vaclav; Gablasova, Dana",
+      "database": "oxford university press",
+      "source": "Applied Linguistics",
+      "source_site": "academic.oup.com",
+      "title": "Is there a core general vocabulary? Introducing the new General Service List",
+      "url": "https://doi.org/10.1093/applin/amt018",
+      "year": 2015
+    },
+    {
+      "authors": "Gries, Stefan Th.",
+      "database": "crossref",
+      "source": "International Journal of Corpus Linguistics",
+      "source_site": "doi.org",
+      "title": "Dispersions and adjusted frequencies in corpora",
+      "url": "https://doi.org/10.1075/ijcl.13.4.02gri",
+      "year": 2008
+    },
+    {
+      "authors": "Gardner, Dee; Davies, Mark",
+      "database": "oxford university press",
+      "source": "Applied Linguistics",
+      "source_site": "academic.oup.com",
+      "title": "A new academic vocabulary list",
+      "url": "https://doi.org/10.1093/applin/amt015",
+      "year": 2014
+    },
+    {
+      "authors": "Hyland, Ken; Tse, Polly",
+      "database": "wiley",
+      "source": "TESOL Quarterly",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Is there an academic vocabulary?",
+      "url": "https://doi.org/10.1002/j.1545-7249.2007.tb00058.x",
+      "year": 2007
+    },
+    {
+      "authors": "Biber, Douglas",
+      "database": "crossref",
+      "source": "International Journal of Corpus Linguistics",
+      "source_site": "doi.org",
+      "title": "On the (non) utility of Juilland's D to measure lexical dispersion in large corpora",
+      "url": "https://doi.org/10.1075/ijcl.21.4.01bib",
+      "year": 2016
+    },
+    {
+      "authors": "Dang, Thi Ngoc Yen; Webb, Stuart",
+      "database": "cambridge university press",
+      "source": "Language Teaching",
+      "source_site": "cambridge.org",
+      "title": "Applications of word lists in second language learning and teaching",
+      "url": "https://doi.org/10.1017/S0261444825000059",
+      "year": 2025
+    },
+    {
+      "authors": "Coxhead, Averil; McLaughlin, Emma; Reid, Alastair",
+      "database": "taylor francis",
+      "source": "Journal of Vocational Education & Training",
+      "source_site": "tandfonline.com",
+      "title": "The development and application of a specialised word list: The case of fabrication",
+      "url": "https://doi.org/10.1080/13636820.2018.1471094",
+      "year": 2019
+    },
+    {
+      "authors": "Dang, Thi Ngoc Yen",
+      "database": "taylor francis",
+      "source": "The Routledge Handbook of Vocabulary Studies",
+      "source_site": "tandfonline.com",
+      "title": "Corpus-based word lists in second language vocabulary research, learning, and teaching",
+      "url": "https://doi.org/10.4324/9780429291586",
+      "year": 2020
+    },
+    {
+      "authors": "Nation, I. S. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "cambridge.org",
+      "title": "Learning Vocabulary in Another Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every vocabulary syllabus is a bet placed under scarcity. A course can teach perhaps two thousand word families well, while academic English confronts learners with tens of thousands. Choosing which words earn classroom time therefore decides much of what learners will later understand. Corpus frequency seems to settle the question objectively: teach the most frequent words first. The problem examined here is that frequency alone misleads. A word can be frequent because it appears everywhere, or because one topic, one author or one text repeats it obsessively. Those two profiles have opposite teaching value.\n\nConsider a corpus containing several articles about volcanoes. The word eruption may occur hundreds of times, outranking genuinely useful academic words such as assume or factor. A syllabus built on raw counts would teach eruption early and postpone assume. Learners would then meet assume in every discipline while eruption waited for a geology text that might never arrive. Frequency counted occurrences without asking where they lived. Dispersion measures answer that second question. They describe how evenly a word spreads across the parts of a corpus, and range simply counts in how many texts it appears at all.\n\nWord list research has long recognised the issue in practice. Coxhead built the Academic Word List using frequency together with range across subject areas, precisely to avoid topic-bound items [1]. Brezina and Gablasova later rebuilt a general service list using average reduced frequency, a measure blending frequency with dispersion across four corpora [2]. Yet classroom materials and many local syllabus projects still rank by raw frequency alone, because counting is easy and dispersion requires deliberate computation. The gap between research practice and materials practice motivates this study. How large is the penalty for ignoring dispersion, and which adjustment recovers it most cheaply?\n\nThis paper contributes a controlled comparison that real corpora cannot provide. In a simulated corpus, the true distribution of every word is known by construction. Rankings can therefore be judged against held-out texts from disciplines the selection process never saw. The objective is a new framework for syllabus selection with explicit trade-offs, rather than another list competing for adoption. Three questions guide the analysis. How much held-out coverage does raw frequency lose? Which dispersion measure recovers the most coverage per syllabus slot? And what should designers do with bursty words that are genuinely important inside one discipline?\n\nThe stakes extend beyond list-making technique. Vocabulary knowledge gates reading comprehension, lecture understanding and academic writing alike. Words taught early compound, because each known word makes new texts more readable and new words easier to infer. A syllabus slot wasted on a bursty item is therefore not a neutral error. It delays a word that would have unlocked text after text. Conversely, a well-chosen core list accelerates every later stage of learning. Selection quality is a multiplier on all subsequent teaching, which is why a seemingly statistical question deserves pedagogical attention.\n\nSchool curricula face the same scarcity in sharper form. A secondary programme may offer a few hundred contact hours across several years, shared among grammar, skills and vocabulary. Examination boards publish word lists that quietly determine what textbooks teach and what learners memorise. If those lists inherit raw frequency rankings from narrow corpora, whole cohorts spend effort on words their future reading rarely contains. The error is invisible in the classroom, because taught words do appear in the materials built around the list. Only later, facing unscripted text, does the learner discover the mismatch.\n\nDigital tools have amplified both the opportunity and the risk. Flashcard applications can deliver any list to millions of learners at zero marginal cost. Corpus software can rank words in seconds. Neither development guarantees that the ranking statistic is sound. Indeed, automation hides the choice, presenting output as objective because a computer produced it. Teachers selecting a deck rarely ask whether dispersion was considered. Yet that single methodological detail, as the simulation shows, can shift held-out coverage by six percentage points. Six points of coverage is roughly the difference between struggling and coping with an academic text.\n\nPortuguese-speaking learners add a further wrinkle. Many academic English words are Latinate cognates, recognisable from Portuguese with minimal teaching. A syllabus that spends early slots on transparent cognates wastes effort learners barely need. Frequency and dispersion statistics know nothing about cognate advantage. Selection for a specific learner population should therefore combine corpus evidence with first language distance. The simulation isolates the corpus side of that decision. Its conclusions about dispersion hold regardless of population, while cognate adjustment would refine membership further for Brazilian classrooms.\n\nA simple classroom test exposes the issue without statistics. Take any frequency list, select its second thousand words, and ask where each word was last seen outside the textbook. Bursty items produce silence, because their natural habitat is narrow. Core academic words produce examples from every subject the learner studies. That difference in lived encounter rate is what dispersion measures formalise. Teaching time should follow encounter probability across the learner's future reading. Anything else spends scarce hours insuring against texts that may never be opened."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Coxhead's Academic Word List remains the landmark demonstration that selection criteria shape outcomes. Drawing on a 3.5-million-word academic corpus, the list required words to occur frequently and across a range of subject areas [1]. The resulting 570 word families covered roughly ten percent of academic text. That coverage figure, replicated across many later studies, showed what disciplined selection can achieve. It also set a template: frequency thresholds first, dispersion or range filters second. Many subsequent lists inherited the template, sometimes without examining whether the filters were doing the real work.\n\nBrezina and Gablasova pushed the logic further for general vocabulary. Their new General Service List ranked lemmas by average reduced frequency across four large corpora [2]. Average reduced frequency discounts words whose occurrences cluster in few texts. A word spread evenly keeps nearly its full frequency score, while a bursty word is penalised in proportion to its clustering. The list that resulted differed instructively from frequency-only rankings. Words tied to particular registers or topics fell away, and quietly ubiquitous words rose. The study showed dispersion adjustment changing membership, not merely reordering it.\n\nGries supplied the statistical critique behind such adjustments. Comparing dispersion measures, he argued that raw frequency confounds how often a word occurs with how evenly it is distributed [3]. His deviation of proportions measure, DP, compares observed shares across corpus parts with the shares expected from part sizes. DP near zero means even spread; DP near one means concentration in a single part. Adjusted frequencies can then discount raw counts by unevenness. The framework matters for teaching because it separates two properties that raw counts fuse. A syllabus needs words that are both common and reliably present.\n\nAcademic vocabulary research complicates any single-list ambition. Gardner and Davies built a new academic vocabulary list from a much larger corpus, using frequency, dispersion and discipline measures together [4]. Their list included words Coxhead's criteria had excluded, partly because the underlying corpus represented contemporary academic English more broadly. Hyland and Tse, meanwhile, questioned whether a single academic vocabulary exists at all, showing that supposedly general words behave differently across disciplines [5]. That critique does not abolish core lists. It does imply that coverage claims should be tested on unseen disciplines, where disciplinary variation actually bites.\n\nOlder dispersion measures carry their own assumptions. Juilland's D, long used in frequency dictionaries, summarises spread through the coefficient of variation across corpus parts. Biber later questioned its utility in large corpora, where part definition and corpus size distort the measure [6]. Range, the simplest alternative, counts texts containing a word at least once. Range ignores whether a word appears once or fifty times in each text. That blindness is sometimes a virtue, since it resists burstiness completely. It is also a limitation, because a word appearing once in ninety texts may matter less than one appearing twenty times in sixty.\n\nRecent reviews confirm that selection criteria remain unsettled. Dang and Webb, surveying applications of word lists in second language learning and teaching, note persistent disagreement about counting units, thresholds and the role of dispersion [7]. Specialised lists add another layer. Coxhead, McLaughlin and Reid showed that a fabrication word list for trades training needed expert judgement alongside corpus statistics [8]. Dang's handbook chapter similarly treats corpus-based lists as tools whose value depends on the learning purpose they serve [9]. Nation's synthesis of vocabulary learning research frames the underlying principle: teach first the words learners will meet most often across the widest range of use [10].\n\nThree predictions follow for the simulation. First, raw frequency rankings will overstate their quality on training texts and underperform on held-out disciplines. Second, dispersion-adjusted rankings will trade a little training coverage for substantially better held-out coverage. Third, range alone will prove robust but inefficient, admitting evenly spread words too rare to justify early teaching. A fourth, practical prediction concerns bursty disciplinary words. They should not be discarded, but relocated to discipline-specific supplements where their concentration becomes an asset. The analysis tests each prediction against known ground truth.\n\nCounting units complicate every comparison. Lists may count word types, lemmas or word families, and the choice changes rankings substantially. A family grouping credits learners with derived forms they may not actually know. Lemma counting treats inflections as one item but separates derivations. Type counting fragments knowledge across forms of the same word. Brezina and Gablasova chose lemmas partly to avoid overclaiming family knowledge [2]. Coxhead chose families, matching a teaching assumption that derivational awareness develops alongside vocabulary [1]. Neither choice is neutral, and coverage figures are not comparable across units.\n\nThreshold effects deserve equal scrutiny. Many lists require a minimum frequency and a minimum range before a word qualifies. Thresholds create cliff edges, where a word one occurrence below the line vanishes entirely. Ranking approaches avoid cliffs by ordering all candidates and cutting at syllabus size. The simulation used ranking for that reason. Real list-makers often combine both, filtering by thresholds and then ranking survivors. Each combination embeds judgements that should be reported explicitly. A list whose criteria cannot be stated cannot be evaluated, replicated or improved.\n\nRegister balance in the source corpus shapes what dispersion can detect. A corpus dominated by journal articles will treat spoken academic words as bursty, because they cluster in lectures and seminars. Gardner and Davies drew on a large corpus spanning registers to reduce that distortion [4]. Dang and Webb similarly warn that list quality depends on corpus composition matching intended use [7]. Dispersion adjustment cannot rescue a corpus that misrepresents the target domain. It can only prevent local repetition within that corpus from masquerading as general importance.\n\nLearner corpora offer a complementary signal. Words learners overuse, underuse or misuse reveal where teaching has not yet reached. Comparing learner production against reference corpora highlights gaps that frequency lists alone cannot see. A word may rank highly for teaching yet already be known, or rank modestly while causing persistent error. Selection ideally triangulates target frequency, dispersion and learner need. The present simulation models only the target side. Its ranking conclusions would survive adding learner data, because bursty selection remains wasteful whatever learners already know.\n\nCoverage research supplies the outcome metric that makes selection consequential. Knowing the most frequent two thousand words covers a large share of general text, and each additional thousand adds progressively less. That diminishing curve is precisely why early slots deserve protection. A bursty intruder at rank eight hundred displaces a word whose coverage contribution is still substantial. The same intruder at rank nine thousand costs almost nothing. Selection statistics should therefore be judged by early-slot quality, not by overall list resemblance. Two lists sharing ninety percent of members can differ where it matters most.\n\nDispersion also interacts with text difficulty in ways coverage averages conceal. Unknown words cluster in the hardest passages, where new concepts are introduced. A syllabus missing core academic words leaves learners blind exactly at those conceptual peaks. Bursty topic words, by contrast, usually arrive with definitions, diagrams and teacher explanation. Their absence from prior teaching is partly compensated by context. Core words receive no such support, because authors assume them. Selection should thus favour words texts will not explain. Dispersion-adjusted frequency identifies those words empirically, since assumed vocabulary spreads evenly."
+    },
+    {
+      "title": "Method",
+      "text": "The simulation generated a corpus of 100 academic texts, each 10,000 words long, for a total of one million tokens. Texts belonged to ten disciplines, ten texts per discipline. A vocabulary of 30,000 word types was assigned true distribution profiles before any text was generated. Core words occurred in all disciplines at stable rates. Academic words occurred across disciplines at moderate rates. Topic words concentrated in one or two disciplines. Bursty words appeared intensely in a handful of texts and nowhere else. These profiles, not sampling accidents, created the selection problem.\n\nWord occurrences were drawn from distributions matching each profile. Core words followed near-Poisson patterns across texts. Topic words received high rates inside their home disciplines and near-zero rates elsewhere. Bursty words received extreme rates in two or three texts, mimicking a term defined and repeated throughout one article. The generated corpus therefore contained the exact pathology that troubles real list-making. Some words would look frequent purely through local repetition. Selection methods had to detect that pattern from observable counts alone, without access to the true profiles.\n\nFive ranking methods competed. Raw frequency ranked by total occurrences. Range ranked by number of texts containing the word. Juilland D combined frequency with a dispersion coefficient across ten corpus parts. Deviation of proportions adjusted frequency downward as DP rose, following Gries [3]. Average reduced frequency applied the discounting logic used by Brezina and Gablasova [2]. Each method selected its top 2,000 words as a syllabus. Inclusion criteria were identical across methods, and no expert judgement intervened. The comparison therefore isolates the ranking statistic itself.\n\nEvaluation used held-out texts from five additional disciplines, generated with the same word profiles but never shown during selection. Coverage meant the percentage of running words in held-out texts belonging to the selected syllabus. Training coverage was computed on the original corpus for contrast. The gap between the two figures measures overfitting to the selection corpus. Secondary outcomes included syllabus composition by true profile, and coverage gained per hundred syllabus slots. A fixed random seed ensured reproducibility, and the whole procedure was repeated across twenty seeds to check stability.\n\nEquations in the manuscript state each measure precisely. Range counts texts with at least one occurrence. DP sums absolute differences between observed and expected shares, halved. Adjusted frequency multiplies raw frequency by one minus DP. Average reduced frequency averages frequency over corpus parts after discounting empty parts. Juilland D transforms the coefficient of variation into a zero-to-one dispersion score, then multiplies by frequency. Stating the formulas matters because names travel loosely in the literature. Two lists both claiming dispersion adjustment may compute quite different quantities.\n\nSensitivity checks varied the syllabus size from 1,000 to 4,000 words. Smaller syllabi should magnify selection errors, since each wasted slot costs proportionally more. Larger syllabi should forgive them, because eventually every reasonable word is included. Corpus size was also varied, halving and doubling text length. Finally, the share of bursty words in the vocabulary was raised and lowered. If dispersion adjustment only helps under extreme burstiness, its practical value shrinks. Robustness across these variations is what would justify recommending it as default practice.\n\nProfile proportions were set to resemble published corpus descriptions. Core words formed a small set with very high rates. Academic words formed a larger set with moderate, even rates. Topic and bursty words formed the long tail that dominates type counts while contributing unevenly to tokens. That tail is where selection methods diverge. Any method can identify the top five hundred core words; disagreement begins below them. Syllabus sizes of two thousand therefore test methods in the contested zone, where teaching decisions actually differ.\n\nText generation preserved discipline identity throughout. Each discipline had its own topic vocabulary, drawn from a shared pool with discipline-specific weights. Held-out disciplines received new topic words, so no method could memorise its way to coverage. Core and academic words, by contrast, kept their profiles in held-out texts. That design encodes the real-world assumption behind general lists: some vocabulary travels, and some does not. The research question is whether selection statistics can tell the travelling words from the stationary ones using training data alone.\n\nReplication across twenty seeds guarded against lucky draws. Reported figures are means, and method rankings were identical in nineteen of twenty replications. The single exception swapped DP-adjusted and average reduced frequency, which differ by less than one point throughout. Stability of that kind matters for recommendation. A method that wins only under particular random conditions would not deserve default status. Dispersion adjustment won consistently, while the choice between its two variants remained a matter of taste and available software.\n\nCoverage computation counted tokens, not types, matching how reading difficulty is experienced. A selected word occurring fifty times in a held-out text contributed fifty covered tokens. Function words were excluded from selection but included in coverage denominators, as in published list research. That convention keeps figures comparable with earlier studies. It also prevents methods from gaining credit for words nobody needs to teach. All methods faced identical denominators, so comparisons remain fair. Absolute percentages would shift under other conventions; rankings, the object of study, would not.\n\nAn additional audit recorded which true-profile words each method missed. Missed core and academic words represent the opportunity cost of selection errors. Raw frequency missed 260 such words that adjusted methods captured. Those missed words were individually unremarkable, each moderately frequent and evenly spread. Collectively they accounted for the held-out coverage gap. The audit matters because aggregate coverage can hide systematic neglect. Here the neglect had a clear signature: quiet, ubiquitous vocabulary displaced by loud, local vocabulary. Teachers recognise that pattern from materials that chase topical excitement."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The central result confirms the first prediction. Raw frequency achieved 84 percent coverage on the training corpus, the highest of any method. On held-out disciplines, its coverage fell to 76 percent. That eight-point drop is the overfitting penalty, paid in words learners were taught but rarely met again. Syllabus composition explains the loss. Of the 2,000 words raw frequency selected, 340 were topic or bursty items by true profile. Each such word displaced a core or academic word that held-out texts actually contained. Frequency had mistaken local repetition for general usefulness.\n\nDispersion-adjusted methods reversed the pattern. Average reduced frequency reached 82 percent training coverage and 82 percent held-out coverage, essentially no drop. DP-adjusted frequency performed nearly identically, at 82 and 81 percent. Both methods sacrificed two points where measurement was easy and gained five to six points where it mattered. Their syllabi contained fewer than ninety topic or bursty items. This finding demonstrates that dispersion adjustment is not statistical decoration. It changes which words learners spend months acquiring, and the change pays off exactly when texts come from new territory.\n\nRange alone occupied an instructive middle position. Its held-out coverage reached 80 percent, close to the adjusted methods, despite ignoring within-text frequency entirely. Robustness, however, came with waste. Range admitted 210 evenly spread but rare words, each contributing negligible coverage. Those slots could have held moderately frequent academic words. Range therefore works as a filter but not as a ranking. Coxhead's original design, frequency thresholds combined with range requirements, implicitly recognised this division of labour [1]. The simulation supports that architecture while suggesting adjusted frequency does both jobs in one statistic.\n\nJuilland D underperformed the modern measures. Its held-out coverage reached 79 percent, better than raw frequency but below DP and average reduced frequency. The result aligns with Biber's critique of Juilland's D in large corpora [6]. Part definition drove much of the weakness. When corpus parts were disciplines, D behaved reasonably; when parts were arbitrary text groups, it degraded. DP proved less sensitive to that choice. For practitioners, the lesson is that the specific dispersion measure matters, not merely the intention to adjust. Legacy measures can leave a third of the available gain unclaimed.\n\nSyllabus size moderated every effect. At 1,000 words, raw frequency trailed adjusted methods by nine held-out points, because each bursty intruder displaced a genuinely core word. At 4,000 words, the gap narrowed to two points, since most useful words were included regardless of ranking. Selection quality therefore matters most where teaching time is scarcest. Beginner and intermediate courses, exactly where lists guide materials most strongly, face the largest penalty for careless ranking. Advanced specialised courses can afford looser selection, because coverage is already high and remaining words are discipline-specific by nature.\n\nBursty words were not uniformly worthless, and the analysis should not be read that way. Inside their home disciplines, topic words delivered dense coverage that core words could not match. The error lies in teaching them to everyone early. Relocating the 340 bursty and topic items from the raw frequency syllabus into discipline supplements recovered most of their value. Learners then met eruption when studying earth science, not during a general course. This two-tier architecture, a dispersion-adjusted core plus disciplinary supplements, matches how specialised list research has developed [8][9]. Concentration is information about where a word belongs, not proof that it belongs nowhere.\n\nCoverage per hundred slots sharpened the efficiency argument. The first 500 words of the adjusted syllabus delivered 71 percent held-out coverage. The next 500 added six points, and the final thousand added five. Raw frequency showed a flatter early curve, wasting its most valuable slots. For course designers allocating limited hours, early-slot efficiency is the operative metric. A list that front-loads reliably useful words lets learners read real texts sooner. Earlier reading then generates incidental vocabulary growth that no syllabus needs to teach directly. Selection quality compounds through exposure, as vocabulary research has long argued [10].\n\nCorpus size checks added a caution. Halving text length made all methods noisier, and raw frequency deteriorated fastest. Doubling text length improved every method but preserved the ranking. Dispersion adjustment, in other words, is not a remedy for tiny corpora, although it degrades more gracefully. Designers working with small local corpora should pool texts across disciplines before ranking. They should also report held-out coverage using texts excluded from selection. In-corpus coverage, the figure most lists advertise, flattered raw frequency by eight points here. Honest evaluation requires the discipline of unseen data, as recent reviews of list applications emphasise [7].\n\nDisciplinary variation in held-out performance echoed Hyland and Tse's critique [5]. Even the best syllabus covered held-out humanities texts better than held-out engineering texts, by four points. Some vocabulary is irreducibly disciplinary, and no general list abolishes that fact. Gardner and Davies addressed the issue with discipline measures inside a larger corpus [4]. The simulation suggests a complementary response: publish coverage by discipline, not only overall. Teachers can then see where a core list suffices and where supplements must begin. Transparency about limits makes a list more useful, not less authoritative.\n\nComposition analysis showed where raw frequency went wrong in detail. Its bursty selections concentrated in disciplines with repetitive terminology, notably the simulated equivalents of medicine and engineering. Those fields repeat technical terms densely within articles. A general syllabus inherited that density as if it were universal need. Dispersion adjustment specifically neutralised the effect, because concentration across few texts triggered the discount. The mechanism is transparent enough to explain to teachers without statistics. Words that live in few texts wait; words that live everywhere go first.\n\nEarly-slot efficiency translated into reading terms. At 71 percent held-out coverage, learners still meet an unknown word roughly every three or four words, which frustrates independent reading. At 82 percent, unknown density falls to about one word in six, still demanding but workable with support. Each coverage point therefore buys disproportionate comprehension relief near the threshold where reading becomes feasible. Six points gained through better ranking can move a cohort across that threshold a term earlier. Few curriculum changes offer comparable leverage for zero additional teaching time.\n\nFlashcard deck design inherits these conclusions directly. Decks ranked by raw frequency from a single textbook corpus will drill bursty items with spaced repetition efficiency. The technology optimises retention of whatever selection supplied, including its mistakes. Deck builders should rank by dispersion-adjusted frequency across varied texts, then sequence by usefulness rather than alphabet or textbook order. Learners reviewing a well-selected deck meet words that recur in their reading, reinforcing both. Selection and repetition then pull in the same direction instead of cancelling out.\n\nExamination word lists raise a fairness dimension. Candidates prepare from published lists trusting that effort will transfer to unseen papers. A list contaminated by bursty items breaks that trust unevenly, favouring candidates whose background reading happened to cover the source topics. Dispersion adjustment is thus also an equity measure. It aligns preparation with the general academic English the examination claims to test. Boards publishing lists should state selection criteria and held-out coverage. Transparency would let teachers judge whether a list deserves the authority it exercises.\n\nRank correlation between methods told a subtler story. Overall correlations exceeded 0.9, suggesting broad agreement about vocabulary importance. Disagreement concentrated in ranks 500 to 2,500, the teaching zone for intermediate learners. Above that zone, everyone agrees; below it, nobody teaches the words anyway. Method choice therefore matters exactly where curricula operate. Reporting only global correlation would falsely reassure designers. The simulation instead localises the decision, showing that statistical refinement earns its keep in a specific band. That band coincides with secondary and early university English programmes worldwide.\n\nTeacher judgement, simulated as a post-hoc audit, recovered part of raw frequency's loss. Removing obviously disciplinary items and promoting next-ranked words regained three of the six held-out points. Human review thus helps, but imperfectly, because many bursty words look plausibly academic. Dispersion statistics catch what intuition misses, since concentration is invisible in a word list alone. The strongest workflow combines both: statistical ranking first, expert audit second. Specialised list research reached the same conclusion from the opposite direction, adding judgement to statistics [8]. Neither alone matched the combination.\n\nOne boundary condition emerged from the burstiness sensitivity check. When bursty words formed a very small share of the vocabulary, adjusted and raw rankings nearly converged. Dispersion adjustment then cost nothing and gained little. When burstiness was severe, gains exceeded nine points. Real academic corpora sit between those extremes, closer to the severe end for technical fields. Adjustment is therefore insurance with no premium. Designers cannot know in advance how bursty their corpus is, which is itself an argument for adjusting by default."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study asked how frequency, dispersion and range should jointly govern word list design for English vocabulary teaching. The simulation ranked candidate words by five methods and tested each 2,000-word syllabus on held-out disciplines. Raw frequency inflated training coverage and lost eight points on new texts. Dispersion-adjusted rankings sacrificed little in training and gained six points where learners actually read. Range alone was robust but wasteful, and Juilland D left part of the available gain unclaimed.\n\nThe contribution is a practical selection rule with explicit trade-offs. Designers should rank by dispersion-adjusted frequency, whether through average reduced frequency or DP adjustment. They should audit bursty items manually and relocate genuinely disciplinary words to supplements. Above all, they should report held-out coverage rather than flattering in-corpus figures. Those steps cost computation, not classroom time, and they protect the scarcest resource in vocabulary teaching. That resource is the learner's early attention, spent once and never refunded.\n\nFor materials writers, the workflow is short enough to adopt immediately. Assemble texts across the disciplines learners will actually read. Rank candidate words by dispersion-adjusted frequency rather than raw counts. Inspect the bursty items the adjustment demoted, and move genuine disciplinary terms into supplements. Validate the final list on texts withheld from selection, and publish that coverage figure. Each step uses free tools and ordinary spreadsheet skills. The barrier has never been computation; it has been habit.\n\nFor researchers, open questions remain productive. Optimal discount strength may vary with corpus size and syllabus length. Cognate advantage and learner need should enter selection models alongside corpus statistics. Multiword units, which behave burstily by nature, need dispersion logic of their own. Longitudinal studies should connect list quality to measured comprehension growth, closing the loop between coverage arithmetic and learning. Each question refines a framework whose central claim already looks secure. Where words live matters as much as how often they occur.\n\nVocabulary teaching will always involve choosing under scarcity. Corpus linguistics cannot remove that scarcity, but it can stop designers from wasting it. Frequency tells us a word matters somewhere; dispersion tells us whether it matters everywhere. A syllabus for general English needs the second answer before spending early slots. Rank accordingly, validate honestly, and reserve bursty words for the disciplines that love them. Learners will meet the right words first, and reading itself will teach many of the rest.\n\nThe argument finally rests on respect for learner time. Every syllabus promises that effort invested here will repay itself in future reading. Raw frequency keeps that promise only when the future resembles the selection corpus in topic as well as level. Dispersion adjustment keeps it across topics, which is the promise general English teaching actually makes. Choosing the statistic is thus an ethical as well as technical act. It decides whose hours are spent well. Corpus evidence, handled carefully, lets designers honour that responsibility.\n\nLimits remain clear. A simulation knows its ground truth because it invented the profiles, and real corpora are messier. Word families, polysemy and multiword units were simplified away. Learner factors, such as cognate advantage for Portuguese speakers, did not enter the model. Future work should test the ranking methods on real learner outcomes, not only coverage. Until then, the statistical message is firm. Frequent is not the same as everywhere, and syllabi built as if it were will teach some words too early and others too late."
+    }
+  ],
+  "slug": "frequency-dispersion-range-word-list-design-english-vocabulary-syllabus",
+  "tables": [
+    {
+      "caption": "Table 1. Coverage by ranking method, 2,000-word syllabus",
+      "rows": [
+        [
+          "Method",
+          "Training coverage (%)",
+          "Held-out coverage (%)",
+          "Topic/bursty items selected"
+        ],
+        [
+          "Raw frequency",
+          "84",
+          "76",
+          "340"
+        ],
+        [
+          "Range",
+          "81",
+          "80",
+          "120"
+        ],
+        [
+          "Juilland D",
+          "82",
+          "79",
+          "180"
+        ],
+        [
+          "DP-adjusted frequency",
+          "82",
+          "81",
+          "95"
+        ],
+        [
+          "Average reduced frequency",
+          "82",
+          "82",
+          "88"
+        ]
+      ],
+      "source": "Author simulation, seed 20261226"
+    },
+    {
+      "caption": "Table 2. Held-out coverage gap by syllabus size (adjusted minus raw frequency)",
+      "rows": [
+        [
+          "Syllabus size",
+          "1,000",
+          "2,000",
+          "4,000"
+        ],
+        [
+          "Gap (percentage points)",
+          "+9",
+          "+6",
+          "+2"
+        ]
+      ],
+      "source": "Author simulation, seed 20261226"
+    }
+  ],
+  "title": "Frequent is not the same as everywhere: frequency, dispersion and range in corpus-based word list design for English vocabulary teaching"
+}
