@@ -1,78 +1,66 @@
 {
   "approved": [
     {
-      "slug": "adjective-order-subjectivity-restrictiveness-length-english-noun-phrase",
-      "title": "Big red ball: adjective order, subjectivity and restrictiveness in English",
+      "slug": "l-vocalization-dark-l-coda-english-dialects-speech",
+      "title": "When L melts into a vowel: dark L, vocalization and coda change in English dialects",
       "discipline": "English",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:36:00Z",
-      "published_long": "26 December 2026, 20:36 UTC (GMT)",
-      "abstract": "The objective of this review is to explain English adjective ordering preferences, such as big red ball over red big ball, and the conditions under which those preferences weaken or reverse. The method combines grammatical description, corpus analysis, and experimental research on speaker judgements. The evidence shows that the classroom hierarchy of opinion, size, age, shape, colour, origin, material, and purpose is a strong default rather than an exceptionless law. Semantic subjectivity explains the shape of that hierarchy, because evaluative adjectives scope over the whole description while classifying adjectives combine closely with the noun. Restrictiveness and information structure can license reversal in contrastive contexts. Length, frequency, and collocation bias close cases where semantic classes are similar. The conclusion is a three-factor model of English adjective order. This model contributes gradient predictions that list-based teaching cannot make, and it gives learners a default sequence together with principled reasons for departure in real usage.",
+      "published_at": "2026-12-26T20:45:00Z",
+      "published_long": "26 December 2026, 20:45 UTC (GMT)",
+      "abstract": "The objective of this research is to explain when English dark L loses its tongue-tip contact and becomes vowel-like, and why that change spreads unevenly across dialects, words and speakers. The method combines articulatory description, acoustic evidence, dialect comparison and synthesis of sociophonetic research on coda laterals. The findings show that L-vocalization is neither careless mumbling nor a sudden replacement of one sound by another. A gradual weakening of the coronal gesture, already present in dark L, crosses a perceptual threshold in favourable positions such as word-final and preconsonantal codas. Vowel quality, following consonants, morphology, frequency and social identity all modulate the outcome. Listeners recover the intended word from residual cues including vowel colour, duration and context. The conclusion is that English L-vocalization reveals how gradient articulation becomes categorical change. This account contributes a unified explanation for dialect variation, spelling pronunciation, learner difficulty and the future of coda consonants in English.",
       "keywords": [
-        "adjective order",
-        "subjectivity",
-        "noun phrase",
-        "restrictiveness",
-        "English grammar",
-        "corpus linguistics"
+        "L-vocalization",
+        "dark L",
+        "English phonology",
+        "coda consonants",
+        "dialect variation",
+        "sociophonetics"
       ],
-      "code": "rzmeA8NS7KOH"
+      "code": "9RwbcKlGAwxh"
     },
     {
-      "slug": "schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech",
-      "title": "The vanishing vowel: schwa syncope, frequency and predictability in English speech",
+      "slug": "neg-raising-negation-scope-opinion-predicates-english-interpretation",
+      "title": "Negation in the wrong clause: neg-raising, opinion predicates and scope in English",
       "discipline": "English",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:36:00Z",
-      "published_long": "26 December 2026, 20:36 UTC (GMT)",
-      "abstract": "The objective of this review is to explain when English schwa syncope occurs, what blocks it, and how listeners recover words whose unstressed vowel has vanished. The method combines corpus evidence, acoustic measurement, perception research, and pedagogical description of connected English speech. The evidence shows that syncope is neither a categorical deletion rule nor careless slurring. Phonotactic legality defines where consonants may meet, lexical frequency and contextual predictability bias how often deletion happens, and gradient phonetic detail decides whether a particular token retains a measurable vowel. Listeners recover reduced words through stored variants, residual consonant cues, and sentence context working together. Register and speech rate shift the balance, so the same speaker restores vowels under emphasis and removes them in fluent conversation. The conclusion is a layered model of English schwa syncope. This model contributes testable predictions for acquisition, bilingual speech, listening instruction, and speech recognition, and it explains why spelling preserves vowels that ordinary pronunciation routinely compresses or removes entirely.",
+      "published_at": "2026-12-26T20:45:00Z",
+      "published_long": "26 December 2026, 20:45 UTC (GMT)",
+      "abstract": "The objective of this research is to explain why a negative word placed beside an opinion verb in English is so often understood inside the clause that follows it. The method combines close analysis of constructed minimal pairs, comparison with negation inside subordinate clauses, and synthesis of syntactic, semantic and experimental evidence. The findings show that neg-raising is neither free movement of negation nor a mere politeness habit. A restricted class of predicates such as think, believe, seem and want licenses the shifted reading, while factive and manner-of-speaking verbs resist it. Excluded-middle inferences, parenthetical behaviour, polarity licensing and responses to denial all reveal a layered interpretation. Speakers first process the literal higher negation, then strengthen it toward the stronger lower reading when context supports that step. The conclusion is that English neg-raising emerges from an interaction between lexical meaning, scalar strengthening and discourse management. This account contributes a unified explanation for classroom grammar, translation choices and the processing cost of apparently misplaced negation.",
       "keywords": [
-        "schwa syncope",
-        "vowel deletion",
-        "connected speech",
-        "lexical frequency",
-        "predictability",
-        "English phonology"
+        "neg-raising",
+        "negation scope",
+        "opinion predicates",
+        "excluded middle",
+        "English semantics",
+        "pragmatic strengthening"
       ],
-      "code": "mldLmxoNsFxt"
+      "code": "1wbISs1HrL5G"
     }
   ],
   "rejected": [
     {
-      "file": "english-lost-luggage-claim-forms-airport-compensation.json",
+      "file": "backchannel-continuers-mm-hm-listener-responses-english-conversation.json",
       "reasons": [
-        "already published as Dragonfly-TKlDqde0GgUQ; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "modal-perfect-must-have-should-have-counterfactuality-english.json",
-      "reasons": [
-        "theme already published or too similar to published 'english-modal-verbs-obligation-advice-possibility-workplace-messages' title 'Must, Should, Might and Could: Modal Verbs for Obligation, Advice and Possibility in English Workplace Messages' (title word overlap 62%/33%, must be under 40%; shared words: ['english', 'might', 'modal', 'must', 'should']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98.5/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: modal-perfect-must-have-should-have-counterfactuality-english | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'english-modal-verbs-obligation-advice-possibility-workplace-messages' title 'Must, Should, Might and Could: Modal Verbs for Obligation, Advice and Possibility in English Workplace Messages' (title word overlap 62%/33%, must be under 40%; shared words: ['english', 'might', 'modal', 'must', 'should']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "reading-english-rental-contracts-deposits-and-notice-periods.json",
-      "reasons": [
-        "already published as Dragonfly-N2r19cBCU9Qz; redundant inbox copy removed"
-      ]
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: backchannel-continuers-mm-hm-listener-responses-english-conversation | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98.5/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 224096,
+  "batch_inbox_bytes": 135522,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-rzmeA8NS7KOH",
-    "Dragonfly-mldLmxoNsFxt"
+    "Dragonfly-9RwbcKlGAwxh",
+    "Dragonfly-1wbISs1HrL5G"
   ]
 }
