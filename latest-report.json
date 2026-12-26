@@ -1,77 +1,35 @@
 {
   "approved": [
     {
-      "slug": "english-apology-note-broken-vending-machine-dormitory",
-      "title": "English apology note taped to a broken vending machine in a dormitory",
+      "slug": "english-beekeeping-glossary-cards-visiting-school-pupils",
+      "title": "English beekeeping glossary cards handed to visiting school pupils",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:07:00Z",
-      "published_long": "26 December 2026, 03:07 UTC (GMT)",
-      "abstract": "The objective of this review is to examine an English apology note taped to a broken vending machine in a dormitory and to ask what such a note must do when hungry residents, swallowed coins and a weekend without technicians meet at midnight. The method reviews research on genre, register and lingua franca communication, then tests note variants against a declared scene in which the machine has taken money and returned nothing. The result is a four part standard: name the fault in the first line, state what happens to swallowed coins, give a repair time that somebody owns, and sign the note with a reachable name. Notes that joke about the machine appetite fail residents even when they are charming, because humour without a refund route reads as mockery. The conclusion is that the apology note is a repair genre, and its politeness is measured in coins returned. Therefore the article contributes a checkable protocol for residence managers and teachers of English register.",
+      "published_at": "2026-12-26T03:11:00Z",
+      "published_long": "26 December 2026, 03:11 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English beekeeping glossary cards handed to visiting school pupils and to ask what such cards must do when veils, smoke, buzzing and twenty new words meet at the apiary gate. The method reviews research on genre, vocabulary learning and lingua franca communication, then tests card variants against a declared scene in which pupils handle frames while a beekeeper names every part. The result is a four part standard: pair every term with a drawing the pupil can point at, order cards by the visit sequence, pronounce each word inside a short command, and leave one blank card for a discovered word. Cards arranged alphabetically fail pupils even when definitions are correct, because the hive does not open in dictionary order. The conclusion is that the glossary card is a handling genre, and vocabulary sticks when the hand meets the word. Therefore the article contributes a checkable protocol for apiary educators and teachers of English vocabulary.",
       "keywords": [
-        "apology note",
-        "vending machine",
-        "dormitory",
-        "english register",
-        "repair"
+        "beekeeping glossary",
+        "school pupils",
+        "english vocabulary",
+        "apiary visit",
+        "global communication"
       ],
-      "code": "ryCMNS8BT5Ig"
-    },
-    {
-      "slug": "english-auctioneer-chant-transcribed-online-bidders",
-      "title": "English auctioneer chant transcribed for online bidders watching silently",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:09:00Z",
-      "published_long": "26 December 2026, 03:09 UTC (GMT)",
-      "abstract": "The objective of this review is to examine an English auctioneer chant transcribed for online bidders watching silently and to ask what such transcription must do when speed, filler syllables and rising numbers become text on a muted screen. The method reviews research on genre, multimodality and lingua franca listening, then tests transcript variants against a declared scene in which remote bidders follow a livestock sale from a kitchen table. The result is a four part standard: print the current bid larger than the chant, mark every new bidder with a visible change, separate filler rhythm from figures, and timestamp the hammer fall. Transcripts that reproduce every syllable faithfully fail silent bidders even when they are accurate, because the number that matters drowns in rhythm. The conclusion is that the transcribed chant is a decision genre, and fidelity means preserving the bid rather than the breath. Therefore the article contributes a checkable protocol for auction platforms and teachers of English listening.",
-      "keywords": [
-        "auctioneer chant",
-        "online bidders",
-        "transcription",
-        "english listening",
-        "silent auction"
-      ],
-      "code": "kJdltONPqgtr"
-    },
-    {
-      "slug": "english-crossword-clues-train-buffet-tray-liner",
-      "title": "English crossword clues printed on a train buffet tray liner",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:05:00Z",
-      "published_long": "26 December 2026, 03:05 UTC (GMT)",
-      "abstract": "The objective of this review is to examine English crossword clues printed on a train buffet tray liner and to ask what such clues must do when the grid shares paper with coffee rings, ticket checks and a journey that ends without warning. The method reviews research on genre, multimodality and lingua franca reading, then tests clue variants against a declared scene in which passengers solve between stations with a pencil borrowed from the buffet counter. The result is a four part standard: clue the crossing letters before the theme, keep every answer inside ordinary travel vocabulary, print the grid large enough for a moving table, and place the solution where a sleeve cannot hide it. Clues that depend on cricket, parliament or newspaper wordplay fail the carriage even when they are clever, because the solver has minutes rather than a Sunday morning. The conclusion is that the tray liner crossword is a timed reading genre, and fairness means designing for interruption. Therefore the article contributes a checkable protocol for transport publishers and teachers of English reading.",
-      "keywords": [
-        "crossword clues",
-        "train buffet",
-        "tray liner",
-        "english reading",
-        "journey time"
-      ],
-      "code": "mk7sDKclZsIp"
+      "code": "RXsZsF09AaUG"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 138554,
+  "batch_inbox_bytes": 46211,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ryCMNS8BT5Ig",
-    "Dragonfly-kJdltONPqgtr",
-    "Dragonfly-mk7sDKclZsIp"
+    "Dragonfly-RXsZsF09AaUG"
   ]
 }
