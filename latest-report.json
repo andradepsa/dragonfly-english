@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "english-boarding-announcement-repeating-gate-changes-for-tired-travellers",
-      "title": "English boarding announcement repeating gate changes for tired travellers",
+      "slug": "english-call-centre-greeting-softening-a-long-telephone-queue",
+      "title": "English call centre greeting softening a long telephone queue",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T07:00:00Z",
       "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine an English boarding announcement repeating gate changes for tired travellers and to ask what repetition must do when a new gate number competes with rolling suitcases, half heard chimes and a departure board across the hall. The method reviews research on genre, multimodality and lingua franca listening, then tests announcement variants against a declared scene in which passengers wake on plastic seats and must decide within one minute whether to run. The result is a four part standard: name the flight before the gate, repeat the old gate only as cancelled, give one walking direction, and close with the boarding time in plain words. The review also distinguishes hearing a message from being able to act on it, a distinction that matters most for passengers travelling in an additional language under time pressure. The conclusion is that repetition helps only when each repeat adds a decision, because a tired traveller who hears the same numbers three times may remember the wrong gate with great confidence.",
+      "abstract": "The objective of this review is to examine an English call centre greeting softening a long telephone queue and to ask what a recorded voice must do when politeness is asked to carry forty minutes of waiting. The method reviews research on register, genre and lingua franca listening, then tests greeting variants against a declared scene in which callers hold phones between shoulder and ear while cooking, driving or caring for children. The result is a four part standard: state the honest wait before the apology, offer a callback before the music, repeat the queue position at intervals, and let the human agent begin by acknowledging the wait. The review also distinguishes sounding kind from respecting time, a distinction that matters most where waiting is folded into cooking, caring and paid work. The conclusion is that softness without information becomes suspicion, because callers forgive a long queue sooner than a kind voice that hides its length.",
       "keywords": [
-        "boarding announcement",
-        "gate change",
-        "tired travellers",
-        "airport English",
-        "spoken repetition"
+        "call centre greeting",
+        "telephone queue",
+        "English register",
+        "waiting time",
+        "service voice"
       ],
-      "code": "T8YgDABhIQy3"
+      "code": "7AlgcEOU85uA"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46898,
+  "batch_inbox_bytes": 46763,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-T8YgDABhIQy3"
+    "Dragonfly-7AlgcEOU85uA"
   ]
 }
