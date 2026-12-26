@@ -1,71 +1,64 @@
 {
   "approved": [
     {
-      "slug": "vision-support-teaching-assistants-english-large-print-tactile-diagrams-corridor-routes",
-      "title": "Vision Support Teaching Assistants in English: Large Print, Tactile Diagrams and Corridor Routes",
+      "slug": "english-harbourmaster-radio-calls-spell-boat-names-visiting-yachts-fog",
+      "title": "English harbourmaster radio calls spell boat names for visiting yachts in fog",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:09:00Z",
-      "published_long": "23 December 2026, 14:09 UTC (GMT)",
-      "abstract": "The objective of this educational study is to explain vision Support Teaching Assistants in English, including large print, tactile diagrams and corridor routes, for the vision support assistant enabling access for pupils with visual impairment working across mainstream classrooms, resource rooms and school corridors. The method combines specific-purpose course design, workplace communication research and a twelve-duty task analysis covering preparing large-print materials, teaching corridor routes, supporting practical lessons and coordinating mobility instruction. Each duty was mapped for spoken phrases, written records, numerical reporting, warning language and confirmation routines used with pupils with visual impairment, class teachers, mobility instructors and families. The result is a sequenced programme moving from recognition of tools, settings and risks through guided production and supervised performance toward independent explanation. Findings show that confirmation routines, read-back of numbers and rehearsed caution phrases matter as much as operational vocabulary itself. Assessment therefore uses observed demonstrations, completed records such as large-print worksheets, tactile diagrams, route maps and equipment logs, and measures including materials readiness, independent route travel and lesson participation. The conclusion is that English for the vision support assistant enabling access for pupils with visual impairment should be taught duty by duty, assessed in performance, and refreshed whenever devices, software or procedures change. This contribution gives trainers a practical new framework linking language objectives directly to safer classroom practice and documented competence.",
+      "published_at": "2026-12-26T10:00:00Z",
+      "published_long": "26 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how English harbourmaster radio calls spell boat names for visiting yachts in fog and prevent confusion when nobody can see the vessel being addressed. The method reviews scholarship on English as a lingua franca, genre analysis, politeness and functional grammar, then applies six coding categories to a declared composite set of ninety six radio calls across one foggy weekend. The result shows that spelling is only the visible tip of a larger safety system. Calls succeed when they combine a spelled name, a position, a short instruction and a readback that the yacht repeats without embarrassment. They fail when idioms, speed or assumed local knowledge replace that structure. The conclusion is that harbour English is a learnable public genre rather than a talent for sounding nautical. It contributes a novel checklist for small harbours, sailing schools and visiting crews who must be understood the first time.",
       "keywords": [
-        "vision support",
-        "large print",
-        "tactile diagrams",
-        "corridor routes",
-        "inclusive english"
+        "harbourmaster radio calls",
+        "boat names",
+        "visiting yachts",
+        "fog navigation",
+        "english spelling"
       ],
-      "code": "zjcf2YSt8cfy"
+      "code": "PvxNFx0euRUp"
     },
     {
-      "slug": "youth-theatre-directors-english-casting-notices-rehearsal-calls-parent-updates",
-      "title": "Youth Theatre Directors in English: Casting Notices, Rehearsal Calls and Parent Updates",
+      "slug": "english-subtitles-harbour-ferry-safety-video-deaf-day-trippers",
+      "title": "English subtitles on a harbour ferry safety video guide deaf day trippers",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:10:00Z",
-      "published_long": "23 December 2026, 14:10 UTC (GMT)",
-      "abstract": "The objective of this educational study is to explain youth Theatre Directors in English, including casting notices, rehearsal calls and parent updates, for the youth theatre director leading a community cast working across school halls, youth centres and small community theatres. The method combines specific-purpose course design, workplace communication research and a twelve-duty task analysis covering writing the casting notice, giving stage directions, handling costume fittings and planning the dress rehearsal. Each duty was mapped for spoken phrases, written records, numerical reporting, warning language and confirmation routines used with young performers, parents, stage managers and venue caretakers. The result is a sequenced programme moving from recognition of tools, settings and risks through guided production and supervised performance toward independent explanation. Findings show that confirmation routines, read-back of numbers and rehearsed caution phrases matter as much as operational vocabulary itself. Assessment therefore uses observed demonstrations, completed records such as casting notices, rehearsal schedules, consent forms and cast lists, and measures including missed rehearsals, late collections and casting complaints. The conclusion is that English for the youth theatre director leading a community cast should be taught duty by duty, assessed in performance, and refreshed whenever devices, software or procedures change. This contribution gives trainers a practical new framework linking language objectives directly to safer public service and documented competence.",
+      "published_at": "2026-12-26T10:00:00Z",
+      "published_long": "26 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how English subtitles on a harbour ferry safety video guide deaf day trippers through boarding, life jacket use and emergency exits. The method reviews scholarship on audiovisual translation, accessible filmmaking, English as a lingua franca and multimodal design, then applies six coding categories to a declared composite video of fourteen minutes and one hundred and eighty six subtitle events. The result shows that good subtitles do far more than transcribe speech. They name sounds, locate doors, time warnings to visible action and keep verbs short enough to read while the deck moves. Poor subtitles fail by lagging behind gestures, hiding speakers and translating idioms that nobody needs during an evacuation. The conclusion is that ferry safety subtitles are a safety device in their own right. They contribute a novel checklist for small harbours that cannot afford studio production but can still write clear, timed and respectful English.",
       "keywords": [
-        "youth theatre",
-        "casting notices",
-        "rehearsal calls",
-        "parent updates",
-        "theatre english"
+        "english subtitles",
+        "harbour ferry",
+        "safety video",
+        "deaf day trippers",
+        "accessible travel"
       ],
-      "code": "LAy6epewV9Jm"
+      "code": "dvVrPDtO7AGP"
     }
   ],
   "rejected": [
     {
-      "file": "ellipsis-in-text-message-arrangements-among-flatmates.json",
+      "file": "ordering-dinner-english-busy-london-waiter-asks-allergies.json",
       "reasons": [
-        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'ordering-food-english-busy-london-restaurant-review' (title word overlap 50%/33%, must be under 50%; shared words: ['a', 'busy', 'english', 'in', 'london', 'ordering']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ellipsis-in-text-message-arrangements-among-flatmates | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "nominalisation-density-in-hospital-discharge-summaries.json",
-      "reasons": [
-        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nominalisation-density-in-hospital-discharge-summaries | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ordering-dinner-english-busy-london-waiter-asks-allergies | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'ordering-food-english-busy-london-restaurant-review' (title word overlap 50%/33%, must be under 50%; shared words: ['a', 'busy', 'english', 'in', 'london', 'ordering']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 199648,
+  "batch_inbox_bytes": 120667,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-zjcf2YSt8cfy",
-    "Dragonfly-LAy6epewV9Jm"
+    "Dragonfly-PvxNFx0euRUp",
+    "Dragonfly-dvVrPDtO7AGP"
   ]
 }
