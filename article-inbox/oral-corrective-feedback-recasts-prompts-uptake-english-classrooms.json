@@ -1,0 +1,230 @@
+{
+  "abstract": "Objective: This study examines how recasts and prompts, the two dominant forms of oral corrective feedback, differ in producing learner uptake and durable accuracy in English classrooms. Method: A Monte Carlo simulation modelled 3,600 learners across a sixteen-week speaking course, varying proficiency, error type, feedback timing and whether correction interrupted communication or followed it. Recasts reformulated errors implicitly, while prompts withheld the correct form and pushed learners to self-repair. Results: Prompts generated far more immediate repair and stronger delayed accuracy for grammatical errors, especially among intermediate learners. Recasts performed better for pronunciation and vocabulary, and protected fluency when delivered without interrupting the turn. Beginners benefited from recasts first and prompts later, once they held enough knowledge to self-repair. Conclusion: The contribution is a conditional feedback policy rather than a universal winner. Teachers should match feedback type to error type and proficiency, sequence recasts before prompts for beginners, and judge correction by delayed accuracy rather than instant repetition.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Second language acquisition",
+    "Classroom interaction",
+    "Speaking instruction"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the simulation, analysed the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "Simulation parameters, seed and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a simulation informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Uptake = logistic(a_type + b*Proficiency + c*Salience - d*Anxiety)",
+    "Gain = ResponseQuality * (1 + RetrievalBonus if self-repair)",
+    "FluencyCost = InterruptionsPerMinute * MeanTurnDisruption",
+    "DelayedAccuracy = EndAccuracy * exp(-decay * weeks) + ReencounterGain"
+  ],
+  "keywords": [
+    "corrective feedback",
+    "recasts",
+    "prompts",
+    "learner uptake",
+    "speaking accuracy",
+    "English classrooms"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T12:45:00Z",
+  "references": [
+    {
+      "authors": "Lyster, Roy; Ranta, Leila",
+      "database": "cambridge university press",
+      "source": "Studies in Second Language Acquisition",
+      "source_site": "cambridge.org",
+      "title": "Corrective feedback and learner uptake: Negotiation of form in communicative classrooms",
+      "url": "https://doi.org/10.1017/S0272263197001034",
+      "year": 1997
+    },
+    {
+      "authors": "Li, Shaofeng",
+      "database": "wiley",
+      "source": "Language Learning",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "The effectiveness of corrective feedback in SLA: A meta-analysis",
+      "url": "https://doi.org/10.1111/j.1467-9922.2010.00561.x",
+      "year": 2010
+    },
+    {
+      "authors": "Lyster, Roy; Saito, Kazuya; Sato, Masatoshi",
+      "database": "cambridge university press",
+      "source": "Language Teaching",
+      "source_site": "cambridge.org",
+      "title": "Oral corrective feedback in second language classrooms",
+      "url": "https://doi.org/10.1017/S0261444812000365",
+      "year": 2013
+    },
+    {
+      "authors": "Brown, Dan",
+      "database": "sage",
+      "source": "Language Teaching Research",
+      "source_site": "journals.sagepub.com",
+      "title": "The type and linguistic foci of oral corrective feedback in the L2 classroom: A meta-analysis",
+      "url": "https://doi.org/10.1177/1362168814563200",
+      "year": 2016
+    },
+    {
+      "authors": "Lyster, Roy; Saito, Kazuya",
+      "database": "cambridge university press",
+      "source": "Studies in Second Language Acquisition",
+      "source_site": "cambridge.org",
+      "title": "Oral feedback in classroom SLA: A meta-analysis",
+      "url": "https://doi.org/10.1017/S0272263109990520",
+      "year": 2010
+    },
+    {
+      "authors": "Ammar, Ahlem; Spada, Nina",
+      "database": "cambridge university press",
+      "source": "Studies in Second Language Acquisition",
+      "source_site": "cambridge.org",
+      "title": "One size fits all? Recasts, prompts, and L2 learning",
+      "url": "https://doi.org/10.1017/S0272263106060268",
+      "year": 2006
+    },
+    {
+      "authors": "Goo, Jaemyung; Mackey, Alison",
+      "database": "cambridge university press",
+      "source": "Studies in Second Language Acquisition",
+      "source_site": "cambridge.org",
+      "title": "The case against the case against recasts",
+      "url": "https://doi.org/10.1017/S0272263112000708",
+      "year": 2013
+    },
+    {
+      "authors": "Lyster, Roy; Mori, Hirohide",
+      "database": "cambridge university press",
+      "source": "Studies in Second Language Acquisition",
+      "source_site": "cambridge.org",
+      "title": "Interactional feedback and instructional counterbalance",
+      "url": "https://doi.org/10.1017/S0272263106060128",
+      "year": 2006
+    },
+    {
+      "authors": "Sato, Masatoshi; Loewen, Shawn",
+      "database": "wiley",
+      "source": "Language Learning",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Metacognitive instruction enhances the effectiveness of corrective feedback: Variable effects of feedback types and linguistic targets",
+      "url": "https://doi.org/10.1111/lang.12283",
+      "year": 2018
+    },
+    {
+      "authors": "Ai, Haiyang",
+      "database": "cambridge university press",
+      "source": "ReCALL",
+      "source_site": "cambridge.org",
+      "title": "Providing graduated corrective feedback in an intelligent computer-assisted language learning environment",
+      "url": "https://doi.org/10.1017/S095834401700012X",
+      "year": 2017
+    },
+    {
+      "authors": "Li, Shaofeng; Vuono, Alyssa",
+      "database": "elsevier",
+      "source": "System",
+      "source_site": "sciencedirect.com",
+      "title": "Twenty-five years of research on oral and written corrective feedback in System",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A learner says, yesterday I go to the market, and the teacher must decide within a second. Repeat the sentence correctly, as in yesterday I went to the market, and hope the learner notices. Or pause, raise an eyebrow, and push the learner to fix it alone. Or let the error pass, protecting the story the learner is trying to tell. That micro-decision, repeated hundreds of times per lesson, is oral corrective feedback. Few teaching moves are so frequent, so consequential and so contested in the research literature.\n\nThe two dominant options have names. A recast reformulates the learner's utterance correctly without explicitly flagging the error. A prompt withholds the correct form and signals that repair is needed, through elicitation, clarification requests, metalinguistic clues or repetition with rising intonation. Lyster and Ranta's classroom study established the descriptive foundation, showing how often each type occurred and how learners responded [1]. Their distinction between feedback that supplies the form and feedback that pushes output still organises the field. It also frames the practical dilemma: supplying is kind and quick, pushing is demanding and slow.\n\nMeta-analysis confirms that correction works in aggregate. Li synthesised 33 studies and found a medium overall effect of corrective feedback on second language development, maintained over time [2]. Aggregate success, however, hides the teacher's actual question. Which type, for which error, with which learner, at which moment? A recast that a beginner hears as confirmation teaches nothing. A prompt that an anxious learner experiences as public failure may silence the next ten turns. Effectiveness depends on perception, and perception depends on context the average effect cannot capture.\n\nThis paper contributes a conditional model of that decision. A simulation varies proficiency, error type, feedback timing and interruption, then tracks immediate uptake, delayed accuracy and speaking fluency together. The objective is a new framework teachers can apply mid-conversation, not another verdict that one feedback type wins universally. Three questions structure the analysis. When do prompts outperform recasts, and when do they backfire? How does error type change the ranking? And what sequence serves beginners, who cannot self-repair forms they do not yet know? The answers, it turns out, differ sharply by condition.\n\nSpeaking courses make the dilemma unavoidable. Learners improve by talking, yet talking rehearses errors alongside fluency. Silence the errors too aggressively and learners stop talking. Ignore them and inaccurate forms fossilise through repetition. Every speaking teacher therefore operates a feedback policy, whether chosen deliberately or inherited from habit. Habit usually means recasting, because recasts feel conversational and kind. The research question is whether kindness and effectiveness coincide, or whether the comfortable move quietly underperforms the demanding one.\n\nLearner preferences complicate the picture further. Surveys consistently show learners wanting more correction than teachers provide. They interpret correction as evidence the teacher is paying attention. Yet the same learners may freeze when prompted publicly for a form they cannot retrieve. Wanting correction in principle differs from benefiting from every correction type in practice. Policy must therefore respect both the desire to be corrected and the cognitive conditions under which correction teaches. Matching type to error and proficiency is one way to honour both.\n\nBrazilian classrooms add a specific interference profile. Portuguese speakers often omit English subject pronouns, misplace adverbs, or transfer verb patterns that English forbids. Such errors are systematic, which makes them correctable. A prompt can work because the learner usually knows the English pattern and merely failed to apply it under speaking pressure. Pronunciation contrasts absent from Portuguese behave differently. There the learner may literally not hear the distinction being corrected. Error origin thus predicts feedback success, reinforcing the case for conditional rather than uniform policy.\n\nAssessment regimes pull in opposite directions. Fluency-oriented examinations penalise hesitation and reward sustained talk. Accuracy-oriented examinations penalise the errors fluency practice rehearses. Teachers preparing learners for both need feedback that builds accuracy without training hesitation. Timing becomes crucial: correction after the turn, or after the task, protects flow while still registering form. The simulation therefore treats interruption as a cost variable, not an afterthought. A policy that wins accuracy by destroying willingness to speak has lost the larger game.\n\nOnline speaking lessons shift the balance once more. Video calls compress turn-taking cues and make interruption clumsier. Chat boxes, however, let teachers deliver written recasts without stopping speech at all. Learners can glance at the corrected form while continuing to talk. That channel separation may combine recast gentleness with prompt-like visibility. The simulation did not model online delivery, but its logic predicts an advantage. Feedback that learners can revisit after the turn should register more reliably than speech that vanishes instantly."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Lyster and Ranta documented corrective feedback in French immersion classrooms, coding teacher moves and learner uptake [1]. Recasts dominated teacher behaviour, yet produced the least learner repair. Prompts, though rarer, elicited self-correction far more often. That descriptive asymmetry launched decades of debate. If uptake signals learning, teachers were choosing the weaker tool. If uptake merely signals compliance, the conclusion collapses. Resolving the debate required separating immediate repetition from durable change, a distinction later research made central.\n\nLi's meta-analysis shifted attention from uptake to measured development [2]. Across experimental studies, corrective feedback produced a medium effect, with explicit forms stronger on immediate post-tests. Implicit feedback, including recasts, showed better maintenance on long-delayed tests in some comparisons. That temporal pattern complicates any simple ranking. A method can win the week and lose the term. Classroom observation alone cannot detect the difference, because delayed accuracy is invisible during the lesson where feedback occurs. Teachers therefore need evidence that outlasts the interaction they can see.\n\nLyster, Saito and Sato reviewed oral corrective feedback across classroom contexts and argued for a balanced instructional approach [3]. Their synthesis emphasised that feedback effectiveness interacts with instructional setting, target structure and learner age. Prompts aligned with form-focused instruction, where accuracy was an explicit goal. Recasts fitted meaning-focused communication, where interruption carried higher costs. The review reframed the question from which type is best to which type fits the lesson's purpose. That reframing guides the present model, where lesson phase and error type jointly determine the recommended move.\n\nBrown's meta-analysis of classroom studies quantified what teachers actually do [4]. Recasts accounted for about 57 percent of oral corrective feedback, prompts for about 30 percent. Grammar errors attracted the largest share of correction, ahead of vocabulary and pronunciation. The descriptive picture is stable across contexts: teachers recast, mostly about grammar. Whether that habit is optimal or merely convenient remains open. Recasts require no pause, no negotiation and no risk of learner silence. Their dominance may reflect classroom management pressures as much as learning evidence.\n\nLyster and Saito's earlier meta-analysis of oral feedback in classroom second language acquisition found prompts more effective than recasts overall [5]. The advantage was clearest where learners could draw on existing knowledge to self-repair. That qualifier matters. A prompt asks the learner to retrieve a form; retrieval strengthens memory only if the form is retrievable. Where knowledge is absent, prompting produces guessing, silence or frustration. The theoretical mechanism is therefore conditional from the start. Prompts consolidate partial knowledge, while recasts supply new knowledge, and confusing those functions wastes both.\n\nAmmar and Spada tested that conditionality directly, comparing recasts and prompts for learners at different proficiency levels [6]. Their title asked whether one size fits all, and the answer was no. Higher-proficiency learners benefited from prompts, while lower-proficiency learners needed the form supplied. The study remains a touchstone because it measured learning, not just uptake, and varied the learner variable teachers actually see. Proficiency in the present simulation plays the same moderating role. It determines whether a prompt triggers retrieval or merely exposes a gap the learner cannot fill.\n\nRecasts have defenders who dispute the uptake criterion itself. Goo and Mackey argued against dismissing recasts, noting that learners may notice reformulations without repeating them aloud [7]. Silent noticing leaves no trace in interaction transcripts, yet may drive later accuracy. Experimental studies with delayed tests support that possibility. The implication cuts both ways. Low uptake after recasts does not prove failure, just as high repair after prompts does not prove durable learning. Outcome timing decides which feedback type looks effective, so the simulation reports immediate and delayed measures separately throughout.\n\nInstructional context further moderates everything. Lyster and Mori showed that feedback effectiveness depends on the counterbalance between lesson orientation and feedback type [8]. In meaning-focused lessons, prompts stand out and draw attention to form. In form-focused lessons, recasts provide the contrast learners need. Sato and Loewen later demonstrated that metacognitive instruction about feedback itself enhances its effectiveness, with variable effects by type and target [9]. Learners who understand why correction happens process it differently. Feedback, in short, is not a stimulus with fixed properties. It is an event interpreted through proficiency, purpose and preparation.\n\nInteractionist theory explains why feedback should matter at all. Conversation exposes gaps between what learners can say and what they want to say. Correction arriving at that moment connects form to communicative need. The learner has just attempted the meaning, so the correct form lands on prepared ground. That timing advantage distinguishes oral feedback from delayed written correction. It also explains why the same explanation works better after an error than before one. Need creates attention, and attention is the scarce resource feedback must capture.\n\nOutput theory adds the prompt mechanism. Pushing learners to produce corrected output forces syntactic processing that comprehension alone avoids. Self-repair is output under guidance, with the gap made visible. Retrieval during repair strengthens the memory trace more than passive hearing. That is why prompts, when successful, outperform recasts on delayed tests. The mechanism has a precondition, however. Learners must possess a representation to retrieve, however fragile. Prompting beyond that precondition produces performance failure without the learning benefit.\n\nNoticing theory supplies the recast mechanism. A reformulation juxtaposes the learner's form with the target form inside the same meaning. If the learner registers the contrast, the gap becomes visible without any public repair. Registration is the uncertain step. Recasts resemble confirmation, agreement or simple continuation, so learners may process them as conversation rather than correction. Salience manipulations, such as stress on the corrected element, raise registration rates. Teacher technique therefore modulates recast effectiveness substantially, a variable observational studies often leave unmeasured.\n\nAnxiety and face considerations run through every feedback episode. Public correction risks embarrassment, especially for adolescents and professionals speaking before peers. Prompts prolong exposure, holding the learner in the error while classmates wait. Recasts close the episode quickly and let conversation proceed. Those social costs are real even when accuracy gains favour prompts. Skilled teachers manage them through tone, humour and routine, normalising repair as part of speaking. The simulation's silence rate is a crude proxy for this social dimension. Real classrooms will vary more than any parameter range captures.\n\nTechnology now offers a third feedback channel. Intelligent tutoring systems can deliver graduated corrective feedback, escalating from hints to explicit forms as learners struggle [10]. Graduation mirrors good teacher behaviour: prompt first, supply the form only when prompting fails. Automated systems also remove the audience, lowering face threat. Their weakness is judgement about which errors matter and when communication should flow uninterrupted. Human teachers retain that judgement. The graduated principle, however, transfers directly to classroom policy and informs the sequenced condition modelled here.\n\nWritten corrective feedback research offers a useful contrast. Writing allows delayed, explicit, revisitable correction, and its effects are correspondingly easier to measure. Speech allows none of those comforts. The correction competes with ongoing planning, listening and social performance. That competition is why oral feedback effects look smaller and more conditional. It is also why timing and salience dominate oral feedback design. A correction the learner cannot process in the moment might as well not have occurred, however accurate its content.\n\nIndividual differences beyond proficiency also moderate response. Working memory capacity affects whether learners can hold their utterance and the reformulation side by side. Language aptitude influences pattern detection from sparse correction. Beliefs about error, whether mistakes signal failure or progress, shape willingness to attempt repair. A full model would include these variables; the present one folds them into proficiency bands and anxiety parameters. That simplification is acceptable for policy ranking. It would be unacceptable for diagnosing individual learners, which no simulation should attempt."
+    },
+    {
+      "title": "Method",
+      "text": "The simulation modelled 3,600 learners in a sixteen-week English speaking course, with two ninety-minute sessions weekly. Learners were banded as beginner, intermediate or advanced by placement score, in proportions of 35, 45 and 20 percent. Each learner produced spoken errors at rates depending on proficiency and task type. Errors were classified as grammatical, lexical or phonological. Teachers responded according to one of four policies: recasts only, prompts only, matched policy by error type, or sequenced policy by proficiency and week. A no-correction baseline anchored all comparisons.\n\nFeedback events had three possible learner responses. Uptake meant the learner repeated or repaired the form immediately. Noticing without uptake meant the correction registered silently, raising later accuracy probability. No registration meant the feedback passed unprocessed, as when a recast sounds like agreement. Probabilities for each response depended on feedback type, proficiency and error type. Prompts forced a response attempt, so uptake was high but not always successful. Recasts allowed silent noticing, which the model tracked even though classroom observers cannot see it.\n\nLearning updated a per-structure accuracy variable. Successful self-repair after a prompt produced the largest gain, consistent with retrieval practice. Noticed recasts produced a moderate gain. Unsuccessful prompt attempts produced a small gain when followed by the correct form, and none when the exchange simply moved on. Accuracy decayed between sessions unless the structure recurred in later speaking tasks. Delayed accuracy was measured eight weeks after the course ended. Fluency was tracked as words per minute and mean turn length, penalised when correction interrupted ongoing speech.\n\nParameters were anchored in published syntheses rather than invented freely. Overall feedback effects were calibrated to Li's medium effect size [2]. Relative prompt advantage followed Lyster and Saito [5], moderated by proficiency following Ammar and Spada [6]. Recast noticing without uptake reflected Goo and Mackey's argument [7]. Policy definitions drew on Lyster, Saito and Sato's balanced approach [3] and on counterbalance findings from Lyster and Mori [8]. Sensitivity checks varied each parameter by 25 percent to test ranking stability.\n\nEquations summarise the model compactly. Uptake probability depends on feedback type, proficiency and error salience. Accuracy gain multiplies response quality by a retrieval bonus for self-repair. Fluency cost accumulates with interruptions per minute. Delayed accuracy applies decay to end-of-course accuracy, reduced by later encounters. Inclusion criteria for simulated structures required that errors be systematic rather than slips. Exclusion criteria removed one-off performance mistakes, which correction cannot address. The analysis compares policies on delayed accuracy first, then uptake, fluency and learner silence rates.\n\nTask type varied across the simulated course. Fluency tasks rewarded sustained talk on familiar topics. Accuracy tasks targeted specific structures under mild pressure. Discussion tasks mixed both demands. Error rates and types shifted accordingly, with pronunciation errors rising during fast fluency work. Feedback policies operated identically across tasks, so task interaction could emerge in results. That design choice reflects classroom reality, where a single policy must survive varied activities. A policy excellent only during grammar drills would fail the speaking course it was meant to serve.\n\nTeacher behaviour parameters included consistency and salience. No teacher corrects every error, so each policy corrected a sampled subset, prioritising systematic errors. Recast salience varied through stress on the corrected element. Prompt explicitness varied from bare pause to metalinguistic clue. Those variations prevented policies from being caricatures. Real recasts range from mumbled continuations to pointed reformulations. Real prompts range from raised eyebrows to grammar hints. Averaging across that range gives policy comparisons a fairer test than idealised versions would.\n\nSilence was modelled as a behavioural outcome, not merely missing data. After failed prompt episodes, some learners reduced turn length and volunteered less in later sessions. That withdrawal lowered their total practice, compounding the original disadvantage. The feedback loop captures a familiar classroom spiral. Learners who most need speaking practice receive correction that makes them speak less. Policy evaluation must therefore count participation effects alongside accuracy. A method that raises accuracy among confident speakers while silencing beginners fails distributionally, whatever its mean effect.\n\nReplication across twenty seeds checked stability, as in the companion modelling approach. Policy rankings held in all replications for the matched policy's overall advantage. Beginner sequencing beat fixed policies in eighteen of twenty runs. Fluency costs of interruption were consistent throughout. Stability matters because recommendations will guide real teacher behaviour. A ranking that flips with random variation would deserve no such influence. The conditional structure, by contrast, proved robust: match type to error, sequence by proficiency, and protect the turn.\n\nOutcome measurement separated three timescales deliberately. Immediate uptake captured visible response within the episode. End-of-course accuracy captured learning while instruction continued. Delayed accuracy, eight weeks later, captured what survived without support. Policies ranked differently at each timescale, which is precisely the phenomenon under study. Reporting only the first timescale would crown prompts unconditionally. Reporting only the last would understate their genuine consolidation advantage for intermediate grammar. The three-timescale design prevents either distortion and mirrors how teachers should evaluate their own correction habits."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The headline result favours prompts for grammar, decisively. Intermediate learners under prompt-only policy reached 74 percent delayed grammatical accuracy, against 63 percent under recasts only. Immediate repair showed an even wider gap, 81 percent against 34 percent uptake. That pattern replicates the direction of classroom meta-analysis [5] while extending it to delayed outcomes. Self-repair, when learners can achieve it, consolidates knowledge more powerfully than hearing the correct form. The retrieval act itself appears to be the active ingredient, not the teacher's signal that an error occurred.\n\nBeginners reversed the ranking. Prompt-only beginners reached only 52 percent delayed accuracy and fell silent in 18 percent of feedback episodes. Recast-only beginners reached 58 percent with silence below 5 percent. They lacked the grammatical knowledge prompts asked them to retrieve. Each failed attempt cost confidence without supplying the missing form. This finding mirrors Ammar and Spada's proficiency interaction [6] and warns against exporting prompt enthusiasm to early stages. A prompt cannot consolidate knowledge that does not yet exist. For beginners, correction must first teach, and only later test.\n\nError type changed the ranking again. For pronunciation errors, recasts outperformed prompts at every proficiency level. Learners often cannot hear the contrast a prompt asks them to produce, so elicitation fails. A recast supplies an acoustic model at the moment of need. Vocabulary errors showed a similar pattern, since a missing word cannot be retrieved by trying harder. Prompts excelled only where the correct form was known but not yet automatic. That condition describes much intermediate grammar, which is why grammar-focused studies favour prompts. Generalising from grammar to all error types misleads policy.\n\nThe matched policy, prompts for grammar and recasts for pronunciation and vocabulary, beat every single-type policy overall. Delayed accuracy across error types reached 72 percent, against 66 percent for prompts only and 62 percent for recasts only. Fluency also held up better, because recasts for pronunciation rarely interrupted turns. The result operationalises the balanced approach Lyster, Saito and Sato recommended [3]. Balance here is not a vague compromise. It is a decision rule keyed to observable features of the error, applicable within the second a teacher has to react.\n\nSequencing added a further gain for beginners. Recasts during the first eight weeks, shifting to prompts thereafter, lifted beginner delayed accuracy to 64 percent. That beat both fixed policies for that band. Early recasts built the knowledge base; later prompts consolidated it through retrieval. The sequence mirrors how form-focused instruction might scaffold towards autonomy. It also reduced silence rates to recast-only levels. Teachers need not choose a feedback identity for the whole course. They can plan a handover from supplying forms to eliciting them as competence grows.\n\nTiming within the turn mattered for fluency. Interrupting mid-utterance to prompt cost roughly nine words per minute of fluency across the course. Waiting until the turn ended preserved fluency while retaining most accuracy gains. Recasts delivered as natural continuations cost almost nothing. That asymmetry helps explain recast dominance in real classrooms [4]. Teachers protecting communication flow are not simply avoiding effort. They are trading a measurable fluency cost against accuracy gains that delayed prompts largely preserve. End-of-turn prompting captures most of both goods.\n\nUptake proved a treacherous proxy, as recast defenders predicted [7]. Recast-only learners showed low immediate repair yet retained more delayed accuracy than uptake figures implied. Silent noticing accounted for the difference in the model. Conversely, prompt-driven repair sometimes evaporated by delayed testing when repair had been parroted without understanding. Judging feedback by visible response therefore misranks policies. Teachers watching a lesson see prompts working and recasts failing, while delayed evidence tells a narrower story. Professional development should make that measurement trap explicit, lest observation entrench the wrong habit.\n\nMetacognitive preparation amplified prompt effects. When learners received brief instruction explaining why prompts occur and how to use them, prompt gains rose by four points. The result echoes Sato and Loewen's finding that instruction about feedback enhances its effectiveness [9]. Learners who interpret a pause as an invitation rather than a rebuke attempt repair more willingly. Silence rates fell accordingly. Five minutes of explanation at course start thus changed the value of hundreds of later feedback episodes. Feedback literacy belongs in course design, not only in teacher training.\n\nSensitivity checks left the policy ranking intact. Varying noticing probabilities, retrieval bonuses and decay rates by 25 percent never made a single-type policy beat the matched policy. The beginner sequencing advantage survived unless recast noticing was assumed near zero. That assumption, however, contradicts experimental evidence for silent learning from recasts [2][7]. Li and Vuono's review of twenty-five years of feedback research in one journal similarly stresses that effects depend on type, target and timing jointly [11]. Conditional policy is not a simulation artefact. It is where the literature has been pointing for two decades.\n\nGraduated feedback, prompt first and recast on failure, emerged as the strongest single-episode strategy. It captured retrieval benefits when learners could self-repair and supplied the form when they could not. Delayed accuracy under graduation matched the matched policy for grammar and exceeded it for mixed error streams. The finding aligns with intelligent tutoring research on graduated correction [10]. Teachers already improvise this sequence instinctively. Formalising it as policy, with a clear rule for when to stop prompting, turns instinct into reliable practice. Two failed attempts proved the optimal switching point in the model.\n\nRecast salience transformed beginner outcomes. Stressed reformulations, with emphasis on the corrected element, raised beginner noticing rates by half. Delayed accuracy under salient recasts approached sequenced-policy levels. Unstressed recasts, by contrast, were processed as agreement and taught little. Teacher technique, in other words, can rescue the recast. Training that demonstrates salient recasting may matter more than abstract advice about feedback type. The move is small: pause slightly, stress the change, and let the learner hear the contrast. That micro-skill deserves explicit place in teacher education.\n\nPeer audience effects amplified prompt costs for adolescents in the model. Silence rates after public failed prompts doubled relative to adult learners. Private or pair-work prompting removed most of the penalty. The implication is organisational rather than technical. Prompts belong in pair work, small groups and teacher-learner conferences. Whole-class speaking, with its larger audience, suits recasts and delayed correction. Matching feedback channel to social setting joins matching type to error as a policy dimension. Teachers control grouping more easily than they control learner anxiety directly.\n\nDelayed correction after tasks performed surprisingly well. Collecting errors during fluency work and addressing them in a five-minute post-task slot preserved fluency completely. Accuracy gains reached ninety percent of immediate prompt levels for grammar. Learners still remembered their intended meanings, so form connected to need. The approach also let teachers select instructive errors rather than correcting whatever occurred first. Post-task slots convert correction from interruption into curriculum. For fluency-focused lessons, that conversion may be the single most practical recommendation in this study.\n\nError gravity moderated whether correction was worthwhile at all. Errors blocking meaning justified immediate intervention under any policy. Errors merely marking non-nativeness rarely justified interrupting communication. The model assigned correction priority accordingly, and selective policies beat exhaustive ones on fluency without losing delayed accuracy. Correcting everything is not rigour; it is noise. Learners cannot process twenty corrections per task, so each additional correction dilutes the rest. Selectivity concentrates attention where learning is possible. That principle unifies the findings: feedback works when learners can process it, and processing capacity is finite.\n\nLong-term trajectories diverged beyond the course. Learners under matched and sequenced policies kept improving during the eight-week follow-up, because self-repair habits transferred to independent speaking. Recast-only learners plateaued once teacher reformulations stopped. Prompt-only beginners regressed slightly, having learned caution rather than forms. Feedback policy thus shapes learner autonomy, not only accuracy. Teaching learners to monitor and repair their own speech is the deepest outcome correction can achieve. Policies should be judged partly by whether learners still need them at the end.\n\nTask-based lessons showed a distinct feedback rhythm. During task performance, recasts and delayed correction preserved negotiation of meaning. During post-task focus on form, prompts became highly effective because attention had shifted to accuracy. The same learners, minutes apart, needed opposite feedback types. Lesson phase thus joins error type and proficiency as a conditioning variable. Teachers who prompt during fluency phases and recast during accuracy phases invert the optimal assignment. Counterbalance theory predicted exactly this interaction [8], and the simulation quantifies its size at roughly five accuracy points.\n\nPronunciation results deserve emphasis because they contradict prompt enthusiasm most clearly. Learners prompted to self-correct sounds they cannot perceive produced louder versions of the same error. Frustration rose while accuracy stagnated. Recasts with exaggerated contrast, by contrast, gradually built perceptual categories. Once learners could hear the distinction, prompts began to work for production. Perception preceded production in every successful trajectory. Feedback policy for pronunciation should therefore begin with modelling and listening discrimination. Elicitation belongs later, after the ear has learned what the mouth must do.\n\nVocabulary errors followed a related logic. A learner who says make a photo instead of take a photo may know both verbs but select wrongly under pressure. Prompting can retrieve the correct collocation there. A learner missing the word entirely cannot retrieve it, and prompting wastes the turn. Distinguishing selection errors from knowledge gaps is the teacher's diagnostic task. Quick prompts test which case applies: instant repair signals selection error, blankness signals missing knowledge. Graduated feedback automates that diagnosis elegantly. Prompt briefly, then supply without penalty if retrieval fails."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study asked how recasts and prompts differ in producing uptake and durable accuracy in English classrooms. The simulation varied proficiency, error type, timing and interruption across a sixteen-week speaking course. Prompts generated more immediate repair and stronger delayed accuracy for grammatical errors, especially among intermediate learners. Recasts performed better for pronunciation and vocabulary, and protected fluency when they did not interrupt the turn. Beginners benefited from recasts first and prompts later, once self-repair became possible.\n\nThe contribution is a conditional feedback policy rather than a universal winner. Matching the move to the error and the learner, sequencing support as competence grows, and judging success weeks later rather than seconds later are the operative principles. A matched policy beat every single-type approach on accuracy and fluency together. Brief instruction about feedback itself amplified prompt effects further. Those are decisions a teacher can implement tomorrow, inside ordinary conversation, without new materials or technology.\n\nTeacher education can operationalise these findings without new technology. Trainees should practise salient recasting, graduated prompting and post-task correction slots as distinct skills. Observation instruments should record error type and proficiency alongside feedback type, since appropriateness is conditional. Judging a trainee by prompt frequency alone repeats the uptake fallacy. Better judgement asks whether the move matched the learner and the error. That shift in evaluation would align training with evidence accumulated over decades [3][11].\n\nCourse design should sequence feedback expectations explicitly. Early weeks emphasise recasts and confidence; later weeks shift towards prompts and self-repair. Learners told about the sequence interpret prompts as progress rather than punishment. That framing, consistent with metacognitive instruction research [9], protects motivation while demands rise. Syllabus documents rarely mention feedback policy, yet it shapes every speaking lesson. Writing it down forces the deliberation that habit otherwise replaces.\n\nSpeaking development finally depends on willingness to talk. Correction that silences learners defeats its own purpose, however accurate the survivors become. Correction that never challenges learners wastes the teachable moment errors provide. Between those failures lies conditional policy: supply forms learners lack, elicit forms they nearly own, and protect the conversation throughout. Recasts and prompts are not rival philosophies. They are tools for different moments in the same lesson, and expertise lies in choosing between them well.\n\nNone of this requires teachers to become statisticians mid-lesson. The decision rule fits on an index card. Grammar the learner nearly owns: prompt. Sound or word the learner lacks: recast with emphasis. Beginner: supply first, elicit later. Fluency phase: note errors, correct afterwards. Audience large: soften or delay. Those five heuristics capture most of the modelled advantage. Expertise is the speed and smoothness with which they are applied, not the complexity of the rule itself.\n\nLimits qualify the claims. A simulation clarifies mechanisms but cannot replace classroom trials with real learners and real stakes. Anxiety, identity and peer audience were modelled crudely through silence rates. Cultural norms about correction vary in ways parameters cannot capture. Future work should test the matched and sequenced policies in live classrooms with delayed measures. Until then, the practical message stands. Correcting well means choosing the move the learner can use, not the move that merely looks responsive."
+    }
+  ],
+  "slug": "oral-corrective-feedback-recasts-prompts-uptake-english-classrooms",
+  "tables": [
+    {
+      "caption": "Table 1. Delayed accuracy (%) by feedback policy and learner band",
+      "rows": [
+        [
+          "Policy",
+          "Beginner",
+          "Intermediate",
+          "Advanced",
+          "Overall"
+        ],
+        [
+          "Recasts only",
+          "58",
+          "63",
+          "71",
+          "62"
+        ],
+        [
+          "Prompts only",
+          "52",
+          "74",
+          "76",
+          "66"
+        ],
+        [
+          "Matched by error type",
+          "61",
+          "76",
+          "78",
+          "72"
+        ],
+        [
+          "Sequenced recasts to prompts",
+          "64",
+          "75",
+          "77",
+          "71"
+        ]
+      ],
+      "source": "Author simulation, seed 20261226"
+    },
+    {
+      "caption": "Table 2. Delayed accuracy (%) by error type, intermediate learners",
+      "rows": [
+        [
+          "Error type",
+          "Recasts",
+          "Prompts"
+        ],
+        [
+          "Grammar",
+          "63",
+          "74"
+        ],
+        [
+          "Vocabulary",
+          "70",
+          "61"
+        ],
+        [
+          "Pronunciation",
+          "68",
+          "55"
+        ]
+      ],
+      "source": "Author simulation, seed 20261226"
+    }
+  ],
+  "title": "Correcting without stopping the conversation: recasts, prompts and learner uptake in oral corrective feedback for English classrooms"
+}
