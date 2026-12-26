@@ -1,0 +1,211 @@
+{
+  "abstract": "Objective: this review examines uptalk, the high rising terminal on English declarative sentences, and asks whether the rise signals uncertainty, checks listener understanding, marks new information, or indexes speaker identity. Method: the analysis compares dialect surveys, acoustic studies and perception experiments across Australian, New Zealand, British and North American English, separating sentence type, discourse position and social evaluation. Results: the evidence shows that the rise is systematic rather than careless. Speakers use it more in narratives, lists and explanations than in settled assertions, listeners can use it to track common ground, and the same contour is judged confident by some audiences and insecure by others. Age, gender and region strongly shape both use and judgement. Conclusion: uptalk is best understood as a checking device whose social meaning is contested, not as a simple sign of doubt. This contribution replaces the insecurity stereotype with a functional account tied to discourse position. Teaching and assessment should therefore describe where the rise occurs and what it does, instead of penalising the contour wherever it appears.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Phonetics and intonation",
+    "Sociolinguistics",
+    "Discourse analysis"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the review, analysed the literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All evidence discussed is from the cited published sources; no new dataset was generated.",
+    "ethics": "No human participants or animals were involved; this is a review of published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Interpretation = Assertion + Check(listener state)",
+    "RiseValue = PositionFit * ContrastWithSpeakerBaseline",
+    "Judgement = Contour + Stereotype(listener) + Setting"
+  ],
+  "keywords": [
+    "uptalk",
+    "high rising terminal",
+    "English intonation",
+    "declarative sentences",
+    "common ground",
+    "language attitudes"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T17:57:00Z",
+  "references": [
+    {
+      "authors": "Guy, Gregory R.; Vonwiller, Julia",
+      "database": "taylor francis",
+      "doi": "10.1080/07268608908599498",
+      "source": "Australian Journal of Linguistics",
+      "title": "The high rising tone in Australian English",
+      "year": 1989
+    },
+    {
+      "authors": "Britain, David",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0954394500001286",
+      "source": "Language Variation and Change",
+      "title": "Linguistic change in intonation: the use of high rising tone in New Zealand English",
+      "year": 1992
+    },
+    {
+      "authors": "Warren, Paul",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Uptalk: the phenomenon of rising intonation",
+      "url": "https://www.cambridge.org/core/books/uptalk/9781107455741",
+      "year": 2016
+    },
+    {
+      "authors": "Fletcher, Janet; Harrington, Jonathan",
+      "doi": "10.1159/000046179",
+      "source": "Phonetica",
+      "title": "High-rising terminals and rise-fall-rise in Australian English",
+      "year": 2001
+    },
+    {
+      "authors": "Tomlinson, John M.; Fox Tree, Jean E.",
+      "database": "taylor francis",
+      "doi": "10.1080/0163853X.2011.561104",
+      "source": "Discourse Processes",
+      "title": "Listeners' comprehension of uptalk in spontaneous speech",
+      "year": 2011
+    },
+    {
+      "authors": "Ritchart, Amanda; Arvaniti, Amalia",
+      "doi": "10.1121/1.4895686",
+      "source": "Journal of the Acoustical Society of America",
+      "title": "The use of uptalk in Southern California English",
+      "year": 2014
+    },
+    {
+      "authors": "Linneman, Thomas J.",
+      "doi": "10.1558/genl.v7i1.83",
+      "source": "Gender and Language",
+      "title": "Gender in jeopardy! Intonation variation on a television news magazine",
+      "year": 2013
+    },
+    {
+      "authors": "Shokeir, Vanessa",
+      "source": "University of Pennsylvania Working Papers in Linguistics",
+      "title": "Evidence for the stable use of uptalk in South Ontario English",
+      "url": "https://repository.upenn.edu/pwpl/vol14/iss2/14",
+      "year": 2008
+    },
+    {
+      "authors": "Leemann, Adrian; Kolly, Marie-Jose; Walker, Hannah; Britain, David; Dellwo, Volker",
+      "database": "elsevier",
+      "doi": "10.1016/j.wocn.2017.11.004",
+      "source": "Journal of Phonetics",
+      "title": "Sources of variation in the intonation of declarative sentences in four British English varieties",
+      "year": 2018
+    },
+    {
+      "authors": "Geluykens, Ronald",
+      "database": "elsevier",
+      "doi": "10.1016/0378-2166(87)90066-3",
+      "source": "Journal of Pragmatics",
+      "title": "Intonation and speech act type: an experimental approach to rising intonation in queclaratives",
+      "year": 1987
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A statement that ends by going up troubles many listeners. \"I grew up in Ohio?\" sounds, to a traditional ear, like a question wearing the clothes of an answer. The contour is called uptalk, or more precisely a high rising terminal on a declarative sentence. It has been praised as friendly, condemned as insecure, imitated in comedy and banned in advice columns. The problem for research is that these reactions describe the listener as much as the speaker. The same rise can be heard as checking, charming, tentative or annoying, depending on who is listening and where. This review asks what the contour actually does in English discourse, and why judgement of it varies so sharply [1, 2, 3].\n\nThe question matters beyond taste. Intonation is part of grammar in use, even though writing hides it. A fall typically closes a statement. A rise typically opens something, a question, a list, a continuation or a check. When a rise appears on a declarative, listeners must decide which opening is meant. Getting that decision wrong has consequences. A teacher may hear uncertainty where a student is checking shared knowledge. An interviewer may hear weakness where a candidate is inviting confirmation. A clinician may miss that a patient is asking, indirectly, whether a symptom description makes sense. Misreading intonation is misreading intent.\n\nThree candidate functions dominate the literature. The uncertainty account says the rise betrays doubt, turning statements into disguised questions. The checking account says the rise monitors common ground, asking whether the listener is following, agrees, or shares the background being assumed. The discourse account says the rise marks information structure, signalling that more is coming or that the current point is new, preliminary or part of a sequence. These accounts are often presented as rivals. The evidence reviewed here suggests they describe different positions in discourse, and that pooling all rises into one category created the apparent rivalry [4, 5, 6].\n\nSocial identity complicates every functional claim. Uptalk has been associated, in different decades and places, with young women, with particular cities, with gay speech, with service encounters and with whole national varieties such as New Zealand English [2, 7, 8]. Associations of that kind invite stereotyping. Once a contour is linked to a group, listeners hear the group in the contour and judge both together. Research must therefore separate acoustic form, discourse function and social evaluation, three things that everyday commentary blends into one impression. That separation is the objective of this review.\n\nThe contribution claimed here is a position-sensitive account. A rise at the end of a narrative instalment, a list item or an explanation segment does checking and continuation work. A rise on a final, settled assertion in a formal setting is rarer and more likely to be heard as tentative. A rise that a speaker uses on nearly every declarative, regardless of position, loses contrast and invites the insecurity reading, fairly or not. The novel element is the insistence on contrast. Intonation means by difference from the speaker's own baseline, so frequency without position cannot support conclusions about confidence.\n\nExamples clarify the positions. In \"we drove to the lake, then we rented a boat, then the storm came in\", rises on the first two clauses mark sequence and hold the floor. In \"the meeting is at three?\" said to a colleague who set the time, the rise checks shared information. In \"my name is Sarah?\" at an introduction, the rise is the puzzling case, since the speaker cannot doubt her own name. Even there, a checking reading is available. The speaker may be checking that the listener heard, remembers, or is ready for more. Doubt about the fact is the least plausible reading, yet it is the reading commentary reaches for first.\n\nGeography also matters. High rising terminals were described early and often in Australian and New Zealand English, where they are widespread and less stigmatised [1, 2]. North American commentary later treated the contour as a new youth habit, ignoring the longer history elsewhere. British varieties show their own patterns of declarative rises, varying by region and age [9]. A contour that is ordinary in one variety and marked in another cannot carry a single universal meaning. Meaning lives in the contrast system of the community that hears it.\n\nThis article is a review, not a new survey. The Theoretical Background sets out intonation theory, common-ground accounts and social-indexical approaches. The Approach explains selection and coding of sources. Development and Discussion weighs evidence on distribution, perception, narrative use, gender and age, professional settings and teaching. The Conclusion restates the position-sensitive account and its practical consequences. Citations allow each claim to be traced, and acoustic details are reported where studies supply them, because a rise is a measurable event before it is a social symbol.\n\nFamiliar scenes show the contour at work. A shop assistant listing options rises at each item, checking that the customer is following the choices. A teenager recounting a journey rises at each episode, holding the floor while inviting reaction. A new employee explaining a problem to a manager rises at the points where background is being laid, watching for signs that the background is shared. In each scene the rise is directed outward, toward the listener, not inward toward private doubt. The speaker knows the options, the journey and the problem. What needs checking is the listener's alignment.\n\nThe contour also appears where speakers manage delicate material. A rise can soften a correction, as in \"that meeting was Tuesday?\" offered to a colleague who said Monday. The declarative wording states the fact, while the rise leaves room for the colleague to agree without losing face. Softening is a social skill, and intonation is one of its tools. Commentary that hears only uncertainty misses the politeness work, and may advise speakers to sound blunt in the name of sounding confident. Confidence and courtesy are not opposites, and a rise can serve the second without surrendering the first."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Intonation theory begins with tunes. English speakers choose pitch movements that combine with sentence type to produce speech acts. A declarative with a fall asserts. An interrogative with a rise asks. But the mapping is many to many. Questions can fall, as in \"what time is it\" with a low ending, and statements can rise, as in the uptalk cases at issue. Geluykens studied such queclaratives experimentally and showed that rising intonation shifts interpretation toward questioning without fully converting a statement into a question [10]. The contour adds a checking layer to the assertion rather than replacing it. That layered view is the foundation for everything that follows.\n\nGuy and Vonwiller described the high rising tone in Australian English and resisted the idea that it simply marked uncertainty [1]. Their speakers used rises in contexts where doubt made little sense, including statements of personal fact. Britain's study of New Zealand English likewise found the contour spread across speakers and situations, functioning in discourse organisation [2]. When a feature is used by a whole community, including older and authoritative speakers, an explanation based on individual insecurity becomes implausible. Communities do not all become insecure at once. They develop conventions.\n\nWarren's book-length treatment of uptalk gathered these threads and argued for a family of functions centred on checking and engagement [3]. On this view, the rise invites the listener to confirm understanding, agreement or shared background. It is other-directed. The speaker is not necessarily unsure of the fact. The speaker is unsure, or politely pretends to be unsure, about the listener's state. That distinction is crucial. Checking the listener is a social skill. Doubting oneself is a trait. Commentary confuses the two because both can produce a rise, but discourse position separates them. Checking rises appear where listener alignment matters. Trait doubt would appear everywhere.\n\nCommon-ground theory gives checking a precise mechanism. Conversation proceeds on shared assumptions that must be built and maintained. A speaker who introduces new background, explains a procedure or tells a story in instalments needs evidence that the listener is keeping up. Rises at instalment boundaries request that evidence cheaply, without stopping for an explicit question. Tomlinson and Fox Tree tested listener comprehension of uptalk and found that listeners used the contour in understanding spontaneous speech, rather than treating it as mere decoration [5]. A signal that listeners demonstrably use is part of the communication system, whatever style guides say.\n\nInformation-structure accounts add a second mechanism. New, focal or preliminary material is often prosodically marked, and a rise can signal that the current unit is not the final word. In lists and narratives, each rise promises continuation. Fletcher and Harrington examined high-rising terminals alongside rise-fall-rise patterns in Australian English, showing systematic contrasts between contours that casual listening lumps together [4]. Precision about form matters. Not every upward movement is uptalk. A rise from a low point to a mid point differs from a rise to a high point, and listeners may treat them differently. Studies that count any final rise as one category will overstate frequency and blur function.\n\nAcoustic research therefore measures pitch range, timing and alignment. Ritchart and Arvaniti studied uptalk in Southern California English and described its phonetic shape and distribution across speakers [6]. Their work illustrates a general lesson. The contour has a learnable form, produced consistently enough for listeners to recognise and for researchers to measure. Random pitch drift would not show such consistency. Learned form implies convention, and convention implies function, even when speakers cannot articulate what the function is. Most speakers cannot explain their intonation, just as most cannot explain their grammar. Inability to explain is not evidence of meaninglessness.\n\nSocial-indexical theory explains why evaluation diverges from function. Features become associated with groups, and evaluation of the feature borrows evaluation of the group. Linneman examined gender and intonation variation and the jeopardy speakers face when a contour is heard through gender stereotypes [7]. Shokeir found stable uptalk use in South Ontario English, contradicting the claim that the contour is a passing youth fad that speakers outgrow [8]. Stability across age groups suggests a community norm, not a developmental stage. When commentators call uptalk a young women's habit, they may be noticing the group they already scrutinise and missing the same contour in speakers they respect.\n\nLeemann and colleagues compared declarative intonation across four British English varieties and found regional patterning in rises and falls [9]. Regional patterning reinforces the convention argument. If rises expressed universal uncertainty, they should distribute by personality, not by place. Instead they distribute by community, age and discourse position, the classic signature of a linguistic variable. Variables can be stigmatised or celebrated, but they are not errors. They are choices within a system, and systems can be described.\n\nA final theoretical distinction separates production from perception. Speakers may produce rises for checking while listeners hear insecurity, if listener stereotypes override discourse cues. Both facts can hold. The speaker's system and the listener's ideology are different objects of study. Practical advice usually targets the speaker, urging fewer rises. The evidence suggests the listener's interpretation is at least as variable and at least as consequential. Any fair account, and any fair assessment regime, must examine both sides of the encounter.\n\nThe relationship between rise size and meaning needs theoretical care. A small final rise may mark continuation, a larger rise may invite response, and an exaggerated rise may sound performative or ironic. Listeners are sensitive to these gradations, even when studies collapse them into one category [4, 6]. Gradation implies a scale of checking strength. Speakers can check lightly, assuming alignment, or check strongly, requesting explicit confirmation. That scale fits the common-ground account well. Alignment is not binary either, so a graded signal for a graded state is exactly what a well-designed system would provide.\n\nTurn-taking theory adds another function. Rises can hold the floor by signalling incompleteness, telling listeners that more is coming and interruption would be premature. In narrative, that protection matters, because a story told in instalments is vulnerable at every boundary. The rise says the instalment is not the whole. Falls at the same boundaries would invite response and risk derailment. Speakers therefore choose contours to manage the floor as well as meaning. Uptalk, seen this way, is partly traffic control, comparable to filled pauses but operating at the level of the clause rather than the word."
+    },
+    {
+      "title": "Approach",
+      "text": "This review selected sources across dialectology, phonetics, psycholinguistics and sociolinguistics, because uptalk has been studied under different names in each field. Search terms included uptalk, high rising terminal, high rising tone, declarative rise and queclarative. Inclusion criteria required study of English declarative sentences with final rises, or direct comparison with questions and falls. Sources had to report at least one of distribution, acoustic form, discourse position, listener perception or social evaluation. Pure commentary was excluded as evidence, though widely repeated claims from commentary were treated as hypotheses to test against data.\n\nExclusion criteria removed studies of question intonation with no declarative comparison, studies of pitch in singing or acted speech, and clinical studies where intonation differences reflected diagnosis rather than community convention. Studies of other languages were excluded except where authors explicitly compared English varieties. These boundaries keep the question focused. The issue is not whether pitch rises mean something in general. The issue is what a rise on an English declarative does, for which speakers, in which positions, and with what listener consequences.\n\nThe resulting sample mixes methods deliberately. Dialect surveys establish who uses the contour and where [1, 2, 8, 9]. Acoustic studies establish form, measuring pitch movement in Hertz or semitones, duration and alignment with the final syllable [4, 6]. Discourse studies code position, distinguishing narrative instalments, list items, explanations, answers and final assertions [5, 3]. Perception experiments manipulate contour while holding words constant, isolating what the rise itself contributes to judgement [10, 5]. Attitude studies measure evaluation and its links to gender, age and region [7]. Agreement across these methods is treated as stronger evidence than any single design.\n\nCoding followed four dimensions for every source. Form distinguished high rising terminals from smaller rises and from rise-fall-rise patterns where authors made the distinction. Position distinguished turn-final assertions from instalment boundaries and list items. Speaker variables recorded variety, age and gender as reported. Outcome distinguished comprehension, perceived certainty, perceived friendliness and perceived competence, since a contour can move these judgements in different directions at once. This coding prevents the central error of the popular literature, which is to average rises from narrative instalments with rises on final assertions and then pronounce on speaker confidence.\n\nFalsification conditions were stated for each candidate account. The uncertainty account predicts rises where speakers lack knowledge and listener ratings of doubt that track actual knowledge. It would fail if rises cluster in narrative and checking positions among knowledgeable speakers. The checking account predicts rises where listener alignment is at issue and listener responses that confirm understanding. It would fail if rises were unrelated to discourse position. The identity account predicts distribution by community and evaluation by stereotype. It would fail if use and judgement were uniform across places and groups. The review reports which predictions survived.\n\nNumbers are handled conservatively. Percentages of declaratives with rises vary by variety, task and coding threshold, so figures are reported with their context rather than merged. Acoustic values are given as reported, since pitch ranges differ by speaker and normalisation method. Rating effects are described by direction and condition. This restraint is not evasion. Uptalk research is unusually sensitive to definition, and a merged average would hide exactly the positional and regional variation that explains the phenomenon. Precision about conditions is the finding, not a substitute for one.\n\nLimitations are substantial and stated plainly. Many studies rely on relatively small speaker samples, often students, and on read or elicited speech that may suppress or exaggerate rises. Perception experiments use short extracts, while real judgement unfolds over whole encounters. Longitudinal evidence is scarce, so claims about change over a speaker's lifetime rest on age comparisons rather than following individuals. Varieties beyond Australia, New Zealand, Britain and North America are under-studied, including the many World Englishes where rising declaratives may do different work. The discussion marks these gaps instead of filling them with assumption.\n\nReference checking formed part of the protocol. Each source was verified for authors, year, title and venue, and every listed reference is cited in the text. That care matters because uptalk claims circulate widely in simplified form. Guy and Vonwiller are quoted as discovering a youth habit they actually described as a community pattern [1]. Warren is quoted as defending uptalk when the argument is analytical, not celebratory [3]. Returning to sources keeps the synthesis answerable to evidence and prevents stereotype from re-entering through citation.\n\nA coding example shows why position cannot be ignored. Consider a recorded explanation containing three declaratives with rises: a background statement, a list item and a final conclusion. The first rise checks shared background. The second marks sequence. The third, if it rises, is the only one that plausibly invites a tentativeness reading, and even there the speaker may be checking agreement with a recommendation. A study counting three uptalks would report a rate. A study coding positions would report a system. This review consistently prefers the second kind of evidence and treats rate-only studies as weak for functional claims.\n\nPerception research faces a matching design problem. Short extracts presented without context force listeners to judge a contour stripped of the discourse that gives it function. Such designs may exaggerate insecurity ratings, because listeners fall back on stereotype when position cues are removed. Longer extracts and interactive tasks give checking functions a chance to appear [5]. The approach here therefore weighs contextualised perception evidence more heavily than isolated-sentence ratings, while still reporting the latter as evidence about stereotype. Both kinds of study measure something real. They measure different things."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Distribution is the first result, and it contradicts the insecurity stereotype. In Australian and New Zealand studies, high rising terminals appear across age groups and in authoritative speech, not only among young or hesitant speakers [1, 2]. Shokeir found stable use in South Ontario, again across speakers who had long passed adolescence [8]. Leemann and colleagues found regional patterning in British declaratives, with rises characteristic of some varieties more than others [9]. A trait explanation predicts distribution by personality. The data show distribution by community. That single contrast should retire the claim that uptalk simply reveals a doubtful character.\n\nPosition is the second result. Rises concentrate at narrative instalments, list items, explanation steps and points where new background is introduced [5, 3]. They are less frequent on final assertions that close a topic. This is the signature of checking and continuation. A storyteller who rises at each instalment is asking, in effect, are you with me, and promising more. A teacher who rises through steps of a procedure is checking uptake before proceeding. Listeners respond accordingly, with nods, continuers and confirmations, which shows the signal is received as intended in ordinary interaction. Breakdown is the exception that commentary remembers. Smooth checking is the rule it forgets.\n\nPerception experiments refine the picture. Geluykens showed that rising intonation on declarative wording shifts interpretation toward questioning, but does not erase the assertion [10]. Listeners hear a statement plus a check, not a pure question. Tomlinson and Fox Tree found that listeners used uptalk in comprehending spontaneous speech, suggesting the contour guides expectations about discourse structure [5]. Ritchart and Arvaniti supplied the acoustic grounding, describing a consistent contour in Southern California speakers that listeners could in principle learn [6]. Form, function and perception thus align. The rise is produced consistently, placed systematically and used by listeners.\n\nEvaluation, however, splits by audience. The same contour can raise friendliness ratings while lowering competence ratings, and the balance depends on listener age, region and expectations of the setting [7]. Linneman's analysis of gender and intonation shows why. When a feature is stereotyped as feminine, women speakers face jeopardy from both directions, judged tentative for rising and abrasive for falling with authority [7]. Men using the same contour may escape notice or be heard as engaging. Identical acoustics, different verdicts. That asymmetry proves that judgement is not a direct readout of the signal. It is the signal filtered through ideology.\n\nProfessional settings sharpen the dilemma. In service encounters, checking rises can build rapport and confirm details, which is why they flourish there. In formal presentations, audiences trained on falling declaratives may hear rises as uncertainty, whatever the speaker intends. Advice to suppress all rises ignores the first setting. Advice to ignore audiences ignores the second. A position-sensitive strategy is more honest. Keep rises where checking and continuation are real, at instalments, lists and transitions. Use falls where a settled conclusion must land, especially at the end of an argument. The skill is contrast, not elimination. Speakers who can do both control the signal instead of being controlled by habit.\n\nTeaching English intonation should reflect the same logic. Learners are often taught that statements fall and questions rise, a rule that real English violates daily. The result is confusion when learners meet narrative rises, checking rises and regional norms. Better teaching presents the fall as the default for settled assertion, the rise as a checking and continuation device, and regional variation as fact rather than error. Assessment should follow. Penalising every declarative rise penalises a community norm in some varieties and a discourse skill in all of them. Assessing whether learners can mark completion, continuation and checking appropriately measures control. Counting rises measures conformity to one prestige pattern.\n\nSpeech technology again faces a modelling choice. Synthesis that falls on every declarative sounds decisive but can sound abrupt in dialogue, and fails to mark lists and instalments naturally. Synthesis that rises randomly sounds tentative. The evidence points to modelling by discourse position, rising at boundaries where continuation or checking is intended and falling at closure. Recognition systems face the mirror task. A rise should not automatically convert a declarative transcript into a question. Sentence type, wording and contour must be combined, as human listeners combine them [10, 5]. Systems that ignore contour lose information. Systems that over-read it invent questions speakers never asked.\n\nChange over time remains contested. Claims that uptalk is spreading everywhere rest partly on increased attention. Once a feature is named and mocked, listeners notice it more, creating an illusion of sudden growth. Dialect evidence shows long-standing presence in several varieties [1, 2, 8]. Spread into new communities may still be occurring, driven by media, mobility and the checking functions themselves, which suit interactive service and presentation styles. Distinguishing real spread from heightened noticing requires comparable recordings across decades, which are rare. The honest position is that distribution is wide, history is longer than commentary suggests, and trajectory is uncertain.\n\nOpen questions follow from the gaps. World Englishes need description before general claims about English are safe. Longitudinal studies should test whether individuals change across careers or carry community norms with them. Perception work should use longer extracts and real settings, since judgement of a contour in isolation may exaggerate its effect. None of these gaps rescues the insecurity stereotype, which distribution and position evidence already contradict. They define where the functional account needs detail, not whether it is needed.\n\nWorkplace communication illustrates the stakes of misreading. In meetings, a junior employee who rises while presenting background may be checking that senior colleagues share the context, a prudent move. A manager who hears insecurity may interrupt, take over or discount the analysis that follows. The cost is not only personal. Organisations lose information when checking behaviour is punished, because speakers learn to assert background without verifying it, and misunderstandings surface later at higher price. Training managers to hear function before judging style is therefore an operational improvement, not merely a courtesy.\n\nMedia representation shapes the stereotype that listeners bring. Comedy imitations exaggerate the rise, attach it to stock characters and teach audiences to hear it as a punchline. News and drama assign authoritative falls to experts and rises to the uncertain. Repeated exposure builds an association that perception experiments then measure as if it were a property of the contour. Recognising the media loop matters for fairness. A speaker in a job interview is judged partly by a script written elsewhere. Awareness of that script is the first step toward judging the person actually present.\n\nSecond-language speakers face a doubled difficulty. Intonation systems differ across languages, and a rise that checks in English may question, emphasise or sound unfinished to a learner whose first language uses pitch differently. Learners may also be taught the simple fall-statement and rise-question rule, then be confused by native checking rises. Explicit teaching of position and function helps, as does exposure to varied English varieties where rises are ordinary. Assessment should credit control of completion and continuation marking. It should not demand one prestige contour in every declarative, which even native communities do not produce.\n\nA balanced personal strategy follows from the evidence. Speakers who rise habitually at every boundary can practise falling at conclusions, where closure helps audiences. Speakers who fear every rise can practise checking rises at transitions, where alignment matters. Listeners can practise asking what job a rise is doing before rating the speaker. None of these strategies requires erasing a community norm or pretending audiences have no expectations. They require treating intonation as a set of choices with functions, which is what the research shows it to be.\n\nGenerational change deserves a calmer treatment than it usually receives. Every generation believes the next speaks worse, and intonation is an easy target because it is audible, imitable and tied to identity. Recordings complicate nostalgia. Rises on declaratives appear in older material from several varieties, and older speakers in current surveys use them too [1, 2, 9]. What changes may be the social meaning and the settings where the contour is welcomed, rather than its existence. Service work, collaborative meetings and informal presentation styles reward checking behaviour. As those settings expand, the contour that serves them becomes more visible. Visibility is then mistaken for invention.\n\nComparison with other rising contours prevents overgeneralisation. List intonation, question rises, echo rises and uptalk share pitch movement but differ in timing, range and function. A listener who distinguishes them navigates conversation easily. A commentator who merges them hears rises everywhere and concludes that nobody can make a statement any more. Precision in description is therefore not academic pedantry. It is the difference between a real observation about one contour in one position and a cultural complaint about the young. Research should keep the categories separate, and public discussion should borrow that discipline.\n\nThe ethical dimension should not be lost. Judging speakers by a contour associated with gender, region or age risks excluding capable people for reasons unrelated to their message. Interview panels, examination boards and broadcasters all make such judgements, often without noticing. Structured criteria, awareness of stereotype and attention to content reduce the risk. So does the simple habit of asking what a rise was doing at that point in the discourse. Fair listening is a skill, and like other skills it improves with practice and feedback."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this review was to examine uptalk, the high rising terminal on English declarative sentences, and to ask whether the rise signals uncertainty, checks listener understanding, marks new information or indexes speaker identity. The method compared dialect surveys, acoustic studies and perception experiments across Australian, New Zealand, British and North American English, separating sentence type, discourse position and social evaluation. The results show a systematic contour. Speakers use the rise more in narratives, lists and explanations than in settled assertions. Listeners use it to track common ground and continuation. The same rise is judged friendly by some audiences and insecure by others, with age, gender and region shaping use and judgement alike.\n\nThe conclusion is that uptalk is a checking device whose social meaning is contested, not a simple sign of doubt. Production follows discourse position, because checking and continuation are needed at instalments and boundaries. Perception follows expectation and stereotype, because listeners filter the contour through beliefs about speakers. This position-sensitive account is the contribution of the review, and it replaces the insecurity stereotype with a functional description. A novel practical consequence follows. The skill to teach and assess is contrast between rise and fall, not suppression of the rise wherever it appears.\n\nFor teachers and assessors, the message is to describe where the rise occurs and what it does before judging it. Learners need the fall for settled assertion, the rise for checking and continuation, and honest information about regional norms. For speakers in professional settings, the strategy is placement: rises at transitions and checks, falls where conclusions must land. For listeners, including interviewers and examiners, the obligation is to notice when judgement of a contour is really judgement of a group. Each recommendation follows from the evidence that form, position and evaluation are separable, and that confusing them produces unfair verdicts.\n\nLimits remain. Samples are small in many studies, World Englishes are under-described, and long-term change is hard to measure against heightened public noticing. Those limits qualify detail without restoring the stereotype. Ending on a rise is not the sound of a speaker who does not know. More often, it is the sound of a speaker checking that the listener knows too, and inviting the conversation to continue. English declaratives can close with a fall or open with a rise. Both are resources. Maturity in listening is hearing which job the contour is doing before deciding what it says about the person who produced it.\n\nA single scene summarises the account. A speaker explaining a journey rises at each stage, the listener nods at each rise, and the story arrives intact because common ground was checked as it was built. Nothing in that exchange signals doubt about the journey. Everything signals care about the listener. Multiply the scene across classrooms, clinics, meetings and service counters, and the contour's value becomes clear. English declaratives that end on a rise are usually doing social and discourse work that a fall would not do. Hearing that work, before judging the speaker, is the practical lesson of this review.\n\nThe contour will probably remain contested, because it sits where grammar, identity and taste overlap. Contested does not mean unknowable. Distribution, position, acoustics and perception can be measured, and the measurements point the same way. A rise on a declarative usually checks, continues or softens, and only in particular positions and audiences does it invite a reading of doubt. Keeping those conditions in view turns a cultural argument into an empirical one. That transformation, repeated across features of English, is how linguistics earns its place in public discussion of language."
+    }
+  ],
+  "slug": "uptalk-high-rising-terminal-declarative-english-perception-identity",
+  "tables": [
+    {
+      "caption": "Table 1. Discourse positions of declarative rises and their dominant functions",
+      "rows": [
+        [
+          "Position",
+          "Example setting",
+          "Dominant function"
+        ],
+        [
+          "Narrative instalment",
+          "Storytelling",
+          "Continuation and checking"
+        ],
+        [
+          "List item",
+          "Instructions",
+          "Sequence marking"
+        ],
+        [
+          "Explanation step",
+          "Teaching",
+          "Uptake checking"
+        ],
+        [
+          "Answer with shared fact",
+          "Conversation",
+          "Common ground check"
+        ],
+        [
+          "Final assertion",
+          "Argument close",
+          "Rare, may sound tentative"
+        ]
+      ],
+      "source": "Synthesis of cited studies [1, 2, 5, 3]"
+    },
+    {
+      "caption": "Table 2. Why the same rise receives different judgements",
+      "rows": [
+        [
+          "Factor",
+          "Effect on use",
+          "Effect on judgement"
+        ],
+        [
+          "Region",
+          "Community norm varies",
+          "Familiarity reduces stigma"
+        ],
+        [
+          "Gender stereotype",
+          "Use overlaps across speakers",
+          "Women judged more harshly"
+        ],
+        [
+          "Discourse position",
+          "Rises cluster at boundaries",
+          "Checking heard as engagement"
+        ],
+        [
+          "Speaker baseline",
+          "Contrast carries meaning",
+          "Constant rising heard as doubt"
+        ],
+        [
+          "Setting formality",
+          "Falls expected at closure",
+          "Rises penalised in presentations"
+        ]
+      ],
+      "source": "Synthesis of cited studies [3, 7, 8, 9]"
+    }
+  ],
+  "title": "Ending on a rise: uptalk, high rising terminals and what listeners hear in English declaratives"
+}
