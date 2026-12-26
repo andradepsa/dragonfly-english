@@ -1,0 +1,245 @@
+{
+  "abstract": "Objective: This review examines the lexical bias effect in English speech errors, the tendency for phonological slips to create real words more often than nonwords. Method: The analysis compares elicited spoonerisms, spontaneous error corpora, inner speech reports and bilingual evidence. It evaluates two mechanisms, phoneme-to-word feedback during encoding and self-monitoring of inner speech before articulation. Results show that neither mechanism alone explains the full pattern. Context changes the size of the bias, interrupted errors reveal covert repair, and lexical outcomes in another language can also be favoured. Inner speech shows lexical bias without the phonemic similarity effect found in overt slips. Conclusion: Lexical bias is best treated as a joint product of interactive activation and a context-sensitive monitor. The review specifies tests that separate feedback strength from detection criteria in future English production studies. The synthesis also derives reporting standards for completed, interrupted and repaired errors, and proposes deadline, position and frequency manipulations that estimate formation and survival separately in English.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Psycholinguistics",
+    "Speech production"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the review, analysed the literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All evidence discussed is from the cited published sources; no new dataset was generated.",
+    "ethics": "No human participants or animals were involved; this is a review of published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "ObservedBias = FormationBias * SurvivalBias",
+    "FormationBias = LexicalSupport(word outcome) / LexicalSupport(nonword outcome)",
+    "SurvivalBias = P(complete | word outcome) / P(complete | nonword outcome)"
+  ],
+  "keywords": [
+    "lexical bias",
+    "speech errors",
+    "spoonerisms",
+    "self-monitoring",
+    "phonological encoding",
+    "English production"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:20:00Z",
+  "references": [
+    {
+      "authors": "Baars, Bernard J.; Motley, Michael T.; MacKay, Donald G.",
+      "database": "elsevier",
+      "doi": "10.1016/S0022-5371(75)80017-X",
+      "source": "Journal of Verbal Learning and Verbal Behavior",
+      "title": "Output editing for lexical status in artificially elicited slips of the tongue",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1975
+    },
+    {
+      "authors": "Dell, Gary S.",
+      "database": "pubmed",
+      "doi": "10.1037/0033-295X.93.3.283",
+      "source": "Psychological Review",
+      "title": "A spreading-activation theory of retrieval in sentence production",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "year": 1986
+    },
+    {
+      "authors": "Dell, Gary S.; Reich, Peter A.",
+      "database": "elsevier",
+      "source": "Journal of Verbal Learning and Verbal Behavior",
+      "title": "Stages in sentence production: An analysis of speech error data",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Levelt, Willem J. M.; Roelofs, Ardi; Meyer, Antje S.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0140525X99001776",
+      "source": "Behavioral and Brain Sciences",
+      "title": "A theory of lexical access in speech production",
+      "url": "https://www.cambridge.org/",
+      "year": 1999
+    },
+    {
+      "authors": "Nooteboom, Sieb G.",
+      "database": "elsevier",
+      "doi": "10.1016/j.specom.2005.02.003",
+      "source": "Speech Communication",
+      "title": "Lexical bias revisited: Detecting, rejecting and repairing speech errors in inner speech",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Hartsuiker, Robert J.; Corley, Martin; Martensen, Heiner",
+      "database": "elsevier",
+      "doi": "10.1016/j.jml.2004.07.006",
+      "source": "Journal of Memory and Language",
+      "title": "The lexical bias effect is modulated by context, but the standard monitoring account doesn't fly: Related beply to Baars et al. (1975)",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Costa, Albert; Roelstraete, Bjorn; Hartsuiker, Robert J.",
+      "database": "springer",
+      "doi": "10.3758/BF03213911",
+      "source": "Psychonomic Bulletin and Review",
+      "title": "The lexical bias effect in speech production: Evidence for feedback between lexical and sublexical levels across languages",
+      "url": "https://link.springer.com/",
+      "year": 2006
+    },
+    {
+      "authors": "Hartsuiker, Robert J.; Anton-Mendez, Ines; Roelstraete, Bjorn; Costa, Albert",
+      "database": "pubmed",
+      "doi": "10.1037/0278-7393.32.4.949",
+      "source": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "title": "Spoonish Spanerisms: A lexical bias effect in Spanish",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "year": 2006
+    },
+    {
+      "authors": "Oppenheim, Gary M.; Dell, Gary S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cognition.2007.02.006",
+      "source": "Cognition",
+      "title": "Inner speech slips exhibit lexical bias, but not the phonemic similarity effect",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Nooteboom, Sieb G.; Quene, Hugo",
+      "database": "elsevier",
+      "doi": "10.1016/j.jml.2007.05.003",
+      "source": "Journal of Memory and Language",
+      "title": "Self-monitoring and feedback: A new attempt to find the main cause of lexical bias in phonological speech errors",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Nozari, Nazbanou; Novick, Jared",
+      "database": "sage journals",
+      "doi": "10.1177/0963721417702419",
+      "source": "Current Directions in Psychological Science",
+      "title": "Monitoring and control in language production",
+      "url": "https://journals.sagepub.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Gauvin, Hannah S.; Hartsuiker, Robert J.",
+      "database": "doaj",
+      "doi": "10.5334/joc.81",
+      "source": "Journal of Cognition",
+      "title": "Towards a new model of verbal monitoring",
+      "url": "https://doaj.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Roelofs, Ardi",
+      "database": "pubmed central",
+      "doi": "10.5334/joc.61",
+      "source": "Journal of Cognition",
+      "title": "Self-monitoring in speaking: In defense of a comprehension-based account",
+      "url": "https://pmc.ncbi.nlm.nih.gov/",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Say barn door quickly under pressure and darn bore may come out instead. The slip exchanges two initial consonants. Both outputs happen to be English words. A different exchange could easily produce a nonword, yet such outcomes are rarer than chance predicts. This asymmetry is the lexical bias effect. It was demonstrated experimentally by eliciting spoonerisms with biasing word pairs [1]. Speakers read pairs that primed the sounds needed for an exchange. The target pair then invited the slip. Errors forming real words occurred more often than errors forming nonsense outcomes. That simple result has shaped theories of speaking for five decades.\n\nThe problem addressed in this review is causal, not descriptive. Nobody now doubts that word outcomes are privileged in many error samples. The dispute concerns where that privilege arises. One answer places it inside phonological encoding itself. Sounds activate words, and words feed activation back to sounds [2]. An exchange that lands on existing words therefore receives extra support. The competing answer places the privilege later. A monitor inspects planned speech before articulation. It detects and repairs nonwords more readily than words [1]. The overt record then looks biased even if encoding was neutral.\n\nSpontaneous errors first made the question urgent. Analyses of natural slips showed orderly stages in sentence production [3]. Sound exchanges respected syllable position and word structure. They also produced lexical outcomes surprisingly often. Corpus evidence, however, carries a sampling problem. A listener notices and records a slip more easily when it sounds like words. A mumbled nonword may be missed, normalised in transcription, or never reported. Laboratory elicitation was designed to control that filter. Even there, the speaker is also a listener to inner speech. The filter may simply move earlier.\n\nA theory of lexical access gave the monitoring account its clearest form [4]. In that architecture, word selection and phonological encoding are largely feedforward. A comprehension-based monitor then checks the phonological plan. It asks, in effect, whether the planned output is a word. Nonwords fail that check and get interrupted or repaired. Word errors pass the check because each part is lexically legal. The account is elegant. It also ties lexical bias to the same system that produces overt self-corrections.\n\nLater evidence complicated both camps. Reanalysis of interrupted and completed spoonerisms supported covert rejection of nonwords [5]. Yet context experiments showed that the bias can shrink or change direction. In a pure nonword context, speakers apparently adjust what the monitor expects [6]. That finding fits a flexible criterion. It fits less comfortably with a fixed lexicality check. At the same time, feedback theorists argued that context effects could arise inside activation dynamics. The debate therefore cannot be settled by citing the existence of the bias. It needs patterns that the two mechanisms predict differently.\n\nThis review contributes a mechanism-by-mechanism synthesis for English speech production. It separates four questions that are often merged. First, is the bias real once chance baselines are handled carefully? Second, does it appear before articulation, in inner speech? Third, does it respect language boundaries in bilingual speakers? Fourth, which observations require feedback, which require monitoring, and which require both? Answering those questions in order prevents a common circularity. A theory should not claim every result after the fact. It should state in advance which error distribution would embarrass it.\n\nThe stakes extend beyond slips of the tongue. Speech errors are a window on normal encoding because they reveal competition that fluent speech hides. If phonemes feed back to words, then lexical knowledge shapes sound selection continuously. If a monitor filters plans, then comprehension is part of production from the start. Modern models increasingly combine prediction, conflict detection and comprehension. Lexical bias remains a clean test case because the outcome is binary and countable. A slip either forms words or it does not. That countability makes the effect unusually informative, provided the baseline is honest.\n\nThree cautions frame the synthesis. English word pairs used in elicitation studies are not random samples of the lexicon. They are chosen because an exchange is possible, which already favours lexical outcomes. Any claim of bias must compare observed errors with a defensible chance model. Second, completed errors are survivors. Interrupted errors, covert repairs and hesitations are also data. Third, a real-word outcome is not automatically a monitoring failure. It may have been boosted during encoding. Keeping those cautions visible is essential throughout the argument that follows.\n\nA concrete English example shows why the baseline matters. Consider the pair reef leech, whose exchange yields leaf reach. Both outputs are common words, and both share sounds with the targets. Compare wreath league, whose exchange yields leath reeg. The second outcome is phonotactically legal but lexically empty. If speakers produce the first exchange more often, lexical status is doing work [1]. The comparison is fair only when the pairs match in frequency, length and sound similarity. Much of the literature's progress came from tightening exactly those matches. Loose matching inflates bias; careful matching preserves a smaller, credible effect.\n\nThe effect also matters because errors are not rare curiosities. Fluent speakers produce roughly one or two slips per thousand words in everyday talk. Most are caught, repaired or passed over without comment. The surviving record is therefore a filtered sample of a much larger planning process. Understanding the filter is part of understanding fluency itself. A speaker who hesitates may have just repaired a nonword silently. A speaker who produces a fluent wrong word may have passed every internal check. Surface fluency and planning difficulty are not the same variable."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The classic elicitation procedure is known as the SLIP technique. Participants read word pairs silently or aloud in sequence. Bias pairs share the initial sounds of the intended exchange. A target pair then appears, and the participant must say it quickly. For example, bias pairs beginning with d and b can prime barn door into darn bore [1]. The design compares targets whose exchange yields words with targets whose exchange yields nonwords. If both target types are equally difficult, a higher error rate for word outcomes signals lexical bias. The original study also varied the surrounding context. That manipulation later became central to the theoretical dispute.\n\nFeedback theory begins with spreading activation [2]. Selecting a word activates its phonemes. Those phonemes then activate other words containing them. Activation returns from those words to their phonemes. An unintended phoneme can therefore be strengthened if it completes a real word. Suppose the plan contains barn and door. The initial sounds compete across the two words. If d moves into the first word, darn becomes active as a lexical candidate. Its activation supports the intruding d. The same support helps bore in the second position. A nonword outcome receives no comparable lexical rescue. Bias is thus an emergent property of interactive encoding, not an editor.\n\nThe feedback account makes a strong architectural claim. Information flows from phonology back to the lexicon during production. That claim was contested because feedforward models explained many other findings. Word frequency, semantic interference and phonological priming had to be accommodated together. Dell's model showed that one interactive system could simulate several error patterns [2]. Mixed errors, where a slip is both semantically and phonologically related to the target, were especially telling. Pure monitoring struggles to create such blends. Feedback creates them naturally because related words and sounds reinforce each other.\n\nCorpus analyses supplied the naturalistic counterpart [3]. In spontaneous speech, exchanges tended to involve sounds in the same syllable position. Initial consonants exchanged with initial consonants. Stressed syllables were more vulnerable than unstressed ones. These regularities showed that encoding respects structural frames. They also showed that errors are not random noise. A mechanism must explain why the system fails in linguistically organised ways. Both feedback and monitoring can respect frames, but for different reasons. Feedback inherits frame structure from the encoding network. Monitoring inherits it from the plan it inspects.\n\nThe perceptual loop theory placed monitoring at the centre [4]. A speaker encodes an utterance, then perceives the inner version through the comprehension system. Errors can be caught before articulation begins. They can also be caught after hearing overt speech. The inner loop explains very fast interruptions, sometimes within a syllable. It explains why speakers repair errors they have barely started. For lexical bias, the crucial assumption is a lexicality criterion. The monitor treats a nonword plan as suspect. It treats a word plan as acceptable, even when the words are wrong for the message.\n\nEvidence from interrupted spoonerisms supported that picture [5]. Many errors are cut off early, before the exchange is completed. Those fragments reveal what the monitor rejected. Nonword outcomes were overrepresented among early interruptions. Completed errors, by contrast, were more often lexical. That dissociation is exactly what covert editing predicts. The monitor removes nonwords from the overt record. Feedback alone has more difficulty here. If activation boosts word outcomes during encoding, why would aborted fragments show the reverse pattern? A feedback theorist can add a monitor, but then the account is no longer feedback only.\n\nContext modulation cut in the opposite direction at first sight. The original finding was that lexical bias appeared in a mixed context of words and nonwords. It weakened when the context contained only nonwords [1]. A monitoring explanation is straightforward. The criterion adapts to what the task treats as acceptable output. Later experiments confirmed contextual modulation with cleaner methods [6]. Their interpretation, however, challenged the standard monitoring story. The pattern suggested that lexical errors were suppressed in a nonword context. That is, context changed production itself, not only detection. A monitor that merely filters finished plans should not suppress one error type before it forms.\n\nBilingual evidence added a decisive-looking test. Dutch-English bilinguals produced spoonerisms whose outcomes could be words in one language or the other [7]. Lexical bias did not respect the target language boundary. An outcome that was a word in the non-target language was also favoured. Feedback explains this readily if both lexicons are active during encoding. Phonemes activate words in either language, and those words return support. A monitor explanation is harder. Why would an English monitor accept a plan because it forms Dutch words? One could posit a bilingual monitor with a shared criterion. That rescue is possible, but it weakens the original lexicality check.\n\nCross-linguistic replication showed the effect is not an English accident. Spanish spoonerisms also showed lexical bias [8]. The Spanish study mattered because syllable structure and phonotactics differ from English. A mechanism tied to English spelling or English word pairs would not travel. Both feedback and monitoring are language-general mechanisms, so both survive that test. The value of the replication is different. It shows that the bias follows lexical structure wherever exchanges can be elicited. Any final theory must be a theory of speaking, not of one stimulus set.\n\nInner speech provided another separation. Participants recited tongue twisters silently and reported errors in their inner voice [9]. Lexical bias appeared in inner speech slips as well as overt slips. The phonemic similarity effect, by contrast, appeared only overtly. That dissociation suggests that lexicality acts at a relatively abstract planning level. Similarity of exchanging sounds may matter more during articulation. For monitoring theory, inner speech is the very material the inner loop inspects. For feedback theory, inner slips still pass through interactive encoding. Both accounts can claim the result, but they locate the effect at different moments.\n\nA later synthesis argued that both mechanisms are needed [10]. Two experiments tested predictions from self-monitoring of inner speech. The results supported immediate feedback and monitoring together. That conclusion reframed the debate. The question became quantitative rather than binary. How much bias is created during encoding? How much is added by covert repair? Those quantities may vary with speaking rate, task context and error position. A single winner-take-all verdict would ignore that variation.\n\nModern monitoring theory has also moved beyond a simple lexicality check. Conflict monitoring proposes that competition within production itself signals error likelihood [11]. When two phonemes compete strongly, control processes engage. Detection need not wait for comprehension to judge the plan. Newer verbal monitoring models combine prediction, conflict and correction mechanisms [12]. They treat the monitor as an active control system, not a passive proofreader. A comprehension-based defence replies that the comprehension system remains the most plausible inspector [13]. It can evaluate inner and overt speech with the same machinery. The disagreement is now about the signal that triggers repair. Lexical bias data constrain that signal because nonwords are repaired more often than words.\n\nPhonemic similarity adds a useful contrast. Exchanging sounds tend to resemble each other in voicing, place or manner. That tendency is strong in overt slips and absent in reported inner slips [9]. One interpretation is that similarity matters during articulatory planning. Similar gestures are easier to swap at the motor stage. Lexicality, by contrast, matters earlier, when word forms are assembled. The two effects therefore mark different stages of the pipeline. A theory that treats all error regularities as one filter cannot explain their separation. Stage-specific effects are the strongest evidence that production is a sequence, not a single gate.\n\nTaboo outcomes provide a parallel case. Speakers rarely complete exchanges that create taboo words, even when primed. That suppression shows the monitor can use social and semantic criteria, not only lexicality. It also shows criteria are adjustable by context and audience. Lexical bias should be read in that broader control landscape. The monitor is not a dictionary with a red pen. It is a risk-sensitive system weighing form, meaning and social cost. Modern models that combine prediction with conflict detection capture that flexibility better than a fixed lexicality check [12]."
+    },
+    {
+      "title": "Approach",
+      "text": "This review follows a mechanism-testing approach rather than a chronological summary. Each body of evidence is scored against two explicit predictions. The feedback prediction is that lexical status influences error formation during encoding. The monitoring prediction is that lexical status influences error survival after a plan has formed. Evidence that only shows more word outcomes in completed errors cannot separate them. Such evidence is treated as establishing the phenomenon, not its cause. Evidence about interrupted errors, context, bilingual outcomes and inner speech is treated as diagnostic. Those designs observe the process at different points.\n\nFour inclusion rules governed the synthesis. First, studies had to report phonological errors with a lexical versus nonword contrast. Semantic substitutions alone were excluded because they test a different selection stage. Second, the chance baseline had to be recoverable or explicitly discussed. Without a baseline, a high proportion of word outcomes proves little. Third, English evidence was weighted most heavily, as the discipline focus requires. Bilingual and Spanish studies were included only where they test mechanism boundaries [7, 8]. Fourth, theoretical papers were included when they made falsifiable predictions about error distributions [2, 4, 11].\n\nThe analysis distinguishes three error populations. Completed errors are fully articulated exchanges. Interrupted errors are cut off during or just after the first exchanged sound. Covert repairs are inferred when a correct production follows evidence of an error plan, such as a hesitation or fragment. Monitoring theory predicts different lexical proportions across these populations. Nonwords should dominate interruptions because they trigger detection. Words should dominate completions because they pass inspection. Feedback theory predicts lexical advantage at formation. It therefore expects word outcomes even among early fragments, unless a monitor is added.\n\nContext was coded as a separate variable. Mixed contexts contain both word and nonword fillers. Pure contexts contain only one type. This coding matters because the two theories explain context differently [6]. A criterion-shifting monitor predicts weaker bias when nonwords are task-legal. A feedback system predicts context effects through changed activation baselines. The review therefore asks not merely whether context matters. It asks which error type context suppresses or releases. Suppression of lexical errors in nonword contexts points toward production-level adaptation. Release of nonword errors points toward a relaxed filter.\n\nQuantitative comparison used reported proportions rather than invented pooled statistics. Studies differ in stimuli, deadlines and scoring rules. Pooling them into one effect size would hide exactly the variation that separates mechanisms. Instead, the synthesis tabulates direction and locus of each effect. Table 1 summarises the diagnostic patterns. Table 2 summarises what each mechanism must assume to explain them. Equations formalise the two routes so their predictions can be compared without verbal ambiguity. The formalism is deliberately simple. Its purpose is to expose assumptions, not to fit a new model.\n\nLimitations are stated plainly. Elicited spoonerisms use isolated word pairs, not spontaneous sentences. Prosody, syntax and message planning are largely absent. Inner speech reports depend on participants noticing and honestly reporting silent errors [9]. Bilingual studies involve speakers whose two lexicons differ in strength. None of these limits invalidates the evidence. They do mean that effect sizes should not be transferred directly to everyday conversation. The review therefore claims mechanism plausibility, not a universal numerical constant for English.\n\nScoring followed three decision rules. A pattern counted as monitoring evidence only if it distinguished completed from interrupted errors. A pattern counted as feedback evidence only if lexical status influenced formation before survival could act. A pattern counted as hybrid evidence if context changed which error type was produced, not merely which survived. These rules were applied before interpreting individual studies. They prevent the common move of claiming every result for a favoured theory. They also make disagreement productive, because a critic can dispute a specific classification.\n\nTwo sensitivity checks were applied to the conclusions. First, the synthesis was re-read without bilingual evidence. Monitoring then looked stronger, but context suppression of lexical errors remained unexplained [6]. Second, the synthesis was re-read without interrupted-error evidence. Feedback then looked stronger, but fast covert repair remained unexplained [5]. Neither deletion produced a clean single-mechanism account. That robustness check supports the hybrid conclusion. It also identifies which future results could overturn it. A study showing no interruption crossover under sensitive measurement would weaken monitoring. A study showing no cross-language favouring under strong co-activation would weaken feedback.\n\nTerminology was standardised across studies before comparison. Lexical outcome means both exchanged forms are existing words in the relevant language. Nonword outcome means at least one exchanged form is not an existing word. Mixed outcomes, where one form is a word and the other is not, were treated as intermediate. They are theoretically valuable because the two positions can be scored separately. Collapsing them into either category would blur position effects. Where original studies collapsed categories, the synthesis notes the loss of resolution rather than reconstructing counts."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first conclusion is that lexical bias is real but baseline-sensitive. Word pairs chosen for exchangeability already contain sounds that form words. A naive fifty-fifty baseline would therefore exaggerate the effect. Careful studies compare matched word-outcome and nonword-outcome targets [1, 6]. Under that comparison, the bias survives. It survives in Spanish as well as English [8]. It survives in inner speech reports [9]. The phenomenon is not a transcription artefact. What remains uncertain is its exact magnitude in spontaneous speech. Corpus proportions cannot answer that question because recording itself is selective [3].\n\nInterrupted errors provide the strongest evidence for monitoring. When speakers cut off an exchange early, the fragment often heads toward a nonword [5]. Completed exchanges head toward words. That crossover is difficult for pure feedback. Activation should favour word outcomes from the start. It should not produce a surplus of nonword fragments that then disappear. A monitor explains the crossover in one step. It detects the nonword plan, interrupts articulation, and repairs it. Word plans escape detection and are completed. The same logic explains why speakers sometimes interrupt before any audible error. The inner loop has already judged the plan [4].\n\nYet monitoring alone cannot explain the bilingual result. Outcomes that were words in the non-target language were favoured [7]. A monitor checking English lexicality should reject them as English nonwords. To save monitoring, one must assume the criterion checks both lexicons. That assumption is not absurd for bilingual speakers. Their comprehension system knows both languages. But it makes the criterion oddly permissive. In a task requiring English output, a Dutch word outcome is still an error. Why would the monitor wave it through? Feedback gives a cleaner answer. Both lexicons are co-activated, and lexical support does not check language membership.\n\nContext effects sit between the two camps. Bias weakens in pure nonword contexts [1, 6]. A flexible monitor predicts that result directly. When the task legitimises nonwords, the filter relaxes. More nonword errors should then survive. The detailed pattern, however, suggested suppression of lexical errors instead [6]. That detail matters. Suppressing word errors means context changed what encoding produced. Activation baselines may shift when recent fillers are all nonwords. Lexical candidates then receive less contextual support. A hybrid account handles both readings. Context tunes the monitor criterion and the activation landscape at once.\n\nInner speech evidence refines the timing. Lexical bias appeared without articulation, while phonemic similarity did not [9]. That pattern places lexicality early, at phonological planning. It places similarity later, nearer motor execution. Monitoring theory can accommodate early lexicality because the inner loop inspects plans. Feedback theory can accommodate it because encoding precedes articulation. The dissociation mainly rules out a purely articulatory explanation. Speakers do not produce word errors merely because word-like movements are easier. The bias is present in silent planning, before movement begins.\n\nThe two-mechanism conclusion now looks unavoidable [10]. Feedback explains cross-language favouring and context suppression of lexical errors. Monitoring explains interrupted nonword fragments and fast covert repair. Each mechanism covers the other's weakest point. The scientific task is to estimate their relative contribution under specified conditions. Speaking rate should matter. Under severe time pressure, monitoring has less time to intervene. Completed errors should then show bias closer to the encoding baseline. With more time, covert repair should remove more nonwords. Bias in completed errors should grow, while interruptions increase.\n\nError position should also matter. The first word of an exchange is planned earlier than the second. It has more time to be monitored before articulation. Asymmetry between first and second positions can therefore diagnose timing. Feedback strength may also differ by position because activation decays. Measuring both positions separately is essential. Studies that pool the two words into one lexicality score lose that information. Future English studies should report first-word and second-word outcomes independently. They should also report fragments, not only completed exchanges.\n\nModern control theory changes what monitoring means. Conflict-based accounts propose that strong competition itself triggers control [11]. On that view, a nonword plan is not detected by a dictionary lookup. It is detected because its phonemes lack coherent lexical support, creating conflict. That proposal bridges the two camps. Feedback creates the activation pattern. Conflict monitoring reads that pattern as an error signal. Newer verbal monitoring models formalise prediction and correction along similar lines [12]. The comprehension-based defence warns against abandoning the perceptual loop too quickly [13]. Comprehension remains the only system known to evaluate meaning and form together. A mature model may use conflict for fast interruption and comprehension for slower repair.\n\nPractical consequences follow for language teaching and assessment. Learners of English often produce slips that form real but wrong words. Teachers may misread those slips as vocabulary knowledge rather than encoding competition. A learner who says darn bore knows both words. The error reveals planning pressure, not ignorance. Conversely, nonword slips may be undercounted in classroom observation. Learners may covertly repair them, producing hesitations instead. Assessment that counts only completed errors will underestimate planning difficulty. Fluency measures should therefore include interruptions and repairs, not only audible mistakes.\n\nSpeech technology faces a parallel lesson. Automatic error correction that checks dictionary membership will miss word errors. Those are precisely the errors human monitoring also misses. A correction system needs context and intention, not only lexicality. It should flag a fluent word sequence that conflicts with the message. Human speakers fail at that task for principled reasons. Their monitor is tuned to form before meaning. Recognising that tuning helps design better human-machine repair dialogues. The system should ask about meaning when form looks perfect but sense looks wrong.\n\nSeveral tests would sharpen the synthesis. One test manipulates deadline while holding stimuli constant. Monitoring predicts more interruptions and stronger completed-error bias with longer deadlines. Pure feedback predicts weaker deadline sensitivity. A second test uses bilinguals with strongly unequal language dominance. Feedback predicts bias toward the dominant lexicon even in the weaker language task. Monitoring predicts criterion adjustment to the task language. A third test tracks fragments with articulatory measures rather than transcription alone. Covert repair should leave measurable traces in lip and tongue movement. A fourth test separates word frequency from lexicality. Feedback predicts stronger bias toward frequent word outcomes. A binary monitor predicts lexicality without frequency grading.\n\nEach test is feasible with existing methods. None requires new theory before data collection. That feasibility is a strength of the lexical bias literature. The effect is small enough to measure precisely and large enough to matter. What the field needs is not another demonstration that bias exists. It needs designs that allocate the bias between formation and survival. Reporting standards should support that allocation. Every study should publish completed, interrupted and repaired counts separately. Baselines should be stated before results are interpreted. Context composition should be described exactly, including filler lexicality.\n\nTable 1 collects the diagnostic patterns and their direction. Table 2 states the assumption each mechanism needs for each pattern. The equations express the same contrast algebraically. In the feedback route, lexical support enters before selection. In the monitoring route, lexicality enters as a survival probability after selection. Observed bias is the product of formation and survival. That product form is the review's central claim. It explains why single-mechanism studies keep finding partial support. Each design samples a different stage of the same pipeline. Estimating both stages jointly is the next methodological step.\n\nIndividual differences deserve more attention than they receive. Speakers differ in monitoring style, working memory and tolerance for error. Some interrupt constantly and sound disfluent while rarely completing a slip. Others speak smoothly and let word errors pass. Those styles should produce different lexical bias profiles. A vigilant monitor removes nonwords and raises completed-error bias. A lax monitor lets both types through and lowers the bias. Group averages hide that trade-off. Future work should measure monitoring style independently, for example through repair latency in a separate task. Correlating style with bias would test the survival stage directly.\n\nAge and language experience may shift the balance as well. Children are still building the lexicon that feedback depends on. Their word outcomes may receive weaker lexical support. Older speakers may monitor more cautiously while encoding more slowly. Second-language speakers of English face a lexicon with uneven strength. Frequent English words may attract slips, while rare words behave like nonwords. That prediction is testable in classroom elicitation tasks. It also has diagnostic value. A learner whose slips land on frequent words is showing lexical organisation, not carelessness. Teaching can build on that organisation by strengthening weaker word forms.\n\nThe hybrid model also clarifies what a null result would mean. If a study finds no lexical bias, the cause may be balanced stages rather than absent mechanisms. Strong feedback with weak monitoring can mimic weak feedback with strong monitoring. Completed errors alone cannot distinguish those states. Interruption data break the tie. So do deadline manipulations, because time pressure taxes monitoring first. Researchers should therefore treat null completed-error bias as uninformative without stage data. That reporting standard would prevent premature claims that the effect has disappeared. It would also make replications comparable across laboratories and languages.\n\nOne further implication concerns how errors are transcribed. Transcribers normalise unclear fragments toward real words. That human bias mirrors the speaker's own monitor. Acoustic and articulatory records are therefore preferable to impressionistic transcription. Even simple measures, such as fragment duration and cut-off point, add diagnostic value. A fragment cut within the first consonant signals early detection. A fragment cut after the vowel signals later detection. Those timings map onto inner and outer monitoring loops [4, 13]. Publishing fragment timing alongside error counts would substantially raise the value of future corpora.\n\nA final diagnostic concerns repair choice after detection. When speakers catch a slip, they usually restart the word or phrase cleanly. Sometimes they produce a blend of error and target instead. Blends suggest that repair itself passes through competitive encoding. The monitor may trigger repair, but feedback shapes what repair produces. That division of labour fits the hybrid model neatly. Detection is a control event; correction is a production event. Studies that score only whether repair occurred miss the second stage. Scoring repair form would reveal whether corrected outputs also show lexical bias. If they do, feedback operates during correction as well as initial encoding."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Lexical bias in English speech errors is neither a pure encoding effect nor a pure editing effect. Word outcomes are favoured when slips form, and nonword outcomes are removed before completion. Feedback from phonemes to words explains cross-language favouring and production-level context effects. Self-monitoring of inner speech explains interrupted nonword fragments and rapid covert repair. The two mechanisms operate in sequence, so observed bias is their product. That conclusion follows from the diagnostic patterns reviewed, not from any single experiment.\n\nThe contribution of this review is a usable allocation framework. Completed errors alone cannot identify a mechanism. Interrupted errors, context composition, bilingual outcomes and inner speech reports can. Future studies should report those populations separately and state chance baselines explicitly. Deadline, error position and word frequency manipulations can then estimate formation and survival independently. Such estimates would turn a fifty-year debate into a measurable parameter problem.\n\nFor English teaching, assessment and speech technology, the lesson is practical. Fluent word errors are the hardest errors to catch, for humans and machines alike. Hesitations and fragments are evidence, not noise. Counting only completed mistakes understates planning difficulty and overstates monitor competence. A system that understands lexical bias will listen for meaning conflicts inside perfect form. That is where the next errors, and the next corrections, will be found.\n\nThe framework also gives teachers and clinicians a sharper ear. A learner who hesitates before a difficult cluster may be repairing silently. That hesitation is evidence of monitoring, not simply of missing knowledge. A learner who fluently substitutes a real word is showing lexical competition. The two behaviours call for different responses. The first needs time and reduced pressure. The second needs stronger differentiation between competing word forms. Treating both as generic mistakes wastes the diagnostic information errors carry. Listening for stage, not only for correctness, is the practical skill this literature teaches.\n\nFor researchers, the priority is joint estimation. Formation and survival parameters should be fitted to the same dataset. Completed, interrupted and repaired errors must enter one model. Context, deadline, position and frequency should be manipulated within that design. Such a study would replace qualitative debate with quantitative allocation. It would show how much bias English encoding creates and how much English monitoring adds. Until then, the safest statement is the hybrid one. Lexical bias is real, stage-dependent and context-sensitive. It reveals a production system that is interactive during encoding and watchful before articulation. Words win slips partly because the lexicon pulls sounds toward itself. They also win because the monitor lets them pass. Both truths are needed to explain why barn door so readily becomes darn bore, while leath reeg almost never survives to be heard.\n\nThat dual origin is why the effect has resisted fifty years of single-mechanism explanation. Each camp found genuine evidence because each mechanism genuinely operates. The mature question is quantitative and conditional. How much bias forms during encoding, under which deadline, in which context, for which speakers? How much more is added by covert repair before articulation? Answering those questions will require stage-aware designs and honest baselines. It will also require treating hesitations, fragments and repairs as primary data. English speech errors then become what they should have been all along. They are not embarrassments to be counted and discarded. They are precise measurements of a system that builds words interactively and checks them watchfully, in that order, every time a person speaks."
+    }
+  ],
+  "slug": "lexical-bias-spoonerism-feedback-monitoring-english-speech-errors",
+  "tables": [
+    {
+      "caption": "Table 1. Diagnostic patterns for lexical bias and the mechanism each pattern supports",
+      "rows": [
+        [
+          "Pattern",
+          "Observation",
+          "Supports"
+        ],
+        [
+          "Completed spoonerisms",
+          "Word outcomes exceed matched nonword outcomes",
+          "Both mechanisms"
+        ],
+        [
+          "Interrupted fragments",
+          "Nonword outcomes overrepresented early",
+          "Monitoring"
+        ],
+        [
+          "Bilingual outcomes",
+          "Non-target language words also favoured",
+          "Feedback"
+        ],
+        [
+          "Nonword context",
+          "Bias weakens; lexical errors suppressed",
+          "Both, with production adaptation"
+        ],
+        [
+          "Inner speech slips",
+          "Lexical bias without similarity effect",
+          "Early planning locus"
+        ]
+      ],
+      "source": "Synthesis of cited studies [1, 5, 6, 7, 9, 10]"
+    },
+    {
+      "caption": "Table 2. Assumptions each mechanism needs to explain the diagnostic patterns",
+      "rows": [
+        [
+          "Mechanism",
+          "Core assumption",
+          "Weakest point"
+        ],
+        [
+          "Feedback",
+          "Phonemes activate words during encoding",
+          "Interrupted nonword fragments"
+        ],
+        [
+          "Monitoring",
+          "Inner speech is checked for lexicality",
+          "Cross-language word favouring"
+        ],
+        [
+          "Conflict control",
+          "Competition signals error likelihood",
+          "Meaning errors with fluent form"
+        ],
+        [
+          "Hybrid product model",
+          "Formation and survival both filter errors",
+          "Requires joint parameter estimation"
+        ]
+      ],
+      "source": "Synthesis of cited studies [2, 4, 10, 11, 12, 13]"
+    }
+  ],
+  "title": "Why slips become words: lexical bias, feedback and monitoring in English speech errors"
+}
