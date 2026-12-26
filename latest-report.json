@@ -1,51 +1,71 @@
 {
   "approved": [
     {
-      "slug": "vocabulary-learning-strategies-spaced-repetition",
-      "title": "Vocabulary Learning Strategies in English: Spaced Repetition, Retrieval and Depth of Processing",
+      "slug": "extension-email-english-laboratory-flood-ruined-student-samples",
+      "title": "Extension email in English after a laboratory flood ruined student samples",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:29:00Z",
-      "published_long": "21 December 2026, 13:29 UTC (GMT)",
-      "abstract": "The objective of this article is to examine vocabulary learning strategies in english spaced repetition retrieval and depth of processing and to connect investigation results with classroom decision-making. For examination candidates, it defines the area as evidence-based techniques for retaining English words, from retrieval training to spaced review and rich encoding, and it explains why the contrast with rereading word lists, which feels fluent while producing uncertain long-term retention matters for trainees and practitioners. The approach reviews theoretical accounts, classroom studies and assessment evidence, with awareness to retrieval practice effects and spacing schedules and forgetting curves. Cases such as flashcards reviewed at expanding intervals illustrate the choices learners must make in real period and under social pressure, particularly under time pressure. Results from the reviewed investigations reveal that focused noticing, meaningful practice and timely commentary develop achievement more than explanation alone. Evidence also indicates uneven development, since control in planned assignments regularly appears well before control in spontaneous use, as reading logs repeatedly confirm. Across contexts, the discussion therefore proposes staged teaching cycles for self-study coaching and examination preparation, revisiting vocabulary strategies across a term rather than in a single lesson, which is why sequencing deserves care. In conclusion, the article contributes a practical framework for teaching, assessing and researching vocabulary strategies with greater precision and fairness.",
+      "published_at": "2026-12-25T12:14:00Z",
+      "published_long": "25 December 2026, 12:14 UTC (GMT)",
+      "abstract": "The objective of this review is to examine extension email in English after a laboratory flood ruined student samples and to ask how wording, timing and social position shape the experience of students writing to a teacher abroad in a flooded laboratory bench on the morning of the deadline. The method reviews research on genre, literacy, discourse and visual design, then applies four practical tests named subject, evidence, plan and tone to a declared illustrative scene. Failure and success examples are compared in detail, including sample trays floating in brown water near the sink and the spoken judgement that the samples were lost on Tuesday morning. The result shows that clarity is relational, because a text can look polished to its author while shifting confusion, delay or embarrassment onto the student whose samples were ruined. Evidence from the scene demonstrates that early presence, credited knowledge, careful sequence and dignified remedy change outcomes more than decorative redesign. The conclusion therefore contributes a compact audit for practitioners, with concrete recommendations to put course, task and proposed date in the subject line and to state the flood facts in the first three sentences. Applied before publication, the four tests protect a teacher reading forty messages before a flight and respect the knowledge of students writing to a teacher abroad at the moment of need.",
       "keywords": [
-        "vocabulary strategies",
-        "spaced repetition",
-        "retrieval practice",
-        "memory",
-        "English learning"
+        "extension email",
+        "laboratory flood",
+        "student samples",
+        "english politeness",
+        "deadline request"
       ],
-      "code": "Wq2RQ0NeGm3I"
+      "code": "owldbeuKzt2i"
+    },
+    {
+      "slug": "silent-english-captions-left-handed-viewers-eyeliner-steps",
+      "title": "Silent English captions guiding left handed viewers through eyeliner steps",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T16:42:00Z",
+      "published_long": "25 December 2026, 16:42 UTC (GMT)",
+      "abstract": "The objective of this review is to examine silent English captions guiding left handed viewers through eyeliner steps and to ask how wording, timing and social position shape the experience of left handed viewers following silent captions in a bathroom mirror lit by a phone screen. The method reviews research on genre, literacy, discourse and visual design, then applies four practical tests named hand, timing, order and access to a declared illustrative scene. Failure and success examples are compared in detail, including a left hand hovering while the caption said right side and the spoken judgement that start at the outer corner. The result shows that clarity is relational, because a text can look polished to its author while shifting confusion, delay or embarrassment onto the left handed viewer holding the liner. Evidence from the scene demonstrates that early presence, credited knowledge, careful sequence and dignified remedy change outcomes more than decorative redesign. The conclusion therefore contributes a compact audit for practitioners, with concrete recommendations to name left and right from the viewer perspective and to hold each caption until the stroke can be copied. Applied before publication, the four tests protect a viewer pausing the video with one hand already occupied and respect the knowledge of left handed viewers following silent captions at the moment of need.",
+      "keywords": [
+        "silent captions",
+        "left handed viewers",
+        "eyeliner steps",
+        "english video",
+        "multimodal reading"
+      ],
+      "code": "ofAupOBi1Kpf"
     }
   ],
   "rejected": [
     {
-      "file": "video-captions-accuracy-and-reading-speed.json",
+      "file": "english-slogan-delivery-rider-shirt-customers-apartment-gates.json",
       "reasons": [
-        "title too similar to published 'abbreviations-acronyms-and-their-first-mention' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'choice', 'learner', 'register', 'variation']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'english-tshirt-slogan-clothing-market-review' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'at', 'english', 'shirt', 'slogan']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: video-captions-accuracy-and-reading-speed | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'abbreviations-acronyms-and-their-first-mention' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'choice', 'learner', 'register', 'variation']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-slogan-delivery-rider-shirt-customers-apartment-gates | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'english-tshirt-slogan-clothing-market-review' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'at', 'english', 'shirt', 'slogan']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "virtual-exchange-telecollaboration-english.json",
+      "file": "night-shift-cleaners-quoted-english-heat-wave-news-bus-depot.json",
       "reasons": [
-        "title too similar to published 'virtual-exchange-english-learners-structured-online-dialogue' (title word overlap 50%/33%, must be under 50%; shared words: ['across', 'borders', 'english', 'exchange', 'virtual']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'counting-quoted-sources-english-heat-wave-news-role-audit' (title word overlap 54%/33%, must be under 50%; shared words: ['a', 'english', 'heat', 'in', 'news', 'quoted', 'wave']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: virtual-exchange-telecollaboration-english | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'virtual-exchange-english-learners-structured-online-dialogue' (title word overlap 50%/33%, must be under 50%; shared words: ['across', 'borders', 'english', 'exchange', 'virtual']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: night-shift-cleaners-quoted-english-heat-wave-news-bus-depot | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'counting-quoted-sources-english-heat-wave-news-role-audit' (title word overlap 54%/33%, must be under 50%; shared words: ['a', 'english', 'heat', 'in', 'news', 'quoted', 'wave']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 142797,
+  "batch_inbox_bytes": 175242,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Wq2RQ0NeGm3I"
+    "Dragonfly-owldbeuKzt2i",
+    "Dragonfly-ofAupOBi1Kpf"
   ]
 }
