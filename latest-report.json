@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "word-formation-prefixes-suffixes-english",
+      "title": "English Word Formation: Prefixes, Suffixes and Building Vocabulary from Roots",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:25:00Z",
+      "published_long": "21 December 2026, 13:25 UTC (GMT)",
+      "abstract": "On the available evidence, why does word formation remain difficult prolonged after it has been explained? That question supplies the objective of this article on english word formation prefixes suffixes and building vocabulary from roots. In authentic communication, here the term covers the affixes and roots that generate families of English words and support learners guess unfamiliar items, and the neighbouring territory of borrowing whole words from other languages, which expands vocabulary without internal structure marks its most instructive boundary, a pattern visible in an aviation training centre. In follow-up interviews, the method is a critical review of theory and empirical enquiries, organised around guessing meaning from word parts and word families in vocabulary tests. Instances such as bio-, geo- and tele- from Greek roots demonstrate significance, register and timing interacting in a single choice. In practice, reviewed results indicate gains when trainees notice contrasts, practise with purpose and receive response they can act on, particularly under time pressure. Yet findings of transfer is thinner, and spontaneous use lags behind performance on rehearsed lesson challenges. Staged cycles for vocabulary courses for academic and examination English follow from that pattern, with word formation revisited rather than declared finished after one unit, even when motivation is already high. At first sight, therefore the article contributes both a teaching sequence and an agenda for longer, better-designed studies of word formation, unless assessment pulls in another direction.",
+      "keywords": [
+        "word formation",
+        "prefixes",
+        "suffixes",
+        "morphology",
+        "vocabulary learning"
+      ],
+      "code": "dxYSeN95XKER"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 46645,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-dxYSeN95XKER"
+  ]
 }
