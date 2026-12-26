@@ -1,56 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "english-charity-shop-window-sign-donations-please-no-furniture",
-      "title": "English charity shop window signs asking for donations but no furniture",
-      "discipline": "English",
-      "bncc": "EM13LGG103",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:33:00Z",
-      "published_long": "25 December 2026, 21:33 UTC (GMT)",
-      "abstract": "The objective of this review is to examine English charity shop window signs asking for donations while refusing furniture at the door. The method reviews research on genre, multimodality and public signage, then applies a declared coding protocol to an illustrative corpus of sign patterns. The result is a four part framework of welcome, boundary, reason and alternative. Evidence from the coding shows that signs thanking donors before stating limits keep goodwill, while signs opening with prohibitions make generous people feel scolded. Explaining van costs, storage space or safety rules turns refusal into shared problem solving, and naming a nearby furniture project gives the donor somewhere to go. The conclusion argues that boundary wording is hospitality under constraint. Therefore shops should lead with gratitude, explain limits plainly, and signpost alternatives in the same window. The framework also protects volunteers, because a sign that explains itself calmly reduces conflict at the counter and keeps donations flowing through the door.",
-      "keywords": [
-        "charity shop sign",
-        "English window notice",
-        "donations",
-        "no furniture",
-        "public wording"
-      ],
-      "code": "WukuH0dIrr1N"
-    },
-    {
-      "slug": "english-vet-clinic-discharge-sheet-cat-wound-care",
-      "title": "English vet clinic discharge sheets for cat wound care at home",
-      "discipline": "English",
-      "bncc": "EM13LGG101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:19:00Z",
-      "published_long": "25 December 2026, 21:19 UTC (GMT)",
-      "abstract": "The objective of this review is to examine English vet clinic discharge sheets that guide cat wound care at home after treatment. The method reviews research on genre, instruction and health communication, then applies a declared coding protocol to an illustrative corpus of discharge sheet patterns. The result is a four part framework of routine, warning, handling and contact. Evidence from the coding shows that sheets sequencing cleaning, medicine and rest by time of day help owners act, while sheets burying warning signs inside paragraphs delay return visits. Owners also need handling advice, since a frightened cat and a sore wound make textbook steps hard at the kitchen table. The conclusion argues that discharge writing is part of treatment, not paperwork after it. Therefore clinics should separate routine from warning, name exact contact routes, and check understanding before the cat leaves. The framework also supports nurses and receptionists, because a sheet that answers midnight questions reduces anxious calls and protects recovery for cat and owner alike.",
-      "keywords": [
-        "vet discharge sheet",
-        "cat wound care",
-        "English instructions",
-        "home care",
-        "warning signs"
-      ],
-      "code": "eVjR12DOThPA"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98037,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-WukuH0dIrr1N",
-    "Dragonfly-eVjR12DOThPA"
-  ]
+  "code_check": []
 }
