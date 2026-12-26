@@ -1,80 +1,88 @@
 {
   "approved": [
     {
-      "slug": "gender-stereotype-role-nouns-pronoun-resolution-english-reading",
-      "title": "The electrician herself: gender stereotypes, role nouns and pronoun resolution in English reading",
+      "slug": "london-restaurant-english-order-allergy-bill-request-audit",
+      "title": "One Tomato Soup, No Nuts: Ordering Food in English with Allergy, Confirmation and Bill Safeguards",
       "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
+      "bncc": "EM13LGG402",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:20:00Z",
-      "published_long": "26 December 2026, 16:20 UTC (GMT)",
-      "abstract": "Objective: This review examines how gender stereotypes attached to English role nouns affect pronoun resolution during reading and listening. Method: The analysis compares self-paced reading, eye-tracking, norming studies, anticipatory looking and sentence completion evidence. It distinguishes stereotypical gender, definitional gender and explicit discourse information about a referent. Results show a robust mismatch cost when a pronoun conflicts with the stereotype of a role noun such as electrician or babysitter. Prior context specifying gender removes the cost for stereotypical nouns but not for definitional nouns. Anticipatory eye movements reveal that stereotypes guide prediction before a pronoun appears. Completion studies show that role noun bias can override verb semantic cues. Conclusion: English comprehenders instantiate a gendered mental model from role nouns rapidly and revise it at measurable cost. The review specifies design and reporting standards for separating stereotype strength, context and task effects in future studies. This new framework separates activation, prediction, integration and revision, and extends earlier accounts by treating typicality as a graded prior whose strength predicts cost, asymmetry and override.",
+      "published_at": "2026-12-26T18:16:51Z",
+      "published_long": "26 December 2026, 18:16 UTC (GMT)",
+      "abstract": "Ordering food in English looks easy until noise, hunger and an allergy meet. The objective of this article is to audit invented restaurant dialogue scripts. Each script shows a learner ordering food in a busy London restaurant. The method codes seventy-two composite scripts against six plain safeguards. Those safeguards cover greeting, dish and quantity, and allergy statements. They also cover repeat-back confirmation, bill requests and polite closing. The results show only eighteen scripts ready for use without editing. Another thirty scripts need a small edit before responsible classroom use. Scripts carrying the protected trio were usable in 87.5 percent of cases. Other scripts were usable in only 56.3 percent of cases. The main finding is simple and practical for English teaching. Politeness alone does not protect a learner with a food allergy. A friendly order can still hide a dangerous missing sentence. The conclusion is that good scripts teach safety beside courtesy. They state the allergy, confirm the dish and close the bill clearly. This original contribution gives teachers a compact audit for speaking lessons. It also gives learners a calmer way to order real food abroad.",
       "keywords": [
-        "gender stereotypes",
-        "role nouns",
-        "pronoun resolution",
-        "eye movements",
-        "mental models",
-        "English reading"
+        "ordering food in English",
+        "food allergy communication",
+        "politeness",
+        "repeat-back confirmation",
+        "restaurant dialogue",
+        "register"
       ],
-      "code": "S3Cux8e6VPxh"
+      "code": "ypAA2FGxu7yO"
     },
     {
-      "slug": "lexical-bias-spoonerism-feedback-monitoring-english-speech-errors",
-      "title": "Why slips become words: lexical bias, feedback and monitoring in English speech errors",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:20:00Z",
-      "published_long": "26 December 2026, 16:20 UTC (GMT)",
-      "abstract": "Objective: This review examines the lexical bias effect in English speech errors, the tendency for phonological slips to create real words more often than nonwords. Method: The analysis compares elicited spoonerisms, spontaneous error corpora, inner speech reports and bilingual evidence. It evaluates two mechanisms, phoneme-to-word feedback during encoding and self-monitoring of inner speech before articulation. Results show that neither mechanism alone explains the full pattern. Context changes the size of the bias, interrupted errors reveal covert repair, and lexical outcomes in another language can also be favoured. Inner speech shows lexical bias without the phonemic similarity effect found in overt slips. Conclusion: Lexical bias is best treated as a joint product of interactive activation and a context-sensitive monitor. The review specifies tests that separate feedback strength from detection criteria in future English production studies. The synthesis also derives reporting standards for completed, interrupted and repaired errors, and proposes deadline, position and frequency manipulations that estimate formation and survival separately in English.",
-      "keywords": [
-        "lexical bias",
-        "speech errors",
-        "spoonerisms",
-        "self-monitoring",
-        "phonological encoding",
-        "English production"
-      ],
-      "code": "viwqNstD6BZ1"
-    },
-    {
-      "slug": "wh-question-filler-gap-distance-english-sentence-processing",
-      "title": "Holding the question open: filler-gap distance and plausibility in English processing",
+      "slug": "negative-polarity-any-licensing-distance-interference-english-judgement",
+      "title": "Finding the licence: distance, interference and negative polarity any in English judgement",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:21:00Z",
-      "published_long": "26 December 2026, 16:21 UTC (GMT)",
-      "abstract": "Objective: This study examines how English readers link a fronted filler phrase to its distant gap in wh-questions, and how distance, plausibility and reading experience jointly determine processing cost. Method: A factorial simulation crossed three levels of filler-gap distance with two levels of filler plausibility and two levels of reader experience, generating filled-gap surprise and true-gap integration costs for 48,000 simulated readers with parameters calibrated from published findings. Results: Readers predicted gaps actively, so an overt object at an early verb cost about ninety-six milliseconds when the filler was plausible and far less when it was implausible. Integration cost at the true gap rose steadily with intervening referents, while semantic fit and experience each reduced that burden. Conclusion: English filler-gap processing is an active, cue-driven search in which grammar limits prediction, plausibility gates commitment and distance taxes memory, giving writers and teachers concrete levers for easing long-distance questions. The simulation also predicts that a distant true gap sharpens early gap prediction rather than weakening it, so filled-gap surprise grows with distance, and it identifies that interaction, together with the compensating benefit of plausibility over long dependencies, as the predictions most worth testing in human reading experiments.",
+      "published_at": "2026-12-26T16:40:00Z",
+      "published_long": "26 December 2026, 16:40 UTC (GMT)",
+      "abstract": "Objective: This study examines how English readers license the negative polarity item any when a suitable licensor is distant, embedded or separated by intervening material. Method: A simulation crossed licensor type, distance, clause structure, monotonicity reversals and contextual expectation across 184,320 judgement episodes, with parameters informed by experimental semantics. Results: Local sentential negation produced the highest acceptability and the fastest decisions. Downward entailing quantifiers licensed any reliably but more slowly, while questions and conditionals depended heavily on expectation. Intervening positive material created illusion episodes in which unlicensed any was briefly accepted, especially under memory load. Finding: Licensing behaves as a graded search through structure rather than as a simple check for a negative word nearby. Conclusion: The model therefore contributes a processing account of polarity, predicts where teaching examples mislead, and identifies the configurations that future experiments should separate. The analysis separates semantic knowledge from memory capacity, because a reader may know that few licenses any yet lose that relation across a clause boundary. It also distinguishes genuine contextual support from illusion, where a negative expression is present but structurally unable to license the item. Sensitivity checks confirm that the ordering of licensors survives plausible parameter changes.",
       "keywords": [
-        "filler-gap dependency",
-        "wh-questions",
+        "negative polarity",
+        "any licensing",
+        "downward entailment",
+        "polarity illusion",
         "sentence processing",
-        "active gap filling",
-        "locality",
-        "English syntax"
+        "English semantics"
       ],
-      "code": "XwZsznV47pFf"
+      "code": "TbMmhWs6jTm0"
+    },
+    {
+      "slug": "phonological-neighborhood-density-lexical-competition-english-spoken-words",
+      "title": "Crowded sounds: phonological neighborhood density and lexical competition in English spoken words",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:20:00Z",
+      "published_long": "26 December 2026, 16:20 UTC (GMT)",
+      "abstract": "Objective: This review examines phonological neighborhood density in English spoken word recognition and production. Method: The analysis compares neighborhood activation models, phonotactic probability studies, lexical competition dynamics, network accounts and recent evidence from production, aphasia and second language listeners. It distinguishes neighbor count, neighbor frequency, neighborhood spread and onset versus offset neighbors. Results show that dense neighborhoods usually slow recognition and reduce accuracy because similar words compete. The same density can facilitate production and nonword processing through sublexical support. Effects depend on task, neighbor position, frequency structure and listener experience. Conclusion: Neighborhood density is not a single inhibitory variable but a family of related pressures. This new framework extends earlier accounts by separating competition during selection from support during encoding. The review specifies measurement standards for future English studies. Onset neighbors compete early, offset neighbors compete late, and spread across positions predicts difficulty beyond total neighbor count in English monosyllables and longer words.",
+      "keywords": [
+        "phonological neighborhood density",
+        "lexical competition",
+        "spoken word recognition",
+        "phonotactic probability",
+        "English lexicon",
+        "speech production"
+      ],
+      "code": "0JupDYi2f5hG"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "noun-verb-stress-heteronym-frequency-context-english-recognition.json",
+      "reasons": [
+        "theme already published or too similar to published 'english-word-stress-noun-verb-pairs-brazilian-learners' title 'Word Stress in English Noun-Verb Pairs for Brazilian Learners: Record, Present and Import' (title word overlap 40%/24%, must be under 40%; shared words: ['english', 'noun', 'stress', 'verb']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: noun-verb-stress-heteronym-frequency-context-english-recognition | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'english-word-stress-noun-verb-pairs-brazilian-learners' title 'Word Stress in English Noun-Verb Pairs for Brazilian Learners: Record, Present and Import' (title word overlap 40%/24%, must be under 40%; shared words: ['english', 'noun', 'stress', 'verb']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139402,
+  "batch_inbox_bytes": 178789,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-S3Cux8e6VPxh",
-    "Dragonfly-viwqNstD6BZ1",
-    "Dragonfly-XwZsznV47pFf"
+    "Dragonfly-ypAA2FGxu7yO",
+    "Dragonfly-TbMmhWs6jTm0",
+    "Dragonfly-0JupDYi2f5hG"
   ]
 }
