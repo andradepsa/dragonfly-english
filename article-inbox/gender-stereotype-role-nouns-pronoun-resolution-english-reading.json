@@ -1,0 +1,249 @@
+{
+  "abstract": "Objective: This review examines how gender stereotypes attached to English role nouns affect pronoun resolution during reading and listening. Method: The analysis compares self-paced reading, eye-tracking, norming studies, anticipatory looking and sentence completion evidence. It distinguishes stereotypical gender, definitional gender and explicit discourse information about a referent. Results show a robust mismatch cost when a pronoun conflicts with the stereotype of a role noun such as electrician or babysitter. Prior context specifying gender removes the cost for stereotypical nouns but not for definitional nouns. Anticipatory eye movements reveal that stereotypes guide prediction before a pronoun appears. Completion studies show that role noun bias can override verb semantic cues. Conclusion: English comprehenders instantiate a gendered mental model from role nouns rapidly and revise it at measurable cost. The review specifies design and reporting standards for separating stereotype strength, context and task effects in future studies. This new framework separates activation, prediction, integration and revision, and extends earlier accounts by treating typicality as a graded prior whose strength predicts cost, asymmetry and override.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Psycholinguistics",
+    "Language comprehension"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the review, analysed the literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All evidence discussed is from the cited published sources; no new dataset was generated.",
+    "ethics": "No human participants or animals were involved; this is a review of published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "GenderPrior = Typicality(role noun)",
+    "IntegrationCost = Conflict(GenderPrior, PronounGender) * PriorStrength",
+    "PosteriorModel = PriorModel updated by ExplicitContext and PronounEvidence"
+  ],
+  "keywords": [
+    "gender stereotypes",
+    "role nouns",
+    "pronoun resolution",
+    "eye movements",
+    "mental models",
+    "English reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:20:00Z",
+  "references": [
+    {
+      "authors": "Carreiras, Manuel; Garnham, Alan; Oakhill, Jane; Cain, Kate",
+      "database": "taylor francis",
+      "doi": "10.1080/713755647",
+      "source": "The Quarterly Journal of Experimental Psychology",
+      "title": "The use of stereotypical gender information in constructing a mental model: Evidence from English and Spanish",
+      "url": "https://www.tandfonline.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Kennison, Shelia M.; Trofe, Jessie L.",
+      "database": "springer",
+      "doi": "10.1023/A:1023599719948",
+      "source": "Journal of Psycholinguistic Research",
+      "title": "Comprehending pronouns: A role for word-specific gender stereotype information",
+      "url": "https://link.springer.com/",
+      "year": 2003
+    },
+    {
+      "authors": "Duffy, Susan A.; Keir, Jessica A.",
+      "database": "springer",
+      "doi": "10.3758/BF03195846",
+      "source": "Memory and Cognition",
+      "title": "Violating stereotypes: Eye movements and comprehension processes when text conflicts with world knowledge",
+      "url": "https://link.springer.com/",
+      "year": 2004
+    },
+    {
+      "authors": "Kreiner, Hamutal; Sturt, Patrick; Garrod, Simon",
+      "database": "elsevier",
+      "doi": "10.1016/j.jml.2007.09.003",
+      "source": "Journal of Memory and Language",
+      "title": "Processing definitional and stereotypical gender in reference resolution: Evidence from eye-movements",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Gabriel, Ute; Gygax, Pascal; Sarrasin, Oriane; Garnham, Alan; Oakhill, Jane",
+      "database": "springer",
+      "doi": "10.3758/BRM.40.1.206",
+      "source": "Behavior Research Methods",
+      "title": "Au pairs are rarely male: Norms on the gender perception of role names across English, French, and German",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Garnham, Alan; Gabriel, Ute; Sarrasin, Oriane; Gygax, Pascal; Oakhill, Jane",
+      "database": "taylor francis",
+      "source": "Discourse Processes",
+      "title": "Gender representation in different languages and grammatical marking on pronouns: When beauticians, musicians, and mechanics remain men",
+      "url": "https://www.tandfonline.com/",
+      "year": 2012
+    },
+    {
+      "authors": "Misersky, Julia; Gygax, Pascal M.; Canal, Paolo; Gabriel, Ute; Garnham, Alan; Braun, Friederike; Chiarini, Tania; Englund, Kjellrun; Hanulikova, Adriana; Ottl, Anton; Valdrova, Jana; von Stockhausen, Lisa; Sczesny, Sabine",
+      "database": "springer",
+      "doi": "10.3758/s13428-013-0409-z",
+      "source": "Behavior Research Methods",
+      "title": "Norms on the gender perception of role nouns in Czech, English, French, German, Italian, Norwegian, and Slovak",
+      "url": "https://link.springer.com/",
+      "year": 2014
+    },
+    {
+      "authors": "Esaulova, Yulia; Reali, Chiara; von Stockhausen, Lisa",
+      "database": "taylor francis",
+      "source": "Language and Cognitive Processes",
+      "title": "Influences of grammatical and stereotypical gender during reading: Eye movements in pronominal and noun phrase anaphor resolution",
+      "url": "https://www.tandfonline.com/",
+      "year": 2014
+    },
+    {
+      "authors": "Reali, Chiara; Esaulova, Yulia; von Stockhausen, Lisa",
+      "database": "frontiers",
+      "doi": "10.3389/fpsyg.2015.01607",
+      "source": "Frontiers in Psychology",
+      "title": "Role descriptions induce gender mismatch effects in eye movements during reading",
+      "url": "https://www.frontiersin.org/",
+      "year": 2015
+    },
+    {
+      "authors": "Misersky, Julia; Majid, Asifa; Snijders, Tineke M.",
+      "database": "taylor francis",
+      "doi": "10.1080/0163853X.2018.1541382",
+      "source": "Discourse Processes",
+      "title": "Grammatical gender in German influences how role-nouns are interpreted: Evidence from ERPs",
+      "url": "https://www.tandfonline.com/",
+      "year": 2019
+    },
+    {
+      "authors": "Guerra, Ernesto; Bernotat, Jasmin; Carvacho, Hector; Bohner, Gerd",
+      "database": "frontiers",
+      "doi": "10.3389/fpsyg.2021.589429",
+      "source": "Frontiers in Psychology",
+      "title": "Ladies first: Gender stereotypes drive anticipatory eye-movements during incremental sentence interpretation",
+      "url": "https://www.frontiersin.org/",
+      "year": 2021
+    },
+    {
+      "authors": "Hammond-Thrasher, Stephanie; Jarvikivi, Juhani",
+      "database": "frontiers",
+      "doi": "10.3389/fcomm.2023.1050662",
+      "source": "Frontiers in Communication",
+      "title": "Rating gender stereotype violations: The effects of personality and politics",
+      "url": "https://www.frontiersin.org/",
+      "year": 2023
+    },
+    {
+      "authors": "Kaiser, Elsi",
+      "database": "crossref",
+      "doi": "10.3765/plsa.v10i1.5963",
+      "source": "Proceedings of the Linguistic Society of America",
+      "title": "Comparing form-based and meaning-based gender biases in pronoun resolution: Inferences from names and role nouns",
+      "url": "https://crossref.org/",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The electrician taught herself to solder. Many readers feel a small jolt at herself. Nothing in the sentence is ungrammatical. Electrician does not specify a woman or a man. Yet the pronoun surprises because the role noun quietly suggested a man. That surprise can be measured in milliseconds. Reading slows when a pronoun mismatches the gender stereotype of its antecedent [1]. The effect appears even when gender is irrelevant to the task. It reveals that comprehension builds a mental model of a person, not only a parse of a sentence.\n\nEnglish makes this phenomenon especially visible. Most English role nouns carry no grammatical gender. Surgeon, nurse, mechanic and secretary are formally neutral. Their gender information is statistical and cultural, not morphological. Pronouns, by contrast, force a choice among he, she and they. The meeting point between a neutral noun and a gendered pronoun exposes hidden assumptions. Readers must reconcile what the noun suggested with what the pronoun states. The cost of that reconciliation is the subject of this review.\n\nThe problem addressed here is mechanistic. A mismatch cost could arise at several stages. Readers might activate a stereotype automatically when they meet the role noun. They might then instantiate a male or female character in the discourse model. A later pronoun either confirms that character or forces revision. Alternatively, readers might keep gender unspecified until the pronoun arrives. The cost would then reflect integration difficulty at the pronoun itself. These accounts predict different time courses. Eye movements can separate early activation from late revision.\n\nWord-specific norms sharpen the question. Gender stereotypes are not binary switches attached to a few famous occupations. They form a graded scale across hundreds of nouns [2]. Some roles are strongly skewed, others mildly, others nearly balanced. If mismatch cost grows with stereotype strength, the mechanism is graded. If cost appears only for extreme roles, a categorical account may suffice. Norming studies therefore matter as much as reading studies. Without them, researchers cannot know whether a null result means no stereotype or a weak stimulus.\n\nDiscourse context provides the critical test of flexibility. When a prior sentence specifies that the electrician is a woman, the mismatch cost disappears [3]. Readers can override the stereotype when explicit information arrives first. That finding rules out a rigid lexical reflex. The stereotype is a default inference, not a fixed meaning. Yet defaults are powerful precisely because they operate without instruction. Readers do not decide to imagine a male electrician. The model forms before the pronoun gives them a reason to check it.\n\nThis review contributes a stage-based synthesis of the English evidence. It separates activation at the role noun, prediction before the pronoun, integration at the pronoun and revision after it. It compares stereotypical nouns with definitional nouns such as king or aunt. It asks how context, typicality strength and task demands change each stage. The goal is not to relitigate whether bias exists. The goal is to specify where in processing it acts and what can override it.\n\nThe stakes are practical as well as theoretical. Textbooks, examinations and workplace documents introduce people through role nouns constantly. If readers default to a gendered character, later pronouns can create needless friction. Writers can avoid that friction with names, explicit context or singular they. Assessment designers should know that a pronoun mismatch may slow reading for reasons unrelated to the tested skill. Language teaching should treat pronoun reference as inference, not only as grammar. A learner who hesitates at the electrician herself may be processing exactly like a native reader.\n\nThree cautions frame the argument. First, stereotypes change over time and differ across communities. Norms collected decades ago may misdescribe current readers. Second, laboratory sentences isolate gender from richer character information. Real texts supply names, actions and descriptions that compete with stereotypes. Third, a processing cost is not a measure of prejudice. It shows that a statistical association was activated, not that a reader endorses it. Keeping those cautions visible prevents overclaiming in both directions.\n\nConsider the reverse case. The babysitter hurt himself on the stairs. Readers may slow there too, but perhaps less sharply. Babysitter suggests a woman, while himself states a man. The mismatch is real, yet the male pronoun may align with a broader default. That possible asymmetry is one reason simple bias language is insufficient. The processing system may treat male as unmarked and female as marked. If so, counter-stereotypical women face a double cost. They violate the role stereotype and the professional default at once. Measuring both directions separately is therefore essential, not optional.\n\nA second example shows the role of context. Maria had wired houses for twenty years before opening her own firm. The electrician taught herself to solder. Now herself causes no jolt at all. The prior sentences built a female character before the role noun appeared. The pronoun merely confirms her. Nothing about the noun changed; the discourse model changed. That contrast is the cleanest demonstration that stereotypes are defaults. Defaults fill silence. They yield when the text speaks first. Writers control that order, and order controls processing cost.\n\nThis review offers a new framework for organising those observations. It treats typicality as prior strength and context as evidence weight. It predicts graded cost, directional asymmetry and context override from one mechanism. It also predicts where interventions should work. Changing the pronoun changes integration. Changing prior context changes the model itself. Changing occupational representation changes the prior over years. Those are different levers with different timescales. Confusing them leads to disappointed expectations and weak study designs."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Early reading studies established the basic mismatch effect. Participants read sentence pairs in which a role noun introduced a character [1]. A second sentence contained he or she referring to that character. Reading times were longer when pronoun gender mismatched the stereotype. The effect appeared in English, where the noun itself gave no grammatical cue. Spanish comparisons showed that grammatical gender changes the timing. When an article already specifies gender, the pronoun adds less new information. English readers, lacking that article cue, rely on stereotypical knowledge. Their mental model fills the gap before the pronoun arrives.\n\nNorming work showed how widespread the underlying associations are. Ratings for hundreds of nouns revealed graded gender stereotypes [2]. Participants judged how likely each role was to refer to a man or a woman. Those judgments predicted reading difficulty when pronouns mismatched. The link between explicit ratings and online cost is important. It shows the reading effect tracks measurable stereotype strength. It also gives researchers a stimulus selection tool. Roles can be sampled across the typicality scale rather than cherry-picked at extremes.\n\nEye-tracking refined the time course. Fixation times on a reflexive pronoun rose when it mismatched the role stereotype [3]. The cost appeared on the pronoun and immediately after it. That timing suggests rapid integration difficulty, not slow deliberation. Crucially, prior discourse specifying gender eliminated the effect. When context said the character was a woman, herself caused no extra cost. The stereotype had been overridden before the pronoun appeared. Activation is therefore early but revisable. The system uses the best available information, stereotypical or explicit.\n\nDefinitional gender behaves differently. A noun such as king specifies a man as part of its meaning. A noun such as minister merely suggests one through stereotype [4]. In anaphoric sentences, both noun types produced mismatch costs. In cataphoric sentences, where the pronoun came first, only definitional nouns produced cost. That asymmetry is theoretically decisive. Stereotypical gender can be overridden by prior specification. Definitional gender cannot, because it is part of lexical meaning. The contrast separates world knowledge from word meaning within one design.\n\nCross-linguistic norms extended the stimulus base. Role names were rated across English, French and German [5]. Stereotypes overlapped substantially but not perfectly across languages. Some roles carried different gender associations in different cultures. That variation warns against importing stimulus lists uncritically. An English study needs English norms from a comparable population. Grammatical marking studies show why such norms must be language-specific [6]. Later norms covered seven languages, including English, with a common method [7]. Such resources let researchers match typicality across conditions. They also document how skewed everyday role vocabulary remains.\n\nGrammatical marking interacts with stereotype in revealing ways. In languages with gendered pronouns and articles, representation can remain male-biased [6]. Even formally generic forms may evoke men more readily than women. English lacks generic masculine role nouns of that grammatical kind. Its bias enters through inference rather than morphology. That difference matters for intervention. Changing a suffix cannot fix an English inference. Changing context, names or pronoun choice can. The mechanism dictates the remedy.\n\nEye movements during reading confirmed the effect with role descriptions as well as single nouns [8]. Highly typical roles produced mismatch effects in early and late measures. Moderately typical roles produced early effects only. Typicality ratings correlated with the size of the cost. Graded input produced graded processing difficulty. That dose-response pattern strengthens a stereotype activation account. It weakens explanations based on a few idiosyncratic stimulus items. The effect scales with the association readers bring to the text.\n\nAnaphor resolution studies separated pronoun types. Personal pronouns and noun phrase anaphors showed different sensitivity to stereotypical gender [9]. Pronouns, being minimal forms, lean heavily on the existing discourse model. Fuller noun phrases supply their own descriptive content. They can therefore override or redirect the model more easily. This contrast fits a mental model account. The less information an anaphor carries, the more the prior model dominates. English he and she carry gender and little else. They are ideal probes of what the model already contains.\n\nEvidence from grammatical gender languages provides a boundary condition. German masculine role nouns used generically still favour male interpretation [10]. Brain responses showed difficulty when continuations specified women. That result concerns morphology, not English-style inference. Its value here is comparative. It shows that formal neutrality claims do not guarantee neutral processing. English role nouns are formally neutral in a stronger sense. Yet inference still produces asymmetry. Neutrality of form and neutrality of processing are different achievements.\n\nPrediction studies moved the effect earlier still. Listeners heard passive sentences about stereotypical actions while viewing male and female characters [11]. Their eyes moved anticipatorily toward the character matching the stereotype. Gender information guided prediction before the agent was named. Explicit gender attitudes did not explain the gaze pattern. The stereotype operated as a processing prior, not as a declared belief. That finding aligns with the reading evidence. By the time a pronoun arrives, the model is already gendered.\n\nOffline judgments show the same prior at work. Ratings of stereotype violations vary with personality and politics, but the violation is still registered [12]. Completion studies show role noun bias competing with verb semantics [13]. Pronoun interpretation followed gender bias even against implicit causality cues. Those cues normally guide who a pronoun refers to. Gender stereotype proved strong enough to eliminate their effect. The prior is therefore not a weak tie-breaker. It can dominate other referential signals when they conflict.\n\nMental model theory gives these findings a natural home. Comprehenders build a situation model containing characters, places and goals. Gender becomes one attribute of a character token in that model. A role noun can set the attribute by inference before any pronoun appears [1]. The pronoun then either matches the token or forces attribute revision. Revision is costly because downstream inferences may depend on it. If the electrician was imagined as a man, associated details may also need updating. Cost at the pronoun may therefore index model repair, not pronoun decoding. That distinction matters for where interventions act.\n\nPredictive processing adds a forward-looking element. Comprehenders do not wait passively for each word. They anticipate likely continuations, including likely referents [11]. A stereotypical role noun raises the probability of one gendered continuation. Anticipatory eye movements make that probability visible. When the actual pronoun contradicts the prediction, prediction error adds to integration cost. Stronger stereotypes generate stronger predictions and larger errors. The graded typicality effect follows directly. Prediction and revision are two sides of the same prior.\n\nSocial cognition research warns against treating priors as personal endorsements. A reader can reject a stereotype explicitly while still showing processing cost. Explicit attitudes did not explain anticipatory gaze in the prediction study [11]. Ratings of violations varied with politics and personality [12]. Online cost and offline judgment therefore dissociate. The prior reflects learned statistics of language and society. Endorsement reflects values applied after the fact. Interventions aimed only at attitudes may leave processing priors untouched. Exposure and textual design act on the prior more directly.\n\nPronoun form itself modulates the effect. Reflexives such as herself are bound locally to their antecedent. Personal pronouns such as she can reach across sentences. Both show mismatch cost, but their integration demands differ [3, 9]. Reflexives force immediate reconciliation within the clause. Personal pronouns allow the model to be consulted across a boundary. Comparing the two forms tests how local the revision process is. If cost appears for both, the model attribute is the common cause. Form-specific explanations would struggle to cover both patterns."
+    },
+    {
+      "title": "Approach",
+      "text": "This review uses a stage-based approach. Evidence is organised by processing moment rather than by publication date. Four stages are distinguished: activation at the role noun, prediction before the pronoun, integration at the pronoun and revision afterwards. Each study is assigned to the earliest stage its measure can diagnose. Self-paced reading of a whole sentence diagnoses integration at best. Eye fixations on the pronoun diagnose integration with finer timing. Anticipatory looking diagnoses prediction. Completion and rating tasks diagnose the final interpretation. Assigning measures to stages prevents overclaiming about timing.\n\nThree inclusion rules governed the synthesis. First, studies had to manipulate pronoun gender against role noun stereotype or typicality. Studies of grammatical gender agreement alone were excluded. Second, English evidence was weighted most heavily. Cross-linguistic work was included where it supplied norms or boundary conditions [5, 7, 10]. Third, stimulus typicality had to be normed or clearly described. Without typicality information, effect sizes cannot be compared across studies. A mismatch cost for blacksmith and a mismatch cost for lawyer are not equivalent observations.\n\nTypicality was treated as a continuous variable. Roles were described as strongly, moderately or weakly stereotyped following the norms [2, 7]. That coding matters because the effect is graded [8]. Binary coding into male roles and female roles hides dose-response evidence. It also hides asymmetry. Female-stereotyped roles and male-stereotyped roles may not behave symmetrically. Anticipatory looking was stronger for female stereotypes in one study [11]. Completion bias was stronger against she for male-biased roles in another [13]. Asymmetry is data, not noise, and the synthesis preserves it.\n\nContext was coded by position and explicitness. Prior explicit specification, such as naming the character as a woman, can override stereotype [3, 4]. Neutral context leaves the stereotype as the only gender cue. Subsequent context forces revision after the pronoun. These arrangements test different stages. A design that mixes them cannot identify where override happens. The review therefore reports context position alongside every major claim. Table 1 summarises stage, measure and diagnostic pattern. Table 2 summarises conditions that strengthen, weaken or override the effect.\n\nQuantitative synthesis used reported directions and timings rather than a pooled effect size. Measures range from milliseconds of fixation to completion proportions. Pooling them would manufacture precision the designs do not share. Instead, convergence across measures is the evidential standard. When reading time, eye movements, prediction and completion point the same way, the mechanism claim strengthens. Equations formalise the model as a prior updated by explicit evidence. The formalism is simple by design. It exposes which quantities future studies should estimate: prior strength, context weight and revision cost.\n\nLimitations are explicit. Most studies use university readers in a small set of countries. Stereotypes in those samples may not generalise. Stimuli often use third-person pronouns, leaving singular they understudied. Names, which carry their own gender associations, are usually absent. Real discourse combines all these cues at once. The review therefore claims a mechanism, not a universal effect size. It also avoids equating processing cost with discriminatory intent. Activation of a statistical association is a cognitive event. What readers and writers do with that event is a separate question.\n\nStimulus auditing was part of the approach. Role nouns differ in frequency, length and imageability as well as typicality. A rare long noun may slow reading for unrelated reasons. Studies that matched those variables earn more interpretive weight. Norming resources make such matching feasible across hundreds of items [5, 7]. The synthesis therefore favours conclusions supported by normed, matched stimuli. Findings based on a handful of famous occupations are treated as illustrative. They establish existence, not generality or gradient.\n\nDirection of mismatch was coded explicitly. Male-stereotyped noun with female pronoun is one direction. Female-stereotyped noun with male pronoun is the other. Averaging across directions assumes symmetry that the evidence questions [11, 13]. The synthesis reports asymmetry wherever studies separated directions. Where studies averaged, that limitation is noted. Future meta-analysis should model direction as a moderator. It should also model typicality as continuous, not as a binary split. Those two choices would substantially sharpen estimates of the effect.\n\nTask demands were treated as a moderator, not a nuisance. Reading for comprehension, judging violations and completing sentences engage different processes. A cost in eye movements shows automatic integration difficulty. A rating shows reflective evaluation after comprehension [12]. A completion shows which referent wins under competition [13]. Convergence across tasks strengthens the prior account. Divergence locates the stage where tasks part company. The synthesis uses both convergence and divergence as evidence.\n\nReporting standards were extracted alongside findings. A complete report states the norming sample, typicality distribution and matching variables. It states pronoun type, context position and mismatch direction. It distinguishes early fixation measures from late rereading measures. Those details decide which stage a result can diagnose. Incomplete reporting forces later syntheses to guess. The standards proposed here are therefore part of the contribution, not administrative decoration. They make future studies comparable before they are conducted."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central finding is convergence across stages. Role nouns activate gender information rapidly [1, 2]. That information enters the discourse model before a pronoun appears [11]. A mismatching pronoun then costs time at integration [3, 4]. Final interpretations still show the bias in completion and rating tasks [12, 13]. No single stage explains the whole pattern alone. Activation without integration cost would be invisible. Integration cost without prior activation would have no source. The stage sequence is the mechanism.\n\nOverride evidence shows the system is rational in a limited sense. Explicit prior information removes the mismatch cost for stereotypical nouns [3]. Readers prefer stated facts over statistical defaults. Definitional nouns resist override because their gender is semantic, not statistical [4]. That contrast protects the account from a simple associationist reading. Not all gender information is stereotype. Some is meaning, some is inference, and processing treats them differently. English teaching should preserve that distinction. King and queen differ by definition; surgeon and nurse differ by association.\n\nGraded typicality is the second major conclusion. Strongly stereotyped roles produce larger and longer mismatch effects [8]. Moderately stereotyped roles produce earlier, shorter effects. Norms predict those differences across hundreds of items [2, 7]. A binary theory of male roles and female roles cannot explain the gradient. A prior-strength theory explains it naturally. Stronger priors need more evidence to revise. Weaker priors yield quickly to the pronoun. The dose-response relation is among the strongest reasons to treat stereotypes as probabilistic priors.\n\nAsymmetry complicates the picture productively. Anticipatory eye movements were larger for female-stereotyped information [11]. Completion studies found she especially unlikely for male-biased roles [13]. Those patterns are not mirror images. They suggest that male and female stereotypes differ in strength or markedness. In English, male may function partly as a default for unspecified professionals. Female roles may be more specifically marked. If so, herself after electrician violates both a stereotype and a default. Himself after babysitter violates a stereotype but matches the default. Costs should then differ by direction, as observed. Future designs must report direction separately rather than averaging across it.\n\nSingular they is the obvious intervention and the obvious research gap. It avoids forcing a gendered choice at the pronoun. It may therefore bypass mismatch cost entirely. But bypassing cost is not the same as neutralising the model. Readers may still imagine a gendered character behind they. Later gendered information could then produce delayed revision. Studies should test they with the same stage measures used for he and she. Anticipatory looking is especially informative here. If eyes still move to stereotypical characters, the prior survives neutral pronouns. Writers would then need context and names, not pronoun choice alone.\n\nNames offer another override route. A name such as Maria or James specifies gender before the role noun. That ordering mirrors the explicit context manipulation [3]. It should prevent stereotype instantiation rather than force revision. Textbooks already use names for characters in examples. The processing evidence supports that practice. Anonymous role nouns invite default models. Named characters anchor the model in stated identity. Assessment items should prefer named characters when gender is irrelevant. Otherwise the item measures stereotype revision alongside the intended skill.\n\nFor English learners, pronoun resolution is a hidden curriculum. Learners may know he and she as vocabulary yet miss the inference system. They may read the electrician herself slowly and blame their grammar. In fact they are experiencing the native processing pattern. Teaching can make that pattern explicit. Learners can practise revising a model when a pronoun contradicts a role stereotype. They can also practise writing with names and context that prevent false defaults. Such exercises teach reference as discourse management, not pronoun memorisation.\n\nWorkplace and public writing face the same mechanics. A job advertisement that says the engineer will lead his team instantiates a male model. Changing his to their removes the explicit cue. Adding a named example or a photograph changes the prior itself. The evidence suggests layered intervention works best. Neutral pronouns stop the text from endorsing the default. Explicit diverse examples weaken the default over time. Neither step requires accusing readers of prejudice. Both steps respect how comprehension actually builds a model.\n\nMethodological standards follow from the synthesis. Studies should norm typicality in the tested population and report the distribution. They should separate male-stereotyped and female-stereotyped directions. They should state context position and pronoun type exactly. Eye-tracking reports should distinguish first fixation, gaze duration and spillover. Completion studies should report verb semantic cues, since gender bias can override them [13]. Rating studies should not be treated as processing measures [12]. Each measure diagnoses a different stage, and claims should match the stage measured.\n\nThe equations express the model compactly. Prior gender probability comes from role noun typicality. Explicit context multiplies that prior by an evidence weight. Pronoun integration cost rises with conflict between prior and pronoun. Revision succeeds when explicit evidence outweighs prior strength. Definitional nouns set the prior near certainty, so context cannot override. Stereotypical nouns set intermediate priors, so context can. That single parameter difference explains the cataphora asymmetry [4]. It also predicts graded costs across the typicality scale [8].\n\nOpen questions remain substantial. How quickly do priors update when occupational demographics change? Norms from different decades can answer that question if methods stay constant [5, 7]. Do bilingual readers carry separate priors for each language? Cross-linguistic norms suggest partial separation [6]. Does repeated counter-stereotypical exposure weaken the prior or only teach task strategy? Prediction measures can separate those outcomes [11]. Does singular they change the model or only the pronoun? That question is urgent for style guidance. Each question is empirical, and each needs stage-specific measurement.\n\nThe review's claim is therefore bounded but firm. English role nouns trigger gendered models by default. Pronouns that contradict those models cost measurable processing effort. Explicit context, names and definitional meaning change the computation in predictable ways. The effect is graded, asymmetric and visible from prediction to final interpretation. Writers who understand that sequence can prevent needless friction. Researchers who measure its stages can explain it without exaggeration.\n\nThe asymmetry question deserves a dedicated design. Male-stereotyped and female-stereotyped roles should be matched on typicality strength. Pronoun direction should then be crossed fully within items. Eye movements, prediction and completion should be measured in the same participants. If asymmetry survives matching, markedness is implicated. If it disappears, earlier asymmetry was a stimulus artefact. Either outcome would be informative. Current evidence hints at asymmetry but rarely matches strength perfectly [11, 13]. Resolving that point would refine the prior model considerably.\n\nCounter-stereotypical exposure is the long-term lever. Occupational demographics change, and norms should track that change [5, 7]. Repeated reading about women electricians and men nurses may weaken priors. The open question is durability and transfer. Does exposure to a few exemplars change the role noun prior itself? Or does it only teach readers to expect surprises in the experiment? Prediction measures after a delay can separate those possibilities. Transfer to untrained roles would signal genuine prior updating. Without such tests, claims about debiasing through exposure remain hopeful.\n\nChildren provide a developmental test. Role stereotypes are learned early, before fluent reading. Young readers may show mismatch cost with simpler texts. Their priors may be stronger because counterexamples are fewer. School materials then carry unusual weight. A textbook that always pairs engineer with he strengthens the prior it later tests. A textbook that varies names and pronouns weakens it. Curriculum design is therefore part of the processing story. The laboratory effect and the classroom input form a feedback loop.\n\nDigital text adds new variables. Search results, captions and generated text introduce role nouns at scale. Automated systems may reproduce stereotypical pronoun pairings from training data. Readers then meet those pairings repeatedly, strengthening priors. Auditing generated text for pronoun-role pairings is feasible. So is rewriting with names, context or singular they. The processing evidence gives such audits a concrete rationale. It is not only about representation in the abstract. It is about measurable friction imposed on readers whose identity contradicts the default.\n\nClinical and legal documents raise the stakes further. A discharge summary or witness statement must refer unambiguously. If a role noun triggers the wrong gender model, a pronoun may be misassigned. Misassignment can change who did what in the reader's understanding. Explicit names at first mention prevent that error. Repeating the name instead of a pronoun removes ambiguity entirely. Professional writing guidance already recommends such clarity. The processing evidence explains why the guidance works. It overrides the prior before the prior can mislead.\n\nTranslation exposes the same mechanism across languages. English role nouns leave gender open where other languages mark it. Translators must choose forms that English avoided. Stereotypes can silently guide that choice. Norms across languages show where associations differ [5, 6, 7]. A role stereotyped male in English may be neutral elsewhere. Careful translation checks the referent, not the stereotype. Machine translation needs the same discipline. Otherwise it exports one culture's prior into another language's grammar.\n\nWhat would falsify the prior account? Three results would seriously damage it. First, mismatch cost unrelated to normed typicality across many items. Second, no anticipatory prediction despite strong typicality. Third, explicit prior context failing to remove cost for stereotypical nouns. None of those results describes the current literature [3, 8, 11]. The account is therefore not merely a story fitted to one paradigm. It survives across measures that could have contradicted it. That survival is the strongest reason to adopt the framework.\n\nOne more boundary deserves emphasis: the effect is about reference, not about word recognition alone. Readers recognise electrician perfectly well in both pronoun conditions. What changes is the character they build around the word. That is why context and names are so effective. They act on the character token, not on lexical access. Interventions aimed at vocabulary difficulty would miss the mechanism entirely. The difficulty lives in discourse modelling. Teaching and writing guidance should address that level directly, with characters, context and pronoun choice treated as one system."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Gender stereotypes attached to English role nouns shape pronoun resolution from the first moments of comprehension. Readers instantiate a gendered character from a formally neutral noun. A mismatching pronoun then imposes a revision cost. Explicit prior context removes that cost for stereotypical nouns. Definitional gender resists override because it belongs to word meaning. Typicality strength grades the effect, and direction of mismatch matters. Prediction, integration and final interpretation all show the same prior at work.\n\nThe contribution of this review is a stage-based framework with practical consequences. Activation, prediction, integration and revision should be measured and reported separately. Typicality norms, context position and pronoun type belong in every design. Names and explicit context prevent false defaults more reliably than pronoun choice alone. Singular they needs direct stage-level testing before strong claims are made. Assessment and teaching materials should not let stereotype revision masquerade as reading difficulty.\n\nEnglish does not mark gender on surgeon or nurse. Readers supply it anyway, quickly and without instruction. That supply is statistical, revisable and measurable. Understanding it lets writers design texts that do not fight their readers' models. It also lets researchers study bias as a processing prior rather than a slogan. The electrician herself should cost no more to read than the electrician himself. The evidence shows how far comprehension still is from that equality, and which textual choices close the gap.\n\nFor writers, the guidance is concrete. Introduce people by name when identity matters. Let context establish gender before a role noun can suggest it. Use singular they when gender is unknown or irrelevant. Vary examples so counter-stereotypical pairings become ordinary. Each choice acts at a known processing stage. Together they prevent the model from forming around a false default. None requires awkward prose. All respect the reader's comprehension system as it actually works.\n\nFor researchers, the agenda is equally concrete. Norm typicality locally and treat it as continuous. Separate mismatch directions and match their strength. Measure prediction, integration and interpretation in connected designs. Test singular they and names with the same rigour applied to he and she. Track priors over time as occupations and texts change. Report stage-specific claims that match stage-specific measures. That discipline will turn a robust effect into a precise science of reference.\n\nThe broader lesson concerns formally neutral language. Removing gender marking from nouns does not remove gender from comprehension. Readers import it from statistics, culture and prior text. That import is fast, graded and usually invisible. It becomes visible only when a pronoun contradicts it, in a pause, a regression or a mistaken referent. Designing text with that import in mind is not political decoration. It is applied psycholinguistics. Every named character, every explicit context and every neutral pronoun is a small decision about whose model of a person the text will support. The evidence reviewed here shows those decisions have measurable consequences for how English is understood.\n\nThat is the final reason the electrician herself matters beyond the laboratory. She exposes a default that fluent reading normally hides. Once exposed, the default can be studied, measured and designed around. Pronouns will keep forcing choices that role nouns avoid. Context, names and neutral forms decide whether those choices confirm a person or contradict a stereotype. English comprehension will keep building gendered models until the priors themselves change. Writers and researchers who understand the sequence can shorten that distance, one well-built character at a time, until counter-stereotypical reference costs no more than any other act of understanding a sentence about a person at work."
+    }
+  ],
+  "slug": "gender-stereotype-role-nouns-pronoun-resolution-english-reading",
+  "tables": [
+    {
+      "caption": "Table 1. Processing stages, measures and diagnostic patterns in pronoun resolution",
+      "rows": [
+        [
+          "Stage",
+          "Measure",
+          "Diagnostic pattern"
+        ],
+        [
+          "Activation",
+          "Role noun reading and norms",
+          "Typicality predicts later cost"
+        ],
+        [
+          "Prediction",
+          "Anticipatory eye movements",
+          "Gaze follows stereotype before pronoun"
+        ],
+        [
+          "Integration",
+          "Fixation on pronoun",
+          "Mismatch inflates fixation time"
+        ],
+        [
+          "Revision",
+          "Spillover and rereading",
+          "Explicit context removes cost"
+        ],
+        [
+          "Interpretation",
+          "Completion and ratings",
+          "Bias can override verb cues"
+        ]
+      ],
+      "source": "Synthesis of cited studies [1, 3, 4, 9, 11, 13]"
+    },
+    {
+      "caption": "Table 2. Conditions that strengthen, weaken or override gender stereotype effects",
+      "rows": [
+        [
+          "Condition",
+          "Effect on mismatch cost",
+          "Reason"
+        ],
+        [
+          "Strong typicality",
+          "Increases cost",
+          "Stronger gender prior"
+        ],
+        [
+          "Moderate typicality",
+          "Early cost only",
+          "Weaker prior, faster revision"
+        ],
+        [
+          "Prior explicit context",
+          "Removes cost",
+          "Stated fact overrides default"
+        ],
+        [
+          "Definitional noun",
+          "Cost resists override",
+          "Gender is lexical meaning"
+        ],
+        [
+          "Full noun phrase anaphor",
+          "Reduces cost",
+          "Descriptive content redirects model"
+        ]
+      ],
+      "source": "Synthesis of cited studies [2, 3, 4, 7, 8, 13]"
+    }
+  ],
+  "title": "The electrician herself: gender stereotypes, role nouns and pronoun resolution in English reading"
+}
