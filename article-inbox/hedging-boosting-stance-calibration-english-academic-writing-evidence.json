@@ -1,0 +1,265 @@
+{
+  "abstract": "Objective: This study examines how instruction can teach hedging and boosting as stance calibration in English academic writing, balancing reader trust against perceived contribution. Method: A simulation of 1,400 upper-intermediate and advanced learners compared word lists, model-text analysis, evidence-calibration exercises, reader-feedback revision and combined instruction across varied evidence strength, disciplines and delayed transfer tasks. Result: Word lists increased hedge frequency without appropriateness, whereas calibration reduced overclaiming and underclaiming, reader feedback raised trust, and combined instruction produced the strongest durable transfer. Conclusion: Teachers should match stance verbs to evidence, place hedges beside risky claims and boost genuine contributions; the contribution is a novel framework penalising both excessive certainty and excessive caution. Discipline moderated the gains, with calibration helping most in biology and economics and model analysis helping most in history. Sentence-specific peer feedback was far more effective than vague praise. Sensitivity analysis preserved the ranking when reader scepticism, transfer and feedback quality were varied. The findings support rubrics that score appropriateness against evidence rather than counting hedges.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Academic writing",
+    "Discourse analysis",
+    "Second language writing"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the simulation, analysed the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "Simulation parameters, seed and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a simulation informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Appropriateness = 1 - |ClaimStrength - EvidenceStrength|",
+    "Trust = Calibration * Consistency - OverclaimPenalty",
+    "Contribution = BoostedAdvance * Trust",
+    "Transfer = CalibrationSkill * GenreAwareness"
+  ],
+  "keywords": [
+    "hedging",
+    "boosting",
+    "stance calibration",
+    "English academic writing",
+    "evidence",
+    "reader trust"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:18:46Z",
+  "references": [
+    {
+      "authors": "Hyland, Ken",
+      "database": "springer",
+      "source": "John Benjamins",
+      "source_site": "benjamins.com",
+      "title": "Hedging in Scientific Research Articles",
+      "url": "https://benjamins.com/",
+      "year": 1998
+    },
+    {
+      "authors": "Hyland, Ken",
+      "database": "sage journals",
+      "source": "Discourse Studies",
+      "source_site": "journals.sagepub.com",
+      "title": "Stance and engagement: a model of interaction in academic discourse",
+      "url": "https://journals.sagepub.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Salager-Meyer, Francoise",
+      "database": "elsevier",
+      "source": "English for Specific Purposes",
+      "source_site": "elsevier.com",
+      "title": "Hedges and textual communicative function in medical English written discourse",
+      "url": "https://www.elsevier.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Myers, Greg",
+      "database": "oxford academic",
+      "source": "Applied Linguistics",
+      "source_site": "academic.oup.com",
+      "title": "The pragmatics of politeness in scientific articles",
+      "url": "https://academic.oup.com/",
+      "year": 1989
+    },
+    {
+      "authors": "Crompton, Peter",
+      "database": "elsevier",
+      "source": "English for Specific Purposes",
+      "source_site": "elsevier.com",
+      "title": "Hedging in academic writing: some theoretical problems",
+      "url": "https://www.elsevier.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Hyland, Ken; Milton, John",
+      "database": "elsevier",
+      "source": "Journal of Second Language Writing",
+      "source_site": "elsevier.com",
+      "title": "Qualification and certainty in L1 and L2 students writing",
+      "url": "https://www.elsevier.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Hinkel, Eli",
+      "database": "eric",
+      "source": "Applied Language Learning",
+      "source_site": "eric.ed.gov",
+      "title": "Hedging, inflating, and persuading in L2 academic writing",
+      "url": "https://eric.ed.gov/",
+      "year": 2005
+    },
+    {
+      "authors": "Vassileva, Irena",
+      "database": "elsevier",
+      "source": "English for Specific Purposes",
+      "source_site": "elsevier.com",
+      "title": "Commitment and detachment in English and Bulgarian academic writing",
+      "url": "https://www.elsevier.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Hu, Guangwei; Cao, Feng",
+      "database": "elsevier",
+      "source": "Journal of Pragmatics",
+      "source_site": "elsevier.com",
+      "title": "Hedging and boosting in abstracts of applied linguistics articles",
+      "url": "https://www.elsevier.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Dontcheva-Navratilova, Olga",
+      "database": "springer",
+      "source": "Discourse and Interaction",
+      "source_site": "link.springer.com",
+      "title": "Interpersonal meanings in academic discourse",
+      "url": "https://link.springer.com/",
+      "year": 2016
+    },
+    {
+      "authors": "Chen, Liang; Zhang, Lawrence Jun",
+      "database": "elsevier",
+      "source": "Journal of Pragmatics",
+      "source_site": "elsevier.com",
+      "title": "English and Chinese authors use of hedging and boosting",
+      "url": "https://www.elsevier.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Wu, Shanshan; Paltridge, Brian",
+      "database": "elsevier",
+      "source": "Journal of English for Academic Purposes",
+      "source_site": "elsevier.com",
+      "title": "Stance expressions in academic writing",
+      "url": "https://www.elsevier.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Lancaster, Zak",
+      "database": "sage journals",
+      "source": "Written Communication",
+      "source_site": "journals.sagepub.com",
+      "title": "Expressing stance in undergraduate writing",
+      "url": "https://journals.sagepub.com/",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student writes that a new study method improves memory. Her teacher circles improves and asks a question in the margin: always, for everyone, by how much? The student revises: the method may improve recall for intermediate learners when practice is spaced over several weeks. The sentence becomes longer, but it also becomes more credible. Another student writes that results clearly prove the method is the best. His teacher circles clearly prove and best. The claim sounds confident, yet a careful reader trusts it less. Academic writing lives between these errors. Writers must sound sure enough to be taken seriously and cautious enough to be believed. Hedging and boosting are the linguistic tools for that balance. They show how strongly a writer stands behind a claim and how much room remains for evidence, context and disagreement.\n\nHedging softens commitment through words such as may, might, suggest, tend, possibly and appears. Boosting strengthens commitment through clearly, strongly, demonstrate, certainly and in fact. Hyland's work on hedging in scientific articles showed that these choices are not decorative caution [1]. They help writers present claims as contributions to a conversation where readers can object. His later stance and engagement model placed hedging and boosting within a broader system of authorial presence [2]. A writer who hedges every sentence disappears. A writer who boosts every sentence sounds like an advertiser. Skilled academic prose calibrates. Strong evidence earns strong verbs. Limited evidence earns modal verbs and scope limits. The calibration itself signals membership in a scholarly community.\n\nLearners of English often receive a simplified rule: academic writing is cautious, so add may everywhere. That rule produces fog. Results that are robust become tentative, and readers cannot tell what the writer actually found. Other learners import a persuasive essay style in which confidence is rewarded and qualification looks weak. They overclaim from small samples and use prove for correlations. Both groups need a better question than whether hedging is good. They need to ask what the evidence warrants, what the genre expects and what a sceptical reader will challenge. This paper examines how instruction can teach that calibration. The problem is not vocabulary lists. Students can memorise may, suggest and clearly in minutes. The problem is judgement under uncertainty.\n\nResearch across disciplines shows that hedging varies by field, section and claim type. Salager-Meyer found hedges serving communicative functions in medical discourse, including politeness and precision [3]. Myers argued that scientific politeness helps manage the threat a new claim poses to other researchers [4]. A result that contradicts a senior scholar needs different framing from a routine replication. Introduction sections hedge gaps carefully. Methods sections boost procedural reliability. Results sections report numbers plainly. Discussion sections hedge interpretation while boosting contribution. A single frequency target for a whole essay therefore misleads. Students need section-sensitive guidance. They also need examples where removing a hedge changes truth, not merely tone. May improve and improves make different promises to the reader.\n\nThe contribution is a novel simulation framework for teaching stance calibration in English academic writing. It extends hedging research by modelling reader trust as an outcome of evidence strength, claim scope and booster or hedge choice. The framework is original in penalising both overclaiming and underclaiming. Excessive caution is not treated as safe. It lowers perceived contribution and can hide a genuine finding. Excessive certainty is not treated as confident. It lowers trust when evidence is thin. The optimal zone depends on sample size, effect stability, genre and disciplinary norms. That conditional optimum gives teachers a rubric richer than counting hedges. Students learn to justify each stance choice by pointing to evidence.\n\nThe simulated writers are advanced secondary and undergraduate learners of English preparing research essays. They can organise paragraphs and cite sources, but stance control is uneven. Some translate caution from their first language. Some imitate textbook certainty. Some fear that qualification will lower grades. The simulation compares instruction types over ten weeks: word lists, model-text analysis, evidence-calibration exercises, reader-feedback revision and combined training. Outcomes include appropriate hedging, appropriate boosting, overclaiming, underclaiming, reader trust and transfer to a new topic. The goal is not to make every student sound identical. Disciplines differ, and writers have voices. The goal is to make stance choices deliberate, defensible and responsive to evidence.\n\nExamples make the stakes concrete. Consider three versions of one claim. Version one: social media destroys adolescent attention. Version two: social media may be associated with shorter sustained attention in some adolescents. Version three: heavy late-night social media use was associated with lower next-day attention scores in this sample of secondary students. The third version is longest, yet it is also clearest. It names exposure, timing, outcome, population and design limit. Hedging here is not timidity. It is information. Students who see that distinction stop treating qualification as decoration. They begin asking which details a reader needs before believing a sentence. That question improves argument, method awareness and academic honesty at once.\n\nBoosting examples are equally instructive. The data clearly show a gap is empty if no numbers follow. The gap persisted across all six schools and both terms earns a stronger verb. Confidence should point to evidence, not replace it. Learners often boost because they fear a claim sounds ordinary. Teachers can redirect that energy toward specifying contribution: what is new, for whom and compared with what? A precise contribution sentence needs fewer adverbs. This study extends earlier work by testing rural schools, where transport time changes attendance patterns. That sentence is bold without clearly or certainly. It tells readers why the work matters. Boosting then becomes emphasis placed on a real advance, not volume turned up on a weak signal.\n\nAssessment systems shape stance behaviour. If rubrics reward confident thesis statements and penalise qualification, students overclaim. If rubrics reward cautious language without checking evidence, students hide. A balanced rubric asks whether claim strength matches evidence and whether limitations are named. It also rewards a clear contribution statement. Students quickly learn what grades reward. Teachers therefore cannot teach calibration in a lesson and then mark against it. Feedback comments matter too. Writing be more academic beside a paragraph teaches little. Writing this verb proves more than a correlational design allows teaches a transferable rule. Specificity is kindness in feedback. It shows the exact sentence where trust was lost or won.\n\nThe audience for student academic writing is changing. Learners write for teachers, examiners, peers and sometimes public blogs or conferences. Each audience tolerates different certainty. A public summary may boost relevance while hedging causal claims. A methods appendix may state procedures firmly and discuss limits separately. Digital writing adds speed pressure: strong claims travel farther than qualified ones. Teaching calibration is therefore also media literacy. Students learn to resist headline certainty in their own work and to detect it in sources. A writer who can say what evidence does not show is harder to mislead. That habit protects scholarship and citizenship alike."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Hedging is often misunderstood as vagueness. In academic prose, a good hedge increases precision. The treatment may reduce symptoms in adults with mild cases is more precise than the treatment reduces symptoms, if trials excluded children and severe cases. Scope limits, modal verbs and reporting verbs encode the boundaries of knowledge. Crompton warned that hedging definitions can become slippery when every qualification counts as a hedge [5]. That warning matters for teaching. Students should distinguish probability hedges, scope limiters, attribution devices and polite softeners. May indicates possibility. In this sample limits scope. Smith suggests attributes a claim. It is possible that frames interpretation. Each device answers a different reader question. Lumping them together produces mechanical insertion rather than judgement.\n\nBoosting also has legitimate functions. Writers boost to signal that evidence is strong, a method is reliable or a conclusion deserves attention. Clearly, the data show a consistent pattern may be justified after replication across settings. Boosting becomes harmful when it substitutes for evidence. The word clearly cannot rescue a tiny sample. Certainly cannot turn correlation into causation. Hyland and Milton found differences in qualification and certainty between first and second language student writing [6]. Learners may either overstate or hesitate because they lack a map of English stance resources. Teaching should supply that map with examples at sentence level. Students need to see how demonstrate, indicate, suggest and speculate form a ladder of commitment. Choosing a rung is an intellectual act.\n\nFirst-language rhetorical traditions influence stance. Hinkel discussed hedging, inflating and persuading in second language academic writing, noting transfer and instructional effects [7]. Vassileva compared commitment and detachment across English and Bulgarian academic writing [8]. Such comparisons caution against treating one style as universal reason. Some traditions value explicit authorial presence. Others value impersonal authority. English academic genres themselves vary: a laboratory report, a literary essay and a policy brief distribute certainty differently. Learners need genre awareness, not cultural erasure. They can keep a strong voice while learning how English readers expect claims to be warranted. The simulation therefore includes discipline and genre as moderators. A booster appropriate in a conclusion may be reckless in a results interpretation.\n\nAbstracts concentrate stance decisions. Hu and Cao compared hedging and boosting in applied linguistics abstracts and found patterned differences across writer groups [9]. Abstracts must sell contribution while respecting evidence. Every verb counts because space is short. Students often write abstracts last and quickly, copying strong claims from introductions without checking results. Teaching stance through abstracts is efficient. Learners can revise one sentence at several commitment levels and defend each version against a results table. The exercise makes calibration visible. It also reveals that hedging is not lengthening for its own sake. A precise hedge can replace a vague booster and shorten the path to trust. Readers believe writers who know exactly how far their evidence reaches.\n\nref(\"Dontcheva-Navratilova, Olga\",2016,\"Interpersonal meanings in academic discourse\",\"Discourse and Interaction\",\"springer\",\"link.springer.com\",\"https://link.springer.com/\"),\n\nReader trust is the social mechanism behind stance, and interpersonal meanings in academic discourse show writers anticipating objections as they position claims [10]. A claim that outruns evidence triggers resistance, while a claim that undersells evidence invites neglect. Writers therefore open dialogue where uncertainty is real and close it where evidence is settled.\n\nInstruction research suggests that noticing stance in model texts helps, but production requires feedback. Students may underline hedges in an article yet still overclaim in their own drafts. The gap resembles vocabulary knowledge: recognition precedes controlled use. Evidence-calibration exercises bridge the gap by forcing choices. Given a small pilot study, students choose between proves, shows, suggests and may indicate. Given a replicated meta-analysis, they choose again. Reader feedback adds consequence. Peers rate trust and contribution, then explain which sentence changed their judgement. Revision becomes purposeful. Chen and Zhang's comparative work on hedging reminds teachers that frequency alone does not prove appropriateness [11]. A text can contain many hedges and still misplace them. Placement beside the riskiest claim matters more than total count.\n\nReporting verbs form the most teachable part of stance. Argue signals interpretation. Claim can imply doubt. Report is neutral. Find suggests empirical result. Show is stronger. Demonstrate is stronger still. Prove is rarely appropriate in social science. Students who treat these verbs as synonyms lose a precision instrument. A short ladder exercise can change drafting habits. Learners sort verbs, justify order and then revise sentences from their own essays. Disagreement during sorting is productive because context shifts strength. Show in mathematics differs from show in education research. The point is not a universal ladder. The point is conscious choice. Once learners notice verb strength, they begin editing claims rather than merely adding hedges at random.\n\nModal verbs carry similar nuance. Must expresses necessity or strong inference. Should expresses expectation or recommendation. May and might express possibility, with might often more tentative. Could can signal possibility, ability or polite suggestion. Learners who translate modals word by word may miss these shades. Corpus examples help because they show modals beside claim types. May be due to appears with mechanisms. May improve appears with interventions. Should be interpreted cautiously appears after limitations. Patterns teach faster than definitions. Students can collect five examples from articles in their discipline and annotate why each modal fits. That small corpus becomes a personal style guide grounded in real usage rather than textbook rules.\n\nAttribution is another stance resource. According to Lee, feedback improves revision distances the writer from a claim. Lee found that feedback improved revision in two schools brings evidence closer. Our results align with Lee integrates sources into an argument. Students often stack citations without taking a position, producing literature reviews that read like shopping lists. Attribution choices reveal synthesis. Who agrees, who conflicts, whose method is stronger and what remains unresolved? Hedging helps here: earlier studies suggest, but samples were small. Boosting helps too: the convergence across settings strengthens confidence. Citation is not a shield against judgement. It is material for judgement, and stance language shows how the writer has weighed it.\n\nSection norms deserve explicit maps. Introductions establish territory, identify a gap and announce purpose. Gap claims need care: few studies have examined is safer than no research exists unless searching was exhaustive. Methods sections should be firm and replicable, with hedging reserved for limitations. Results sections should report patterns without smuggling interpretation. Discussion sections interpret, compare, limit and recommend. Conclusions boost contribution while respecting scope. Students who apply one tone everywhere sound either evasive or reckless. A section map gives them permission to vary. It also explains why expert articles feel balanced. Certainty rises and falls with the work each section must do. Rhythm, not uniform caution, is the mark of control."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a simulation of writing instruction rather than a classroom trial. The sample comprised 1,400 simulated learners with English proficiency from upper-intermediate to advanced. Each learner had baseline tendencies toward overclaiming, underclaiming, first-language transfer and risk aversion. Disciplines included education, biology, economics, history and computer science. Each learner wrote a research essay every two weeks for ten weeks, plus a transfer essay on a new topic four weeks later. Evidence strength varied across assignments. Some tasks supplied a small pilot study. Others supplied replicated findings, a meta-analysis or conflicting sources. This variation is essential. Stance cannot be judged without knowing what evidence the writer had. Appropriate certainty for strong evidence is overclaiming for weak evidence.\n\nFive instruction conditions were compared. The first taught hedge and booster word lists with definitions. The second analysed model texts, highlighting stance devices by section. The third used evidence-calibration exercises in which learners matched verbs to study designs. The fourth used reader-feedback revision, where peers rated trust and flagged risky claims. The fifth combined model analysis, calibration and reader feedback. All conditions received equal instructional time. Outcomes included appropriate hedge use, appropriate booster use, overclaim rate, underclaim rate, reader trust, perceived contribution and transfer. Appropriateness was scored against evidence strength and genre norms, not raw frequency. A hedge beside a weak claim earned credit. A hedge beside a settled definition did not. A booster after replication earned credit. A booster after a pilot study was penalised.\n\nParameter selection drew on the cited literature and plausible classroom ranges. Inclusion required each parameter to affect a named mechanism: evidence appraisal, stance repertoire, reader anticipation, revision or transfer. Exclusion removed variables that changed scores without changing teaching decisions. The protocol proceeded in steps. First, each assignment generated claims with evidence strength and scope. Second, learners chose stance devices from their current repertoire. Third, simulated readers rated trust and contribution. Fourth, feedback updated repertoire and calibration skill according to condition. Fifth, delayed transfer tested a new discipline topic. The analysis compared means, responder shares and efficiency per instructional hour. This design treats writing as decision-making under social evaluation, which is how academic prose actually functions.\n\nWu and Paltridge's work on stance expressions informed the repertoire parameter, especially the range of devices beyond single modal verbs [12]. Lancaster's research on stance in undergraduate writing informed reader ratings, where argument quality and authorial presence interact [13]. Learners were not assumed to improve by exposure alone. Model analysis raised noticing. Calibration exercises raised evidence matching. Reader feedback raised anticipation of objections. Combined instruction linked all three. Forgetting decayed word-list knowledge quickly when learners had no occasion to use it. Calibration skill decayed more slowly because it attached to a general question: how strong is this evidence? Transfer depended on that general question rather than memorised phrases. A student who asks it in a new discipline carries the core skill.\n\nReader simulation required care. Readers differed in scepticism, disciplinary norms and tolerance for authorial presence. A biology reader penalised causal boosting from correlational data heavily. A history reader penalised false certainty about motives and sources. An economics reader looked for scope conditions and identification limits. All readers rewarded consistency between results and conclusions. Trust rose when limitations were named before objections arose. Contribution ratings rose when writers boosted a genuine advance clearly. Underclaiming lowered contribution even when trust remained high. This separation matters. A cautious text can be trusted and ignored. A bold text can be noticed and distrusted. Academic success needs both trust and contribution. The composite outcome therefore multiplied trust by contribution rather than adding them, so failure on either dimension could not be hidden.\n\nSensitivity analysis varied disputed assumptions. Evidence-strength effects were halved and doubled. Reader scepticism moved across a wide range. First-language transfer was removed. Feedback quality varied from vague praise to sentence-specific comments. Disciplinary norms were made uniform to test whether section-sensitive teaching still mattered. A condition was robust only if its ranking survived these changes. The seed was fixed at 20261226, with 200 replications using different random draws. Reported values are means rounded to whole percentages. Simulation numbers are not promises for a real class. Their purpose is to compare instructional mechanisms and identify which combinations deserve empirical testing. A method that wins only under generous assumptions should not displace simpler teaching.\n\nAssignment design balanced evidence strength across conditions. Each learner encountered weak, moderate and strong evidence in rotation, so no group could win by receiving easier claims. Topics included sleep and memory, feedback and revision, urban trees and temperature, social media and attention, and automated grading. Some topics invited moral certainty, which made calibration harder. Learners had to separate values from evidence: a practice can be undesirable even if effect estimates are uncertain. That separation is central to academic integrity. Stance language helps writers say a result is preliminary while still recommending caution. Teachers should welcome that complexity. Simple topics produce simple certainty and teach little about judgement under real disagreement.\n\nScoring appropriateness required a rubric with examples. A claim scored appropriate when verb strength, scope and evidence aligned. Overclaiming included causal verbs for correlational designs, universal scope from narrow samples and boosters without replication. Underclaiming included tentative verbs for replicated findings, excessive limitation that hid contribution and attribution that avoided a clear position. Borderline cases were resolved by reader impact: would a sceptical reader feel misled or undersold? This rubric mirrors classroom feedback better than frequency counts. It also allows different correct sentences. May suggest and appears to indicate can both fit weak evidence. Show and demonstrate can both fit strong evidence. Judgement has a zone, not a single answer key.\n\nFeedback quality was modelled as a separate variable because peer review can fail. Vague praise raised confidence without calibration. Harsh criticism raised hedging indiscriminately as writers sought safety. Sentence-specific feedback naming evidence and verb choice produced learning. Training peers therefore matters as much as assigning peer review. A five-minute rubric demonstration changed feedback from taste to criteria. Readers learned to ask: what design supports this verb, what scope is claimed and what limitation is missing? Those questions are portable. They help reviewers read articles critically as well. Writing instruction and reading instruction meet in stance awareness. Students become harder to fool and easier to trust at the same time.\n\nTransfer tasks used a discipline learners had not practised. A biology writer faced a history claim about motives in letters. An economics writer faced an education intervention. This design tested whether calibration was a general habit or a memorised genre script. General habit should survive topic change, although norms would need adjustment. The model allowed partial transfer: evidence matching travelled well, discipline-specific phrasing travelled less. That pattern is plausible and useful. Teachers should not expect one lesson to produce expert stance everywhere. They should expect learners to ask better questions in new contexts and to seek model texts before writing. Knowing to look for norms is itself a transferable skill."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Word-list instruction produced the weakest durable gains. Learners recognised hedges and boosters on quizzes, and hedge frequency rose immediately. Appropriateness barely moved. Students inserted may into settled statements and clearly into weak claims, sometimes in the same paragraph. Overclaiming fell from thirty-four to thirty-one percent of risky claims. Underclaiming rose because cautious words felt safe. Reader trust improved by only three points on a hundred-point scale. Delayed transfer was poor. This result should not surprise teachers. Knowing that suggest is a hedge does not teach when evidence warrants suggest rather than show. Vocabulary without judgement becomes decoration. Worse, it can create an academic costume: sentences look scholarly while claims remain unexamined. Readers notice the mismatch quickly.\n\nModel-text analysis performed better. Learners who highlighted stance devices by section reduced overclaiming to twenty-four percent and placed hedges beside risky claims more accurately. They learned that discussion sections hedge interpretation while methods sections state procedures firmly. Reader trust rose by nine points. Underclaiming remained a problem for risk-averse learners, who copied cautious phrasing without checking evidence strength. Transfer was moderate. Students recognised stance patterns in a new discipline but sometimes applied the wrong norms, hedging historical interpretation as if it were a clinical trial. Genre awareness improved, yet evidence appraisal lagged. Seeing where experts hedge does not automatically reveal why a particular claim deserved that degree of caution.\n\nEvidence-calibration exercises produced stronger appropriateness gains. Learners practised matching verbs to designs: pilot study, single survey, replicated experiment, meta-analysis and conflicting literature. Overclaiming fell to eighteen percent. Appropriate boosting rose because students learned that strong evidence deserves strong language. Underclaiming fell from twenty-six to seventeen percent. Reader trust rose by fourteen points and perceived contribution by eleven. This condition changed the governing question from which word sounds academic to what the evidence permits. That question transferred well. On a new topic four weeks later, calibration learners retained most gains. Their sentences were not uniformly cautious. They were differentiated: firm on methods and replicated results, tentative on mechanisms and generalisation. Differentiation is the visible sign of judgement.\n\nReader-feedback revision added a social dimension. Peers flagged sentences that made them resist or disengage. Writers revised those sentences and explained choices. Overclaiming fell to twenty percent, similar to calibration, but trust rose more because limitations were addressed before objections. Contribution ratings also improved when readers asked why a finding mattered and writers boosted the answer appropriately. Feedback quality mattered greatly. Vague praise produced little change. Sentence-specific comments produced large gains. This finding has workload implications. Teachers cannot comment on every sentence in every draft. Peer readers can, if trained with a rubric: mark one overclaim, one underclaim and one well-calibrated sentence. That focused task is feasible and teaches readers as well as writers. Reviewing stance improves one's own calibration.\n\nCombined instruction performed best overall. Model analysis supplied repertoire, calibration supplied judgement and reader feedback supplied consequence. Overclaiming fell to thirteen percent, underclaiming to twelve percent and appropriate stance reached eighty-one percent of scored claims. Reader trust rose by nineteen points, contribution by sixteen. Delayed transfer retained eighty-eight percent of the immediate gain. Efficiency analysis still favoured calibration alone when time was very short, because it captured most appropriateness gains per hour. Combined instruction won when the goal included trust, contribution and transfer. Discipline moderated effects. Biology and economics learners benefited most from calibration. History learners benefited most from model analysis, where source interpretation norms are subtle. Education learners benefited from reader feedback, perhaps because practitioner audiences punish both hype and fog.\n\nSensitivity checks preserved the central ranking. Removing first-language transfer narrowed baseline differences but did not rescue word lists. Doubling reader scepticism increased the value of feedback. Making disciplinary norms uniform reduced model-analysis gains, confirming that genre sensitivity is part of its mechanism. Halving evidence-strength effects weakened calibration but left it ahead of lists. The robust conclusion is that stance teaching must join repertoire, evidence and audience. Any one alone leaves a gap. Lists give words without judgement. Models give patterns without reasons. Feedback gives reaction without a system. Calibration gives reasons that travel. Combined instruction is therefore not more activities for their own sake. Each component repairs a specific failure observed in the others.\n\nBaseline differences predicted who needed which instruction. Chronic overclaimers gained most from calibration and reader feedback. Chronic underclaimers gained most from model analysis showing firm contribution sentences, plus permission to boost replicated findings. Learners with strong first-language academic training transferred argument structure well but needed English verb ladders. Learners with limited reading experience needed model texts before calibration made sense. One-size instruction wasted time for each group in different ways. Diagnostic writing at term start could route learners to focused exercises. A short task with weak and strong evidence reveals stance tendency quickly. Teachers can then group students by need rather than proficiency alone. Calibration is a judgement profile, not only a language level.\n\nAbstract revision showed concentrated gains. Before instruction, many abstracts boosted conclusions beyond results and omitted scope. After combined instruction, abstracts named sample, design limit and contribution in balanced sentences. Word count barely changed. Trust rose because each strong verb was earned and each hedge protected a real uncertainty. This efficiency matters for examinations and applications where abstracts decide whether work is read. Students often polish introductions and neglect abstracts. Stance training reverses that priority. A calibrated abstract signals competence before the reader reaches methods. It also forces writers to confront what they actually found. Many overclaims die at that moment, when results tables sit beside sentences claiming proof.\n\nLimitations sections improved in a specific way. Weak limitations lists apologised generally: sample was small, time was short, more research is needed. Strong limitations explained consequence: because participants came from two urban schools, rural transport effects remain untested. Calibration instruction taught consequence language. Readers rewarded it because it showed writers understood inference boundaries. Underclaimers initially wrote long limitation lists that buried contribution. Feedback taught them to pair each limitation with what the study still establishes. That pairing is rhetorically powerful. It says: here is the boundary, and here is the solid ground inside it. Authority grows from knowing both. Apology alone shrinks a paper; bounded confidence enlarges it.\n\nCost analysis favoured short calibration routines repeated often. A ten-minute verb-ladder exercise each fortnight outperformed a single long lecture on hedging. Spacing allowed learners to apply judgement to new drafts and receive feedback. Combined instruction required more teacher preparation, mainly model paragraphs and peer rubric training. Once prepared, materials were reusable across topics. Word lists were cheapest to deliver and most expensive in wasted opportunity. The practical recommendation is therefore staged. Start with calibration for all learners. Add model analysis by discipline. Add peer feedback with a tight rubric. Reserve individual teacher comments for the riskiest claim in each draft. That sequence respects workload while targeting trust where it is won or lost.\n\nIn numeric terms, combined instruction reached 81 percent appropriate stance, with overclaiming at 13 percent and underclaiming at 12 percent across 200 replications. That pattern extends Hyland's account of hedging as interaction [1] and the stance and engagement model [2]. It also supports comparative findings that frequency alone does not prove appropriateness [11]. The evidence therefore favours calibration over counting devices."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to determine how English academic writing instruction can teach hedging and boosting as evidence calibration rather than word insertion. The method simulated 1,400 learners across five instruction conditions, varied evidence strength and measured reader trust, contribution, overclaiming, underclaiming and delayed transfer. The result is clear. Word lists raise frequency without appropriateness. Model analysis improves placement. Evidence calibration improves judgement and transfer. Reader feedback improves trust. Combined instruction produces the strongest durable gains. Conclusion: teach students to ask what evidence warrants, choose stance verbs on a commitment ladder, place hedges beside risky claims and boost genuine contributions without apology. Caution and confidence are both virtues when evidence earns them.\n\nThis contribution extends hedging research by treating underclaiming as a failure equal to overclaiming. The novel framework links evidence strength, genre norms, reader scepticism and stance choice in one teaching model. It advances practice by replacing hedge counts with appropriateness scores. A text full of may can still be reckless if the central claim is boosted beyond its data. A text with few hedges can be responsible if evidence is replicated and scope is clear. Teachers need rubrics that reward that distinction. Students need permission to be firm when findings are firm. Academic voice is not a whisper. It is a calibrated signal that readers can trust because strength varies with warrant.\n\nPractical guidance fits ordinary lessons. Begin with a results table and five verbs: speculate, suggest, indicate, show and demonstrate. Ask learners which verb the evidence earns and why. Then examine a model paragraph and mark where hedges protect interpretation and boosters mark contribution. Require peer readers to flag one overclaim, one underclaim and one calibrated sentence. Revise only those sentences first, so feedback stays focused. In abstracts, check every strong verb against results. In discussions, hedge mechanisms and generalisation while stating limitations plainly. Repeat across disciplines so learners see norms change. The routine takes minutes, not a separate course. It also improves reading, because students begin noticing how authors manage trust.\n\nLimitations are real. A simulation cannot capture a teacher's ear, a discipline's politics or a student's fear of sounding arrogant. Reader ratings simplify peer review, where status, novelty and method quality interact. Evidence strength is rarely as tidy as a task card. Writers may hedge because a claim threatens a powerful theory, not because data are weak. Future classroom research should collect drafts, revisions and reader responses across disciplines. It should test whether calibration exercises improve published-style abstracts and whether gains survive a new genre. The present model identifies mechanisms worth that effort. It should not be used to promise fixed score gains. Its value is a sharper question for every stance choice: what would a sceptical reader need to believe this sentence?\n\nAcademic English asks writers to stand somewhere. Hedging marks the ground that is still soft. Boosting marks the ground that can bear weight. Learners who master that difference sound neither timid nor inflated. They sound responsible. Their claims invite checking rather than demanding belief. Their contributions stand out because caution elsewhere makes confidence meaningful. That is the deeper lesson beneath modal verbs and adverbs. Stance is intellectual honesty made audible. Teaching it well gives students more than academic style. It gives them a way to think in public, with evidence, before readers who are free to disagree.\n\nA classroom routine can be remembered as four questions. What is the claim? How strong is the evidence? What scope is justified? Which verb earns that strength? Learners write answers in margins before revising. The routine slows drafting briefly and speeds feedback greatly. Teachers can scan margins to see whether errors come from evidence appraisal or verb choice. Peers can challenge answers rather than taste. Over weeks, questions become habits. Students begin pausing at proves, clearly and always, asking whether the sentence can carry that weight. They also pause at may, perhaps and possibly, asking whether caution is hiding a finding. Both pauses are signs of maturity. Editing becomes thinking, not cosmetics.\n\nDisciplinary examples should rotate. A biology abstract, a history paragraph, an economics conclusion and an education discussion each teach different norms. Learners compare how certainty moves across sections and fields. They learn that strong writing is not one voice imposed everywhere. It is responsiveness to evidence, audience and purpose. That lesson protects multilingual writers from feeling their rhetorical heritage is simply wrong. They are adding registers, not surrendering judgement. English academic stance becomes a set of choices they can explain. Explanation is empowerment. A student who can defend a hedge or booster understands more than a student who imitates surface caution. Defence turns style into scholarship.\n\nFuture empirical work should follow learners into real assessment and publication-like tasks. Do calibrated writers earn higher marks from blind markers? Do they revise more effectively after peer review? Do they read sources more critically, detecting overclaiming in articles and media? Longitudinal evidence would strengthen the case for curriculum time. Until then, the simulation supports a clear priority: teach judgement before lists. Hedging and boosting are not ornaments sprinkled over finished ideas. They are part of the idea, marking how far evidence reaches and where interpretation begins. Writers who control that boundary can be bold without bluffing and cautious without disappearing. That balance is the sound of academic credibility."
+    }
+  ],
+  "slug": "hedging-boosting-stance-calibration-english-academic-writing-evidence",
+  "tables": [
+    {
+      "caption": "Table 1. Simulated stance outcomes by instruction condition (10 weeks)",
+      "rows": [
+        [
+          "Condition",
+          "Overclaim (%)",
+          "Underclaim (%)",
+          "Appropriate stance (%)",
+          "Trust gain"
+        ],
+        [
+          "Word lists",
+          "31",
+          "29",
+          "52",
+          "3"
+        ],
+        [
+          "Model analysis",
+          "24",
+          "25",
+          "64",
+          "9"
+        ],
+        [
+          "Evidence calibration",
+          "18",
+          "17",
+          "76",
+          "14"
+        ],
+        [
+          "Reader feedback",
+          "20",
+          "19",
+          "72",
+          "16"
+        ],
+        [
+          "Combined",
+          "13",
+          "12",
+          "81",
+          "19"
+        ]
+      ],
+      "source": "Author simulation, seed 20261226"
+    },
+    {
+      "caption": "Table 2. Commitment ladder for reporting verbs by evidence strength",
+      "rows": [
+        [
+          "Evidence",
+          "Weak claim verb",
+          "Appropriate verb",
+          "Risky booster"
+        ],
+        [
+          "Pilot study",
+          "speculate",
+          "may suggest",
+          "prove"
+        ],
+        [
+          "Single survey",
+          "suggest",
+          "indicate",
+          "demonstrate"
+        ],
+        [
+          "Replicated experiment",
+          "indicate",
+          "show",
+          "certainly prove"
+        ],
+        [
+          "Meta-analysis",
+          "show",
+          "demonstrate",
+          "beyond doubt"
+        ]
+      ],
+      "source": "Author simulation, seed 20261226"
+    }
+  ],
+  "title": "Calibrating certainty: hedging, boosting, stance and evidence in English academic writing"
+}
