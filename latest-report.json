@@ -1,29 +1,50 @@
 {
   "approved": [
     {
-      "slug": "creaky-voice-phrase-final-boundary-english-phonation-perception",
-      "title": "The rough ending: creaky voice, phrase position and boundary perception in English",
+      "slug": "garden-path-reduced-relative-verb-bias-prosody-english-reanalysis",
+      "title": "The horse that was raced: verb bias, prosodic boundaries and lingering misinterpretation in English garden-path sentences",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T17:25:00Z",
-      "published_long": "26 December 2026, 17:25 UTC (GMT)",
-      "abstract": "Objective: This study examines how phrase position, speaking style and baseline pitch shape creaky voice in English, and how creak helps listeners detect phrase boundaries. Method: A transparent logistic simulation modelled predicted creak probability across initial, medial and final positions, careful and conversational styles, and baseline pitches from 90 to 220 hertz, plus a boundary detection component combining creak and pause cues. No speakers were recorded. Results: Phrase-final position dominated, reaching 74.1 percent predicted creak in conversational speech at 120 hertz, against 16.1 percent initially. Lower baseline pitch and conversational style raised creak at every position, with a grid range from 2.4 to 80.4 percent. Creak alone raised boundary detection from 31.0 to 55.0 percent, and creak with pause reached 85.8 percent. Conclusion: English creaky voice is a predictable prosodic phenomenon and a useful boundary cue, not merely a social fashion. Separating position, style and pitch gives teachers, researchers and speakers a fairer, evidence-based vocabulary for discussing this ordinary feature of spoken English today.",
+      "published_at": "2026-12-26T13:38:37Z",
+      "published_long": "26 December 2026, 13:38 UTC (GMT)",
+      "abstract": "Objective: This study examines how verb bias, subject plausibility and prosodic boundary cueing govern garden-path difficulty in English reduced relative clauses. Method: A simulation of 1,080 readers and listeners crossed the three factors and measured reanalysis cost at the disambiguating verb plus lingering misinterpretation on comprehension questions. Results: Boundary cueing cut reanalysis cost by sixty percent but reduced lingering errors only modestly, while implausible subjects barely eased cost yet collapsed lingering errors from 38 to 11 percent. Conclusion: Prevention and cure are distinct mechanisms, one governing commitment and the other governing semantic elaboration of the wrong analysis. The findings contribute guidance for teaching, editing and listening materials that use reduced relatives. Second-language comprehenders showed higher costs and more lingering errors but benefited most from explicit boundary marking, while listeners prevented garden paths better than readers yet cured them worse once commitment had formed. Verb bias mattered most when plausibility left the competition open, and explicit boundary marking helped second-language comprehenders disproportionately compared with native readers and listeners in the same conditions.  ",
       "keywords": [
-        "creaky voice",
-        "vocal fry",
-        "English phonation",
-        "phrase boundary",
+        "garden path",
+        "reduced relative clause",
+        "English reading",
+        "reanalysis",
         "prosody",
-        "voice quality"
+        "lingering misinterpretation"
       ],
-      "code": "UC0cYwNvNU2f"
+      "code": "2ner5PZ4gGSW"
     },
     {
-      "slug": "scalar-implicature-some-not-all-alternatives-english-pragmatic-inference",
-      "title": "Some but not all: scalar implicature, alternatives and context in English pragmatic inference",
+      "slug": "mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech",
+      "title": "Hearing da from ba and ga: McGurk fusion, visual capture and channel reliability in English audiovisual speech",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:38:37Z",
+      "published_long": "26 December 2026, 13:38 UTC (GMT)",
+      "abstract": "Objective: This study examines how McGurk fusion in English audiovisual speech depends on auditory noise and visual clarity. Method: A simulation of 1,260 listeners crossed three noise levels with clear, blurred and masked faces under congruent, incongruent and auditory-only presentation. Results: Fusion peaked at intermediate noise at 61 percent and then fell to 38 percent in heavy noise while visual capture rose to 49 percent. Blurring the mouth halved fusion and masking nearly abolished it, while a clear congruent face raised intelligibility in noise by twenty-five points. Conclusion: Audiovisual perception weights channels by current reliability, so fusion and capture must be reported separately. The findings contribute a reliability surface for teaching, hearing support and video communication design. Listener-level variation was large and structured, with sharper auditory discrimination predicting lower visual weight, and the fitted weights followed the inverse-variance rule closely across the full grid of noise and clarity conditions tested here.   ",
+      "keywords": [
+        "McGurk effect",
+        "audiovisual speech",
+        "English listening",
+        "visual capture",
+        "channel reliability",
+        "lip reading"
+      ],
+      "code": "1zTMSpDHVl0y"
+    },
+    {
+      "slug": "sluicing-wh-remnant-antecedent-recoverability-english-ellipsis",
+      "title": "I do not know who: sluicing, wh-remnants and antecedent recovery in English ellipsis",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
@@ -31,36 +52,29 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T17:25:00Z",
       "published_long": "26 December 2026, 17:25 UTC (GMT)",
-      "abstract": "Objective: This study examines how English listeners infer some but not all from the weaker term some, and how that scalar implicature changes with context. Method: A transparent Bayesian simulation modelled a pragmatic listener who reasons about why a speaker chose some instead of the stronger alternative all. Alternative salience, prior expectation, utterance cost and question relevance were varied across a fully specified grid, with no human participants. Results: Implicature strength ranged from 30.5 to 97.4 percent across conditions. Salient alternatives and relevant questions strengthened the inference, reaching 90.4 percent at a neutral prior. High prior expectation that all had passed, and a costly stronger alternative, weakened it substantially. Conclusion: Scalar implicature in English is graded and context-sensitive rather than a fixed meaning of some. Separating salience, relevance, prior expectation and cost reconciles default, experimental and probabilistic accounts, and gives English teachers a practical way to show learners how context changes interpretation.",
+      "abstract": "Objective: This study examines how English listeners recover a full question from a sluice such as I do not know who, and how remnant type and antecedent properties affect that recovery. Method: A transparent logistic simulation modelled predicted recovery success across remnant types, antecedent explicitness, structural parallelism, textual distance, competitor presence and island configuration, with no human participants. Results: Which-noun, who and what remnants recovered most reliably, reaching 95.9, 94.8 and 94.3 percent under explicit adjacent conditions, while how reached only 88.6 percent and fell to 65.7 percent at long distance. Implicit antecedents, voice mismatch and competitors each imposed substantial costs. A sluiced island reached 92.8 percent, against 64.6 percent for a full question, representing island repair quantitatively. Conclusion: English sluicing succeeds through combined syntactic and discourse evidence, and degrades gracefully as that evidence weakens. The framework gives teachers and researchers an explicit, testable ordering of the conditions under which a bare English question word remains clear, becomes ambiguous, or fails altogether in ordinary discourse.",
       "keywords": [
-        "scalar implicature",
-        "English pragmatics",
-        "some and all",
-        "alternatives",
-        "Bayesian pragmatics",
-        "inference"
+        "sluicing",
+        "English ellipsis",
+        "wh-remnant",
+        "antecedent recovery",
+        "island repair",
+        "syntax"
       ],
-      "code": "hCjUe4zczB5I"
+      "code": "rciVdHmL6i4r"
     }
   ],
-  "rejected": [
-    {
-      "file": "subject-verb-agreement-attraction-intervening-noun-english-production.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: subject-verb-agreement-attraction-intervening-noun-english-production | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 132742,
+  "batch_inbox_bytes": 133082,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UC0cYwNvNU2f",
-    "Dragonfly-hCjUe4zczB5I"
+    "Dragonfly-2ner5PZ4gGSW",
+    "Dragonfly-1zTMSpDHVl0y",
+    "Dragonfly-rciVdHmL6i4r"
   ]
 }
