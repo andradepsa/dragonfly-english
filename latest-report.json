@@ -1,50 +1,64 @@
 {
   "approved": [
     {
-      "slug": "cardiac-rehabilitation-nurses-english-exercise-chest-pain-medicines",
-      "title": "Cardiac Rehabilitation Nurses in English: Exercise Classes, Chest Pain Plans and Medicine Adherence",
+      "slug": "english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates",
+      "title": "English for Airline Cabin Crew: Safety Demonstrations, Meal Service and Turbulence Updates",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:02:00Z",
-      "published_long": "23 December 2026, 14:02 UTC (GMT)",
-      "abstract": "This educational study has one objective: to map the English a cardiac rehabilitation nurse running recovery classes after heart events needs for exercise classes, chest pain plans and medicine adherence across hospital gyms, community halls and telephone follow-up clinics. Its method is a twelve-duty task analysis grounded in specific-purpose course design and workplace communication research. The analysis follows welcoming anxious patients to first class, explaining each heart medicine's purpose, talking about sex and intimacy after events and building home walking programmes in the order work actually unfolds. For each duty it records the spoken phrase, the written evidence, numbers requiring read-back and warnings that prevent harm. Those exchanges involve heart patients, partners, physiotherapists, pharmacists and dietitians, whose understanding, consent and confidence decide whether care plans survive contact with daily life. The result is a staged programme moving from recognition of settings and risks to guided rehearsal, supervised performance and independent explanation. Findings show that confirmation routines, teach-back and rehearsed caution language protect people as strongly as technical vocabulary itself. Assessment therefore observes real demonstrations, audits records such as exercise logs, chest pain action plans, medicine lists and risk factor charts, and tracks class completion rates, exercise capacity gains and readmission reports. The conclusion is practical: teach this English duty by duty, judge it in performance, and refresh it whenever guidance or staffing changes. That contribution offers trainers a new framework linking every language objective to a named risk and a visible evidence product.",
+      "published_at": "2026-12-23T14:33:00Z",
+      "published_long": "23 December 2026, 14:33 UTC (GMT)",
+      "abstract": "The objective of this educational study is to explain english for Airline Cabin Crew, including safety demonstrations, meal service and turbulence updates, for the airline cabin crew member serving and protecting passengers in flight working across aircraft cabins, galleys and boarding doors. The method combines specific-purpose course design, workplace communication research and a twelve-duty task analysis covering welcoming passengers at the aircraft door, checking seat belts before takeoff, announcing turbulence precautions and de-escalating an angry passenger. Each duty was mapped for spoken phrases, written records, numerical reporting, warning language and confirmation routines used with passengers, pilots, senior cabin crew and ground staff. The result is a sequenced programme moving from recognition of tools, settings and risks through guided production and supervised performance toward independent explanation. Findings show that confirmation routines, read-back of numbers and rehearsed caution phrases matter as much as operational vocabulary itself. Assessment therefore uses observed demonstrations, completed records such as cabin checklists, passenger manifests, incident reports and service carts, and measures including safety compliance checks, service completion times and passenger complaint rates. The conclusion is that English for the airline cabin crew member serving and protecting passengers in flight should be taught duty by duty, assessed in performance, and refreshed whenever devices, software or procedures change. This contribution gives trainers a practical new framework linking language objectives directly to safer passenger-service practice and documented competence.",
       "keywords": [
-        "cardiac rehabilitation",
-        "exercise class",
-        "chest pain plan",
-        "medicine adherence",
-        "nurse english"
+        "cabin crew",
+        "safety demonstration",
+        "meal service",
+        "turbulence",
+        "passenger english"
       ],
-      "code": "Z4sbk1FAVh5e"
+      "code": "vqgQnZugCQ9s"
+    },
+    {
+      "slug": "english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises",
+      "title": "English for Airport Baggage Reclaim Agents: Missing Bags, Damage Reports and Delivery Promises",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:39:00Z",
+      "published_long": "23 December 2026, 14:39 UTC (GMT)",
+      "abstract": "The objective of this educational study is to explain english for Airport Baggage Reclaim Agents, including missing bags, damage reports and delivery promises, for the airport baggage reclaim agent tracing missing and damaged luggage working across baggage halls, tracing offices and delivery dispatch desks. The method combines specific-purpose course design, workplace communication research and a twelve-duty task analysis covering greeting passengers at the reclaim belt, promising a realistic delivery time, reuniting passengers with found bags and coordinating with ramp and courier teams. Each duty was mapped for spoken phrases, written records, numerical reporting, warning language and confirmation routines used with arriving passengers, ramp teams, couriers and airline stations. The result is a sequenced programme moving from recognition of tools, settings and risks through guided production and supervised performance toward independent explanation. Findings show that confirmation routines, read-back of numbers and rehearsed caution phrases matter as much as operational vocabulary itself. Assessment therefore uses observed demonstrations, completed records such as property irregularity reports, baggage tags, tracing messages and delivery notes, and measures including bag reunion times, damage claim outcomes and delivery promise accuracy. The conclusion is that English for the airport baggage reclaim agent tracing missing and damaged luggage should be taught duty by duty, assessed in performance, and refreshed whenever devices, software or procedures change. This contribution gives trainers a practical new framework linking language objectives directly to safer passenger-service practice and documented competence.",
+      "keywords": [
+        "baggage reclaim",
+        "missing bags",
+        "damage report",
+        "delivery promise",
+        "passenger english"
+      ],
+      "code": "L5fMZmPem4RC"
     }
   ],
   "rejected": [
     {
-      "file": "community-pharmacy-technicians-english-dispensing-stock-deliveries.json",
+      "file": "school-crossing-patrol-jacket-english-instructions-visiting-drivers.json",
       "reasons": [
-        "abstract too similar to published 'cardiac-rehabilitation-nurses-english-exercise-chest-pain-medicines' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "PDF must be 10-15 pages: 9"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: community-pharmacy-technicians-english-dispensing-stock-deliveries | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'cardiac-rehabilitation-nurses-english-exercise-chest-pain-medicines' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "eating-disorder-support-workers-english-meal-support-weighing-family.json",
-      "reasons": [
-        "abstract too similar to published 'cardiac-rehabilitation-nurses-english-exercise-chest-pain-medicines' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: eating-disorder-support-workers-english-meal-support-weighing-family | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'cardiac-rehabilitation-nurses-english-exercise-chest-pain-medicines' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: school-crossing-patrol-jacket-english-instructions-visiting-drivers | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 157618,
+  "batch_inbox_bytes": 141434,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Z4sbk1FAVh5e"
+    "Dragonfly-vqgQnZugCQ9s",
+    "Dragonfly-L5fMZmPem4RC"
   ]
 }
