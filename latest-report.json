@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "english-sports-volunteer-fan-directions-gate-seat-bag-check-audit",
-      "title": "Gate B, Blue Stairs, Bag Check First: Auditing English Directions by Sports Volunteers",
+      "slug": "english-metro-platform-screen-scrolling-text-dwell-time-audit",
+      "title": "Platform 4, Still on Screen: Auditing English Metro Messages, Scrolling Text and Dwell Time",
       "discipline": "English",
-      "bncc": "EM13LGG403",
+      "bncc": "EM13LGG101",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T18:21:42Z",
-      "published_long": "26 December 2026, 18:21 UTC (GMT)",
-      "abstract": "A stadium concourse turns simple English into a timed public task. The objective of this article is auditing English directions given by sports volunteers. It asks whether gate, blue stairs and bag check first messages survive noise. The method codes eighty-four invented volunteer scripts against six safeguards. Those safeguards cover greeting, exact gate naming and landmark routes. They also cover ticket read-back, early bag warnings and escalation points. The results show twenty-one scripts ready for use without editing. Another thirty-five scripts need only a small edit before training use. Scripts carrying the protected trio were usable in 85.7 percent of cases. Other scripts were usable in only 57.1 percent of cases. Bag rule scenes produced the weakest usable share among four families. Loud concourse scripts also performed worse than quiet concourse scripts. The main finding is that friendliness cannot replace route precision. A smiling volunteer can still send a family towards the wrong queue. The conclusion is that volunteer English needs anchors before adjectives. Exact gates, visible landmarks and early warnings protect fans under pressure. This original contribution gives teachers a compact audit for speaking lessons. It also gives event trainers a rehearsal checklist for match day.",
+      "published_at": "2026-12-26T18:32:17Z",
+      "published_long": "26 December 2026, 18:32 UTC (GMT)",
+      "abstract": "A metro platform screen gives English only a few seconds to work. The objective of this article is auditing English metro platform screen messages for scrolling text and dwell time. It asks whether visitors can catch the action, place and time before words move away. The method codes ninety-six invented platform screen messages against six safeguards. The safeguards cover a static headline, action first wording, exact place and time, a repeat cycle, spoken and written matching, and plain words without abbreviations. The results show that sixty-six messages, or 68.8 percent, were ready or needed only a small edit. Messages with a static headline, exact place and time, and a repeat cycle reached 87.5 percent usable. Messages without that protected trio reached only 59.4 percent usable. Platform change messages were weakest, at 50.0 percent usable, because the new platform often scrolled past first. The conclusion is that scrolling should carry detail, never the decision itself. A short static headline, exact place and time, and a calm repeat cycle protect visitors during a large event. This new framework contributes a practical audit for English screens in busy public transport.",
       "keywords": [
-        "sports volunteers",
-        "English directions",
-        "wayfinding",
-        "English as a lingua franca",
-        "bag check",
-        "pragmatics"
+        "metro platform screens",
+        "scrolling text",
+        "dwell time",
+        "English for visitors",
+        "public signage",
+        "wayfinding"
       ],
-      "code": "HajHk68dyqtR"
+      "code": "FWex8Dn6XJPJ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44184,
+  "batch_inbox_bytes": 43653,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-HajHk68dyqtR"
+    "Dragonfly-FWex8Dn6XJPJ"
   ]
 }
