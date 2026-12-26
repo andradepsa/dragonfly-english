@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "english-packing-list-geology-field-trip-salt-flat",
-      "title": "English packing list for a geology field trip to a salt flat",
+      "slug": "english-interview-questions-retiring-clockmaker-tower-workshop",
+      "title": "English interview questions for a retiring clockmaker in a tower workshop",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:50:00Z",
-      "published_long": "26 December 2026, 02:50 UTC (GMT)",
-      "abstract": "The objective of this review is to examine an English packing list for a geology field trip to a salt flat and to ask what such a list must do when glare, altitude, brine and distance turn forgotten objects into safety problems. The method reviews research on genre, multimodality and lingua franca communication, then tests list variants against a declared scene in which exchange students pack the night before a dawn departure. The result is a four part standard: group items by body, tool and document, state quantities beside every noun, mark the three items that cannot be bought on site, and close with a check a partner can perform aloud. Lists arranged alphabetically fail the students even when every item is present, because alphabetical order hides the sequence in which a body meets sun, salt and thirst. The conclusion is that a packing list is a safety genre disguised as shopping, and its order should follow the day rather than the dictionary. Therefore the article contributes a checkable protocol for teachers and field leaders who brief international groups in English.",
+      "published_at": "2026-12-26T02:52:00Z",
+      "published_long": "26 December 2026, 02:52 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English interview questions for a retiring clockmaker in a tower workshop and to ask how question order, register and shared objects let a student interviewer honour fifty years of craft in an additional language. The method reviews research on lingua franca communication, genre and critical discourse, then compares question variants against a declared scene in which gears, pendulums and a stopped tower clock carry the talk. The result is a four part standard: let objects introduce vocabulary, ask about process before biography, repeat the clockmaker terms back with gratitude, and save the retirement question for the end. Interviews driven by rapid personal questions fail the craftsman even when the English is correct, because interrogation replaces apprenticeship and his knowledge becomes a quiz. The conclusion is that appropriate register in an interview is measured by who gets to be the expert. Therefore the article contributes a protocol for school oral history projects and guests who interview elders in English.",
       "keywords": [
-        "packing list",
-        "salt flat",
-        "geology field trip",
-        "english instructions",
-        "safety"
+        "interview questions",
+        "clockmaker",
+        "tower workshop",
+        "english register",
+        "oral history"
       ],
-      "code": "1Jje4QDnIpZF"
+      "code": "4a3FnuFlDqL1"
+    },
+    {
+      "slug": "english-warning-labels-fireworks-crates-harbour-volunteers",
+      "title": "English warning labels on fireworks crates handled by harbour volunteers",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:51:00Z",
+      "published_long": "26 December 2026, 02:51 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English warning labels on fireworks crates handled by harbour volunteers and to ask what such labels must do when gloves, dusk, forklifts and a festival timetable compress every reading decision. The method reviews research on genre, multimodality and critical discourse, then tests label variants against a declared scene on a harbour quay before a night display. The result is a four part standard: state the forbidden action first, pair every verb with a pictogram, print the safe distance in metres and paces, and repeat the label on all four sides of the crate. Labels that begin with the manufacturer history or legal paragraphs fail volunteers even when every fact is correct, because the decisive verb arrives after the crate is already lifted. The conclusion is that a warning label is a handling instruction before it is a legal shield, and its first line should govern hands. Therefore the article contributes a checkable protocol for festival organisers and teachers of safety English.",
+      "keywords": [
+        "warning labels",
+        "fireworks crates",
+        "harbour volunteers",
+        "english safety",
+        "multimodality"
+      ],
+      "code": "vo6uGGHUNo7p"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47922,
+  "batch_inbox_bytes": 95842,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1Jje4QDnIpZF"
+    "Dragonfly-4a3FnuFlDqL1",
+    "Dragonfly-vo6uGGHUNo7p"
   ]
 }
