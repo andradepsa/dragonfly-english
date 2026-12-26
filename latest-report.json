@@ -1,36 +1,51 @@
 {
   "approved": [
     {
-      "slug": "mass-count-coercion-packaging-grinding-quantifier-context-english-judgement",
-      "title": "Two coffees, not two furnitures: packaging, grinding, quantifier and context in English mass count coercion",
+      "slug": "indefinite-article-a-an-initial-sound-spelling-english-choice",
+      "title": "A university, an hour: sound, spelling and the choice of a or an in English",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:53:00Z",
-      "published_long": "26 December 2026, 16:53 UTC (GMT)",
-      "abstract": "Objective: This study examines how packaging, grinding, quantifier choice and serving context shape mass count coercion judgements in English. Speakers accept two coffees in a cafe, reject two furnitures in most settings and understand chicken as animal, meat or portion depending on the scene. Method: A transparent simulation crossed coercion type, noun type, quantifier and contextual support across 5,760 modelled judgement trials. Each trial produced an acceptability probability, a sampled judgement and a response time derived from cue conflict. Results: Packaging coercion succeeded most readily for drinks and foods with conventional servings, while grinding succeeded for animals and materials with salient substance readings. Abstract nouns and furniture resisted counting even with supportive context, and quantifier choice amplified or blocked coercion depending on noun type. Context rescued borderline cases but rarely overturned strong lexical resistance. Conclusion: Mass count coercion is weighted cue integration over lexical structure and scene knowledge, not free reinterpretation of any noun. Packaging, grinding, quantifier and context each contribute separable evidence, and their conflict explains acceptability and delay.",
+      "published_at": "2026-12-26T16:59:00Z",
+      "published_long": "26 December 2026, 16:59 UTC (GMT)",
+      "abstract": "Objective: This study examines how English speakers choose a or an before words whose spelling and sound point in different directions. A university begins with a consonant glide, while an hour begins with a vowel because the h is silent. Method: A transparent simulation modelled 18000 choices across initial sound, spelling, acronym reading, dialect and speech rate. Speakers selected the article under time pressure, and hesitation rose when letter and sound conflicted. Results: Sound governed 96.8 percent of choices in clear cases such as an apple and a banana. Conflict items produced more errors, especially acronyms read as words and h-words with variable pronunciation. Evidence showed that spelling influenced choice mainly when pronunciation was uncertain or the word was unfamiliar. Conclusion: The contribution is a cue-weighting account of a and an that separates phonology, orthography and lexical knowledge. Teaching the rule by first sound, not first letter, prevents the most common errors.",
       "keywords": [
-        "mass count coercion",
-        "packaging",
-        "grinding",
-        "quantifier choice",
-        "countability",
-        "English judgement"
+        "indefinite article",
+        "a or an",
+        "phonology",
+        "spelling",
+        "English grammar",
+        "allomorphy"
       ],
-      "code": "OYpZvXdrthd3"
+      "code": "yWXsFWSGjogS"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "phrasal-verb-particle-placement-pronoun-object-english-word-order.json",
+      "reasons": [
+        "theme already published or too similar to published 'english-phrasal-verbs-up-out-off-instruction-manuals-safety' title 'Phrasal Verbs with Up, Out and Off in English Instruction Manuals and Safety Notices' (title word overlap 40%/25%, must be under 40%; shared words: ['english', 'off', 'phrasal', 'verbs']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: phrasal-verb-particle-placement-pronoun-object-english-word-order | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'english-phrasal-verbs-up-out-off-instruction-manuals-safety' title 'Phrasal Verbs with Up, Out and Off in English Instruction Manuals and Safety Notices' (title word overlap 40%/25%, must be under 40%; shared words: ['english', 'off', 'phrasal', 'verbs']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "verbal-irony-context-incongruity-prosody-speaker-knowledge-english-comprehension.json",
+      "reasons": [
+        "theme already published or too similar to published 'humour-irony-english-discourse-comprehension' title 'Humour and Irony in English Discourse: Incongruity, Tone and Cultural Knowledge' (title word overlap 50%/27%, must be under 40%; shared words: ['english', 'incongruity', 'irony', 'knowledge']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: verbal-irony-context-incongruity-prosody-speaker-knowledge-english-comprehension | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'humour-irony-english-discourse-comprehension' title 'Humour and Irony in English Discourse: Incongruity, Tone and Cultural Knowledge' (title word overlap 50%/27%, must be under 40%; shared words: ['english', 'incongruity', 'irony', 'knowledge']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43195,
+  "batch_inbox_bytes": 125370,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OYpZvXdrthd3"
+    "Dragonfly-yWXsFWSGjogS"
   ]
 }
