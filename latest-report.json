@@ -1,8 +1,50 @@
 {
   "approved": [
     {
-      "slug": "indefinite-article-a-an-initial-sound-spelling-english-choice",
-      "title": "A university, an hour: sound, spelling and the choice of a or an in English",
+      "slug": "bridging-anaphora-definite-reference-inference-english-discourse-comprehension",
+      "title": "The steering wheel was cold: bridging anaphora and definite reference in English discourse",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T17:10:00Z",
+      "published_long": "26 December 2026, 17:10 UTC (GMT)",
+      "abstract": "Objective: This study examines how English readers resolve definite expressions whose referents were never explicitly introduced, as when a car is mentioned and then the steering wheel appears. Method: A transparent simulation generated 230,400 comprehension episodes crossing relation type, textual distance, competitor presence, expression form and reader knowledge. Each episode combined relation strength, recency, uniqueness and inference cost before selecting an interpretation. Result: Part-whole bridges resolved with 91.4 percent accuracy at short distance, while weaker associative bridges reached only 68.7 percent. Distance and competitors reduced accuracy, and strong world knowledge partly restored it. Conclusion: Bridging anaphora succeeds when a definite expression triggers a constrained search through likely relations to a recent anchor. The model contributes a quantitative account of when readers infer effortlessly and when definite reference breaks down in English discourse for readers with different knowledge, under competition between possible anchors, and across increasing textual distance from the licensing mention.",
+      "keywords": [
+        "bridging anaphora",
+        "definite reference",
+        "English discourse",
+        "inference",
+        "text comprehension",
+        "cohesion"
+      ],
+      "code": "KTD7xDun2BNL"
+    },
+    {
+      "slug": "pre-fortis-clipping-vowel-duration-coda-voicing-english-recognition",
+      "title": "A longer vowel before the ending: pre-fortis clipping and coda voicing in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T17:10:00Z",
+      "published_long": "26 December 2026, 17:10 UTC (GMT)",
+      "abstract": "Objective: This study examines how vowel duration helps English listeners decide whether a word ends in a voiced or voiceless consonant. Method: A transparent simulation generated 259,200 recognition episodes crossing coda voicing, vowel type, speaking rate, phrase position, stress and listening noise. Each episode combined duration evidence with closure voicing and release cues before selecting a word ending. Result: Vowels before voiced codas were 46 percent longer than vowels before voiceless codas at conversational rate. Duration alone supported 84.2 percent correct identification, and combined cues raised accuracy to 93.7 percent. Fast speech and noise reduced accuracy without removing the duration advantage. Conclusion: Pre-fortis clipping is a robust secondary cue that English listeners weight adaptively. The model contributes a quantitative account of when duration rescues word recognition and when other cues must dominate in everyday listening across talkers, rates, phrase positions and noisy environments where final consonants are often weak, unreleased or partly devoiced.",
+      "keywords": [
+        "pre-fortis clipping",
+        "vowel duration",
+        "coda voicing",
+        "English word recognition",
+        "speech perception",
+        "cue weighting"
+      ],
+      "code": "SUAM2KHDrG7m"
+    },
+    {
+      "slug": "serial-comma-apposition-list-ambiguity-english-reading-interpretation",
+      "title": "One comma, three readings: serial punctuation, apposition and list ambiguity in English",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
@@ -10,42 +52,29 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T16:59:00Z",
       "published_long": "26 December 2026, 16:59 UTC (GMT)",
-      "abstract": "Objective: This study examines how English speakers choose a or an before words whose spelling and sound point in different directions. A university begins with a consonant glide, while an hour begins with a vowel because the h is silent. Method: A transparent simulation modelled 18000 choices across initial sound, spelling, acronym reading, dialect and speech rate. Speakers selected the article under time pressure, and hesitation rose when letter and sound conflicted. Results: Sound governed 96.8 percent of choices in clear cases such as an apple and a banana. Conflict items produced more errors, especially acronyms read as words and h-words with variable pronunciation. Evidence showed that spelling influenced choice mainly when pronunciation was uncertain or the word was unfamiliar. Conclusion: The contribution is a cue-weighting account of a and an that separates phonology, orthography and lexical knowledge. Teaching the rule by first sound, not first letter, prevents the most common errors.",
+      "abstract": "Objective: This study examines how the serial comma changes interpretation when an English list can also be read as apposition. A sentence thanking parents, a novelist and a cartographer may name three people or describe two parents by profession. Method: A transparent simulation modelled 24000 reading trials across list length, animacy, definiteness, semantic plausibility and punctuation style. Readers chose between a list reading and an appositive reading, and response time rose with cue conflict. Results: The serial comma raised list readings from 54.6 percent to 81.3 percent in the classic three-item case. Its benefit fell when world knowledge already blocked apposition, and it sometimes created a fresh ambiguity with a final pair. Evidence showed that punctuation worked as one cue among several, not as an automatic disambiguator. Conclusion: The contribution is a cue-integration account of serial punctuation, list ambiguity and apposition in English reading. Editors should test the intended reading rather than apply a house rule blindly. Teachers can use minimal pairs to show why a comma carries meaning.",
       "keywords": [
-        "indefinite article",
-        "a or an",
-        "phonology",
-        "spelling",
-        "English grammar",
-        "allomorphy"
+        "serial comma",
+        "list ambiguity",
+        "apposition",
+        "punctuation",
+        "English reading",
+        "coordination"
       ],
-      "code": "yWXsFWSGjogS"
+      "code": "3vinMaaOhdnI"
     }
   ],
-  "rejected": [
-    {
-      "file": "phrasal-verb-particle-placement-pronoun-object-english-word-order.json",
-      "reasons": [
-        "theme already published or too similar to published 'english-phrasal-verbs-up-out-off-instruction-manuals-safety' title 'Phrasal Verbs with Up, Out and Off in English Instruction Manuals and Safety Notices' (title word overlap 40%/25%, must be under 40%; shared words: ['english', 'off', 'phrasal', 'verbs']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: phrasal-verb-particle-placement-pronoun-object-english-word-order | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'english-phrasal-verbs-up-out-off-instruction-manuals-safety' title 'Phrasal Verbs with Up, Out and Off in English Instruction Manuals and Safety Notices' (title word overlap 40%/25%, must be under 40%; shared words: ['english', 'off', 'phrasal', 'verbs']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "verbal-irony-context-incongruity-prosody-speaker-knowledge-english-comprehension.json",
-      "reasons": [
-        "theme already published or too similar to published 'humour-irony-english-discourse-comprehension' title 'Humour and Irony in English Discourse: Incongruity, Tone and Cultural Knowledge' (title word overlap 50%/27%, must be under 40%; shared words: ['english', 'incongruity', 'irony', 'knowledge']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: verbal-irony-context-incongruity-prosody-speaker-knowledge-english-comprehension | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'humour-irony-english-discourse-comprehension' title 'Humour and Irony in English Discourse: Incongruity, Tone and Cultural Knowledge' (title word overlap 50%/27%, must be under 40%; shared words: ['english', 'incongruity', 'irony', 'knowledge']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 125370,
+  "batch_inbox_bytes": 131124,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-yWXsFWSGjogS"
+    "Dragonfly-KTD7xDun2BNL",
+    "Dragonfly-SUAM2KHDrG7m",
+    "Dragonfly-3vinMaaOhdnI"
   ]
 }
