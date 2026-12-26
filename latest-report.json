@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "english-pharmacy-label-eye-drops-twice-daily-warning",
-      "title": "English pharmacy labels for eye drops used twice daily with warnings",
+      "slug": "english-landlord-email-boiler-repair-appointment-access",
+      "title": "English emails to a landlord arranging boiler repair access",
       "discipline": "English",
-      "bncc": "EM13LGG402",
+      "bncc": "EM13LGG403",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:52:00Z",
-      "published_long": "26 December 2026, 00:52 UTC (GMT)",
-      "abstract": "The objective of this review is to examine English pharmacy labels for eye drops prescribed twice daily, where a few printed lines must govern a delicate routine at home. The method reviews research on genre, health literacy and institutional discourse, then applies a declared coding protocol to an illustrative corpus of label patterns and patient readings. The result is a four part framework of dose, timing, warning and storage. Evidence from the coding shows that twice daily is read in rival ways, as morning and night or as two drops at once, unless the label separates frequency from quantity. Warnings about the dropper tip also fail when they hide after storage advice. The conclusion argues that the label is a bedside instructor, not a legal shield. Therefore pharmacies should print drops, eye and times as separate lines, place contamination warnings beside the dose, and state the discard date in plain English that an older patient can read without glasses.",
+      "published_at": "2026-12-26T01:06:00Z",
+      "published_long": "26 December 2026, 01:06 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English emails tenants write to landlords when a boiler fails and a repair appointment must be arranged. The method reviews research on genre, politeness and global English communication, then applies a declared coding protocol to an illustrative corpus of email patterns. The result is a four part framework of fault, urgency, access and record. Evidence from the coding shows that symptom detail speeds repair more than complaint volume, because an engineer can be sent with the right part. Access offers also decide speed, since vague availability wastes the first visit. The conclusion argues that the repair email is a work order wearing polite clothes. Therefore tenants should describe symptoms, state cold and risk plainly, offer concrete access windows, and keep the thread as a shared record. The framework helps second language writers sound firm without sounding hostile to the person holding the keys to help.",
       "keywords": [
-        "pharmacy label",
-        "eye drops",
-        "English dosage",
-        "warning wording",
-        "patient safety"
+        "landlord email",
+        "boiler repair",
+        "English requests",
+        "appointment access",
+        "tenant writing"
       ],
-      "code": "UOVW8bVJSHYu"
+      "code": "35pBliH3e0e7"
+    },
+    {
+      "slug": "english-post-office-parcel-label-fragile-this-way-up",
+      "title": "English parcel labels at the post office marked fragile this way up",
+      "discipline": "English",
+      "bncc": "EM13LGG103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:20:00Z",
+      "published_long": "26 December 2026, 01:20 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English parcel labels completed at the post office, where fragile and this way up must instruct strangers who will never meet the sender. The method reviews research on genre, multimodal design and institutional discourse, then applies a declared coding protocol to an illustrative corpus of label patterns. The result is a four part framework of address, handling, contents and proof. Evidence from the coding shows that handling marks work only when they survive sorting machinery, because a fragile sticker under tape or on one face alone disappears in the pile. Arrows also fail when the parcel is nearly cubic. The conclusion argues that the label is a travelling supervisor, not a decoration. Therefore senders should repeat handling marks on opposite faces, align arrows with the contents inside, and keep tracking proof until delivery. The framework helps counter staff teach labelling in the thirty seconds a queue allows.",
+      "keywords": [
+        "parcel label",
+        "fragile marking",
+        "English handling",
+        "post office",
+        "orientation arrows"
+      ],
+      "code": "uSFoCgWAdox9"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46977,
+  "batch_inbox_bytes": 93090,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UOVW8bVJSHYu"
+    "Dragonfly-35pBliH3e0e7",
+    "Dragonfly-uSFoCgWAdox9"
   ]
 }
