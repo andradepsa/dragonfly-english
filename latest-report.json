@@ -1,88 +1,36 @@
 {
   "approved": [
     {
-      "slug": "london-restaurant-english-order-allergy-bill-request-audit",
-      "title": "One Tomato Soup, No Nuts: Ordering Food in English with Allergy, Confirmation and Bill Safeguards",
+      "slug": "english-sports-volunteer-fan-directions-gate-seat-bag-check-audit",
+      "title": "Gate B, Blue Stairs, Bag Check First: Auditing English Directions by Sports Volunteers",
       "discipline": "English",
-      "bncc": "EM13LGG402",
+      "bncc": "EM13LGG403",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T18:16:51Z",
-      "published_long": "26 December 2026, 18:16 UTC (GMT)",
-      "abstract": "Ordering food in English looks easy until noise, hunger and an allergy meet. The objective of this article is to audit invented restaurant dialogue scripts. Each script shows a learner ordering food in a busy London restaurant. The method codes seventy-two composite scripts against six plain safeguards. Those safeguards cover greeting, dish and quantity, and allergy statements. They also cover repeat-back confirmation, bill requests and polite closing. The results show only eighteen scripts ready for use without editing. Another thirty scripts need a small edit before responsible classroom use. Scripts carrying the protected trio were usable in 87.5 percent of cases. Other scripts were usable in only 56.3 percent of cases. The main finding is simple and practical for English teaching. Politeness alone does not protect a learner with a food allergy. A friendly order can still hide a dangerous missing sentence. The conclusion is that good scripts teach safety beside courtesy. They state the allergy, confirm the dish and close the bill clearly. This original contribution gives teachers a compact audit for speaking lessons. It also gives learners a calmer way to order real food abroad.",
+      "published_at": "2026-12-26T18:21:42Z",
+      "published_long": "26 December 2026, 18:21 UTC (GMT)",
+      "abstract": "A stadium concourse turns simple English into a timed public task. The objective of this article is auditing English directions given by sports volunteers. It asks whether gate, blue stairs and bag check first messages survive noise. The method codes eighty-four invented volunteer scripts against six safeguards. Those safeguards cover greeting, exact gate naming and landmark routes. They also cover ticket read-back, early bag warnings and escalation points. The results show twenty-one scripts ready for use without editing. Another thirty-five scripts need only a small edit before training use. Scripts carrying the protected trio were usable in 85.7 percent of cases. Other scripts were usable in only 57.1 percent of cases. Bag rule scenes produced the weakest usable share among four families. Loud concourse scripts also performed worse than quiet concourse scripts. The main finding is that friendliness cannot replace route precision. A smiling volunteer can still send a family towards the wrong queue. The conclusion is that volunteer English needs anchors before adjectives. Exact gates, visible landmarks and early warnings protect fans under pressure. This original contribution gives teachers a compact audit for speaking lessons. It also gives event trainers a rehearsal checklist for match day.",
       "keywords": [
-        "ordering food in English",
-        "food allergy communication",
-        "politeness",
-        "repeat-back confirmation",
-        "restaurant dialogue",
-        "register"
+        "sports volunteers",
+        "English directions",
+        "wayfinding",
+        "English as a lingua franca",
+        "bag check",
+        "pragmatics"
       ],
-      "code": "ypAA2FGxu7yO"
-    },
-    {
-      "slug": "negative-polarity-any-licensing-distance-interference-english-judgement",
-      "title": "Finding the licence: distance, interference and negative polarity any in English judgement",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:40:00Z",
-      "published_long": "26 December 2026, 16:40 UTC (GMT)",
-      "abstract": "Objective: This study examines how English readers license the negative polarity item any when a suitable licensor is distant, embedded or separated by intervening material. Method: A simulation crossed licensor type, distance, clause structure, monotonicity reversals and contextual expectation across 184,320 judgement episodes, with parameters informed by experimental semantics. Results: Local sentential negation produced the highest acceptability and the fastest decisions. Downward entailing quantifiers licensed any reliably but more slowly, while questions and conditionals depended heavily on expectation. Intervening positive material created illusion episodes in which unlicensed any was briefly accepted, especially under memory load. Finding: Licensing behaves as a graded search through structure rather than as a simple check for a negative word nearby. Conclusion: The model therefore contributes a processing account of polarity, predicts where teaching examples mislead, and identifies the configurations that future experiments should separate. The analysis separates semantic knowledge from memory capacity, because a reader may know that few licenses any yet lose that relation across a clause boundary. It also distinguishes genuine contextual support from illusion, where a negative expression is present but structurally unable to license the item. Sensitivity checks confirm that the ordering of licensors survives plausible parameter changes.",
-      "keywords": [
-        "negative polarity",
-        "any licensing",
-        "downward entailment",
-        "polarity illusion",
-        "sentence processing",
-        "English semantics"
-      ],
-      "code": "TbMmhWs6jTm0"
-    },
-    {
-      "slug": "phonological-neighborhood-density-lexical-competition-english-spoken-words",
-      "title": "Crowded sounds: phonological neighborhood density and lexical competition in English spoken words",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:20:00Z",
-      "published_long": "26 December 2026, 16:20 UTC (GMT)",
-      "abstract": "Objective: This review examines phonological neighborhood density in English spoken word recognition and production. Method: The analysis compares neighborhood activation models, phonotactic probability studies, lexical competition dynamics, network accounts and recent evidence from production, aphasia and second language listeners. It distinguishes neighbor count, neighbor frequency, neighborhood spread and onset versus offset neighbors. Results show that dense neighborhoods usually slow recognition and reduce accuracy because similar words compete. The same density can facilitate production and nonword processing through sublexical support. Effects depend on task, neighbor position, frequency structure and listener experience. Conclusion: Neighborhood density is not a single inhibitory variable but a family of related pressures. This new framework extends earlier accounts by separating competition during selection from support during encoding. The review specifies measurement standards for future English studies. Onset neighbors compete early, offset neighbors compete late, and spread across positions predicts difficulty beyond total neighbor count in English monosyllables and longer words.",
-      "keywords": [
-        "phonological neighborhood density",
-        "lexical competition",
-        "spoken word recognition",
-        "phonotactic probability",
-        "English lexicon",
-        "speech production"
-      ],
-      "code": "0JupDYi2f5hG"
+      "code": "HajHk68dyqtR"
     }
   ],
-  "rejected": [
-    {
-      "file": "noun-verb-stress-heteronym-frequency-context-english-recognition.json",
-      "reasons": [
-        "theme already published or too similar to published 'english-word-stress-noun-verb-pairs-brazilian-learners' title 'Word Stress in English Noun-Verb Pairs for Brazilian Learners: Record, Present and Import' (title word overlap 40%/24%, must be under 40%; shared words: ['english', 'noun', 'stress', 'verb']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: noun-verb-stress-heteronym-frequency-context-english-recognition | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'english-word-stress-noun-verb-pairs-brazilian-learners' title 'Word Stress in English Noun-Verb Pairs for Brazilian Learners: Record, Present and Import' (title word overlap 40%/24%, must be under 40%; shared words: ['english', 'noun', 'stress', 'verb']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 178789,
+  "batch_inbox_bytes": 44184,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ypAA2FGxu7yO",
-    "Dragonfly-TbMmhWs6jTm0",
-    "Dragonfly-0JupDYi2f5hG"
+    "Dragonfly-HajHk68dyqtR"
   ]
 }
