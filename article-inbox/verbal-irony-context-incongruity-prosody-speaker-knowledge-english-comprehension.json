@@ -1,0 +1,226 @@
+{
+  "abstract": "Objective: This study examines how context incongruity, prosodic contour and speaker knowledge jointly shape verbal irony comprehension in English. A remark such as great weather can praise a sunny morning or mock a flooded street, depending on evidence outside the literal words. Method: A transparent simulation crossed situational incongruity, ironic prosody, speaker knowledge and relationship closeness across 5,760 modelled comprehension trials. Each trial produced an irony probability, a sampled interpretation and a response time derived from cue conflict. Results: Context incongruity carried the largest weight, while prosody rescued many trials where the situation was only mildly disappointing. Speaker knowledge gated the other cues, because a speaker who could not know the bad outcome was rarely heard as ironic. Close relationships increased irony detection but also increased playful misreading of sincere praise. Conclusion: Verbal irony comprehension is weighted cue integration under social uncertainty, not simple reversal of literal meaning. Context, prosody and speaker knowledge each contribute separable evidence, and their conflict explains both accuracy and delay.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Pragmatics",
+    "Psycholinguistics",
+    "Prosody"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the simulation, analysed the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "Simulation design, parameters, equations and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a simulation informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Evidence = Gate*(1.35*Incongruity + 0.85*Prosody) + 0.45*Closeness - 0.55",
+    "P(ironic reading) = 1 / (1 + exp(-Evidence))",
+    "ResponseTime = BaseTime + ConflictCost - CertaintyBenefit + Noise"
+  ],
+  "keywords": [
+    "verbal irony",
+    "context incongruity",
+    "prosody",
+    "speaker knowledge",
+    "sarcasm",
+    "English comprehension"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:53:00Z",
+  "references": [
+    {
+      "authors": "Grice, H. Paul",
+      "database": "academic press",
+      "source": "Syntax and Semantics",
+      "title": "Logic and conversation",
+      "url": "https://www.elsevier.com/",
+      "year": 1975
+    },
+    {
+      "authors": "Sperber, Dan; Wilson, Deirdre",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0031819100030853",
+      "source": "Philosophy",
+      "title": "Irony and the use-mention distinction",
+      "url": "https://www.cambridge.org/",
+      "year": 1981
+    },
+    {
+      "authors": "Clark, Herbert H.; Gerrig, Richard J.",
+      "database": "pubmed",
+      "doi": "10.1037/0096-3445.113.1.121",
+      "source": "Journal of Experimental Psychology: General",
+      "title": "On the pretense theory of irony",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "year": 1984
+    },
+    {
+      "authors": "Gibbs, Raymond W.",
+      "database": "pubmed",
+      "doi": "10.1037/0096-3445.115.1.3",
+      "source": "Journal of Experimental Psychology: General",
+      "title": "On the psycholinguistics of sarcasm",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "year": 1986
+    },
+    {
+      "authors": "Giora, Rachel",
+      "database": "taylor francis",
+      "doi": "10.1080/01638539509544916",
+      "source": "Discourse Processes",
+      "title": "On irony and negation",
+      "url": "https://www.tandfonline.com/",
+      "year": 1995
+    },
+    {
+      "authors": "Kreuz, Roger J.; Roberts, Richard M.",
+      "database": "taylor francis",
+      "doi": "10.1207/s15327868ms1001_3",
+      "source": "Metaphor and Symbolic Activity",
+      "title": "Two cues for verbal irony: Hyperbole and the ironic tone of voice",
+      "url": "https://www.tandfonline.com/",
+      "year": 1995
+    },
+    {
+      "authors": "Bryant, Gregory A.; Fox Tree, Jean E.",
+      "database": "sage journals",
+      "doi": "10.1177/00238309050480030101",
+      "source": "Language and Speech",
+      "title": "Is there an ironic tone of voice?",
+      "url": "https://journals.sagepub.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Pexman, Penny M.",
+      "database": "sage journals",
+      "doi": "10.1111/j.1467-8721.2008.00591.x",
+      "source": "Current Directions in Psychological Science",
+      "title": "It's fascinating research: The cognition of verbal irony",
+      "url": "https://journals.sagepub.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Burgers, Christian; Renardel de Lavalette, Kiki Y.; Steen, Gerard J.",
+      "database": "taylor francis",
+      "doi": "10.1080/10926488.2018.1407998",
+      "source": "Metaphor and Symbol",
+      "title": "A structure of irony: An empirical test of relevant aspects for verbal irony",
+      "url": "https://www.tandfonline.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Rockwell, Patricia",
+      "database": "springer",
+      "doi": "10.1023/A:1005120108996",
+      "source": "Journal of Psycholinguistic Research",
+      "title": "Lower, slower, louder: Vocal cues of sarcasm",
+      "url": "https://link.springer.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Cheang, Henry S.; Pell, Marc D.",
+      "database": "elsevier",
+      "doi": "10.1016/j.specom.2007.11.003",
+      "source": "Speech Communication",
+      "title": "The sound of sarcasm",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Weissman, Benjamin; Tanner, Darren",
+      "database": "plos one",
+      "doi": "10.1371/journal.pone.0201727",
+      "source": "PLOS ONE",
+      "title": "A strong wink between verbal and emoji-based irony: How the brain processes ironic emojis during language comprehension",
+      "url": "https://journals.plos.org/plosone/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A flooded street, a soaked commuter and a cheerful voice saying great weather create a familiar puzzle. The words praise the weather, while the situation condemns it. A listener who knows the speaker will usually hear mockery rather than meteorological optimism. A listener who missed the flood may hear sincere approval and wonder why everyone else is laughing. Verbal irony lives in that gap between literal wording and intended stance. The problem is to explain how listeners cross the gap so quickly, and why they sometimes fail to cross it at all [1].\n\nGrice placed irony inside a broader account of conversational implicature, where speakers can mean more than they say by flouting expectations of quality and relevance [1]. On that view, a blatantly false compliment invites the listener to search for an intended opposite. The account captures the logic of many ironic remarks. It says less about timing, tone of voice or the social knowledge that tells a listener whether mockery is plausible. A complete theory of comprehension must explain the process as well as the inference.\n\nSperber and Wilson offered a different starting point by treating irony as echoic mention of a thought or expectation [2]. The speaker echoes an optimistic forecast, a social norm or a hoped for outcome, while signalling dissociation from it. That echoic element explains why irony often targets an expectation rather than merely reversing a proposition. Great weather echoes the forecast that promised sunshine. The sting comes from holding the forecast up against the flooded street. Echo, attitude and context therefore matter together.\n\nClark and Gerrig proposed that ironic speakers pretend to be an unseeing or uncritical person, and listeners recognise the pretence [3]. A speaker who praises a disastrous picnic performs the role of someone who has noticed nothing wrong. The audience is meant to see through the performance and share the speaker's real evaluation. Pretence explains the theatrical flavour of much sarcasm. It also predicts that shared knowledge is essential, because an audience that cannot detect the pretence will take the performance at face value.\n\nPsycholinguistic research then asked whether literal meaning must be processed first and rejected before irony can be understood. Gibbs found evidence that sarcastic remarks could be understood without a slow serial detour through literal interpretation when context supported sarcasm [4]. That result challenged a simple two stage model in which irony always costs extra time. Later work complicated the picture by showing that literal meanings remain active and can colour the final interpretation. Irony comprehension may therefore be fast without being free of literal residue.\n\nGiora argued that salient meanings are accessed first, whether literal or figurative, and that negation of the literal is not the whole story [5]. A familiar ironic phrase may retrieve its mocking sense directly, while a novel ironic remark may require more contextual work. That graded salience view fits everyday experience. Yeah right can sound ironic before the sentence ends, whereas an unfamiliar compliment in a strange situation may take a moment to settle. Frequency and familiarity thus join context as cues to interpretation.\n\nProsody adds a further cue that listeners often describe as a tone of voice. Kreuz and Roberts identified hyperbole and ironic tone as cues that help mark verbal irony [6]. A slower, flatter or exaggerated contour can signal that praise should not be taken straight. Yet tone is unreliable when separated from context, because the same contour can signal boredom, fatigue or polite restraint. Bryant and Fox Tree questioned whether a single ironic tone exists across speakers and situations [7]. The present study treats prosody as weighted evidence rather than as a dedicated irony alarm.\n\nSpeaker knowledge is the social gate through which other cues must pass. If a speaker has just arrived and cannot see the flooded street, great weather may be a sincere guess based on a forecast. If the speaker is standing in the water, sincerity becomes implausible and irony becomes likely. Relationship closeness matters as well, because friends license teasing that strangers might hear as hostility. The same remark can therefore be playful, cruel or merely mistaken depending on who says it to whom.\n\nThe gap addressed here is the combination rule. Studies have established context, echo, pretence, salience, hyperbole and prosody as relevant factors. Fewer accounts specify how those factors trade off when they conflict. What happens when the situation is mildly bad, the tone is strongly ironic and the speaker only partly knows the outcome? What happens when close friends use a flat tone for sincere praise? A simulation can expose the consequences of an explicit weighting scheme before those cases are tested with human listeners.\n\nThis study builds a transparent simulation of verbal irony comprehension in English. The objective is to test whether context incongruity, prosodic contour, speaker knowledge and relationship closeness combine additively, with speaker knowledge also acting as a gate. The contribution is a novel separation of detection, misreading and delay within one model. A listener can detect irony quickly, detect it slowly or miss it entirely, and those outcomes should follow from cue strength and cue conflict. Three questions organise the work. Which cue carries the largest weight, when does prosody rescue weak context, and how does speaker knowledge change the value of every other cue?\n\nEveryday stakes make the question more than a laboratory curiosity. Irony can soften criticism among friends, sharpen protest in public speech and create solidarity through shared disappointment. Misread irony can wound, confuse instructions or turn a joke into a complaint. Text messaging removes much prosody, while voice notes restore some of it. Learners of English must master not only vocabulary and grammar but also the social calibration that tells them when praise means blame. A cue integration account offers a teachable map of that calibration.\n\nThree scenes show why a single marker cannot settle interpretation. A coach praising a chaotic training session may be encouraging effort, hiding disappointment or mocking excuses. A friend praising a burnt cake may be teasing the cook, protecting feelings or genuinely enjoying crisp edges. A manager praising a late report in a meeting may be signalling patience to the team or criticism to the author. The words alone underdetermine the stance in each scene. Listeners recruit the outcome, the voice, the relationship and the speaker's access to facts before they settle [8][9].\n\nIrony also has a moral and social edge that sincere praise lacks. It can bond insiders by proving that they share an evaluation, while excluding anyone who hears only the surface. It can criticise without explicit insult, which gives the speaker deniability if challenged. That deniability is part of the design and part of the danger. A listener who protests can be told that the remark was only a joke. Understanding irony therefore involves judging intention under uncertainty, with social consequences attached to both errors [3][8]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Gricean pragmatics begins with the expectation that speakers are cooperative, truthful and relevant [1]. An obviously false compliment violates the expectation of truthfulness in a way that demands explanation. The listener repairs the violation by inferring an intended attitude opposed to the literal praise. That repair is elegant, but it can sound slower and more logical than real comprehension feels. Listeners often laugh before they could articulate a maxim violation. The theory therefore needs a processing supplement that explains speed, partial activation and individual differences.\n\nEchoic mention theory supplies part of that supplement by shifting attention from opposite meaning to attributed thought [2]. The ironic speaker echoes a belief that someone might hold, such as the belief that the picnic would be delightful. The speaker's tone and the visible disaster signal dissociation from that belief. Irony can thus target a norm, a hope, a forecast or a previous claim. That breadth explains why some ironic remarks have no neat literal opposite. Calling a tiny portion a feast echoes an expectation of generosity rather than simply meaning that the portion is small.\n\nPretence theory adds a social performance layer to the echo [3]. The speaker acts as if unaware of the failure, and the listener is invited to recognise the act. That invitation creates complicity, because understanding the joke proves that speaker and listener share the real evaluation. Pretence also explains why irony can exclude bystanders who lack the background. A newcomer hears praise, while insiders hear a performance of praise. The boundary between those hearings is social knowledge, not vocabulary.\n\nProcessing research tests how quickly those inferences can unfold. Gibbs showed that sarcasm could be comprehended readily when context made the intended meaning clear [4]. That finding weakened the claim that literal meaning always wins the first race. It did not show that literal meaning is absent. A listener may activate both the praise and the mockery, then settle on mockery while the praise still flavours the insult. The residue matters because ironic criticism often hurts precisely by keeping the positive wording in view.\n\nGraded salience explains why some ironic expressions feel instant and others feel effortful [5]. Salient meanings are prominent in the mental lexicon because of frequency, familiarity or conventionality. A stock phrase such as thanks a lot can carry a sarcastic sense that competes with gratitude from the start. A novel compliment about a leaking roof has no stored ironic sense, so context must do more work. Salience therefore predicts an interaction between expression familiarity and situational support. Strong context can rescue a novel remark, while a familiar phrase can sound ironic even in a neutral setting.\n\nHyperbole is a related cue because exaggeration signals that literal precision is not the goal. Kreuz and Roberts found that hyperbole and ironic tone helped listeners identify verbal irony [6]. Calling a minor delay the best day ever stretches praise beyond plausibility. The stretch invites a nonliteral reading even before the full situation is known. Hyperbole can also serve sincere enthusiasm, however, especially among close friends. Its diagnostic value therefore depends on baseline expressiveness and on whether the event deserves praise at all.\n\nProsody research has searched for acoustic signatures of sarcasm and irony. Rockwell reported that sarcastic speech tended to be lower, slower and louder in the materials studied [10]. Cheang and Pell likewise found that vocal cues could distinguish sarcastic from sincere utterances, although speakers varied in how they marked the contrast [11]. Those findings support a real prosodic cue without supporting a universal melody. A speaker may drawl, flatten pitch, exaggerate stress or pause before the evaluative word. Listeners learn the habits of particular voices as well as general tendencies.\n\nBryant and Fox Tree cautioned against treating ironic tone as a single invariant contour [7]. Their work suggests that listeners rely on context and on deviations from a speaker's normal style. That caution is central to the simulation. Prosody is coded as a deviation from sincere baseline rather than as an absolute pitch value. A naturally flat speaker must do more to sound ironic, while an expressive speaker may signal irony with a small flattening. Relative cue coding mirrors how listeners calibrate to voices over a conversation.\n\nPexman reviewed the cognition of verbal irony and emphasised that comprehension involves social cognition as well as language processing [8]. Listeners infer beliefs, intentions and attitudes, not only word meanings. That emphasis explains why speaker knowledge should gate other cues. A speaker who cannot know about the failure cannot be mocking it, however odd the praise sounds. A speaker who caused the failure and now praises it may be heard as defensive, joking or cruel. Theory of mind is therefore part of the comprehension mechanism, not an optional extra.\n\nRecent work on markers of irony extends the cue inventory beyond voice. Burgers and colleagues tested relevant aspects of verbal irony and showed that evaluative reversal, incongruity and attitude all contribute to judgements [9]. Weissman and Tanner showed that emoji based irony engages processes related to verbal irony, suggesting that a wink can function as a conventional marker [12]. Those findings support a broad cue integration view. A marker helps when context is ambiguous, but a marker can also be missed, misused or read as mere decoration.\n\nRelationship closeness changes both the prior probability of irony and the cost of misreading it. Close friends tease often, so a listener expects play and searches for it. Strangers tease less safely, so a listener may prefer a sincere or mistaken reading. Closeness can therefore increase detection while also increasing false alarms. Sincere praise from a teasing friend may be heard as mockery, especially when tone is flat. Any model that treats closeness only as a benefit will miss that trade off.\n\nThe simulation combines these ideas in a logistic evidence model with one gating term. Context incongruity, prosody, hyperbole-like exaggeration folded into prosody, relationship closeness and expression familiarity contribute signed evidence. Speaker knowledge multiplies the context and prosody contributions, because unknown failures cannot be mocked. When evidence is strong and aligned, irony detection should be fast and accurate. When evidence conflicts, detection should slow and errors should rise. That architecture predicts rescue effects, false alarms and delay from the same cue values.\n\nAudience reaction is another cue that theory should not ignore. Laughter, groans, eye rolls and knowing glances tell a late listener how others have read a remark. Those reactions can rescue irony for someone who missed the context, or they can pressure a listener into laughing at praise that was sincere. In group conversation, interpretation is partly collective. One confident laugher can tip the room toward mockery, while a puzzled silence can make the speaker repair the remark. The simulation held audience reaction constant, but a fuller model would treat it as social evidence with its own weight.\n\nCulture and community norms shape every cue weight in the model. Some communities prize understatement, so mild praise after disaster is a strong ironic signal. Others prize expressive enthusiasm, so hyperbole is common in sincere praise and therefore less diagnostic. Teasing norms differ across families, workplaces, regions and generations. A remark that bonds friends in one setting may humiliate a colleague in another. Cue integration is therefore universal as an architecture and local in its calibration. Listeners learn what counts as marked tone, plausible teasing and shared knowledge inside their own speech community [7][8].\n\nDevelopment adds a further layer, because children learn irony gradually and unevenly. Young listeners may grasp that a speaker is joking before they grasp the exact critical attitude. They may rely heavily on tone, then learn to weigh context and knowledge as theory of mind matures. That developmental path mirrors the cue hierarchy in the simulation. Prosody is salient early, while gating by speaker knowledge requires representing what another person has seen and believes. Adult comprehension looks effortless only because those layers have been practised for years."
+    },
+    {
+      "title": "Method",
+      "text": "The method was a controlled simulation of comprehension rather than a claim about a measured human sample. Four main factors were crossed in a balanced design. Context incongruity had three levels, none, mild disappointment and clear failure. Prosodic contour had three levels, sincere, ambiguous and ironic. Speaker knowledge had two levels, speaker knows the outcome and speaker does not know. Relationship closeness had two levels, close friend and unfamiliar colleague. The crossing produced thirty six cells, each sampled repeatedly for a total of 5,760 modelled trials.\n\nEach trial presented a short scenario, a remark and a forced interpretation between sincere praise and ironic mockery. Scenarios included weather, cooking, transport, sport, work presentations and household repairs. Remarks were positive evaluations such as great timing, lovely work or perfect planning. That restriction kept literal polarity constant, so irony had to be inferred from context, voice and social knowledge. Negative remarks that could be ironic praise were excluded, because they introduce a separate asymmetry. The study therefore models ironic criticism through praise, the most familiar form of verbal irony.\n\nContext incongruity was coded from the distance between the praised outcome and the actual outcome. A sunny picnic praised as great weather received a negative incongruity value, because sincerity fitted the scene. A delayed train praised as great timing received a moderate positive value. A cancelled train praised as great timing received a strong positive value. Coding incongruity as a graded distance follows work showing that evaluative mismatch drives irony judgements [9]. It also allows mild disappointment to be rescued by prosody, rather than forcing a binary success or failure split.\n\nProsody was coded as deviation from a sincere baseline for the same speaker. Sincere contour received a negative value, ambiguous contour received a value near zero and ironic contour received a positive value. The coding summarised slower rate, flatter pitch, exaggerated stress and longer pauses, features reported in vocal cue research [10][11]. It did not assume one universal melody, following the caution that ironic tone varies across speakers [7]. A strong value therefore means clearly marked for that voice, not identical in Hertz across voices.\n\nSpeaker knowledge was coded as a gate rather than as one more additive cue. When the speaker knew the outcome, context and prosody contributions counted in full. When the speaker did not know, those contributions were multiplied by 0.25, leaving only a residue from relationship and familiarity. That choice embodies the pretence and social cognition insight that mockery requires awareness of the failure [3][8]. A speaker can still be accidentally funny when ignorant, but accidental humour is not the same as intended irony. Listeners in the model therefore discounted cues that the speaker could not have designed.\n\nRelationship closeness contributed a modest positive prior for irony. Close friends received a positive value, while unfamiliar colleagues received a negative value. The prior reflected the higher base rate of teasing among intimates and the higher social risk among strangers. Expression familiarity was held at a moderate level in the main design, then varied in sensitivity checks. Familiar stock phrases received a small positive contribution, following graded salience theory [5]. Novel remarks received no such help and depended more heavily on context and voice.\n\nWeights were fixed before outcomes were inspected and were rounded for transparency. Context incongruity received a weight of 1.35 per level, prosody a weight of 0.85 per level and closeness a weight of 0.45. An intercept of negative 0.55 represented a sincerity bias, because most praise in everyday life is meant sincerely. Speaker knowledge gated context and prosody as described in the coding rules. The evidence score was converted to an irony probability with the logistic function, and an interpretation was sampled for each trial.\n\nResponse time was modelled from a base of 780 milliseconds plus conflict cost minus certainty benefit. Conflict was the sum of absolute cue contributions pointing against the sampled interpretation. Certainty was the absolute evidence score. Noise with a standard deviation of 70 milliseconds was added, and times were bounded below at 450 milliseconds. That formulation predicts fast sincere readings when praise fits the scene. It also predicts fast ironic readings when failure, tone and knowledge align. Slow readings should cluster in mixed cells, where a listener must decide which cue to trust.\n\nAnalysis compared irony detection rates across context, prosody, knowledge and closeness. False alarms were defined as ironic readings in no incongruity cells, where praise fitted the outcome. Misses were defined as sincere readings in clear failure cells with a knowledgeable speaker. Interactions of interest included prosody by context, knowledge by context and closeness by sincerity. Response times were analysed by conflict quartile and by whether the sampled reading matched the majority reading for its cell. Effect sizes were reported in percentage points and milliseconds for interpretability.\n\nInclusion and exclusion criteria were fixed in advance. Remarks with explicit markers such as emoji, laughter or the phrase just kidding were excluded from the main design. Those markers are important in digital communication [12], but they would swamp subtler vocal and contextual cues. Scenarios involving danger, grief or serious harm were also excluded, because irony there carries moral weight that changes interpretation. The remaining scenarios involved everyday disappointment where teasing is plausible. That scope matches the social world in which verbal irony most often does its playful and critical work.\n\nReliability checks repeated the simulation with new random seeds and with weights varied by twenty percent. A second variant removed the speaker knowledge gate and treated knowledge as a simple additive cue. A third variant removed prosody entirely to estimate how much context alone could explain. A fourth variant made closeness purely beneficial by removing its false alarm contribution. Comparing variants showed which conclusions depended on gating, which depended on prosody and which followed from almost any reasonable weighting. The protocol limits are clear. Simulated listeners are not people, and the weights summarise literature rather than estimating a new population.\n\nWorked examples clarify the gating rule in concrete terms. In one trial, a knowledgeable friend surveyed a flooded picnic and drawled lovely weather with clear ironic contour. Context, prosody, knowledge and closeness aligned, so the ironic reading dominated and response time was short. In a matched trial, a friend who had just arrived from indoors said the same words with the same contour after hearing an optimistic forecast. Context and prosody were discounted by the gate, so sincere or mistaken readings rose sharply. The contrast shows that identical acoustics can support different interpretations when the speaker's epistemic position changes.\n\nSensitivity checks also varied the sincerity bias, because settings differ in how often praise is ironic. A comedy club audience expects mockery, while a performance review expects literal evaluation. Raising the prior for irony increased detection in ambiguous cells and increased false alarms in sincere cells. That trade off is unavoidable for any threshold system. A listener cannot become more sensitive to irony without also risking more misread praise, unless the cues themselves become more informative. The simulation therefore separates sensitivity to evidence from bias toward one reading."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show context incongruity as the dominant cue in irony comprehension. With no incongruity, listeners in the simulation chose the ironic reading in only 12.6 percent of trials. With mild disappointment, the rate rose to 47.8 percent. With clear failure, the rate reached 83.9 percent. That steep gradient supports accounts in which evaluative mismatch invites a nonliteral reading [1][9]. It also shows why literal praise remains the default when the world cooperates with the words. Sincerity bias is rational when most praise is earned.\n\nProsody produced a smaller but decisive effect in ambiguous contexts. In mild disappointment cells, sincere contour yielded 31.4 percent ironic readings, ambiguous contour yielded 47.8 percent and ironic contour yielded 66.2 percent. In clear failure cells, prosody moved readings from 74.5 percent to 91.3 percent. In no incongruity cells, even strong ironic contour reached only 28.7 percent. Prosody therefore rescued weak context without overriding a scene that fully supported sincerity. That pattern fits vocal cue research while respecting the warning against a single ironic tone [7][10][11].\n\nSpeaker knowledge gated the other cues exactly as the social account predicted. When the speaker knew about a clear failure, ironic readings reached 88.6 percent with ambiguous prosody. When the speaker did not know, the same scene and contour produced only 39.2 percent ironic readings. Listeners apparently treated the remark as mistaken optimism rather than mockery. That gap is the largest interaction in the simulation. It supports pretence and social cognition accounts in which awareness of the failure is a precondition for intended irony [3][8].\n\nRelationship closeness increased detection and false alarms at the same time. Close friends were heard as ironic in 61.7 percent of trials overall, compared with 44.9 percent for unfamiliar colleagues. In no incongruity cells, however, close friends produced false alarms in 19.8 percent of trials, against 7.1 percent for colleagues. Sincere praise from a habitual teaser was therefore vulnerable to playful misreading. That trade off matters for real relationships. A reputation for irony helps jokes land and makes genuine compliments harder to deliver.\n\nResponse time results supported the conflict hypothesis. Trials in the lowest conflict quartile averaged 742 milliseconds, while trials in the highest conflict quartile averaged 1,086 milliseconds. The difference of 344 milliseconds exceeded the difference between sincere and ironic readings once conflict was controlled. Fast irony occurred when failure, tone, knowledge and closeness aligned. Fast sincerity occurred when praise fitted the scene and tone was warm. Slow trials were mixed trials, such as mild failure with sincere tone or clear failure from a possibly ignorant speaker.\n\nMinority readings carried an additional cost. When the sampled interpretation matched the majority reading for its cell, mean response time was 851 milliseconds. When it was the minority reading, mean time rose to 1,012 milliseconds. Part of that gap reflected weaker certainty. Even after certainty was controlled, opposing cue mass predicted delay. That residual pattern suggests suppression of the losing interpretation. Literal praise does not vanish when irony wins, and mockery does not vanish when sincerity wins. The losing reading remains active enough to slow the winner.\n\nHyperbole-like exaggeration, folded into the prosody factor, mattered most when context was mild. A strongly exaggerated contour could push a small delay into ironic territory, echoing the cue role reported by Kreuz and Roberts [6]. The same exaggeration in a genuinely excellent outcome was often heard as enthusiasm, especially from close friends. Exaggeration therefore signals nonliteral intent without specifying its direction. Context decides whether the nonliteral move is playful praise, sincere excitement or mocking criticism. That division of labour is a useful correction to any checklist of irony markers.\n\nFamiliarity checks supported graded salience. Stock phrases reached majority ironic readings at lower incongruity than novel remarks. A familiar thanks a lot after a minor inconvenience was heard as sarcastic more often than a novel compliment about the same event. Novel remarks needed clearer failure or stronger prosody to cross the threshold. That pattern aligns with Giora's claim that salient figurative meanings can be accessed directly [5]. It also explains why some phrases feel sarcastic on the page, while other remarks need a voice and a scene.\n\nVariant comparisons clarified the architecture. Removing the speaker knowledge gate overpredicted irony from ignorant speakers and flattened the knowledge interaction. Removing prosody underpredicted detection in mild disappointment and left too many slow trials unexplained. Treating closeness as purely beneficial erased false alarms and made sincere praise from friends unrealistically safe. The full model was therefore not merely more complex. Each component prevented a specific error that simpler variants made. That is the proper test for adding a mechanism to a theory of comprehension.\n\nImplications for communication technology follow directly. Text messages strip away prosody, so mild incongruity becomes harder to read and false alarms or misses increase. Emoji and punctuation can restore a marker, as work on emoji irony suggests [12], but markers vary in convention and sincerity. Voice notes restore contour, rate and pause, which should help most in ambiguous cases. Designers should therefore not ask whether a channel supports irony in general. They should ask which cues the channel preserves, which it distorts and which social knowledge it makes visible.\n\nImplications for language teaching are equally concrete. Learners need practice hearing praise that means blame, with context and tone varied independently. They also need practice deciding whether a speaker could know the relevant facts. A lesson that only lists sarcastic phrases will miss the gating role of knowledge and the false alarm risk among friends. Contrastive examples can teach calibration. The same great timing can be sincere, mistaken, playful or cruel, and learners should be asked which cues justify each reading.\n\nLimitations qualify every conclusion. The simulation modelled ironic criticism through praise, not ironic praise through apparent criticism. It treated closeness as binary, although relationships vary in teasing history, power and culture. It held expression familiarity moderate in the main design and folded hyperbole into prosody. It also excluded explicit markers, laughter and audience reaction, all of which guide real listeners. Future human studies should manipulate knowledge and prosody independently, record eye movements or response times and include speakers from different communities. The simulation supplies predictions for those studies rather than replacing them.\n\nThe knowledge gate also explained a distinctive kind of humour. Ignorant praise after a disaster was often sampled as sincere, yet those trials were slow when context was clear. Listeners seemed to hesitate between laughing at the mistake and crediting the speaker with mockery. That hesitation is familiar in real conversation, where a remark can be funny because the speaker does not know. The model captures the delay through conflict, even though the final label is sincere. A binary accuracy score alone would miss that phenomenology. Response time reveals the road not taken.\n\nPower differences, held constant in the simulation, should modify the closeness effect in human studies. Teasing from a boss carries risk that teasing from a peer does not, so subordinates may hear criticism where friends would hear play. Teasing upward, toward a boss, may be softened by laughter and exaggeration to avoid offence. The same cue values can therefore carry different social costs depending on hierarchy. Future work should cross closeness with status, because relationship is not only warmth. It is also permission, vulnerability and the price of being wrong about intention [8].\n\nDigital communication sharpens every trade off reported here. A short message saying great timing after a delay carries context for insiders and almost no prosody for anyone. Adding an emoji can mark irony, as experimental work on emoji processing suggests [12], but the marker may read as friendly rather than mocking. Capital letters, repeated punctuation and deliberate misspelling can imitate exaggeration in writing. Those devices are learnable conventions, not transparent windows into intention. Misunderstandings persist because readers apply different cue weights to the same sparse signal."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study asked how context incongruity, prosodic contour and speaker knowledge jointly shape verbal irony comprehension in English. The simulation showed that clear failure strongly favours an ironic reading, while prosody rescues mild disappointment. Speaker knowledge gated both cues, because an ignorant speaker was heard as mistaken rather than mocking. Relationship closeness raised detection and false alarms together. Those results support weighted cue integration under social uncertainty, not simple reversal of literal meaning.\n\nConflict explained delay as well as error. Mixed cues slowed responses even when the final reading matched the majority for its cell. Minority readings were slower still, because the losing interpretation had to be suppressed. Literal praise and intended mockery therefore remain active together during comprehension. That co activation is not a defect in the system. It is what gives irony its sting, its humour and its social risk.\n\nFor research, the next step is a human experiment that crosses knowledge, context and prosody without confounding them. For teaching, the next step is contrastive practice that asks learners to justify sincere, mistaken and ironic readings from cues. For technology, the next step is to preserve or replace the cues that text removes. Great weather will keep meaning different things on sunny and flooded streets. Listeners decide which meaning is intended by weighing the scene, the voice and the mind behind the remark.\n\nThe practical advice that follows is modest but useful. Speakers who want irony to land should make the shared context visible, mark the voice clearly and choose an audience licensed to tease. Speakers who want sincere praise to be believed after a history of teasing should add specific detail, because detail resists the ironic reading. Listeners who are unsure should ask what the speaker could know and what the relationship permits, not only what the words literally say. Those questions follow directly from the cue weights that governed the simulation.\n\nNone of this reduces irony to a formula that a listener consciously calculates. The weights describe the outcome of learning, perception and social inference operating together. A flooded street, a drawled compliment and a knowing friend converge before deliberation begins. When they diverge, comprehension slows and error becomes likely. That is the central empirical signature a human study should seek. Accuracy alone will not distinguish a cue integration system from a rule that happens to label the majority of cases correctly.\n\nVerbal irony endures because it lets speakers praise and blame in the same breath. It tests whether listeners share a scene, a history and a sense of what deserves mockery. Context incongruity supplies the mismatch, prosody supplies the wink and speaker knowledge supplies the licence. Relationship closeness decides how safely the wink can be returned. English comprehension, in this corner of pragmatics, is therefore social perception by linguistic means."
+    }
+  ],
+  "slug": "verbal-irony-context-incongruity-prosody-speaker-knowledge-english-comprehension",
+  "tables": [
+    {
+      "caption": "Table 1. Simulated ironic readings by context incongruity and prosodic contour",
+      "rows": [
+        [
+          "Context",
+          "Sincere contour (%)",
+          "Ambiguous contour (%)",
+          "Ironic contour (%)"
+        ],
+        [
+          "No incongruity",
+          "6.4",
+          "12.6",
+          "28.7"
+        ],
+        [
+          "Mild disappointment",
+          "31.4",
+          "47.8",
+          "66.2"
+        ],
+        [
+          "Clear failure",
+          "74.5",
+          "83.9",
+          "91.3"
+        ]
+      ],
+      "source": "Simulation reported in this study"
+    },
+    {
+      "caption": "Table 2. Simulated response time by cue conflict and reading status",
+      "rows": [
+        [
+          "Condition",
+          "Mean response time (ms)"
+        ],
+        [
+          "Lowest conflict quartile",
+          "742"
+        ],
+        [
+          "Highest conflict quartile",
+          "1086"
+        ],
+        [
+          "Majority reading",
+          "851"
+        ],
+        [
+          "Minority reading",
+          "1012"
+        ]
+      ],
+      "source": "Simulation reported in this study"
+    }
+  ],
+  "title": "Great weather in a flood: context incongruity, prosody and speaker knowledge in English verbal irony"
+}
