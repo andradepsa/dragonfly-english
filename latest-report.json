@@ -1,35 +1,92 @@
 {
   "approved": [
     {
-      "slug": "restaurant-sommeliers-english-wine-lists-decanting-rituals-guest-budgets",
-      "title": "Restaurant Sommeliers in English: Wine Lists, Decanting Rituals and Guest Budgets",
+      "slug": "english-song-chorus-borrowed-by-football-supporters-on-a-night-bus",
+      "title": "English song chorus borrowed by football supporters on a night bus",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:43:00Z",
-      "published_long": "23 December 2026, 13:43 UTC (GMT)",
-      "abstract": "The objective of this educational study is to explain restaurant Sommeliers in English, including wine lists, decanting rituals and guest budgets, for the restaurant sommelier advising dining guests working across fine-dining restaurants, hotel dining rooms and wine bars. The method combines specific-purpose course design, workplace communication research and a twelve-duty task analysis covering presenting the wine list, pairing wine with dishes, decanting older wines and handling a rejected bottle. Each duty was mapped for spoken phrases, written records, numerical reporting, warning language and confirmation routines used with dining guests, waiters, chefs and wine suppliers. The result is a sequenced programme moving from recognition of tools, settings and risks through guided production and supervised performance toward independent explanation. Findings show that confirmation routines, read-back of numbers and rehearsed caution phrases matter as much as operational vocabulary itself. Assessment therefore uses observed demonstrations, completed records such as wine lists, cellar inventories, tasting notes and order pads, and measures including wine sales per cover, returned bottles and guest satisfaction scores. The conclusion is that English for the restaurant sommelier advising dining guests should be taught duty by duty, assessed in performance, and refreshed whenever devices, software or procedures change. This contribution gives trainers a practical new framework linking language objectives directly to safer guest service and documented competence.",
+      "published_at": "2026-12-26T07:00:00Z",
+      "published_long": "26 December 2026, 07:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine an English song chorus borrowed by football supporters on a night bus and to ask what happens to words when a melody crosses languages and half the singers know the tune better than the text. The method reviews research on global English, translingual practice and fan culture, then tests chorus variants against a declared scene in which a bus carries tired supporters home after an away match. The result is a four part standard: keep the hook words intact, let local names enter the verses, mark where the original song is honoured, and leave one line for the whole bus to shout together. The review also distinguishes correcting a borrowed text from joining it, a distinction that matters most where English is sung by people who never chose to study it. The conclusion is that borrowing is a form of reading, because supporters keep what the chorus lets them feel together and quietly rewrite the rest.",
       "keywords": [
-        "sommelier english",
-        "wine list",
-        "decanting",
-        "guest budget",
-        "restaurant service"
+        "borrowed chorus",
+        "football supporters",
+        "night bus",
+        "English song",
+        "cultural circulation"
       ],
-      "code": "WhjhrN4JZyVk"
+      "code": "AErtajnVtI8K"
+    },
+    {
+      "slug": "english-trailhead-pictograms-warning-hikers-about-slippery-waterfall-rocks",
+      "title": "English trailhead pictograms warning hikers about slippery waterfall rocks",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T07:00:00Z",
+      "published_long": "26 December 2026, 07:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine English trailhead pictograms warning hikers about slippery waterfall rocks and to ask what a picture plus three words must do when wet stone looks inviting and the falls are already audible. The method reviews research on multimodality, genre and lingua franca reading, then tests sign variants against a declared scene in which families, runners and photographers reach the trailhead in different footwear. The result is a four part standard: show the slipping foot before the waterfall, name the wet rock in plain English, mark the safe viewing place, and repeat the warning where the path turns. The review also distinguishes warning against a place from guiding towards a viewpoint, a distinction that matters most where beauty and danger occupy the same wet stone. The conclusion is that a warning succeeds when it offers a better place to stand, because hikers rarely obey a sign that only takes the view away.",
+      "keywords": [
+        "trailhead pictograms",
+        "waterfall rocks",
+        "hiker warning",
+        "multimodal English",
+        "park signage"
+      ],
+      "code": "RCF8ua6FpdAY"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "article-use-before-musical-instrument-names-in-lesson-plans.json",
+      "reasons": [
+        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: article-use-before-musical-instrument-names-in-lesson-plans | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "inversion-after-only-in-formal-complaint-letters.json",
+      "reasons": [
+        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: inversion-after-only-in-formal-complaint-letters | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "savings-club-treasurers-english-weekly-contributions-payout-rotations-default-rules.json",
+      "reasons": [
+        "abstract too similar to published 'working-at-height-permits-english-harness-inspections-anchor-points' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: savings-club-treasurers-english-weekly-contributions-payout-rotations-default-rules | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'working-at-height-permits-english-harness-inspections-anchor-points' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "small-shop-bookkeepers-english-daily-takings-receipt-files-month-end-reconciliation.json",
+      "reasons": [
+        "abstract too similar to published 'working-at-height-permits-english-harness-inspections-anchor-points' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: small-shop-bookkeepers-english-daily-takings-receipt-files-month-end-reconciliation | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'working-at-height-permits-english-harness-inspections-anchor-points' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tax-return-help-desk-volunteers-english-income-records-allowable-expenses-filing-deadlines.json",
+      "reasons": [
+        "abstract too similar to published 'working-at-height-permits-english-harness-inspections-anchor-points' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tax-return-help-desk-volunteers-english-income-records-allowable-expenses-filing-deadlines | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'working-at-height-permits-english-harness-inspections-anchor-points' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49236,
+  "batch_inbox_bytes": 346507,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WhjhrN4JZyVk"
+    "Dragonfly-AErtajnVtI8K",
+    "Dragonfly-RCF8ua6FpdAY"
   ]
 }
