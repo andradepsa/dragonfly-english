@@ -1,35 +1,27 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "charity-advertisement-english-smiling-child-village-context-missing",
-      "title": "A charity advertisement in English with a smiling child and missing village context",
-      "discipline": "English",
-      "bncc": "EM13LGG102",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:53:00Z",
-      "published_long": "25 December 2026, 23:53 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a charity advertisement in English with a smiling child and missing village context, where fundraising language shapes how distant places are imagined. The method reviews research on critical discourse, representation and media ideology, then applies a declared coding protocol to an illustrative corpus of advertisement patterns. The result is a four part framework of context, agency, evidence and dignity. Evidence from the coding shows that naming the village, its water committee and its own contribution changes donor reading more than a larger smile, because context converts pity into partnership. A headline saying give her a future succeeds ethically only when local action and verifiable use of money remain visible. The conclusion argues that English in the advertisement distributes agency between donor and community. Therefore charities should name places, show local organisation, evidence spending and test images with the people portrayed. This contribution extends media ideology research toward the donation page.",
-      "keywords": [
-        "charity advertisement",
-        "English media",
-        "representation",
-        "village context",
-        "donor ethics"
+      "file": "using-learners-first-language-judiciously.json",
+      "reasons": [
+        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "XX1l8PFTCQFw"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: using-learners-first-language-judiciously | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "using-visual-cues-while-listening-to-lectures.json",
+      "reasons": [
+        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: using-visual-cues-while-listening-to-lectures | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47768,
+  "batch_inbox_bytes": 94114,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-XX1l8PFTCQFw"
-  ]
+  "code_check": []
 }
