@@ -1,0 +1,236 @@
+{
+  "abstract": "Objective: this review asks what the filled pauses uh and um do in English conversation, and whether listeners treat them as noise, as planning signals, or as social information about the speaker. Method: the analysis compares corpus descriptions, listening experiments and production studies, separating the duration, position and form of a hesitation from the difficulty of the words that follow it. Results: the evidence shows a consistent pattern. Speakers place uh before shorter delays and um before longer ones, listeners use both forms to predict upcoming difficulty, and a hesitation can speed recognition of a hard or unexpected word while slowing judgement of a fluent, confident speaker. The same token therefore helps comprehension and harms impression at once. Conclusion: filled pauses are best understood as managed waiting, a public display that planning is under way and that the turn is not yet finished. This contribution replaces the simple error view with a dual account, in which production pressure creates the signal and listener expectation gives it value. Teaching, assessment and speech technology should therefore measure hesitation by placement and consequence, not by raw count alone.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Psycholinguistics",
+    "Conversation analysis",
+    "Speech production"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the review, analysed the literature, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All evidence discussed is from the cited published sources; no new dataset was generated.",
+    "ethics": "No human participants or animals were involved; this is a review of published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "DelayForecast(uh) < DelayForecast(um)",
+    "ListenerGain = Difficulty(next word) - Cost(delay)",
+    "SignalValue = PlacementFit * ContrastWithFluentBaseline"
+  ],
+  "keywords": [
+    "filled pauses",
+    "uh and um",
+    "speech planning",
+    "English conversation",
+    "listener expectation",
+    "disfluency"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T17:57:00Z",
+  "references": [
+    {
+      "authors": "Clark, Herbert H.; Fox Tree, Jean E.",
+      "database": "elsevier",
+      "doi": "10.1016/S0010-0277(02)00017-3",
+      "source": "Cognition",
+      "title": "Using uh and um in spontaneous speaking",
+      "year": 2002
+    },
+    {
+      "authors": "Brennan, Susan E.; Schober, Michael F.",
+      "database": "elsevier",
+      "doi": "10.1006/jmla.2000.2753",
+      "source": "Journal of Memory and Language",
+      "title": "How listeners compensate for disfluencies in spontaneous speech",
+      "year": 2001
+    },
+    {
+      "authors": "Fraundorf, Scott H.; Watson, Duane G.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jml.2010.11.004",
+      "source": "Journal of Memory and Language",
+      "title": "The disfluent discourse: effects of filled pauses on recall",
+      "year": 2011
+    },
+    {
+      "authors": "Shriberg, Elizabeth",
+      "source": "Proceedings of Eurospeech",
+      "title": "To errrr is human: ecology and acoustics of speech disfluencies",
+      "url": "https://www.isca-archive.org/eurospeech_2001/shriberg01_eurospeech.html",
+      "year": 2001
+    },
+    {
+      "authors": "Levelt, Willem J. M.",
+      "database": "elsevier",
+      "doi": "10.1016/0010-0277(83)90026-4",
+      "source": "Cognition",
+      "title": "Monitoring and self-repair in speech",
+      "year": 1983
+    },
+    {
+      "authors": "Corley, Martin; Stewart, Oliver W.",
+      "database": "wiley",
+      "doi": "10.1111/j.1749-818X.2008.00068.x",
+      "source": "Language and Linguistics Compass",
+      "title": "Hesitation disfluencies in spontaneous speech: the meaning of um",
+      "year": 2008
+    },
+    {
+      "authors": "Clark, Herbert H.; Wasow, Thomas",
+      "database": "elsevier",
+      "doi": "10.1006/cogp.1998.0693",
+      "source": "Cognitive Psychology",
+      "title": "Repeating words in spontaneous speech",
+      "year": 1998
+    },
+    {
+      "authors": "Arnold, Jennifer E.; Fagnano, Maria; Tanenhaus, Michael K.",
+      "database": "springer",
+      "doi": "10.1023/A:1022373119162",
+      "source": "Journal of Psycholinguistic Research",
+      "title": "Disfluencies signal theee, um, new information",
+      "year": 2003
+    },
+    {
+      "authors": "Fox Tree, Jean E.",
+      "database": "springer",
+      "doi": "10.1007/BF02145314",
+      "source": "Journal of Psycholinguistic Research",
+      "title": "The effects of false starts and repetitions on the processing of subsequent words in spontaneous speech",
+      "year": 1995
+    },
+    {
+      "authors": "Swerts, Marc",
+      "database": "elsevier",
+      "doi": "10.1016/S0378-2166(97)00074-3",
+      "source": "Journal of Pragmatics",
+      "title": "Filled pauses as markers of discourse structure",
+      "year": 1998
+    },
+    {
+      "authors": "Laserna, Charlyn M.; Seih, Yi-Tai; Pennebaker, James W.",
+      "database": "sage journals",
+      "doi": "10.1177/0261927X14526993",
+      "source": "Journal of Language and Social Psychology",
+      "title": "Um . . . who like says you know: filler word use as a function of age, gender, and personality",
+      "year": 2014
+    },
+    {
+      "authors": "Betz, Simon; Eklund, Robert; Wagner, Petra",
+      "doi": "10.21437/Interspeech.2017-1165",
+      "source": "Proceedings of Interspeech",
+      "title": "Prolongation in German spontaneous speech",
+      "year": 2017
+    },
+    {
+      "authors": "Collard, Philip; Corley, Martin; MacGregor, Lucy J.; Donaldson, David I.",
+      "doi": "10.1037/0278-7393.34.3.696",
+      "source": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "title": "Attention orienting effects of hesitation disfluencies in language comprehension: evidence from ERPs",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A speaker who says \"the keys are, uh, on the counter\" has not stopped communicating. The small vowel in the middle of the sentence holds the floor, warns the listener that a search is under way, and changes what the listener expects next. Yet filled pauses are still described in classrooms, interviews and speech software as defects to be counted and removed. That description creates a problem. If uh and um were only failures, listeners would ignore them or be slowed by them in every task. Experiments show something more interesting, and the gap between the defect view and the listening evidence is the question this review addresses [1, 2, 3].\n\nThe problem matters because hesitation is frequent, visible and socially judged. In spontaneous English, disfluencies of all kinds can appear several times in a hundred words, and filled pauses are among the most recognisable of them [4]. A job candidate who hesitates may be rated as less competent. A witness who hesitates may be believed less. A language learner who hesitates may lose marks for fluency even when the hesitation occurs exactly where a native speaker would also search for a word. At the same time, a listener who hears um before a rare noun is often better prepared for that noun than a listener who hears silence. One behaviour carries two opposite values, and any serious account must explain both.\n\nThis review therefore asks three linked questions. First, what distinguishes uh from um in production, and is the distinction a matter of delay length, discourse position, or both? Second, how do listeners use a filled pause while a sentence is still unfolding, before the delayed word arrives? Third, why does the same signal that aids comprehension also damage judgements of confidence and competence? The objective is not to celebrate hesitation or to excuse unclear speech. It is to specify when a filled pause is doing useful work, when it is merely a symptom of overload, and when its social cost outweighs its informational gain.\n\nThe contribution claimed here is a dual account. Production pressure creates the token, because speaking requires choosing words faster than planning sometimes allows. Listener expectation gives the token value, because a community that hears hesitation before hard words learns to treat it as a forecast. Neither half alone is enough. A purely production account cannot explain why listeners benefit. A purely communicative account cannot explain why speakers hesitate more before rare, long or unpredictable words, even when nobody needs warning. The novel element is the insistence that placement, duration and following difficulty must be read together. A count of ums per minute, stripped of position, is close to meaningless.\n\nConsider three placements. A filled pause before a content word, as in \"pass me the, um, colander\", points at lexical search. A filled pause at the start of a turn, as in \"um, I disagree\", may soften disagreement or claim time to formulate a delicate answer. A filled pause after a repair, as in \"we leave on Tuesday, uh, Wednesday\", marks monitoring and correction. These are not interchangeable events, and studies that pool them will blur real effects [5, 6]. The sections that follow keep the placements apart wherever the evidence allows.\n\nA further distinction concerns form. English uh is a short central vowel, often little more than a grunt with voicing. Um adds a nasal murmur and usually lasts longer. Speakers are not choosing between synonyms. Corpus work reported by Clark and Fox Tree found that uh tends to announce a minor delay and um a major one, as if the speaker were estimating the size of the coming gap [1]. That estimate need not be conscious. A planning system that knows a search will be long can select the longer signal, much as a driver slows earlier for a larger obstacle. Whether speakers intend the warning is a separate question from whether listeners can use it.\n\nThe social reading of hesitation also needs care. Popular advice treats every um as lost authority, yet conversation is full of competent speakers who hesitate while thinking precisely. Precision takes time. A surgeon explaining risk, a lawyer qualifying a claim and a teacher choosing an example that will not mislead may all pause because the next word matters. Removing every filled pause from such speech would not remove the planning. It would replace an audible signal with silence, and silence at a turn boundary can be read as completion, reluctance or disagreement. The choice is rarely between hesitation and fluency. It is often between kinds of waiting, each with its own interpretation.\n\nThis article proceeds as a review rather than a new experiment. The Theoretical Background sets out production, monitoring and listener-expectation accounts. The Approach explains how studies were selected and compared. Development and Discussion weighs the evidence on delay length, comprehension, memory, social judgement, age, gender and second-language speech, and derives practical consequences for teaching, assessment and speech technology. The Conclusion restates the dual account and its limits. Throughout, citations are given so that each claim can be traced to the study that supports it, and numbers are reported where the original work supplies them.\n\nEveryday examples show how finely listeners read these signals. A doctor who says \"the results are, um, mixed\" prepares a patient for unwelcome detail before delivering it. The hesitation softens nothing by itself, yet it changes the timing of expectation, giving the listener a beat in which to brace. A friend who says \"I loved the, uh, dessert\" after a long meal may signal that praise is being selected carefully rather than poured out. Listeners hear such selection. They may not describe it in technical terms, but they adjust trust, attention and reply accordingly. Ordinary social intelligence already treats filled pauses as information.\n\nThe contrast with silence deserves attention at the outset. Silence after a question can mean refusal, confusion, offence or thought, and its meaning depends heavily on length and relationship. A filled pause narrows that ambiguity. It announces that speech is continuing and that the delay belongs to planning rather than to withdrawal. In telephone conversation, where nods are invisible, that announcement carries extra weight. In video calls with lag, it can prevent both parties from starting at once. A tiny sound thus performs traffic control for conversation, reducing collision and false endings."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Speech production is usually described as a pipeline. A speaker forms a message, selects words, builds sounds, articulates, and monitors the result, with later stages starting before earlier ones finish [5]. The pipeline is fast, but it is not uniform. Common words with predictable continuations are retrieved quickly. Rare words, words with many competitors, and words that must satisfy a delicate social constraint take longer. When articulation catches up with planning, something must fill or mark the gap. The options include silence, repetition of the previous word, lengthening a sound, restarting the phrase, or producing uh or um [6, 4].\n\nLevelt's monitoring account explains why speakers also interrupt themselves. Speakers listen to their own output, compare it with intention, and repair errors when the mismatch matters [5]. A filled pause can appear at the point of detection, before the repair is ready. In \"turn left at the, uh, second light\", the hesitation may reflect a check rather than a failed search. Monitoring and planning are therefore both sources of hesitation, and they predict different positions. Planning pauses cluster before difficult material. Monitoring pauses cluster after material that needs correction. Clark and Wasow showed that repetitions and restarts follow their own timing regularities, which supports the idea that disfluency is structured rather than random [7].\n\nClark and Fox Tree proposed the most influential communicative account. On their view, uh and um are conventional signals, part of the repertoire speakers use to coordinate with listeners, comparable to words such as well or oh [1]. Uh announces a minor delay, um a major delay, and both announce that the speaker intends to continue. The proposal drew strength from corpus regularities. Um was followed by longer pauses than uh, and the two forms appeared in positions consistent with delay management rather than with articulation breakdown. If the forms were mere noise, their distribution should not respect the size of the coming gap so neatly.\n\nCritics replied that regularity does not prove intention. A longer search may simply produce a longer hesitation, with the nasal in um emerging as the speaker keeps voicing while thinking. On that symptom view, the speaker no more intends um as a signal than a runner intends heavy breathing as a message about distance. The debate is instructive because both sides can be partly right. A behaviour can originate as a symptom and become a signal once listeners learn its predictive value. Blushing began as physiology and still informs observers. The question for English conversation is not whether the first um in history was intended. It is whether present-day speakers and listeners treat the forms as informative, and the evidence says they do [1, 3, 6].\n\nListener-expectation theory supplies the mechanism. Listeners constantly predict upcoming words, using syntax, meaning, frequency and the speaker's habits. A filled pause updates that prediction. It tells the listener that the next item is not the most available one, so attention shifts toward less frequent candidates. Arnold, Fagnano and Tanenhaus showed that disfluency can guide reference resolution, helping listeners consider objects that would otherwise be unlikely referents [8]. Fraundorf and Watson found that a hesitation before a word can improve later memory for the discourse, as if the pause marks the following material as worth encoding [3]. Prediction, attention and memory are thus all touched by a token that lasts a few hundred milliseconds.\n\nBrennan and Schober asked whether listeners compensate for disfluency or are simply disrupted by it [2]. Their results favoured compensation. Listeners adjusted for the delay and were not merely derailed, which implies that the speech-processing system treats hesitation as a known event with known consequences. Fox Tree's earlier work on false starts and repetitions pointed in the same direction, showing that what precedes a word changes how that word is processed [9]. A system built for clean text would treat uh as an unknown word. A system built by conversation treats it as a cue about timing and difficulty.\n\nThe discourse view adds a further layer. Swerts argued that filled pauses mark discourse structure, appearing at boundaries between larger units of talk as well as before hard words [10]. A speaker beginning a new topic or a long explanation may hesitate while organising the whole segment, not while searching for one noun. Position again decides interpretation. A hesitation after a completed clause and before a new direction is doing organisational work. The same sound inside a noun phrase is doing lexical work. Theories that ignore position will average these functions into a misleading middle.\n\nSocial-indexical theory explains the cost side. Listeners do not only decode messages; they evaluate speakers. Fluency is associated with confidence, preparation and status, so hesitation can lower ratings even when content is held constant. Laserna, Seih and Pennebaker found that filler use varies with age, gender and personality, which means listeners may be judging a demographic pattern as much as a planning event [11]. A signal can therefore be informative about the next word and misleading about the speaker's worth. Both effects are real, and policy that recognises only one will misfire.\n\nFinally, the cross-linguistic and developmental evidence warns against treating English forms as universal. Languages differ in their hesitation sounds, and children learn the local forms gradually. Betz and colleagues showed patterned disfluency in German spontaneous speech, with prolongation and filled pauses distributed by syntactic context [12]. The general lesson travels even when the sounds do not. Hesitation is placed, not sprinkled. Any theory of English uh and um must explain placement first and frequency second, because placement is where planning, discourse and social meaning meet.\n\nDuration adds another theoretical dimension. A brief uh inside a phrase and a long um with surrounding silence are different events, even when transcripts spell them alike. Longer hesitation predicts longer following delay and greater following difficulty, which is why the minor and major distinction matters [1]. Prosody matters too. A filled pause can be quiet and rushed, almost swallowed, or loud and stretched, claiming attention. Speakers grade the signal. Listeners grade their response. Any account that treats the token as binary, present or absent, misses the graded information that conversation actually carries.\n\nIndividual differences complicate theory in a productive way. Some speakers hesitate often in every setting, others rarely even under pressure, and the same speaker varies by topic, audience and fatigue [11]. A stable personal baseline means listeners calibrate. The um of a habitually fluent speaker warns strongly. The um of a habitually hesitant speaker warns weakly, because it occurs before easy material too. Expectation is therefore speaker-specific, learned over an interaction and over a relationship. Theory must include calibration, or it will predict identical effects for signals that listeners plainly treat differently."
+    },
+    {
+      "title": "Approach",
+      "text": "This review used a structured selection procedure rather than an exhaustive census. The search covered psycholinguistics, conversation analysis, sociolinguistics and speech technology, because filled pauses sit at the crossing of those fields. Inclusion criteria were threefold. A source had to study English uh or um directly, or study a closely comparable hesitation form with explicit relevance to English. It had to report placement, duration, following-word difficulty, listener response or speaker judgement, since raw frequency alone cannot test the dual account. It also had to be peer reviewed or a recognised scholarly book or proceedings paper, so that claims could be checked against a stable source.\n\nExclusion criteria were equally explicit. Studies of silent pauses with no filled component were excluded unless they compared silence with uh or um. Clinical studies of stuttering were excluded, because a fluency disorder is not the same phenomenon as ordinary planning hesitation, and pooling them would distort both. Opinion pieces about public speaking were excluded as evidence, though the advice they give is discussed as a social fact. Sources that counted fillers without reporting position were retained only for the social-judgement question, where the count itself is what listeners may react to.\n\nThe sample that resulted is deliberately mixed in method. Corpus studies supply distribution: where hesitations occur, how long they last, and what follows them [1, 4, 10]. Listening experiments supply causation: whether adding or removing a hesitation changes recognition, reference resolution or memory [2, 8, 3, 9]. Production experiments supply pressure effects: whether harder naming, longer phrases or competing words increase hesitation [5, 6]. Rating studies supply social cost: whether identical content is judged differently when hesitation is present [11]. No single method can carry the whole argument, so the analysis compares conclusions across methods and treats agreement between independent methods as stronger evidence than any one result.\n\nEach source was coded on the same dimensions. The first dimension was form, distinguishing uh, um, silent pause, repetition, prolongation and restart. The second was position, distinguishing turn-initial, clause-boundary, phrase-internal and pre-repair placements. The third was following difficulty, coded by word frequency, predictability, length or discourse newness where the source reported it. The fourth was outcome, coded as comprehension speed, accuracy, memory, reference choice or speaker rating. Coding by these dimensions prevents a common error in the literature, namely comparing a turn-initial um in conversation with a phrase-internal uh in a naming task as if they were the same event.\n\nThe analysis then asked, for each claim, what pattern would falsify it. If uh and um did not differ in following delay, the minor-major distinction would fail. If listeners gained nothing from hesitation before hard words, the expectation account would fail. If ratings were unchanged when hesitation was inserted into identical content, the social-cost claim would fail. If hesitation were unrelated to following difficulty, the production-pressure claim would fail. Stating falsification conditions in advance keeps the review honest, because a flexible story that fits every outcome explains none of them.\n\nNumbers are reported conservatively. Where studies used different tasks, their effect sizes are not averaged into a single invented figure. Instead, the review reports direction, approximate magnitude and the conditions under which effects appear or vanish. Durations are given in milliseconds where sources supply them. Frequencies are given per hundred words or per minute only with the speech type named, since conversation, lecture, interview and read speech differ sharply. This restraint matters for practice. A teacher who reads that hesitation helps comprehension needs to know whether the help appeared with rare words, new referents or all words, because the classroom consequence differs in each case.\n\nTwo limitations of the approach should be stated plainly. First, most experimental work uses young adult native speakers of American or British English, often university students. Generalisation to older speakers, children, other English varieties and second-language speakers rests on fewer studies, and the discussion flags those gaps rather than filling them with assumption. Second, corpus studies describe what speakers do, not what they intend. Intention is inferred from pattern and from listener response, never observed directly. The dual account is built to survive that limitation, since it requires only that hesitation be predictive and used, not that every speaker plan every um.\n\nThe protocol also required checking each reference against its source, recording authors, year, title and venue, and citing every listed reference in the text. That discipline is not bureaucratic. Hesitation research spans fifty years and several fields, and secondary summaries often simplify the original claim. Clark and Fox Tree are frequently quoted as proving that um is a word like any other, when their argument is subtler [1]. Levelt is quoted on monitoring without the production pipeline that gives monitoring its place [5]. Returning to sources keeps the synthesis answerable to evidence rather than to slogans about fluency.\n\nA worked coding example illustrates the procedure. Suppose a corpus extract contains the sentence \"we need the, um, Allen key from the garage\", spoken during a repair task. Form is coded as um. Position is phrase-internal, before a content noun. Following difficulty is moderate, since the tool name is specific and not predictable from the verb alone. Outcome, if the study measures it, might be whether the listener selects the correct tool or how quickly gaze moves to it. Contrast a turn-initial \"um, maybe not\" in answer to an invitation. Form is again um, but position and likely function differ entirely. Coding forces that difference into the open.\n\nReliability of coding was considered where sources reported it. Hesitation identification sounds trivial until transcripts meet coughs, laughter, overlapping speech and quiet vowels. Acoustic measures help, since filled pauses have characteristic duration and pitch patterns [4]. Even so, boundary cases remain, especially between a lengthened vowel and a filled pause. The review therefore favours conclusions that survive across coding schemes. Delay ordering, difficulty effects and listener benefits appear under varied methods, which makes them unlikely to be artefacts of one transcription convention."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns delay length. Clark and Fox Tree found that um was followed by a longer silent pause than uh, and that the difference held across conversational corpora [1]. Later corpus work confirmed the ordering while adding detail. Shriberg's analysis of disfluency acoustics showed that filled pauses have stable acoustic shapes and durations, with um typically longer than uh, which is hard to reconcile with pure articulatory collapse [4]. A collapse should vary with the sounds around it. A conventional signal should keep its shape. The evidence shows shape stability with contextual variation, exactly what a managed signal would look like.\n\nPosition sharpens the picture. Hesitations cluster before content words, at clause boundaries and at points where a new referent is introduced [6, 10]. They are rarer inside tightly bound units, such as between an auxiliary and a main verb in a routine phrase. That distribution follows planning units. Speakers plan in chunks, and hesitation appears where a new chunk must be assembled. Swerts found filled pauses marking larger discourse boundaries as well, which extends the same logic upward from phrase to topic [10]. The finding that hesitation respects planning boundaries at several levels is strong evidence against the noise view. Noise does not respect boundaries. Planning does.\n\nFollowing difficulty is the third production result. Speakers hesitate more before low-frequency words, before words with many semantic competitors, and before referents that are new to the discourse [8, 6]. Arnold and colleagues showed the listener side of the same coin: when a speaker hesitated, listeners looked toward less typical objects, as if expecting a harder description [8]. Production and comprehension thus mirror each other. The speaker hesitates where selection is hard. The listener, hearing hesitation, widens the set of candidates. That mirror is the core of the dual account, and it appears in independent laboratories with different tasks.\n\nComprehension benefits are real but conditional. Brennan and Schober found that listeners compensated for disfluency rather than being simply disrupted [2]. Fraundorf and Watson found memory benefits, with material after a hesitation remembered better than comparable fluent material [3]. Collard and colleagues reported attention-orienting effects, in which hesitation directed processing resources toward what followed [13]. Yet benefits concentrate where the following word is difficult, new or unexpected. Before an easy, predictable word, a filled pause adds delay without adding information, and listeners gain nothing. The conditional pattern is exactly what an expectation account predicts. A forecast helps when the weather is uncertain. It is redundant on a clear day.\n\nMemory results deserve emphasis because they reach beyond the moment. If hesitation only bought processing time, its effect would end when the delayed word arrived. Fraundorf and Watson showed effects on later recall of the discourse, suggesting that hesitation changes encoding, not just timing [3]. A listener who hears um may treat the next item as important or difficult and store it more deeply. Teachers should notice the implication. A well-placed hesitation before a key term may mark that term for attention, while constant hesitation marks everything and therefore nothing. Signal value depends on contrast with a fluent baseline.\n\nSocial judgement pulls in the opposite direction. Rating studies and correlational work show that frequent fillers are associated with lower perceived competence and confidence, even though filler use also varies with age, gender and personality in ways that have little to do with knowledge [11]. Laserna and colleagues found that younger speakers used more fillers, that women and men differed in which forms they favoured, and that personality traits predicted use [11]. A listener who penalises hesitation may therefore be penalising youth, gender or temperament while believing they are penalising ignorance. That is a fairness problem in interviews, oral examinations and courtrooms, where fluency impressions can decide outcomes.\n\nThe tension between comprehension gain and social cost explains much practical confusion. Advice to eliminate um is not baseless; it responds to real rating penalties. Advice to relax about um is not baseless either; it responds to real listener benefits and to the impossibility of planning complex speech without waiting. The dual account resolves the tension by shifting attention from count to placement. Hesitation before a hard word, at a boundary, or while repairing an error is defensible and often helpful. Hesitation before every easy word, inside routine phrases, or as a habitual turn opener signals overload or habit and earns its penalty. Training should target the second pattern and leave the first alone.\n\nSecond-language speech makes the placement point vivid. Learners hesitate where native speakers also hesitate, before rare words and new topics, and additionally where grammar or pronunciation must be assembled under pressure. Assessing learners by raw filler count punishes them twice, once for the planning every speaker does and once for the extra planning their task requires. A fairer assessment asks whether hesitation is placed at planning boundaries and whether the speaker recovers and completes the message. Recovery is a skill. A learner who says \"the, um, receipt\" and continues has managed waiting successfully. A learner who abandons the sentence has not, whatever the filler count.\n\nSpeech technology faces a parallel choice. Automatic transcription often deletes filled pauses, producing clean text that misrepresents timing and certainty. For a meeting record, deletion may be harmless. For medical, legal or research transcripts, deletion destroys evidence about difficulty, doubt and repair. Systems that keep uh and um, with timestamps, preserve information that later analysis may need. Voice assistants face the reverse problem. A synthetic voice that never hesitates sounds fluent but may rush past hard content, while one that inserts um randomly sounds uncertain without gaining the placement benefits. The evidence suggests modelling hesitation by following difficulty, as human speakers do, rather than sprinkling it for realism.\n\nAge and change add a final caution. Filler forms and frequencies shift across generations, and forms such as like compete with um in some functions among younger speakers [11]. A norm drawn from one cohort will misjudge another. The stable finding across cohorts is not a particular rate. It is the relationship between hesitation, difficulty and listener expectation. Rates drift. Relationships persist. Research and policy should therefore anchor on relationships, which generalise, rather than on counts, which date quickly and punish difference.\n\nSeveral open questions remain. The intention question is unresolved in its strong form, and may be unresolvable token by token. The boundary between filled pause and discourse marker is fuzzy at turn beginnings, where um can soften, claim the floor or signal reluctance. Cross-variety work on English beyond the major native varieties is thin. Each gap is a reason for more study, not for returning to the defect view, which the existing evidence already contradicts. A phenomenon that predicts difficulty, guides reference, improves memory and marks discourse structure is not noise, whatever else it also is.\n\nInteractional consequences extend beyond comprehension scores. A filled pause can invite help. When a speaker searches audibly for a name, listeners often supply candidates, turning private planning into joint work. That invitation can build solidarity, showing that the speaker trusts the listener to collaborate. It can also threaten face, if the supplied word implies the speaker should have known it. Skilled conversationalists judge the moment. The same hesitation that invites a spouse to finish a sentence may invite a rival to seize the floor. Function depends on relationship, not only on acoustics.\n\nMeetings and classrooms show institutional versions of the same dynamics. A chair who hesitates before announcing a decision signals that wording is being chosen with care, and experienced participants listen harder. A student who hesitates before answering may be thinking, translating, or fearing error, and a teacher who waits a few seconds often receives a better answer than one who supplies it instantly. Wait time research in education points in this direction generally. Filled pauses make thinking audible, and audible thinking can earn time that silence might not, because silence risks being read as having nothing to say.\n\nClinical and legal settings raise the stakes further. Patients hesitating before describing symptoms may be searching for vocabulary, managing embarrassment or deciding how much to disclose. A clinician who treats every hesitation as evasion will misread the encounter. Witnesses hesitating under cross-examination may be recalling, qualifying or resisting a misleading question. Courts that reward fluency alone reward rehearsal. None of this means hesitation proves honesty. It means hesitation is ambiguous evidence, and ambiguous evidence should trigger better questions rather than instant verdicts about character.\n\nA final practical domain is presentation training. Coaches often count fillers and set targets near zero, producing speakers who replace um with silence, throat clearing or rushed speech. The evidence reviewed here suggests a different drill. Record a talk, mark each hesitation by position, and keep those at boundaries and before hard terms. Work only on habitual hesitation before easy material and on recovery after hesitation. The goal is a speaker whose waiting is legible. Audiences forgive legible thinking. They penalise apparent drift, and the difference lies in placement and recovery rather than in an absolute count."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this review was to ask what filled pauses uh and um do in English conversation, and whether listeners treat them as noise, planning signals or social information. The method compared corpus descriptions, listening experiments and production studies, separating duration, position and form from the difficulty of following words. The results show a consistent pattern across those methods. Speakers place uh before shorter delays and um before longer ones. Listeners use both forms to predict upcoming difficulty. A hesitation can speed recognition of a hard word and improve memory for what follows, while the same token lowers judgement of a confident, competent speaker. Comprehension gain and social cost therefore coexist in one behaviour.\n\nThe conclusion is that filled pauses are managed waiting. Production pressure creates the signal, because planning sometimes lags behind articulation. Listener expectation gives the signal value, because a community learns that hesitation forecasts difficulty. This dual account is the contribution of the review, and it replaces the simple error view that still governs much teaching, assessment and speech technology. A novel consequence follows. Hesitation should be measured by placement and consequence, not by raw count alone. Placement at planning boundaries, before difficult words and during repair is functional. Habitual hesitation before easy material is the pattern that training should address.\n\nFor teaching and assessment, the practical message is precision rather than prohibition. Learners and candidates should practise recovering from hesitation, completing the message, and placing waiting where planning genuinely occurs. Assessors should separate message success from filler frequency and should remember that age, gender, personality and task difficulty all move the count. For speech technology, transcripts should preserve filled pauses where timing and certainty matter, and synthetic voices should model hesitation by following difficulty instead of inserting it at random. Each recommendation follows from the same evidence: the signal helps when it forecasts, and harms when it merely accumulates.\n\nLimits remain. Most experiments study young native speakers, intention cannot be observed directly, and turn-initial um blends planning with social softening in ways current coding only partly captures. Future work should follow hesitation across English varieties, across the lifespan and into second-language interaction, always coding position and following difficulty. Those limits qualify the account without overturning it. Uh and um are small sounds with a large job. They hold the turn, forecast difficulty, guide attention and expose the speaker to judgement, all in a few hundred milliseconds. English conversation would not be cleaner without them. It would be less informative, and its waiting would be harder to read.\n\nOne sentence can carry the whole argument. When a speaker says um before a hard word, planning pressure and listener expectation meet in a single audible event, and conversation proceeds more smoothly because the waiting was announced rather than hidden. Judging that event requires knowing its position, its duration and what followed it. Counting it in isolation tells us almost nothing. The research tradition from monitoring theory to listener experiments converges on that modest but consequential point, and practice in classrooms, interviews and software design should converge on it too."
+    }
+  ],
+  "slug": "filled-pauses-uh-um-planning-signal-english-conversation-listening",
+  "tables": [
+    {
+      "caption": "Table 1. Filled pause placements and their dominant functions in English conversation",
+      "rows": [
+        [
+          "Placement",
+          "Typical source",
+          "Listener reading"
+        ],
+        [
+          "Before content word",
+          "Lexical search",
+          "Hard or new word coming"
+        ],
+        [
+          "Clause boundary",
+          "Chunk planning",
+          "New segment being organised"
+        ],
+        [
+          "Turn beginning",
+          "Formulation or softening",
+          "Answer being prepared"
+        ],
+        [
+          "After error",
+          "Monitoring and repair",
+          "Correction coming"
+        ],
+        [
+          "Before new referent",
+          "Referent selection",
+          "Unusual candidate possible"
+        ]
+      ],
+      "source": "Synthesis of cited studies [1, 8, 6, 10]"
+    },
+    {
+      "caption": "Table 2. Conditions that strengthen or weaken the value of a filled pause",
+      "rows": [
+        [
+          "Condition",
+          "Comprehension effect",
+          "Social effect"
+        ],
+        [
+          "Hard following word",
+          "Helps prediction and memory",
+          "Small penalty"
+        ],
+        [
+          "Easy following word",
+          "No gain, only delay",
+          "Larger penalty"
+        ],
+        [
+          "Boundary placement",
+          "Marks structure",
+          "Reads as thoughtful"
+        ],
+        [
+          "Habitual high rate",
+          "Signal contrast lost",
+          "Competence ratings fall"
+        ],
+        [
+          "Successful recovery",
+          "Message completed",
+          "Penalty reduced"
+        ]
+      ],
+      "source": "Synthesis of cited studies [2, 3, 11, 13]"
+    }
+  ],
+  "title": "Uh, um and the work of waiting: filled pauses as planning signals in English conversation"
+}
