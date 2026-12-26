@@ -1,43 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "world-englishes-varieties-teaching",
-      "title": "World Englishes in the Classroom: Varieties, Standards and Listening Breadth",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:02:00Z",
-      "published_long": "21 December 2026, 13:02 UTC (GMT)",
-      "abstract": "The aim here is practical and theoretical at once: to clarify world englishes in the lesson varieties standards and listening breadth for teachers, assessors and researchers, provided feedback arrives soon enough. At stake is the family of nativised Englishes in places such as India, Nigeria, Singapore and the Caribbean, each with local norms, together with the boundary that separates it from a single standard variety, which examinations reward but global communication exceeds in learner performance. In delayed testing, this review approach weighs competing explanations and lesson data, foregrounding code-mixing in multilingual cities and choosing productive and receptive targets. Examine Indian English vocabulary for local institutions: a concise utterance that nonetheless demands grammatical, social and strategic decisions simultaneously, and the effect grows with repetition. Across studies, results favour noticing in rich input, meaningful production and feedback timed close to the attempt, a point teachers ignore at their peril. Findings on development counsel patience, since accuracy, fluency and complexity rarely advance in step together. Programmes in teacher education and listening curricula in multilingual societies should therefore distribute effort on World Englishes across weeks, with testing mirroring actual conditions of use. In conclusion, the framework offered here contributes a shared language for planning, teaching and evaluating World Englishes.",
-      "keywords": [
-        "World Englishes",
-        "varieties",
-        "standard English",
-        "listening",
-        "sociolinguistics"
-      ],
-      "code": "de8m0w8gd2gl"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "workplace-safety-instructions-and-warning-signs.json",
-      "reasons": [
-        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: workplace-safety-instructions-and-warning-signs | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93952,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-de8m0w8gd2gl"
-  ]
+  "code_check": []
 }
