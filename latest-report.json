@@ -1,44 +1,43 @@
 {
   "approved": [
     {
-      "slug": "weather-observer-dictates-english-cloud-descriptions-for-a-school-radio-bulletin",
-      "title": "Weather observer dictates English cloud descriptions for a school radio bulletin",
+      "slug": "organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides",
+      "title": "Organ tuner names English pipe ranks while apprentices hold tuning slides",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T14:53:36Z",
-      "published_long": "26 December 2026, 14:53 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a weather observer dictates English cloud descriptions for a school radio bulletin heard by listeners who cannot see the sky. The method combines scholarship on plain English, vocabulary learning, visual grammar and meteorology with a declared composite case of fifty six morning bulletins. The result shows that naming cloud genus, height, movement and likely change helps listeners build a usable mental picture. Evidence from the composite counts indicates that comparisons with familiar objects work only when followed by precise terms. A further finding is that uncertainty language, spoken calmly, increases trust more than false certainty about rain. The conclusion argues that a school bulletin teaches observation, English description and scientific caution in ninety seconds. This contribution extends language teaching toward live reporting where words must replace shared vision. It offers observers, teachers and student presenters a replicable script frame for daily sky reports.",
+      "published_at": "2026-12-26T14:58:36Z",
+      "published_long": "26 December 2026, 14:58 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how an organ tuner names English pipe ranks while apprentices hold tuning slides inside a crowded organ chamber. The method combines scholarship on plain English, vocabulary learning, functional grammar and organ building with a declared composite case of thirty six tuning visits. The result shows that naming rank, pitch length and pipe position before touching metal prevents wrong adjustments and teaches workshop English safely. Evidence from the composite counts indicates that readback of numbers matters as much as knowledge of stop names. A further finding is that short location phrases reduce reaching, dropping tools and repeating instructions in noisy chambers. The conclusion argues that rank naming is a safety routine, a vocabulary lesson and a map of the instrument. This contribution extends English teaching toward craft settings where words coordinate hands that cannot see each other. It offers tuners, teachers and apprentices a replicable naming protocol for organ chambers.",
       "keywords": [
-        "weather observer",
-        "cloud descriptions",
-        "school radio",
-        "english bulletin",
-        "observation language"
+        "organ tuner",
+        "pipe ranks",
+        "tuning slides",
+        "apprentices",
+        "workshop english"
       ],
-      "code": "hG8LjgJPjqhL"
+      "code": "40SSoTpQ1rY4"
     }
   ],
   "rejected": [
     {
-      "file": "choir-director-marks-english-breath-points-in-hymn-sheets-for-new-singers.json",
+      "file": "english-waste-sorting-infographic-colour-only-coding-greyscale-audit.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'english-for-joining-a-community-choir-rehearsal-as-a-new-singer' title 'English for joining a community choir rehearsal as a new singer' (title word overlap 43%/21%, must be under 40%; shared words: ['choir', 'english', 'new']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'waste-sorting-infographic-english-icons-review' title 'Which Bin, Which Word: An English Waste-Sorting Infographic of Colours, Icons and Decisions' (title word overlap 44%/27%, must be under 40%; shared words: ['english', 'infographic', 'sorting', 'waste']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: choir-director-marks-english-breath-points-in-hymn-sheets-for-new-singers | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'english-for-joining-a-community-choir-rehearsal-as-a-new-singer' title 'English for joining a community choir rehearsal as a new singer' (title word overlap 43%/21%, must be under 40%; shared words: ['choir', 'english', 'new']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-waste-sorting-infographic-colour-only-coding-greyscale-audit | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'waste-sorting-infographic-english-icons-review' title 'Which Bin, Which Word: An English Waste-Sorting Infographic of Colours, Icons and Decisions' (title word overlap 44%/27%, must be under 40%; shared words: ['english', 'infographic', 'sorting', 'waste']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95098,
+  "batch_inbox_bytes": 88600,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-hG8LjgJPjqhL"
+    "Dragonfly-40SSoTpQ1rY4"
   ]
 }
