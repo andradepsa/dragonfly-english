@@ -1,35 +1,93 @@
 {
   "approved": [
     {
-      "slug": "english-either-neither-agreement-alternatives-choices",
-      "title": "English Either and Neither for Agreement Alternatives and Choices",
+      "slug": "extraposition-dummy-it-clausal-subject-weight-english",
+      "title": "Extraposition and dummy it: clausal subjects, weight and evaluation in English",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:40:00Z",
-      "published_long": "24 December 2026, 21:40 UTC (GMT)",
-      "abstract": "Learners say Neither of them do not know and Either answer are correct, because either and neither pair with singular verbs, or and nor partners, and negative meaning without extra negation. The objective of this review is to explain how either and neither express alternatives, agreement and negative choice in English and how instruction should respond. The method synthesises grammatical description, conversation research and classroom studies, comparing choice dialogues, agreement responses and error correction across proficiency levels. The result shows that learners stabilise the system when verb agreement, partner conjunctions and short agreement answers are taught as one network. The conclusion is that instruction should practise either or, neither nor and me neither responses together in spoken choices. This novel framework contributes a network-first route from agreement errors to confident choice language. Attention to singular verb agreement, either or pairing and neither nor pairing helps intermediate learners avoid adding not after neither while pursuing accurate alternative expression and clear singular agreement across grammar workshops and comparable settings, where agreement accuracy rates provide visible evidence of progress over time.",
+      "published_at": "2026-12-26T19:40:00Z",
+      "published_long": "26 December 2026, 19:40 UTC (GMT)",
+      "abstract": "Objective: this review explains when English places a clause in subject position and when it extraposes the clause after dummy it. Method: constructed minimal pairs vary clause length, predicate class, givenness and clause type, and the judgements are compared with descriptive, processing and corpus accounts. Result: extraposition is favoured by heavy clauses, new propositions and evaluative predicates, and is obligatory with verbs such as seem, appear and happen. Clausal subjects remain apt when the proposition is the established topic, especially in legal and philosophical prose. Infinitival subjects are largely formal or aphoristic, while wh-clauses allow both orders more freely. Conclusion: anticipatory it is a precise packaging device, not a vague pronoun, and its use should be judged by weight, topic and predicate class. The review also treats object extraposition, academic framing formulas, journalistic attribution and paragraph position. Practical diagnostics are proposed for teaching, editing and revision. Object extraposition, stance adverbs and modal layering are also compared in detail.",
       "keywords": [
-        "either",
-        "neither",
-        "agreement",
-        "alternatives",
-        "choices"
+        "extraposition",
+        "dummy it",
+        "clausal subject",
+        "end-weight",
+        "evaluation"
       ],
-      "code": "V15kDV8lRmzH"
+      "code": "BdvQOIEmxxtW"
+    },
+    {
+      "slug": "group-genitive-possessive-clitic-phrasal-scope-english",
+      "title": "The group genitive: possessive clitic, phrasal scope and genitive choice in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:40:00Z",
+      "published_long": "26 December 2026, 19:40 UTC (GMT)",
+      "abstract": "Objective: this review explains how the English possessive ending takes scope over a whole possessor phrase in group genitives such as the man next door's dog. Method: constructed minimal sets vary possessor length, animacy, coordination and definiteness, and s-genitives are compared with of-genitives against descriptive and corpus accounts. Result: the ending behaves as a phrasal clitic whose acceptability falls as possessor phrases grow longer or end awkwardly. Animacy, weight, topicality and register jointly govern genitive choice, while classifying and double genitives resist simple substitution. Conclusion: blanket bans on group and inanimate genitives misdescribe modern English, and editors should judge scope clarity, distance and meaning change instead. The review also treats kinship and authorship genitives, institutional and place possessors, measure genitives and headline compression. Practical diagnostics are proposed for teaching, editing and legal drafting. Nested possessives, temporal anchors, kinship and authorship relations are also compared, with attention to ambiguity under substitution and to headline compression.",
+      "keywords": [
+        "group genitive",
+        "possessive clitic",
+        "phrasal scope",
+        "of-genitive",
+        "animacy"
+      ],
+      "code": "jOq5Dzsky6KT"
+    },
+    {
+      "slug": "locative-inversion-presentational-verb-class-english-word-order",
+      "title": "Locative inversion in English: presentational verbs, scene setting and subject placement",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:51:00Z",
+      "published_long": "26 December 2026, 19:51 UTC (GMT)",
+      "abstract": "Objective: this review explains English locative inversion, as in Into the hall walked a tall stranger, and asks why a fronted place phrase can precede the verb while the subject follows it. Method: constructed minimal sets vary verb class, definiteness, pronoun status, auxiliary choice, negation and preceding discourse, and the judgements are compared with descriptive grammar, information-structure research and construction-based accounts. Result: inversion is strongest with unaccusative verbs of motion, appearance and posture, a scene-setting locative that hearers can recover, and a postverbal subject presented as new or newly relevant. Transitive verbs, agentive manner verbs used transitively, weak pronouns and ordinary negation sharply reduce acceptability, whereas heavy subjects and narrative sequencing improve it. Conclusion: locative inversion is not free word-order variation or mere literary decoration. It is a presentational device that anchors a scene first and then introduces the participant who occupies or enters that scene. The contribution is a practical diagnostic sequence for teaching, editing and translation, separating true inversion from topicalisation, quotative inversion and negative inversion. Verb class, information status and discourse sequence must be judged together, because no single factor predicts every example.",
+      "keywords": [
+        "locative inversion",
+        "presentational construction",
+        "unaccusative verb",
+        "information structure",
+        "English word order"
+      ],
+      "code": "LvoiXxLa8jrW"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "english-future-perfect-continuous-duration-deadlines-timelines.json",
+      "reasons": [
+        "theme already published or too similar to published 'future-forms-will-going-to-english' title 'English Future Forms: Will, Going To, Present Continuous and the Future Perfect' (title word overlap 57%/36%, must be under 40%; shared words: ['continuous', 'english', 'future', 'perfect']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'future-perfect-timelines-in-a-bridge-restoration-project-briefing-in-english' title 'Future perfect timelines in a bridge restoration project briefing in English' (title word overlap 57%/36%, must be under 40%; shared words: ['english', 'future', 'perfect', 'timelines']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-future-perfect-continuous-duration-deadlines-timelines | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'future-forms-will-going-to-english' title 'English Future Forms: Will, Going To, Present Continuous and the Future Perfect' (title word overlap 57%/36%, must be under 40%; shared words: ['continuous', 'english', 'future', 'perfect']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'future-perfect-timelines-in-a-bridge-restoration-project-briefing-in-english' title 'Future perfect timelines in a bridge restoration project briefing in English' (title word overlap 57%/36%, must be under 40%; shared words: ['english', 'future', 'perfect', 'timelines']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-so-such-result-clauses-degree-consequence.json",
+      "reasons": [
+        "theme already published or too similar to published 'result-clauses-with-so-that-in-recipes-for-preserving-autumn-plums' title 'Result clauses with so that in recipes for preserving autumn plums' (title word overlap 43%/25%, must be under 40%; shared words: ['clauses', 'result', 'so']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-so-such-result-clauses-degree-consequence | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'result-clauses-with-so-that-in-recipes-for-preserving-autumn-plums' title 'Result clauses with so that in recipes for preserving autumn plums' (title word overlap 43%/25%, must be under 40%; shared words: ['clauses', 'result', 'so']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 53804,
+  "batch_inbox_bytes": 238043,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-V15kDV8lRmzH"
+    "Dragonfly-BdvQOIEmxxtW",
+    "Dragonfly-jOq5Dzsky6KT",
+    "Dragonfly-LvoiXxLa8jrW"
   ]
 }
