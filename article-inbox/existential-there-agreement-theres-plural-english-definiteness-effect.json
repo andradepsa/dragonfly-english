@@ -1,0 +1,236 @@
+{
+  "abstract": "Objective: this study asks why English speakers say there is a book, there are books, and very often there's books, and what those choices reveal about agreement and information structure. The aim is to separate three issues that usage guides merge: the grammar of the existential construction, the definiteness restriction on the noun phrase that follows, and the social evaluation of contracted there's with a plural. Method: the analysis synthesises semantic, syntactic and variationist research, coding each finding by verb form, number of the following noun phrase, definiteness, tense and register. Constructed examples serve only as diagnostics for grammatical contrasts. Results: the evidence shows that existential there presents a referent as new or noteworthy, which explains why definite noun phrases are restricted but not impossible. Agreement is variable because the verb precedes the noun phrase that controls it, and the contracted form there's has become a partly fixed presentational chunk, especially in speech. Conclusion: there's with a plural is therefore a systematic feature of spoken English rather than a random error, although formal writing still expects full agreement. Therefore teaching should present the construction as a presentational device with conditions on definiteness, agreement and register.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Syntax",
+    "Semantics",
+    "English grammar"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the study, coded the published evidence, analysed the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All evidence discussed is from the cited published sources; no new dataset was generated.",
+    "ethics": "No human participants or animals were involved; this is a synthesis of published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "P(\\mathrm{there's}+\\mathrm{plural}) = f(\\mathrm{contraction},\\ \\mathrm{tense},\\ \\mathrm{register},\\ \\mathrm{monitoring})",
+    "\\mathrm{Acceptability} = \\mathrm{presentation} - \\mathrm{familiarity\\ of\\ pivot}"
+  ],
+  "keywords": [
+    "existential there",
+    "subject-verb agreement",
+    "definiteness effect",
+    "there's",
+    "information structure",
+    "English grammar"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:07:00Z",
+  "references": [
+    {
+      "authors": "Breivik, Leiv Egil",
+      "database": "linguistic society of america",
+      "doi": "10.2307/413679",
+      "source": "Language",
+      "title": "On the interpretation of existential there",
+      "year": 1981
+    },
+    {
+      "authors": "Milsark, Gary L.",
+      "database": "linguistic analysis",
+      "source": "Linguistic Analysis",
+      "title": "Toward an explanation of certain peculiarities of the existential construction in English",
+      "url": "https://www.linguisticanalysis.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Meechan, Marjory; Foley, Michele",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0954394500001542",
+      "source": "Language Variation and Change",
+      "title": "On resolving disagreement: Linguistic theory and variation — there's bridges",
+      "year": 1994
+    },
+    {
+      "authors": "McNally, Louise",
+      "database": "taylor francis",
+      "source": "Garland Publishing",
+      "title": "A Semantics for the English Existential Construction",
+      "url": "https://www.routledge.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Abbott, Barbara",
+      "database": "elsevier",
+      "doi": "10.1016/0378-2166(93)90071-R",
+      "source": "Journal of Pragmatics",
+      "title": "A pragmatic account of the definiteness effect in existential sentences",
+      "year": 1993
+    },
+    {
+      "authors": "Ward, Gregory; Birner, Betty",
+      "database": "linguistic society of america",
+      "doi": "10.2307/415744",
+      "source": "Language",
+      "title": "Definiteness and the English existential",
+      "year": 1995
+    },
+    {
+      "authors": "Francez, Itamar",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780199296859.001.0001",
+      "source": "Oxford University Press",
+      "title": "Existential Propositions: Semantics and Pragmatics",
+      "year": 2007
+    },
+    {
+      "authors": "Coppock, Elizabeth; Beaver, David",
+      "database": "springer",
+      "doi": "10.1007/s10988-015-9178-4",
+      "source": "Linguistics and Philosophy",
+      "title": "Definiteness and determinacy",
+      "year": 2015
+    },
+    {
+      "authors": "Schütze, Carson T.",
+      "database": "mit press",
+      "doi": "10.1162/002438999554162",
+      "source": "Linguistic Inquiry",
+      "title": "English expletive constructions are not infected",
+      "year": 1999
+    },
+    {
+      "authors": "Sobin, Nicholas",
+      "database": "mit press",
+      "source": "Linguistic Inquiry",
+      "title": "Agreement, default rules, and grammatical viruses",
+      "url": "https://direct.mit.edu/ling",
+      "year": 1997
+    },
+    {
+      "authors": "Hazen, Kirk",
+      "database": "sage journals",
+      "doi": "10.1177/00754240022004889",
+      "source": "Journal of English Linguistics",
+      "title": "Subject-verb concord in a post-insular dialect: The gradual persistence of dialect patterning",
+      "year": 2000
+    },
+    {
+      "authors": "Tagliamonte, Sali",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0954394500001281",
+      "source": "Language Variation and Change",
+      "title": "Was/were variation across the generations: View from the city of York",
+      "year": 1998
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "There is a book on the table. There are books on the table. There's books on the table. The three sentences present the same scene, yet usage guides treat them very differently. The first two are models of correct agreement. The third is corrected in classrooms and edited out of formal prose, even though fluent speakers produce it constantly in conversation. That contrast raises a genuine grammatical question. Why does agreement become unstable exactly here, in one of the most common constructions in English, and what does the instability reveal about how the construction works?\n\nExistential there is not the locative word in put it there. It is a dummy element that fills the subject position so that the real, meaningful noun phrase can appear after the verb. Breivik's classic analysis examined how such sentences are interpreted and why the postverbal noun phrase carries the informational weight [1]. The construction exists to present something: to introduce a referent into the discourse, announce its existence, or draw attention to it. A speaker who begins with there is postpones the main noun phrase to a position where new information naturally belongs, at the end of the clause.\n\nThat presentational function explains the construction's most famous restriction. There is a man at the door is natural, while there is the man at the door is odd unless a special context rescues it. Milsark identified the peculiarities of the existential construction, including this resistance to definite noun phrases [2]. The restriction is known as the definiteness effect. It is not a ban on particular words. It follows from the job of the construction. Presenting something as new clashes with a definite noun phrase, which signals that the referent is already known. The clash can be overridden when the definite phrase is being listed, reminded or contrasted, which shows that the restriction is pragmatic as well as grammatical.\n\nAgreement is the second puzzle. In an ordinary clause, the subject precedes the verb and controls its number: the books are here. In the existential, the verb comes before the noun phrase that determines number. The speaker must choose is or are before reaching books. In speech, planning runs ahead of articulation, and the contracted form there's is ready-made. Meechan and Foley studied this disagreement between theory and variation, showing that there's with a plural follows patterns rather than occurring at random [3]. The variation is conditioned by contraction, tense, register and the structure of what follows.\n\nSocial evaluation is the third layer. There's books is stigmatised in formal writing, and learners are taught to avoid it. Yet the same speakers who correct it in an essay may say it without noticing in conversation. That split is not hypocrisy. It reflects two registers with different norms, and a construction whose spoken form has partly fossilised. A description that only states the formal rule leaves learners unable to parse ordinary speech. A description that only celebrates the spoken form leaves them unprepared for examinations and formal prose. Both norms need to be taught, with their conditions.\n\nThis article separates three claims. The first is functional: existential there presents a referent as new or noteworthy. The second is grammatical: definiteness and agreement in the construction follow from that function plus the verb-before-noun-phrase order. The third is evaluative: there's with a plural is an error to be eliminated. The first two claims are strongly supported. The third is true only within a specified register, and stating it without that qualification misdescribes the language.\n\nThree research questions organise the synthesis. First, what exactly does the definiteness effect prohibit, and when do definite noun phrases become acceptable after there is? Second, which conditions favour there's with a plural over there are, and are those conditions systematic? Third, how should teachers and editors handle a construction whose spoken and written norms diverge? The answers produce a practical rule: present new referents with there, respect the definiteness tendency and its exceptions, agree fully in formal writing, and recognise contracted there's as a normal presentational chunk in speech.\n\nEveryday announcements rely on the construction so heavily that its absence would be conspicuous. There is a problem, there are two options, there's someone at the door: each sentence presents its main noun phrase as news. Rewriting them without there forces the news into subject position, where English expects established topics. A problem is, two options are, someone is at the door all sound like continuations rather than openings. The existential is therefore a discourse-opening device. It tells the hearer that a new entity is being placed on the table, literally or figuratively, and that more will be said about it.\n\nLearners meet the construction early, usually as a vocabulary pattern for describing rooms and pictures. There is a window, there are three chairs. That early presentation is useful but incomplete. It hides the definiteness restriction, because picture description naturally uses indefinite pivots. It hides agreement variation, because classroom models use full forms. Learners later discover both complications in the wild and may conclude that native speakers break their own rules. A fuller initial description, revisited at higher levels, prevents that conclusion. The pattern they learned was the formal, presentational core of a wider system.\n\nThe construction also intersects with negation and questioning in instructive ways. There is no solution, there aren't any chairs and is there a doctor here all preserve the presentational structure under polarity and mood changes. The pivot remains after the verb, and the definiteness tendency remains visible: is there the doctor here asks about a specific known doctor, a different question from is there a doctor here. These paradigms show that the existential is a clause type, not a memorised phrase. Its properties travel together across negation, questions and tense.\n\nFinally, the construction is a test case for how grammar should handle variation. A categorical grammar must either generate there's books or rule it out. Generating it everywhere ignores formal norms. Ruling it out everywhere brands most conversation ungrammatical. A conditional grammar, sensitive to contraction, tense and register, describes what speakers actually control. The existential thus raises a methodological question beyond its own facts. It asks whether grammatical description should model the monitored written norm alone, or the full repertoire that speakers demonstrably command.\n\nThe contribution of this article is to extend the separate literatures with a new framework that joins presentation, definiteness and agreement in one conditional account. That joining is the novel step. Semantic work explains why definite pivots clash with presentation, syntactic work debates why the verb agrees with a following noun phrase, and variationist work measures where agreement fails. Read separately, each literature leaves the others' facts as anomalies. Read together, the anomalies become predictions. The verb wobbles because presentation pushes its controller to the right, and the definite pivot clashes because presentation promises newness. One device explains both."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Semantic accounts begin from the idea that existential sentences assert the existence or presence of something in a context. McNally developed a semantics for the English existential construction in which the postverbal noun phrase is interpreted against a coda, the phrase that locates or situates it [4]. In there is a book on the table, the coda on the table supplies the domain in which the book's presence is asserted. Without any coda or context, there is a book feels incomplete, because existence is always existence somewhere or in some situation. The construction is thus relational, not a mere announcement of a noun.\n\nThe definiteness effect received competing explanations. Abbott proposed a pragmatic account: definite noun phrases presuppose a familiar referent, while the existential presents its referent as new, so the combination is infelicitous unless the context reframes it [5]. Ward and Birner argued from discourse function that definite noun phrases do occur in existentials when they represent hearer-new information or appear in list-like contexts [6]. The two accounts converge on a key point. The restriction tracks information status, not the definite article itself. A definite phrase that is new to the hearer, or that is being enumerated, can be presented existentially without oddity.\n\nFrancez reframed the semantics around existential propositions and the distinction between the pivot noun phrase and the coda [7]. Coppock and Beaver later separated definiteness from determinacy, showing that some apparently definite pivots are acceptable because they do not determine a unique familiar referent in the relevant way [8]. These refinements matter for teaching. The simple rule never use the after there is fails on ordinary sentences such as there is the question of cost to consider, or there are the usual delays. A better rule refers to familiarity and presentation. The construction resists pivots that are both definite and already established in the discourse.\n\nSyntactic accounts focus on agreement. If there is a dummy subject, why does the verb agree with the following noun phrase at all in there are books? Schütze argued that English expletive constructions show agreement patterns that challenge simple theories of subjecthood [9]. Sobin proposed that some agreement patterns arise from grammatical viruses, learned rules that operate outside the core grammar [10]. The debate matters because there's books sits at its centre. If agreement with the pivot is core grammar, the plural use is a performance slip. If the contracted form is a stored chunk, the plural use is a competing grammatical option in speech.\n\nVariationist research supplies the distributional facts. Meechan and Foley showed that there's with a plural is patterned by linguistic and social factors rather than random [3]. Hazen examined subject-verb concord in a dialect setting and found gradual, structured persistence of nonstandard patterns [11]. Tagliamonte's work on was and were variation across generations illustrates how agreement variables can be stable, structured and socially meaningful over long periods [12]. Agreement variation, in other words, is a normal object of grammatical description. It is not automatically evidence of carelessness.\n\nInformation structure ties the threads together. English prefers to place new, heavy information late in the clause and given, light information early. The existential is a device for obeying that preference when the subject itself is new. Instead of beginning with an unfamiliar noun phrase, the speaker begins with there and the verb, then presents the new referent in final position. The definiteness effect, the presentational meaning and the agreement instability all follow from this arrangement. The pivot is late because it is new; the verb is early because the pivot is late; agreement is unstable because the verb must be chosen before the pivot is reached.\n\nContraction completes the theoretical picture. There's is a single, frequent chunk, stored and retrieved as a unit. Chunks resist internal adjustment, which is why there's books survives even among speakers who would never say the books is here. In the ordinary clause, the plural subject is heard before the verb, so agreement is easy to monitor. In the existential, the chunk is launched before the plural pivot arrives. The theory therefore predicts an asymmetry: non-agreement should concentrate in contracted present-tense existentials, and should be rarer with full forms, in past tense, and in monitored writing. That prediction is testable against the variationist record.\n\nCross-linguistic comparison sharpens the English picture. Many languages present new referents with a dedicated existential or presentational construction, often with a dummy element or a special verb form. The recurrence of the device suggests a general discourse need: introducing referents without presupposing them. English is unusual mainly in how visibly its agreement system strains under the arrangement. Languages with richer agreement, or with no agreement, hide the strain. English, with its single present-tense number contrast in is and are, exposes it in the most frequent possible place.\n\nThe pivot and coda distinction also explains a family of related sentences. There is a book missing, there is a man waiting outside and there are students who disagree all present a pivot and then characterise it. The characterising material behaves like a coda, situating the pivot in a state or event. Such sentences are the natural way to introduce a referent and immediately say what matters about it. They also show why the pivot resists definiteness. A referent being introduced and characterised in the same breath cannot already be established. Form, meaning and discourse function align.\n\nQuantified pivots test the definiteness account from another angle. There are many reasons, there is little time and there are no exceptions are all natural, although their pivots are neither simple indefinites nor definites. What they share is that they do not pick out a familiar individual. They quantify over a domain that the coda or context supplies. Semantic accounts that separate definiteness from determinacy handle these cases by asking whether the pivot determines a unique familiar referent [8]. Where it does not, presentation succeeds. The restriction is thus semantic and pragmatic at its core, with morphology as an imperfect signal.\n\nAgreement theory must also explain why the pivot controls the verb at all. If there were a true subject, the verb would always be singular, as it is with dummy it in it is raining. Instead, careful English agrees with the pivot: there are books. The construction therefore treats the pivot as a logical subject displaced to the right. Variation arises because displacement separates the controller from the verb and because a contracted chunk offers a shortcut. Theory that recognises both the logical subject and the shortcut predicts the full pattern: agreement as the monitored norm, non-agreement as the speech shortcut, and proximity effects with conjoined pivots.\n\nDiscourse grammar adds the notion of grounding. A referent must be grounded, introduced and made available, before it can be tracked with pronouns and definite descriptions. The existential is one of English's main grounding devices. There was a man, and he was carrying a bag: the first clause grounds the man, the second tracks him. Using a definite pivot in the grounding clause reverses the order, asking the hearer to track what has not yet been grounded. That reversal is the definiteness effect in discourse terms. It also explains the exceptions, because a listed or reminded referent is already grounded by the list or the reminder itself."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a structured synthesis of semantic, syntactic and variationist research, with constructed examples used only as diagnostics. No new corpus was collected and no frequencies are invented. Published findings were coded against a fixed set of variables so that theoretical claims and distributional claims could be checked against each other. This design suits the construction, because its literature is split across subfields that rarely cite one another. Semantics explains the definiteness effect, syntax debates agreement, and sociolinguistics measures the variation. The synthesis asks whether the three stories agree.\n\nThe first coding stream concerned the pivot noun phrase. Each finding was coded for definiteness, using the categories indefinite, definite, proper name, pronoun and quantified phrase. It was also coded for information status where the source distinguished hearer-new from discourse-old referents. This separation tests the pragmatic account of the definiteness effect [5][6]. If the restriction were purely about the article the, definite pivots should always fail. If it is about familiarity, definite but hearer-new pivots should succeed in the contexts Ward and Birner described [6].\n\nThe second stream concerned the verb. Findings were coded for form, distinguishing contracted there's from full there is and there are, and for tense, distinguishing present from past there was and there were. Number of the pivot was coded separately, so that agreement and non-agreement could be identified without assuming the norm. This coding tests the chunk prediction. If there's is a stored presentational unit, non-agreement should cluster in the contracted present form and weaken elsewhere, as the variationist work of Meechan and Foley suggests [3].\n\nThe third stream concerned register and speaker variables. Spoken conversation, interview speech, formal writing and edited prose were coded separately, as were age and dialect where studies reported them. Hazen's dialect concord research and Tagliamonte's generational study of was and were variation provided models for treating agreement as structured variation [11][12]. Register coding prevents a common error: using edited prose to claim that there's books does not occur, or using conversation to claim that it is acceptable everywhere. Both claims confuse a register norm with the whole language.\n\nDiagnostic examples were constructed to probe the boundaries that the literature identifies. They tested definite pivots in list contexts, reminder contexts and contrast contexts. They tested agreement with conjoined pivots, where the first conjunct is singular but the whole is plural, as in there is a book and two pens. They tested past-tense and negative forms, where contraction behaves differently. Each example illustrates a contrast already discussed in the cited work. Examples show possibility and oddity; they do not measure frequency, and the results never treat them as counts.\n\nTwo safeguards limit overclaiming. First, percentages are reported only as relative patterns unless studies share a denominator, because existential frequency depends heavily on genre and topic. Second, every general statement is tied to its conditions of tense, contraction and register. A finding about contracted present-tense speech is not extended to formal writing, and a rule of formal writing is not extended to conversation. The outcome is a conditional account of what the construction presents, when definiteness clashes with it, and when agreement varies.\n\nGenre was treated as a confound throughout the coding. Existentials are frequent in description, announcement and narrative opening, and rare in some argumentative prose. A corpus rich in description will contain many existentials and many opportunities for non-agreement. Comparing raw counts across genres would therefore mislead. The synthesis compared proportions within comparable contexts: among existential clauses with plural pivots, how often does non-agreement occur, and under what conditions? That denominator discipline is what allows spoken and written evidence to be placed side by side without category errors.\n\nPivot complexity was coded because it affects planning. A short plural pivot such as books follows the verb immediately. A long pivot, or one beginning with a singular conjunct, delays the plural signal. Studies that ignore pivot structure may attribute to register what belongs to processing. Coding length and conjunction separately allows the proximity effect to be distinguished from the chunk effect. Both predict non-agreement, but in different environments: proximity with conjoined pivots, chunking with contracted present forms. The results keep those environments apart.\n\nSocial variables were coded conservatively. Where a study reported age, gender, class or dialect effects, the direction was recorded. Where it did not, no effect was assumed. Agreement variables are known to carry social meaning in many communities, as the dialect concord literature shows [11][12]. But importing a social pattern from one community into another, without local evidence, would repeat the stereotyping that this article criticises in evaluation. The synthesis therefore treats social conditioning as real but local, to be established community by community.\n\nThe diagnostic examples were also screened for a subtle bias. Constructed examples tend to use short, concrete pivots such as books and chairs, because those are easy to judge. Real discourse contains abstract pivots, quantified pivots and pivots with heavy modification. An account built only on concrete examples might overstate the definiteness clash or understate planning effects. Examples were therefore varied across concrete and abstract pivots, and any judgement that held only for the concrete set was flagged as limited. The tables report the robust patterns, not the artefacts of easy examples.\n\nThe selection protocol can be stated as a sequence of steps. The first step was a search for studies that specified pivot type, verb form and register. The second step applied inclusion criteria requiring a defined sample or an explicit diagnostic paradigm. The third step applied exclusion criteria to usage-guide assertions that offered no data. Each retained source was coded for the variables described above, and the analysis compared directions of effect across samples rather than pooling incompatible percentages. This procedure ensures that semantic, syntactic and variationist evidence meet on equal terms, with none treated as mere illustration of another.\n\nOne further check concerned direction of explanation. It is tempting to explain agreement variation by register alone, or definiteness by semantics alone, and then treat the other pattern as unrelated. The coding was designed to resist that temptation by recording all three variable families for every finding. A study of spoken agreement therefore also contributed its pivot types, and a semantic study also contributed its verb forms where available. Cross-coding is what allows the final account to claim that one presentational device underlies both patterns, rather than merely asserting the connection."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The presentational function is the foundation on which the other results rest. Existential there introduces a referent as new, noteworthy or newly relevant, locating it in a stated or implied domain [1][4]. That is why the construction opens stories, announcements and descriptions so naturally. There was a man who lived by the river presents the man before anything is predicated of him. The alternative, a man lived by the river, presupposes that the man is already identifiable. Speakers choose the existential when identifiability cannot be presupposed. The choice is an information-structural decision, not a decorative variant.\n\nThe definiteness effect follows, with the exceptions the pragmatic account predicts. A definite pivot that refers to an already established entity sounds odd, because presentation and familiarity clash [2][5]. But definite pivots succeed when they are hearer-new, when they enumerate items, or when they remind the audience of something to be considered. There are the usual forms to complete works because the forms are being listed as pending business, not introduced as unknown objects. Ward and Birner's discourse account captures these cases, and later semantic refinements explain why some definite forms do not trigger the clash at all [6][8]. The teachable rule is therefore about familiarity, not about banning an article.\n\nAgreement variation is systematic in exactly the places the chunk account predicts. Non-agreement concentrates in contracted there's before a plural pivot in speech. Full there are is preferred in monitored production, and formal writing enforces agreement almost without exception. Past-tense there was with a plural occurs in many varieties but is more socially marked and less tied to a single contracted chunk. Meechan and Foley's analysis showed the patterning of there's with a plural, and dialect concord research shows such patterns persisting in structured ways across generations [3][11]. Random error would scatter evenly. The observed distribution clusters, which is the signature of grammar and register interacting.\n\nConjoined pivots reveal the planning mechanism with unusual clarity. Speakers commonly say there is a book and two pens on the table, agreeing with the nearest, singular conjunct even though the whole pivot is plural. Proximity agreement of this kind is widely tolerated, including in careful speech. It shows that the verb is chosen under time pressure with the first part of the pivot in view. The same mechanism, extended to a stored chunk, produces there's books. The difference is one of degree and social evaluation, not of kind. Both forms arise because the verb precedes the full noun phrase that should control it.\n\nThe syntactic debate is correspondingly reframed. If agreement in existentials were a simple matter of the verb copying the pivot's number, variation would be mere failure. The evidence instead supports competing representations: a compositional pattern, there plus agreeing verb, and a stored presentational chunk, there's, whose number is not separately computed [9][10]. Speakers command both. Register and monitoring select between them. That dual representation also explains why speakers who say there's books still judge the books is as wrong. The chunk protects the existential from the monitoring that applies elsewhere.\n\nFor teaching, the construction should be presented in three layers. First, function: use there is and there are to present new referents, especially with a locating phrase. Second, definiteness: avoid presenting already-known referents this way, while recognising list and reminder uses. Third, agreement and register: produce full agreement in writing and formal speech, and recognise contracted there's with a plural as normal in conversation. Learners taught only the first layer will produce odd definite pivots. Learners taught only the third layer as an error rule will mishear fluent speakers as careless. The three layers together describe the real system.\n\nFor editing and assessment, the same separation protects fairness. In formal prose, there's with a plural should be revised to there are, because the register norm is clear and readers expect it. In transcribed dialogue, the contracted form may be the accurate representation of a voice. In spoken assessment, penalising there's books as a basic grammar failure mismeasures competence, since native speakers produce it systematically. Assessors may legitimately test register shifting: can the candidate produce there are in a formal presentation? That is a test of control, not of whether the candidate's English is real.\n\nTwo limitations bound the account. Much variationist evidence comes from North American and British varieties, so other Englishes may weight contraction, tense and register differently. In addition, semantic accounts continue to refine the definiteness effect, and the boundary between pragmatic clash and grammatical prohibition remains debated [7][8]. Those limits argue for conditional statements rather than against the conclusion. Across theories and corpora, the same signature recurs: presentation of the new, resistance to the familiar, and agreement that wobbles exactly where the verb must be chosen before its controller arrives.\n\nThe definiteness results have a direct consequence for academic writing. Writers frequently need to present considerations, questions and problems: there is the question of cost, there are the following constraints. These definite pivots succeed because they list or remind, exactly as the discourse account predicts [6]. A blanket editorial rule against the after there is would damage such sentences. The better editorial question is whether the pivot is being presented as pending business or smuggled in as already established. Only the second deserves revision. Grammar checking software that flags every definite pivot applies the simple rule and misses the distinction.\n\nAnnouncement and signage show the construction under space pressure. There's no parking, there's delays on the line and there's tickets at the door all use the contracted chunk for speed and immediacy. In informal signage the form passes unnoticed. In official communication it may attract correction, because the register promises monitored prose. The difference is not comprehension; nobody misunderstands there's delays. The difference is institutional voice. Organisations decide, explicitly or not, whether their public language mirrors conversation or edited prose. The existential makes that decision visible in a single apostrophe.\n\nThe past tense deserves separate comment. There was with a plural pivot, as in there was three of us, is widespread in many spoken varieties and strongly stigmatised in formal writing. Unlike there's, it is not protected by a single invariant chunk to the same degree, because was and were remain distinct full forms. Its distribution therefore reflects dialect grammar and register more than chunking alone. Conflating present and past non-agreement into one error category hides that difference. Teaching should treat there's books as a speech chunk to recognise and there was three as a dialectal pattern to understand, while requiring there were in formal production.\n\nNegatives show yet another facet. There isn't any chairs and there wasn't many people occur in speech, extending non-agreement into negative forms where contraction attaches to the auxiliary. The pattern confirms that the phenomenon is about the verb form chosen before the pivot, not about the affirmative chunk alone. At the same time, formal negatives enforce agreement strictly: there are not any chairs, there were not many people. Register monitoring thus operates across the paradigm. The system is coherent: one presentational construction, one planning strain, and a register dial that determines how much the strain shows.\n\nFor learners whose first language lacks a dummy existential, the construction must be learned as a whole. Word-for-word translation produces errors in both directions: omitting there where English requires presentation, or inserting it where a plain subject is needed. Teaching the function first, presenting new referents, gives the form a reason to exist. Agreement and definiteness can then be attached as conditions on a meaningful device. Learners who understand why the pivot comes late also understand why agreement is fragile there, and they stop expecting native speech to match the classroom paradigm in every token.\n\nHeadlines and alerts compress the construction further and reveal its core. There is no threat, there are delays, there's a queue: each presents a situation before evaluating it. The pivot is newsworthy precisely because it is presented as existing now, in the reader's domain. Definite pivots in headlines, such as there is the small matter of the bill, work by the reminder route, invoking shared knowledge for ironic effect. The exceptions thus confirm the mechanism. A writer who knows why the definite pivot is marked can exploit the marking deliberately, for understatement or humour, instead of producing it by accident.\n\nScientific and technical writing uses the construction for a related purpose: presenting entities whose existence is the finding. There is a correlation, there are two peaks in the spectrum, there is no evidence of contamination. In each case the existential asserts presence or absence within a domain, and the pivot carries the news. Agreement in this register is strictly monitored, and definite pivots appear mainly in reminder uses. The pattern confirms that register, not the construction itself, decides how visible the agreement strain becomes. The same device serves the laboratory report and the kitchen announcement, tuned differently for each audience.\n\nLegal and administrative prose shows the opposite tuning. There shall be no appeal, there are grounds for review: the existential presents provisions and grounds as existing within the institutional domain. The formality is heightened by full forms and strict agreement. Nobody writes there's grounds in a statute, although the same lawyer may say it in the corridor. The contrast is a compact lesson in register. Grammar supplies the construction; the institution decides its dress. Learners who grasp that division can move between corridor and statute without confusing the norms of either."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Existential there is a small construction that exposes the machinery of the clause. It shows information structure deciding word order, word order straining agreement, and a frequent chunk escaping the monitoring that governs the rest of the sentence. There's books is the visible trace of that machinery. Treating it as a random slip explains none of its patterning. Treating it as acceptable everywhere ignores the register norms that writers must meet. The accurate description holds both facts at once and states the conditions for each.\n\nThe definiteness effect teaches the complementary lesson. A restriction that looks like a rule about articles turns out to be a rule about familiarity and presentation. Definite pivots fail when they are already established and succeed when they are listed, reminded or new to the hearer. Grammar and pragmatics are not rival explanations here. They are two descriptions of one presentational device, seen from the form side and from the use side. Teaching that joins them gives learners a rule they can apply to new sentences instead of a list of exceptions to memorise.\n\nFuture research should compare existential agreement across more varieties of English, using the same coding of contraction, tense, pivot type and register. It should also examine written messaging, where there's books appears in informal text and may be reshaping intuitions about the written norm. Until then, the practical rule stands. Present new referents with there, respect the familiarity restriction and its exceptions, agree fully in formal writing, and hear contracted there's in speech as the presentational chunk it is. That rule is faithful to the grammar, to the variation and to the speakers who use both.\n\nThe construction rewards the same discipline recommended throughout this article: separate function, grammar and evaluation before judging any single sentence. Function explains why there opens the clause and why the pivot is new. Grammar explains the definiteness tendency, its exceptions and the strain on agreement. Evaluation explains why the same form is corrected in an essay and unnoticed in a kitchen. A sentence such as there's books on the table can then be described completely in one breath: presentational in function, chunk-driven in form, informal in register, and perfectly intelligible.\n\nThat completeness is the standard that descriptions of English should meet. Speakers are not failing to apply a simple rule. They are operating a presentational device whose design makes agreement fragile, under register norms that vary by setting. Learners deserve that description, because it matches the English they will actually hear and the English they will be asked to write. The existential, small as it is, shows why conditional grammar serves both truth and teaching better than categorical slogans.\n\nTeachers can turn the whole analysis into one memorable image. The existential opens a door and presents whoever or whatever stands there. What is presented should be new to the audience, or else announced as a reminder. The verb stands in the doorway, chosen before the visitor is fully visible, which is why its number sometimes matches the chunk rather than the visitor. Formal writing asks the presenter to wait, look and agree. Conversation allows the greeting to come first. Both are coherent ways of running the same doorway, and learners who see the image can operate either one on purpose.\n\nThat image also settles the classroom question with which this article began. There's books on the table is not a mystery and not a scandal. It is the presentational chunk doing its work in the register where chunks are welcome. There are books on the table is the same presentation with the monitoring that formal writing requires. A learner who can produce the second, recognise the first and explain the difference knows more English grammar than a learner who has merely memorised that one of them is wrong. Description, once again, beats prohibition."
+    }
+  ],
+  "slug": "existential-there-agreement-theres-plural-english-definiteness-effect",
+  "tables": [
+    {
+      "caption": "Table 1. Existential forms, pivot types and expected acceptability",
+      "rows": [
+        [
+          "Form",
+          "Pivot",
+          "Context",
+          "Judgement"
+        ],
+        [
+          "There is",
+          "a book",
+          "New referent",
+          "Natural"
+        ],
+        [
+          "There are",
+          "books",
+          "New referents",
+          "Natural"
+        ],
+        [
+          "There is",
+          "the man",
+          "Already established",
+          "Odd without special context"
+        ],
+        [
+          "There are",
+          "the usual delays",
+          "List or reminder",
+          "Natural"
+        ],
+        [
+          "There's",
+          "books",
+          "Informal speech",
+          "Common, register-marked"
+        ]
+      ],
+      "source": "Synthesis of cited studies [2, 5, 6]"
+    },
+    {
+      "caption": "Table 2. Conditions favouring there's with a plural pivot",
+      "rows": [
+        [
+          "Condition",
+          "Effect",
+          "Reason"
+        ],
+        [
+          "Contracted form",
+          "Strongly favours",
+          "Stored presentational chunk"
+        ],
+        [
+          "Present tense",
+          "Favours",
+          "Chunk is present-tense form"
+        ],
+        [
+          "Informal speech",
+          "Favours",
+          "Less monitoring of agreement"
+        ],
+        [
+          "Formal writing",
+          "Strongly disfavours",
+          "Register norm enforces agreement"
+        ],
+        [
+          "Full there are available",
+          "Disfavours",
+          "Compositional agreement selected"
+        ]
+      ],
+      "source": "Synthesis of cited studies [3, 9, 11]"
+    }
+  ],
+  "title": "There's books on the table: existential there, agreement and the definiteness effect in English"
+}
