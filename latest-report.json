@@ -1,44 +1,36 @@
 {
   "approved": [
     {
-      "slug": "schwa-reduction-function-words-noise-predictability-english-intelligibility",
-      "title": "Weak vowels, strong expectations: schwa reduction, noise and predictability in English intelligibility",
+      "slug": "mass-count-coercion-packaging-grinding-quantifier-context-english-judgement",
+      "title": "Two coffees, not two furnitures: packaging, grinding, quantifier and context in English mass count coercion",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:40:00Z",
-      "published_long": "26 December 2026, 16:40 UTC (GMT)",
-      "abstract": "Objective: This study examines how schwa reduction in English function words affects intelligibility when listeners must recover grammar from brief, weakened vowels in noise. Method: A simulation crossed reduction degree, signal to noise ratio, sentence predictability, speech rate and listener language background across 172,800 transcription episodes, using parameters informed by phonetic research. Results: Full vowels produced the highest accuracy, schwa forms remained robust in predictable sentences, and elided forms failed sharply when noise increased. Predictability rescued reduced function words but also created confident substitutions when the expected word differed from the spoken word. Finding: Reduction is efficient only while context and acoustics share the work of recovery. Conclusion: The model therefore contributes a graded account of weak form perception, predicts which listening contrasts deserve priority, and shows why clear speech training must separate vowel quality from speed and noise. The analysis separates speech rate from reduction degree, because learners often blame speed when the decisive loss is vowel quality. It also distinguishes omission from confident substitution, since a plausible wrong modal can pass unnoticed by both speaker and listener. Sensitivity checks show that the noise cliff survives plausible changes in cue weights.",
+      "published_at": "2026-12-26T16:53:00Z",
+      "published_long": "26 December 2026, 16:53 UTC (GMT)",
+      "abstract": "Objective: This study examines how packaging, grinding, quantifier choice and serving context shape mass count coercion judgements in English. Speakers accept two coffees in a cafe, reject two furnitures in most settings and understand chicken as animal, meat or portion depending on the scene. Method: A transparent simulation crossed coercion type, noun type, quantifier and contextual support across 5,760 modelled judgement trials. Each trial produced an acceptability probability, a sampled judgement and a response time derived from cue conflict. Results: Packaging coercion succeeded most readily for drinks and foods with conventional servings, while grinding succeeded for animals and materials with salient substance readings. Abstract nouns and furniture resisted counting even with supportive context, and quantifier choice amplified or blocked coercion depending on noun type. Context rescued borderline cases but rarely overturned strong lexical resistance. Conclusion: Mass count coercion is weighted cue integration over lexical structure and scene knowledge, not free reinterpretation of any noun. Packaging, grinding, quantifier and context each contribute separable evidence, and their conflict explains acceptability and delay.",
       "keywords": [
-        "schwa reduction",
-        "function words",
-        "weak forms",
-        "speech in noise",
-        "predictability",
-        "English intelligibility"
+        "mass count coercion",
+        "packaging",
+        "grinding",
+        "quantifier choice",
+        "countability",
+        "English judgement"
       ],
-      "code": "nJMHVph6PXWi"
+      "code": "OYpZvXdrthd3"
     }
   ],
-  "rejected": [
-    {
-      "file": "dative-alternation-animacy-length-givenness-verb-bias-english-production.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dative-alternation-animacy-length-givenness-verb-bias-english-production | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 88267,
+  "batch_inbox_bytes": 43195,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-nJMHVph6PXWi"
+    "Dragonfly-OYpZvXdrthd3"
   ]
 }
