@@ -1,8 +1,28 @@
 {
   "approved": [
     {
-      "slug": "high-variability-phonetic-training-english-vowel-perception-learners",
-      "title": "High-variability phonetic training for English vowel perception: talkers, feedback and transfer",
+      "slug": "corpus-informed-collocation-teaching-english-academic-writing",
+      "title": "Corpus-informed collocation teaching for English academic writing: patterns, noticing and use",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T20:53:26Z",
+      "published_long": "24 December 2026, 20:53 UTC (GMT)",
+      "abstract": "Academic writers may know individual English words yet combine them in ways readers find unnatural. The objective of this review is to explain how corpus-informed collocation teaching improves academic writing through noticing, pattern analysis and guided production. The method synthesises vocabulary research, data-driven learning studies and learner corpus evidence, comparing concordance work, collocation dictionaries and teacher-selected examples. The result is that learners use more accurate and discipline-appropriate combinations when they investigate frequent patterns, compare near-synonyms and revise their own drafts. Effects depend on training in corpus use, manageable search tasks and feedback that connects patterns to argument. The conclusion is that collocation teaching should join corpus evidence, disciplinary genre and writing revision rather than memorised phrase lists. This contribution offers a novel framework linking collocation selection, concordance noticing, guided production and draft revision for English academic writing. It also addresses overload, misleading frequency and unequal digital access in corpus-based classrooms.",
+      "keywords": [
+        "collocations",
+        "corpus-informed teaching",
+        "academic writing",
+        "data-driven learning",
+        "vocabulary"
+      ],
+      "code": "84OmCJ9SzTUH"
+    },
+    {
+      "slug": "nuclear-stress-english-information-focus-pronunciation-teaching",
+      "title": "Nuclear stress in English: teaching prominence for new, given and contrastive information",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
@@ -10,125 +30,36 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T12:00:00Z",
       "published_long": "24 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Many learners hear two English vowels as one category, so words such as ship and sheep blur together in listening. The objective of this review is to explain how high-variability phonetic training improves English vowel perception and when gains transfer to new talkers and production. The method synthesises laboratory training studies, meta-analyses and classroom implementations, comparing talker variability, phonetic contexts, identification tasks and feedback schedules. The result is that training with many voices, varied contexts and immediate feedback produces durable perception gains, with smaller and less certain transfer to pronunciation. Effects grow when learners identify real words, meet unfamiliar voices during practice, and revisit contrasts across spaced sessions rather than one long block. The conclusion is that teachers should treat vowel perception as trainable listening, sequence contrasts deliberately, and test generalisation with new speakers. This contribution offers a novel classroom framework linking talker variability, feedback, spacing and transfer checks for English vowel perception teaching. Headphones, short frequent sessions and unfamiliar test voices make the approach feasible in ordinary classrooms without specialist laboratory equipment or native-speaker teachers.",
+      "abstract": "English listeners follow prominence to learn which information is new, given or contrasted in a spoken message. The objective of this article is to explain nuclear stress in English and how pronunciation teaching can train information focus. The method synthesises intonation theory, perception research and classroom training studies, comparing default, contrastive and corrective stress patterns. The result is that nuclear stress placement is teachable, improves listener understanding and responds best to explicit marking plus meaningful practice. Learners struggle most where given information must lose prominence and where contrast moves stress away from sentence endings. The conclusion is that teachers should teach prominence through questions, corrections and short dialogues before expecting spontaneous control in speech. This contribution offers a novel framework linking nuclear stress, information focus, listener needs and staged pronunciation practice activities. Short dialogues, correction games and marked scripts make prominence visible, audible and finally automatic in learners' spontaneous English speech.",
       "keywords": [
-        "high-variability phonetic training",
-        "english vowels",
-        "speech perception",
-        "pronunciation teaching",
-        "talker variability"
+        "nuclear stress",
+        "english intonation",
+        "prominence",
+        "information focus",
+        "pronunciation teaching"
       ],
-      "code": "kBqpAOXSkdBh"
-    },
-    {
-      "slug": "language-related-episodes-collaborative-writing-english-pairs",
-      "title": "Language-related episodes in collaborative English writing: what pair talk reveals and teaches",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T12:00:00Z",
-      "published_long": "24 December 2026, 12:00 UTC (GMT)",
-      "abstract": "When two learners write one English text together, their talk about words and grammar becomes visible learning in progress. The objective of this review is to explain language-related episodes in collaborative English writing and how pair talk teaches both partners. The method synthesises classroom studies coding lexis, form and mechanics episodes, comparing task types, pair patterns and resolution quality. The result is that collaborative pairs produce more episodes, resolve most correctly and write more accurate texts than dominant or passive pairs. Lexis episodes dominate, form episodes need task pressure, and unresolved episodes mark exactly where teacher feedback should land next. The conclusion is that teachers should design tasks that force language talk, train collaborative patterns and harvest unresolved episodes for teaching. This contribution offers a novel framework linking episode type, pair pattern and feedback timing in collaborative English writing instruction. Recorded pair talk, sampled briefly and coded simply, gives writing teachers assessment evidence that finished drafts alone cannot provide.",
-      "keywords": [
-        "language-related episodes",
-        "collaborative writing",
-        "pair talk",
-        "languaging",
-        "english writing"
-      ],
-      "code": "1F0GLtTKeUUj"
-    },
-    {
-      "slug": "lexical-coverage-thresholds-english-reading-text-selection",
-      "title": "Lexical coverage and English reading: choosing texts learners can actually understand",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T12:00:00Z",
-      "published_long": "24 December 2026, 12:00 UTC (GMT)",
-      "abstract": "A reading text can defeat learners through vocabulary density alone, however interesting its topic or clear its layout. The objective of this review is to explain lexical coverage in English reading and how teachers should choose texts learners understand. The method synthesises coverage experiments, vocabulary size studies and text-profiling research, comparing ninety-five and ninety-eight percent benchmarks. The result is that comprehension rises steadily with coverage, without a magic cliff, while ninety-eight percent suits independent reading best. Ninety-five percent can work with dictionary support, teacher guidance and familiar topics, but unknown words then interrupt every few lines. The conclusion is that text selection should profile vocabulary load, match support to coverage and build word knowledge toward independent reading. This contribution offers a novel framework linking lexical coverage, vocabulary size, support conditions and English reading text selection decisions. Profiling tools, unknown-word counts and honest support labels turn text choice from guesswork into a defensible professional judgement.",
-      "keywords": [
-        "lexical coverage",
-        "english reading",
-        "vocabulary size",
-        "text selection",
-        "comprehension thresholds"
-      ],
-      "code": "2aFwessEhZVB"
-    },
-    {
-      "slug": "library-self-checkout-screens-teach-english-polite-requests-borrowers",
-      "title": "Library self checkout screens teach English polite requests to borrowers",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:00:00Z",
-      "published_long": "26 December 2026, 13:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine library self checkout screens teaching English polite requests at a public library lending hall and to ask what the practice teaches. The method reviews scholarship on functional grammar, vocabulary learning and visual grammar, then codes a declared composite case from seventy one composite library sessions across weekday and weekend hours. The result shows that polite forms reached 56 of 71 cases, screen reading reached 59 of 71 cases and help seeking reached 48 of 71 cases. Evidence also links the self checkout screen with self service against human help and with the daily work of a borrower facing a frozen screen. The conclusion is that ordinary scenes carry teachable structure, so teaching polite requests in public services can borrow the pattern while respecting local limits and the risk of replacing staff with machines entirely. Attention to glass, plastic and a stack of due date slips keeps the account material rather than merely thematic. The review also weighs politeness against frustration against screen commands against spoken requests before offering guidance for practice.",
-      "keywords": [
-        "library self checkout",
-        "polite requests",
-        "library borrowers",
-        "screen language",
-        "public library english"
-      ],
-      "code": "DHeaPfEVyPvh"
-    },
-    {
-      "slug": "willingness-to-communicate-english-classrooms-situational-confidence",
-      "title": "Willingness to communicate in English classrooms: situational confidence, interlocutors and task design",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T12:00:00Z",
-      "published_long": "24 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Some learners who can speak English still choose silence when an opportunity to talk appears in class. The objective of this review is to explain willingness to communicate in English classrooms through situational confidence, interlocutors and task design. The method synthesises the pyramid model, dynamic studies and classroom research, comparing trait questionnaires with moment-by-moment measures of speaking readiness. The result is that willingness fluctuates within minutes, rising with familiar partners, known topics, supportive correction and rehearsal before public performance. Perceived competence and anxiety predict readiness more strongly than measured proficiency alone, especially when learners face the whole class. The conclusion is that teachers should engineer low-risk speaking turns, rotate partners gradually and protect rehearsal time before demanding spontaneous speech. This contribution offers a novel framework connecting situational confidence, interlocutor choice and task design to everyday English speaking participation. Silence then becomes diagnostic information about audience, topic and partner, guiding the next teaching move rather than labelling the learner.",
-      "keywords": [
-        "willingness to communicate",
-        "english speaking",
-        "communicative confidence",
-        "classroom interaction",
-        "task design"
-      ],
-      "code": "tThirJtz24Ik"
+      "code": "EJuSYQLfhb7Z"
     }
   ],
   "rejected": [
     {
-      "file": "television-wall-mounting-installers-english-stud-finding-cable-concealment-viewing-angles.json",
+      "file": "english-article-system-definiteness-instruction-discourse-context.json",
       "reasons": [
-        "abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "theme already published or too similar to published 'articles-definite-indefinite-english' title 'English Articles in Use: Definiteness, Genericity and Discourse Tracking' (title word overlap 43%/25%, must be under 40%; shared words: ['definiteness', 'discourse', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: television-wall-mounting-installers-english-stud-finding-cable-concealment-viewing-angles | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "water-softener-installers-english-hardness-tests-salt-regeneration-bypass-valves.json",
-      "reasons": [
-        "abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: water-softener-installers-english-hardness-tests-salt-regeneration-bypass-valves | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-article-system-definiteness-instruction-discourse-context | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'articles-definite-indefinite-english' title 'English Articles in Use: Definiteness, Genericity and Discourse Tracking' (title word overlap 43%/25%, must be under 40%; shared words: ['definiteness', 'discourse', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 344840,
+  "batch_inbox_bytes": 154885,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-kBqpAOXSkdBh",
-    "Dragonfly-1F0GLtTKeUUj",
-    "Dragonfly-2aFwessEhZVB",
-    "Dragonfly-DHeaPfEVyPvh",
-    "Dragonfly-tThirJtz24Ik"
+    "Dragonfly-84OmCJ9SzTUH",
+    "Dragonfly-EJuSYQLfhb7Z"
   ]
 }
