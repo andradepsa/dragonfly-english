@@ -1,35 +1,43 @@
 {
   "approved": [
     {
-      "slug": "english-metro-announcements-blind-football-supporters-stadium-interchange",
-      "title": "English metro announcements guiding blind football supporters through a stadium interchange",
+      "slug": "volunteer-marshal-english-directions-wheelchair-racers-start-pens",
+      "title": "Volunteer marshal giving English directions to wheelchair racers at the start pens",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:20:00Z",
-      "published_long": "26 December 2026, 02:20 UTC (GMT)",
-      "abstract": "The objective of this review is to examine English metro announcements guiding blind football supporters through a stadium interchange and to ask what such announcements must do when sighted signage, crowd noise and matchday urgency remove every usual support. The method reviews research on genre, multimodality, lingua franca communication and accessibility, then tests announcement variants against a declared scene at a flooded interchange after the final whistle. The result is a four part standard: name the destination first, repeat the platform number twice, anchor each turn to a sound or surface a cane can find, and close with the help point location. Variants that begin with apologies, sponsor names or line colours fail blind supporters even when every fact is correct, because the decisive detail arrives after the crowd has already moved. The conclusion is that audio wayfinding is a sequence problem before it is a vocabulary problem, and that English announcements serve international visitors best when they are short, ordered and verifiable by ear. Therefore the article contributes a checkable protocol for transport operators, teachers and supporters who read public English under pressure.",
+      "published_at": "2026-12-26T02:23:00Z",
+      "published_long": "26 December 2026, 02:23 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a volunteer marshal giving English directions to wheelchair racers at the start pens and to ask what global English must do when athletes, gloves, racing chairs and a start clock leave no time for repair. The method reviews research on lingua franca communication, genre and accessibility, then compares direction variants against a declared scene ten minutes before a road race start. The result is a four part standard: name the pen number first, give distance in metres and in chair lengths, point with the whole arm rather than a finger, and confirm with a raised glove rather than a shouted question. Directions that rely on colour alone, idioms about lanes, or instructions shouted over music fail racers even when the English is flawless, because the channel, not the vocabulary, is the constraint. The conclusion is that international sport English works when it is redundant across voice, gesture and number. Therefore the article contributes a briefing protocol for volunteers, teachers and event organisers who guide athletes in a shared additional language.",
       "keywords": [
-        "metro announcements",
-        "blind supporters",
-        "stadium interchange",
-        "english guidance",
-        "audio wayfinding"
+        "volunteer marshal",
+        "wheelchair racers",
+        "english directions",
+        "start pens",
+        "sports event"
       ],
-      "code": "WWLWlLNplOQ7"
+      "code": "BhOMTutIFCe0"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "subtitled-english-trailer-gentle-family-story-harbour-chase.json",
+      "reasons": [
+        "title too similar to published 'subtitled-trailer-action-film-family-story-genre-review' (title word overlap 55%/30%, must be under 50%; shared words: ['a', 'english', 'family', 'story', 'subtitled', 'trailer']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: subtitled-english-trailer-gentle-family-story-harbour-chase | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'subtitled-trailer-action-film-family-story-genre-review' (title word overlap 55%/30%, must be under 50%; shared words: ['a', 'english', 'family', 'story', 'subtitled', 'trailer']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46958,
+  "batch_inbox_bytes": 94906,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WWLWlLNplOQ7"
+    "Dragonfly-BhOMTutIFCe0"
   ]
 }
