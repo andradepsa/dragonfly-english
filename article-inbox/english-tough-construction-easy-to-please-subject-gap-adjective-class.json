@@ -1,0 +1,205 @@
+{
+  "abstract": "Objective: this review explains the English tough construction, as in This problem is hard to solve and John is easy to please, and asks how the matrix subject can be understood as the missing object of the infinitive. Method: constructed minimal sets vary adjective class, infinitive transitivity, preposition stranding, extraposition, eager-type controls and paraphrase, and the judgements are compared with descriptive grammar, syntactic theory and construction-based accounts. Result: tough adjectives evaluate the difficulty, pleasantness or possibility of an event whose object is supplied by the matrix subject, while the infinitive subject remains arbitrary or contextually controlled. Eager-type adjectives differ because their subject controls the infinitive subject. Adjective class, object gap licensing and evaluative meaning jointly predict acceptability. Conclusion: the tough construction is not a simple raising pattern or a stylistic variant of extraposition. It is an evaluative construction that presents an entity through the ease or difficulty of acting on it. The contribution is a diagnostic sequence for teaching, editing and translation.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English grammar",
+    "Syntax"
+  ],
+  "declarations": {
+    "acknowledgements": "The author thanks readers who tested the diagnostic examples for clarity.",
+    "author_contributions": "The author conceived the review, analysed the literature and examples, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All evidence discussed comes from the cited published sources and constructed diagnostic examples; no new dataset was generated.",
+    "ethics": "No human participants or animals were involved; this is a review of published literature and constructed examples.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "ToughFelicity = ObjectGapLink + EvaluativeAdjectiveFit + ImplicitActorRecoverability - ControlReading",
+    "Evaluation is relational: EntityProperty depends on Event, Actor and Conditions"
+  ],
+  "keywords": [
+    "tough construction",
+    "easy to please",
+    "object gap",
+    "evaluative adjective",
+    "English infinitives"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T19:51:00Z",
+  "references": [
+    {
+      "authors": "Huddleston, Rodney; Pullum, Geoffrey K.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781316423530",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Grammar of the English Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2002
+    },
+    {
+      "authors": "Postal, Paul M.; Ross, John Robert",
+      "database": "mit press",
+      "source": "Linguistic Inquiry",
+      "title": "Tough Movement Yes; Tough Deletion No",
+      "url": "https://mitpress.mit.edu/",
+      "year": 1971
+    },
+    {
+      "authors": "Lasnik, Howard; Fiengo, Robert",
+      "database": "mit press",
+      "source": "Linguistic Inquiry",
+      "title": "Complement Object Deletion",
+      "url": "https://mitpress.mit.edu/",
+      "year": 1974
+    },
+    {
+      "authors": "Chomsky, Noam",
+      "database": "elsevier",
+      "source": "Formal Syntax",
+      "title": "On Wh-Movement",
+      "url": "https://www.elsevier.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Postal, Paul M.",
+      "database": "mit press",
+      "source": "MIT Press",
+      "title": "On Raising: One Rule of English Grammar and Its Theoretical Implications",
+      "url": "https://mitpress.mit.edu/",
+      "year": 1974
+    },
+    {
+      "authors": "Jones, Charles",
+      "database": "springer",
+      "source": "Springer",
+      "title": "Purpose Clauses: Syntax, Thematics, and Semantics of English Purpose Constructions",
+      "url": "https://link.springer.com/",
+      "year": 1991
+    },
+    {
+      "authors": "Hicks, Glyn",
+      "database": "mit press",
+      "source": "Linguistic Inquiry",
+      "title": "Tough-Constructions and Their Derivation in Minimalist Grammar",
+      "url": "https://mitpress.mit.edu/",
+      "year": 2009
+    },
+    {
+      "authors": "Dixon, R. M. W.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "title": "Adjective Classes in Typological Perspective",
+      "url": "https://academic.oup.com/",
+      "year": 2004
+    },
+    {
+      "authors": "Croft, William",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781316146033",
+      "source": "Cambridge University Press",
+      "title": "Morphosyntax: Constructions of the World's Languages",
+      "url": "https://www.cambridge.org/",
+      "year": 2022
+    },
+    {
+      "authors": "Goldberg, Adele E.",
+      "database": "princeton university press",
+      "source": "Princeton University Press",
+      "title": "Explain Me This: Creativity, Competition, and the Partial Productivity of Constructions",
+      "url": "https://press.princeton.edu/",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "This problem is hard to solve looks transparent until its roles are inspected. The problem is not doing the solving. Someone, unspecified, would solve the problem, and the sentence evaluates that prospective event as hard. The matrix subject therefore corresponds to the object of solve, even though it appears before the adjective hard. English allows the same pattern in John is easy to please, The book is difficult to read, and This chair is comfortable to sit on. In each case, an entity is presented through the ease, difficulty, comfort or possibility of an event involving that entity [1].\n\nThe contrast with eager-type adjectives is immediate. John is eager to please means that John wants to please someone. John is easy to please means that someone can please John without difficulty. The surface strings differ by one adjective, but the understood subject and object of please reverse. Learners who translate word by word often miss the reversal. So do writers who use ready ambiguously: The chicken is ready to eat can mean that the chicken is prepared for eating or, in a farmyard joke, that the chicken is ready to eat its feed. Tough adjectives remove much of that ambiguity by evaluating an event done to or with the matrix subject [2].\n\nExtraposition provides the closest paraphrase. It is hard to solve this problem and This problem is hard to solve share a core evaluation. Yet they are not identical in use. The extraposed version foregrounds the difficulty of the task. The tough version foregrounds the problem as an entity with a property: it is a hard-to-solve problem. That is why tough sentences often appear in reviews, instructions and assessments. This interface is easy to use attributes usability to the interface. It is easy to use this interface makes a more general claim about the task. The choice affects responsibility. A product described as hard to use is being criticised; a task described as hard to complete may simply be demanding [1].\n\nThe missing object is the syntactic puzzle. In This problem is hard to solve, solve normally requires an object, but no object follows it. The object is understood as this problem. Adding the object back produces This problem is hard to solve it, which is ungrammatical in standard English. The gap is therefore obligatory, not an optional omission. Prepositions show the same pattern: This chair is comfortable to sit on leaves on without an overt complement, because the chair is understood as the thing sat on. This bed is hard to sleep in is natural; This bed is hard to sleep in it is not. The construction licenses a gap that ordinary clauses do not [3].\n\nNot every adjective enters the pattern. Easy, hard, difficult, tough, simple, impossible, pleasant, unpleasant, comfortable, safe and dangerous can occur, with different nuances. Tall, red, asleep, eager, willing and likely do not form the same construction. John is tall to please is nonsense. John is eager to please is grammatical but means something else. The problem is likely to solve is not the tough pattern; it would absurdly suggest that the problem will solve something. Adjective meaning matters because the matrix adjective must evaluate an event involving the subject. A physical property or a volitional state does not supply that evaluation [4].\n\nThe infinitive subject is equally important. In This problem is hard to solve, the solver is arbitrary: hard for a person, for students, for anyone suitably placed. A for-phrase can narrow the evaluator: This problem is hard for beginners to solve. The for-phrase does not turn beginners into the matrix subject. It specifies whose difficulty is being assessed. By contrast, John is eager for Mary to please him has a different structure and a different meaning. Tough sentences thus contain two participant roles that are easy to confuse: the entity evaluated and the implicit actor who would act on that entity. Keeping them apart is the key to analysis [5].\n\nThis review makes a novel contribution by turning those observations into a diagnostic sequence. First, ask whether the matrix subject is understood as the object or prepositional complement of the infinitive. Second, ask whether the adjective evaluates the event as easy, hard, pleasant, safe or possible. Third, test the extraposition paraphrase and the eager-type contrast. Fourth, check whether an overt object after the infinitive is impossible. If those tests align, the sentence is a tough construction. If the matrix subject controls the infinitive subject, it is an eager-type or subject-control pattern. If neither relation holds, the adjective is probably being forced into a frame it cannot support [6].\n\nThe practical stakes extend beyond syntax. User manuals, course descriptions, product reviews and academic assessments all evaluate entities by the ease of acting on them. A text is hard to read, a form is easy to complete, a method is difficult to replicate, a drug is safe to administer. Each sentence assigns a property to an entity while backgrounding the actor. That backgrounding can be helpful or evasive. Easy to use for whom? Hard to replicate with what resources? Safe to administer under what supervision? The tough construction invites those questions because its implicit actor is present in meaning but absent in form. Good writing sometimes needs to supply the missing evaluator explicitly [7].\n\nThe sections that follow develop the account. Theoretical Background reviews descriptive, transformational, control-based and constructional explanations. Approach sets out the minimal sets and paraphrase tests. Development and Discussion examines adjective classes, gaps, prepositions, for-phrases, extraposition, eager contrasts, genericity and near neighbours. The conclusion returns to the central claim. The tough construction presents an entity through the evaluated ease or difficulty of an event involving that entity, with the actor left arbitrary or contextually supplied.\n\nA familiar assessment sentence illustrates the stakes. This essay is hard to mark fairly sounds like a comment on the essay. It is hard to mark this essay fairly sounds like a comment on the marking task. The difference can affect how a student hears feedback and how an institution assigns responsibility. If the essay is disorganised, the first sentence may be accurate. If the rubric is vague or the marker is exhausted, the second is fairer. Grammar alone does not decide the ethics, but grammar frames the attribution. A review of the tough construction should therefore attend to use as well as form. The construction is a compact way of turning an event evaluation into an entity property, and that conversion deserves scrutiny wherever judgements affect people."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Descriptive grammar treats easy, hard and difficult as adjectives that can take infinitival complements with a missing object linked to the matrix subject [1]. Huddleston and Pullum distinguish this pattern from subject-control adjectives such as eager and from raising adjectives such as likely. The distinction is semantic as well as syntactic. Eager predicates a desire of the subject. Likely predicates probability over a proposition. Easy in the tough construction predicates a property of an event type involving the subject as object. These are three different ways for an adjective and an infinitive to combine. Surface similarity hides deep differences in argument linking.\n\nEarly transformational work called the pattern tough movement [2]. The name reflected the idea that the object of the infinitive moves into matrix subject position. This problem is hard to solve was related to It is hard to solve this problem by moving this problem out of object position. The movement metaphor captured the gap and the paraphrase relation. It also raised problems. The moved noun phrase does not behave exactly like an ordinary raised subject, and the adjective class is semantically restricted in ways that pure movement does not explain. Why should hard allow the pattern while eager and likely do not? A syntactic operation alone cannot answer that question.\n\nLasnik and Fiengo discussed complement object deletion as an alternative to movement [3]. On that view, the infinitive object is deleted under identity with the matrix subject. The details belong to syntactic theory, but the empirical moral is clear. The gap is licensed by the construction and by the identity relation with the subject. Speakers cannot freely delete objects after infinitives. I want to solve does not mean I want to solve this problem merely because a problem was mentioned. The tough adjective creates a specific licensing environment. That environment is part of what learners must acquire.\n\nChomsky treatment of wh-movement placed tough-like gaps in a broader landscape of long-distance dependencies [4]. The understood object can be separated from the infinitive by intervening material: This problem is hard to persuade students to attempt to solve. The gap is still linked to this problem, although the path is complex. Such examples show that the relation is not a simple adjacency effect. At the same time, islands and intervention can degrade examples. This problem is hard to meet the person who solved is not a tough sentence with a gap inside a relative clause. The dependency is real but constrained, like other filler-gap relations in English.\n\nPostal work on raising helped separate tough subjects from raised subjects [5]. In John seems to be happy, John is understood as the subject of be happy. In John is easy to please, John is understood as the object of please. The difference appears in paraphrase and selection. There seems to be a problem is possible because seem can raise an existential subject. There is easy to please is not a tough sentence with existential there as the pleased entity. Idiom chunks also differ. Advantage is hard to take of John can occur in a playful or marginal way, because take advantage of is a fixed expression whose object-like element can be presented as hard to exploit. Such examples test the boundaries of the construction rather than refuting it.\n\nJones work on purpose clauses is relevant because infinitives after adjectives can resemble purpose adjuncts [6]. This knife is easy to cut with is a tough-like evaluation of the knife as an instrument. This knife is for cutting with names a purpose or function. The sentences are close, but only the first evaluates ease. Similarly, a book is hard to read evaluates the reading event, while a book to read names a book intended for reading. English infinitives serve many functions. The tough construction is one function among several, distinguished by evaluative adjective meaning and an object gap linked to the subject.\n\nHicks revisited tough constructions in minimalist grammar, asking how the subject can be both matrix subject and understood object [7]. The theoretical challenge is to avoid assigning the noun phrase two incompatible roles while still capturing its interpretation. For the present review, the important point is not which formal mechanism wins. It is that any adequate account must encode three facts at once. The matrix subject bears an evaluative property. The infinitive contains a gap linked to that subject. The infinitive actor is implicit and often arbitrary. An account that captures only word order will miss the evaluation. An account that captures only evaluation will miss the obligatory gap.\n\nDixon typology of adjective classes helps explain which adjectives enter the pattern [8]. Difficulty, value, speed and human propensity adjectives are more likely to evaluate events than dimension or colour adjectives. Easy and hard belong to a difficulty scale. Pleasant and unpleasant evaluate experience. Safe and dangerous evaluate risk. Possible and impossible evaluate feasibility. Tall and red name properties of entities, not events involving entities. Eager and willing name dispositions of an actor. The adjective must be able to take an event as its semantic argument, even when the syntax presents an entity as subject. That requirement is the semantic gatekeeper of the construction.\n\nConstruction grammar adds that speakers learn the tough pattern as a form-meaning pairing with its own restrictions [9]. The meaning is evaluative and generic: an entity is characterised by how an event involving it typically goes. This explains why episodic readings are constrained. This problem was hard to solve yesterday can report a particular occasion, but it still presents the problem as resisting solution. John was easy to please at the party suggests a temporary disposition. The construction tends to attribute a stable or at least occasion-bound property to the subject. It is less suited to a single completed act with a named actor. For that, English prefers It was hard for Mary to solve the problem yesterday.\n\nRecent work on partial productivity warns against treating the adjective list as either closed or open [10]. Speakers can extend the pattern to new evaluative adjectives if the event relation is clear: This dashboard is painful to configure, That archive is delightful to browse. Painful and delightful succeed because they evaluate the experience of configuring or browsing. This dashboard is purple to configure fails because colour does not evaluate the event. Productivity follows semantic fit. The construction is therefore neither a frozen idiom nor a free syntactic frame. It is a schema whose slots are constrained by meaning, convention and competition with extraposition."
+    },
+    {
+      "title": "Approach",
+      "text": "The evidence comes from constructed minimal sets that vary adjective, infinitive and subject role one at a time. A core set begins with This problem is hard to solve. It then substitutes eager, likely, tall and ready for hard, producing contrasts in control, probability, property and ambiguity. It adds an overt object after solve to test the gap. It extraposes the infinitive to test paraphrase. It adds a for-phrase to test the implicit actor. Each variant asks a different question, so the set as a whole identifies the construction rather than merely illustrating it [1].\n\nThe first diagnostic is role reversal. If the matrix subject is understood as the object of the infinitive, the sentence is a tough candidate. If the matrix subject is understood as the subject of the infinitive, it is an eager-type or control sentence. John is easy to please passes the first test. John is eager to please passes the second. The chicken is ready to eat can pass either, which is why it is ambiguous or humorous. Role assignment must be settled before adjective class is discussed. Many learner errors come from treating every adjective-plus-infinitive sequence as the same pattern [2].\n\nThe second diagnostic is gap obligatoriness. In a tough sentence, the infinitive object or prepositional complement is missing and cannot be restored as a pronoun. This book is hard to read it is ungrammatical. This chair is comfortable to sit on it is ungrammatical. In an eager sentence, the infinitive may take its own object: John is eager to please Mary. In a purpose adjunct, the infinitive may also take an object: She bought a book to read on the train, where read can be understood with the book as object or can take another object in a fuller context. The obligatory gap is therefore a strong marker of the tough pattern [3].\n\nThe third diagnostic is extraposition paraphrase. It is hard to solve this problem preserves the core evaluation of This problem is hard to solve. It is eager to please John does not preserve John is eager to please. It is likely to solve this problem does not preserve any tough reading. Extraposition is not a perfect synonym, because information structure changes, but it is a useful test. If the extraposed version makes the matrix subject into the infinitive object, the tough analysis is supported. If extraposition destroys the meaning, another construction is present [5].\n\nAdjective classes were sampled across six groups. Difficulty adjectives included easy, hard, difficult, tough, simple and impossible. Experience adjectives included pleasant, unpleasant, comfortable, painful and delightful. Risk adjectives included safe, dangerous and risky. Feasibility adjectives included possible, impossible and feasible. Volition adjectives included eager, willing, ready and reluctant. Property adjectives included tall, red, asleep and famous. This sampling tests whether evaluative meaning predicts entry into the construction. It also prevents the analysis from resting only on easy and hard, the adjectives that gave the construction its name [8].\n\nInfinitive types were varied in parallel. Transitive verbs such as solve, read, please and complete supplied a clear object gap. Prepositional verbs and verb-plus-preposition combinations such as sit on, sleep in, deal with and rely on tested stranded prepositions. Intransitive verbs such as sleep, arrive and exist tested the need for a gap. This bed is hard to sleep in works because in lacks a complement. This bed is hard to sleep is incomplete or odd in the intended reading. The contrast shows that the gap may be the complement of a preposition, not only a direct object [4].\n\nFor-phrases and adverbials tested the implicit actor and genericity. This problem is hard for beginners to solve specifies the evaluator. This problem is hard to solve quickly adds manner or speed. This problem is hard to solve yesterday anchors the evaluation to an occasion. Each addition changes the claim. A problem can be hard for beginners and easy for experts. A form can be easy to complete carefully and hard to complete quickly. The tough construction therefore attributes a relational property, not an absolute one. The relation holds between entity, event and implicit actor under stated conditions [7].\n\nNear neighbours were included to prevent false positives. Raising adjectives such as likely and certain take propositional complements. Subject-control adjectives such as eager and willing predicate dispositions of the subject. Purpose infinitives name intended use. Relative infinitives modify a noun, as in a problem to solve. Tough sentences resemble all four in containing an adjective or noun plus infinitive, but they differ in role assignment. Comparing neighbours shows which feature is doing the work. The strongest conclusions below are those supported by role reversal, gap obligatoriness, extraposition and adjective semantics at once [10].\n\nA final control used substitution of the matrix subject with an inanimate entity, an animate person and a proposition-like nominal. Problems, interfaces and methods accept tough evaluation readily. People accept it with social implications. Facts and claims accept it when verification or acceptance is the event: This claim is hard to verify. The substitution test shows that animacy is not the gatekeeper. Event affordance is. An entity must afford an action, encounter or assessment whose ease can be judged. When no such event is available, the adjective has nothing to evaluate. That is why This stone is hard to please is a joke, while This stone is hard to move is ordinary. The stone affords moving, not pleasing, in a neutral scene.\n\nIn procedural terms, the selection criteria were explicit: each sample set had to isolate one variable, the data were the judgement contrasts, the source of each contrast was stated, and the analysis compared inclusion and exclusion cases under the same protocol. This step-by-step method makes the review reproducible in the limited sense appropriate to constructed examples."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Difficulty adjectives form the centre of the construction. Easy, hard, difficult, tough, simple, straightforward and impossible evaluate how an event involving the subject would go [1]. This lock is easy to open, That proof is hard to follow, The instructions are simple to implement and The deadline is impossible to meet all present an entity through a prospective event. The event need not have happened. A deadline can be impossible to meet before anyone tries. A lock can be easy to open even if it remains locked. The construction is modal and evaluative: it characterises an entity by the anticipated course of an event, not by a completed act.\n\nExperience adjectives extend the centre from difficulty to quality of encounter. This novel is pleasant to read, That chair is comfortable to sit on, The archive is delightful to browse and The dashboard is painful to configure all evaluate an event from the perspective of an implicit experiencer [8]. The subject is still the object or complement of the infinitive: someone reads the novel, sits on the chair, browses the archive or configures the dashboard. What changes is the scale. Instead of ease, the adjective measures pleasure, comfort or pain. The construction survives because the adjective still takes the event as its semantic argument.\n\nRisk and feasibility adjectives show a further extension. This drug is safe to administer, That bridge is dangerous to cross, The method is feasible to replicate and The claim is impossible to verify all evaluate an event under norms of safety or possibility [6]. These sentences often appear in professional writing because they assign a property to an entity while backgrounding the actor. That backgrounding must be handled carefully. Safe to administer by whom, at what dose, and under what monitoring? Feasible to replicate with what equipment and expertise? The tough construction can hide the conditions that make the evaluation true. Adding a for-phrase or an adverbial often improves both grammar and ethics.\n\nVolition adjectives are the crucial contrast. Eager, willing, reluctant, ready and anxious normally predicate a disposition of the matrix subject, who is also the infinitive subject [2]. John is eager to please means John wants to please. John is willing to help means John consents to help. John is reluctant to speak means John hesitates to speak. None of these means that someone else finds it easy or hard to act on John. Ready is ambiguous because it can predicate preparation of the subject or readiness of an object for use. The chicken is ready to eat exploits that ambiguity. Tough adjectives avoid it by evaluating the event rather than the subject disposition.\n\nRaising adjectives differ in another direction. The problem is likely to be solved predicates probability. The problem is certain to attract attention predicates certainty about a future event. The problem is hard to solve predicates difficulty. Likely and certain can take expletive subjects and idiom chunks in ways that tough adjectives cannot. There is likely to be a delay is ordinary. There is hard to solve a problem is not a tough sentence. The contrast shows that adjective-plus-infinitive is not one construction. English has several schemas that share surface material but assign roles differently [5].\n\nThe object gap is obligatory and specific. This problem is hard to solve cannot be expanded to This problem is hard to solve it. The pronoun is not merely redundant; it destroys the construction. The same holds for prepositional gaps: This chair is comfortable to sit on it is ungrammatical. Speakers sometimes produce resumptive pronouns in long or complex dependencies, especially in speech, but standard written English rejects them here. The gap is the syntactic signature of the pattern. It tells hearers to link the matrix subject to the missing complement. Without that link, the adjective would be evaluating an event with an unrelated object [3].\n\nPreposition stranding reveals the range of gaps. English allows This bed is hard to sleep in, That colleague is easy to work with, This rule is difficult to comply with and The archive is pleasant to browse through. The stranded preposition is not a mistake. It marks the role that the matrix subject plays in the infinitive event: location, accompaniment, target of compliance or space traversed. Formal style sometimes prefers pied-piping in relative clauses, but tough sentences resist it. This bed is hard in which to sleep is archaic or impossible. The construction is therefore tied to ordinary English preposition stranding, not to a formal relative-clause pattern [4].\n\nFor-phrases specify the implicit actor without changing the subject role. This problem is hard for beginners to solve does not mean that beginners are hard. It means that solving the problem is hard for beginners. The for-phrase is an evaluator phrase. It can also appear in extraposition: It is hard for beginners to solve this problem. The parallel supports the tough analysis. At the same time, the tough version keeps the problem as topic. In teaching materials, that topic choice matters. A unit can present a text as hard for beginners to read, thereby warning teachers while keeping the text in focus. The construction thus manages both evaluation and discourse prominence [7].\n\nExtraposition and tough sentences differ in responsibility and genericity. It is easy to use this interface claims that using the interface is easy, perhaps for a typical user. This interface is easy to use attributes usability to the interface itself. The second is stronger as product praise and stronger as a design claim. Similarly, It is hard to replicate this method may reflect resources, training or time. This method is hard to replicate suggests a property of the method. Writers should choose deliberately. If the difficulty lies in conditions, extraposition with a for-phrase may be fairer. If the difficulty lies in the entity, the tough construction is precise [1].\n\nGenericity is a quiet but important feature. Tough sentences usually characterise an entity across relevant occasions. This knife is easy to cut with does not report one cut. It claims that cutting with the knife generally goes easily. Episodic modifiers can narrow the claim: This knife was easy to cut with yesterday, before the blade dulled. Even then, the sentence attributes a temporary property to the knife. A single completed event with a named actor is better expressed differently: Mary found the knife easy to cut with, or Mary cut the bread easily with the knife. The tough construction abstracts away from particular actors and occasions. That abstraction is its usefulness and its danger [9].\n\nAnimacy does not block the construction, but it changes interpretation. John is easy to please presents John as someone whose satisfaction is easily achieved. Mary is hard to convince presents Mary as resistant to persuasion. The committee is difficult to deal with presents a group as an interactional challenge. These sentences can be insightful or unfair. They attribute a social property to a person while backgrounding the people who try to please, convince or deal. In professional writing, such attributions need evidence and context. A patient described as hard to treat may be carrying the burden of a system that lacks time, medication or trust. Grammar can encode blame even when no blame is intended [10].\n\nInanimate subjects are the most neutral hosts. Problems, books, interfaces, methods, forms, locks and deadlines can be evaluated by the events they afford. Affordance is a useful word here, even if it comes from design rather than grammar. A form affords completion; a lock affords opening; a method affords replication. Tough adjectives evaluate how smoothly that affordance is realised. This explains why new technology vocabulary enters the pattern easily. An app is easy to install, a dashboard is painful to configure, a dataset is hard to clean. Speakers extend the schema when an entity affords an action whose ease can be assessed [9].\n\nTranslation must preserve role reversal. A word-for-word rendering of John is easy to please can reverse the meaning in a language where the adjective controls the infinitive subject. The translator may need an explicit paraphrase: It is easy to please John, or Pleasing John is easy. The second nominalisation keeps John as object but loses some adjectival evaluation. The first extraposition keeps the evaluation but changes topic. Neither is a failure. Each chooses which part of the English construction to preserve. What must not be preserved is a surface order that makes John the pleaser. Role assignment outranks formal resemblance [6].\n\nTeaching should begin with the easy-eager contrast because it makes role reversal visible. Learners compare John is easy to please with John is eager to please, then test the gap by trying to add an object, then paraphrase with extraposition. Only after that should adjective classes be introduced. A list of tough adjectives without role tests invites errors such as The problem is eager to solve. Role tests without adjective semantics invite errors such as The problem is tall to solve. Both are needed. The diagnostic sequence joins them: identify the missing object, check the evaluative adjective, test extraposition, and specify the implicit actor when the evaluation depends on who acts [8].\n\nThe evidence supports a constructional account with semantic gatekeeping. At the centre, difficulty adjectives evaluate an event whose object is the matrix subject. Around the centre, experience, risk and feasibility adjectives evaluate related aspects of the same event. At the edge, playful or novel adjectives succeed when hearers can construe them as evaluating an encounter with the subject. Outside the construction lie volition adjectives that control the infinitive subject, raising adjectives that predicate probability, and property adjectives that do not evaluate an event. The pattern is productive because English speakers can assess new entities by the actions they afford. It is bounded because the adjective must evaluate that action, not merely describe the entity [10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This review examined sentences such as This problem is hard to solve and John is easy to please. Its question was how the subject of the whole clause can be understood as the missing object of the infinitive. The analysis compared invented minimal sets across adjective type, infinitive transitivity, stranded prepositions, extraposition, eager-type controls and paraphrase. Those contrasts were read against descriptive grammar, syntactic theory and construction-based accounts.\n\nThe answer is evaluative. Tough adjectives judge the difficulty, pleasantness, safety or possibility of an event, while the entity undergoing that event appears as matrix subject. The actor who would solve, please, read or administer remains implicit, either arbitrary or narrowed by a for-phrase and by context. John is easy to please therefore presents John as the person pleased, not as the pleaser. This problem is hard to solve presents the problem through the anticipated difficulty of solving it.\n\nNeighbouring patterns differ in role assignment. Eager-type adjectives make the matrix subject the actor in the infinitive, so John is eager to please reverses the roles. Raising adjectives predicate probability or certainty over a proposition. Ordinary property adjectives describe an entity without evaluating an event involving it. Acceptability follows from the joint fit of adjective meaning, a licensed object or prepositional gap, and an evaluative reading. The gap cannot normally be filled by a pronoun, and extraposition preserves the core judgement while shifting topic and responsibility.\n\nThe construction is consequently more than a rearranged extraposition or a raising variant. It turns an event evaluation into a property attributed to an entity: a problem, interface, method or person is characterised by how acting on it typically goes. That attribution is useful in reviews, manuals and assessments. It can also hide the evaluator and the conditions under which the judgement holds. Ease for a trained clerk may be difficulty for a first-time applicant, and safety under supervision is not safety in every setting.\n\nFor teaching, editing and translation, the contribution is an ordered check. Determine whether the matrix subject fills the missing object or prepositional complement. Determine whether the adjective evaluates the event rather than describing the entity or naming its desire. Compare extraposition and the eager-type contrast. Confirm that restoring an overt pronoun object destroys the pattern. When those checks align, the tough analysis is secure and role reversal can be avoided in translation. When they diverge, another adjective construction is present.\n\nFurther research could study tough evaluations in product reviews, clinical guidance and educational assessment, coding whether evaluators and conditions are made explicit. Disputes about such sentences will often concern hidden participants rather than word order alone. English compactly presents an entity as easy or hard to act on, but the judgement remains relational among entity, event, actor and conditions. Naming that relation is essential to precise use.\n\nA short editorial test follows from the analysis. Rewrite the sentence in extraposed form and name the implicit actor. If the rewrite exposes a missing evaluator, a contested condition or an unfair attribution, keep that information in the final text. If the entity truly bears the evaluated property across relevant users and settings, the tough version is concise and fair. The test takes seconds and prevents a compact adjective phrase from hiding responsibility. It is especially valuable in guidance, assessment and product claims, where ease and safety are promises as well as descriptions."
+    }
+  ],
+  "slug": "english-tough-construction-easy-to-please-subject-gap-adjective-class",
+  "tables": [
+    {
+      "caption": "Table 1. Tough, eager and raising adjectives compared",
+      "rows": [
+        [
+          "Pattern",
+          "Example",
+          "Matrix subject role"
+        ],
+        [
+          "Tough",
+          "John is easy to please",
+          "Object of infinitive"
+        ],
+        [
+          "Eager type",
+          "John is eager to please",
+          "Subject of infinitive"
+        ],
+        [
+          "Raising",
+          "John is likely to win",
+          "Subject of proposition"
+        ],
+        [
+          "Property",
+          "John is tall",
+          "Bearer of property"
+        ]
+      ],
+      "source": "Synthesis of the minimal sets discussed in Approach and Development and Discussion"
+    },
+    {
+      "caption": "Table 2. Adjective classes in the tough construction",
+      "rows": [
+        [
+          "Class",
+          "Examples",
+          "Evaluation"
+        ],
+        [
+          "Difficulty",
+          "easy, hard, impossible",
+          "Ease of event"
+        ],
+        [
+          "Experience",
+          "pleasant, comfortable, painful",
+          "Quality of encounter"
+        ],
+        [
+          "Risk",
+          "safe, dangerous",
+          "Safety of event"
+        ],
+        [
+          "Volition",
+          "eager, willing",
+          "Not tough; subject controls"
+        ]
+      ],
+      "source": "Constructed contrasts analysed in Development and Discussion"
+    }
+  ],
+  "title": "The English tough construction: easy-to-please subjects, missing objects and adjective classes"
+}
