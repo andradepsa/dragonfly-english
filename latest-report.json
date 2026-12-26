@@ -1,80 +1,66 @@
 {
   "approved": [
     {
-      "slug": "bridging-anaphora-definite-reference-inference-english-discourse-comprehension",
-      "title": "The steering wheel was cold: bridging anaphora and definite reference in English discourse",
+      "slug": "creaky-voice-phrase-final-boundary-english-phonation-perception",
+      "title": "The rough ending: creaky voice, phrase position and boundary perception in English",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T17:10:00Z",
-      "published_long": "26 December 2026, 17:10 UTC (GMT)",
-      "abstract": "Objective: This study examines how English readers resolve definite expressions whose referents were never explicitly introduced, as when a car is mentioned and then the steering wheel appears. Method: A transparent simulation generated 230,400 comprehension episodes crossing relation type, textual distance, competitor presence, expression form and reader knowledge. Each episode combined relation strength, recency, uniqueness and inference cost before selecting an interpretation. Result: Part-whole bridges resolved with 91.4 percent accuracy at short distance, while weaker associative bridges reached only 68.7 percent. Distance and competitors reduced accuracy, and strong world knowledge partly restored it. Conclusion: Bridging anaphora succeeds when a definite expression triggers a constrained search through likely relations to a recent anchor. The model contributes a quantitative account of when readers infer effortlessly and when definite reference breaks down in English discourse for readers with different knowledge, under competition between possible anchors, and across increasing textual distance from the licensing mention.",
+      "published_at": "2026-12-26T17:25:00Z",
+      "published_long": "26 December 2026, 17:25 UTC (GMT)",
+      "abstract": "Objective: This study examines how phrase position, speaking style and baseline pitch shape creaky voice in English, and how creak helps listeners detect phrase boundaries. Method: A transparent logistic simulation modelled predicted creak probability across initial, medial and final positions, careful and conversational styles, and baseline pitches from 90 to 220 hertz, plus a boundary detection component combining creak and pause cues. No speakers were recorded. Results: Phrase-final position dominated, reaching 74.1 percent predicted creak in conversational speech at 120 hertz, against 16.1 percent initially. Lower baseline pitch and conversational style raised creak at every position, with a grid range from 2.4 to 80.4 percent. Creak alone raised boundary detection from 31.0 to 55.0 percent, and creak with pause reached 85.8 percent. Conclusion: English creaky voice is a predictable prosodic phenomenon and a useful boundary cue, not merely a social fashion. Separating position, style and pitch gives teachers, researchers and speakers a fairer, evidence-based vocabulary for discussing this ordinary feature of spoken English today.",
       "keywords": [
-        "bridging anaphora",
-        "definite reference",
-        "English discourse",
-        "inference",
-        "text comprehension",
-        "cohesion"
+        "creaky voice",
+        "vocal fry",
+        "English phonation",
+        "phrase boundary",
+        "prosody",
+        "voice quality"
       ],
-      "code": "KTD7xDun2BNL"
+      "code": "UC0cYwNvNU2f"
     },
     {
-      "slug": "pre-fortis-clipping-vowel-duration-coda-voicing-english-recognition",
-      "title": "A longer vowel before the ending: pre-fortis clipping and coda voicing in English",
+      "slug": "scalar-implicature-some-not-all-alternatives-english-pragmatic-inference",
+      "title": "Some but not all: scalar implicature, alternatives and context in English pragmatic inference",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T17:10:00Z",
-      "published_long": "26 December 2026, 17:10 UTC (GMT)",
-      "abstract": "Objective: This study examines how vowel duration helps English listeners decide whether a word ends in a voiced or voiceless consonant. Method: A transparent simulation generated 259,200 recognition episodes crossing coda voicing, vowel type, speaking rate, phrase position, stress and listening noise. Each episode combined duration evidence with closure voicing and release cues before selecting a word ending. Result: Vowels before voiced codas were 46 percent longer than vowels before voiceless codas at conversational rate. Duration alone supported 84.2 percent correct identification, and combined cues raised accuracy to 93.7 percent. Fast speech and noise reduced accuracy without removing the duration advantage. Conclusion: Pre-fortis clipping is a robust secondary cue that English listeners weight adaptively. The model contributes a quantitative account of when duration rescues word recognition and when other cues must dominate in everyday listening across talkers, rates, phrase positions and noisy environments where final consonants are often weak, unreleased or partly devoiced.",
+      "published_at": "2026-12-26T17:25:00Z",
+      "published_long": "26 December 2026, 17:25 UTC (GMT)",
+      "abstract": "Objective: This study examines how English listeners infer some but not all from the weaker term some, and how that scalar implicature changes with context. Method: A transparent Bayesian simulation modelled a pragmatic listener who reasons about why a speaker chose some instead of the stronger alternative all. Alternative salience, prior expectation, utterance cost and question relevance were varied across a fully specified grid, with no human participants. Results: Implicature strength ranged from 30.5 to 97.4 percent across conditions. Salient alternatives and relevant questions strengthened the inference, reaching 90.4 percent at a neutral prior. High prior expectation that all had passed, and a costly stronger alternative, weakened it substantially. Conclusion: Scalar implicature in English is graded and context-sensitive rather than a fixed meaning of some. Separating salience, relevance, prior expectation and cost reconciles default, experimental and probabilistic accounts, and gives English teachers a practical way to show learners how context changes interpretation.",
       "keywords": [
-        "pre-fortis clipping",
-        "vowel duration",
-        "coda voicing",
-        "English word recognition",
-        "speech perception",
-        "cue weighting"
+        "scalar implicature",
+        "English pragmatics",
+        "some and all",
+        "alternatives",
+        "Bayesian pragmatics",
+        "inference"
       ],
-      "code": "SUAM2KHDrG7m"
-    },
-    {
-      "slug": "serial-comma-apposition-list-ambiguity-english-reading-interpretation",
-      "title": "One comma, three readings: serial punctuation, apposition and list ambiguity in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:59:00Z",
-      "published_long": "26 December 2026, 16:59 UTC (GMT)",
-      "abstract": "Objective: This study examines how the serial comma changes interpretation when an English list can also be read as apposition. A sentence thanking parents, a novelist and a cartographer may name three people or describe two parents by profession. Method: A transparent simulation modelled 24000 reading trials across list length, animacy, definiteness, semantic plausibility and punctuation style. Readers chose between a list reading and an appositive reading, and response time rose with cue conflict. Results: The serial comma raised list readings from 54.6 percent to 81.3 percent in the classic three-item case. Its benefit fell when world knowledge already blocked apposition, and it sometimes created a fresh ambiguity with a final pair. Evidence showed that punctuation worked as one cue among several, not as an automatic disambiguator. Conclusion: The contribution is a cue-integration account of serial punctuation, list ambiguity and apposition in English reading. Editors should test the intended reading rather than apply a house rule blindly. Teachers can use minimal pairs to show why a comma carries meaning.",
-      "keywords": [
-        "serial comma",
-        "list ambiguity",
-        "apposition",
-        "punctuation",
-        "English reading",
-        "coordination"
-      ],
-      "code": "3vinMaaOhdnI"
+      "code": "hCjUe4zczB5I"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "subject-verb-agreement-attraction-intervening-noun-english-production.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: subject-verb-agreement-attraction-intervening-noun-english-production | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 131124,
+  "batch_inbox_bytes": 132742,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-KTD7xDun2BNL",
-    "Dragonfly-SUAM2KHDrG7m",
-    "Dragonfly-3vinMaaOhdnI"
+    "Dragonfly-UC0cYwNvNU2f",
+    "Dragonfly-hCjUe4zczB5I"
   ]
 }
