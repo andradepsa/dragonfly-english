@@ -1,28 +1,50 @@
 {
   "approved": [
     {
-      "slug": "museum-labels-accessible-language-and-layers-of-interpretation",
-      "title": "Museum Labels, Accessible Language and Layers of Interpretation",
+      "slug": "gender-stereotype-role-nouns-pronoun-resolution-english-reading",
+      "title": "The electrician herself: gender stereotypes, role nouns and pronoun resolution in English reading",
       "discipline": "English",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:30:00Z",
-      "published_long": "24 December 2026, 21:30 UTC (GMT)",
-      "abstract": "How does museum labels and accessible interpretation shape faster recognition in listening for advanced writers? That question organises this study of museum labels, accessible language and layers of interpretation. The objective is to trace museum labels, accessibility and interpretation through library reading groups and comparable settings. Methodologically, the article synthesises vocabulary size tests and learner corpora, comparing populations, tasks and outcome measures. Results indicate that evidence selection converts repeated encounters with plain language into deliberate, audience-sensitive choice. Evidence also shows that assessment formats can narrow teaching unless visitors is sampled across genres. The analysis contributes an original framework linking form, meaning, identity and institutional expectations. Therefore, materials should sequence museum labels from recognition to independent production with feedback at each stage. The conclusion argues that this sequencing improves deeper grammatical awareness without imposing a single prestige norm. The discussion also addresses equity, since access to accessibility is unevenly distributed across schools, workplaces, regions and communities with different histories of English use.",
+      "published_at": "2026-12-26T16:20:00Z",
+      "published_long": "26 December 2026, 16:20 UTC (GMT)",
+      "abstract": "Objective: This review examines how gender stereotypes attached to English role nouns affect pronoun resolution during reading and listening. Method: The analysis compares self-paced reading, eye-tracking, norming studies, anticipatory looking and sentence completion evidence. It distinguishes stereotypical gender, definitional gender and explicit discourse information about a referent. Results show a robust mismatch cost when a pronoun conflicts with the stereotype of a role noun such as electrician or babysitter. Prior context specifying gender removes the cost for stereotypical nouns but not for definitional nouns. Anticipatory eye movements reveal that stereotypes guide prediction before a pronoun appears. Completion studies show that role noun bias can override verb semantic cues. Conclusion: English comprehenders instantiate a gendered mental model from role nouns rapidly and revise it at measurable cost. The review specifies design and reporting standards for separating stereotype strength, context and task effects in future studies. This new framework separates activation, prediction, integration and revision, and extends earlier accounts by treating typicality as a graded prior whose strength predicts cost, asymmetry and override.",
       "keywords": [
-        "museum labels",
-        "accessibility",
-        "interpretation",
-        "plain language",
-        "visitors"
+        "gender stereotypes",
+        "role nouns",
+        "pronoun resolution",
+        "eye movements",
+        "mental models",
+        "English reading"
       ],
-      "code": "p2UrpI1QACvV"
+      "code": "S3Cux8e6VPxh"
     },
     {
-      "slug": "relative-clause-attachment-ambiguity-english-prosodic-phrasing",
-      "title": "Who was on the balcony? Relative clause attachment, prosodic phrasing and context in English",
+      "slug": "lexical-bias-spoonerism-feedback-monitoring-english-speech-errors",
+      "title": "Why slips become words: lexical bias, feedback and monitoring in English speech errors",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:20:00Z",
+      "published_long": "26 December 2026, 16:20 UTC (GMT)",
+      "abstract": "Objective: This review examines the lexical bias effect in English speech errors, the tendency for phonological slips to create real words more often than nonwords. Method: The analysis compares elicited spoonerisms, spontaneous error corpora, inner speech reports and bilingual evidence. It evaluates two mechanisms, phoneme-to-word feedback during encoding and self-monitoring of inner speech before articulation. Results show that neither mechanism alone explains the full pattern. Context changes the size of the bias, interrupted errors reveal covert repair, and lexical outcomes in another language can also be favoured. Inner speech shows lexical bias without the phonemic similarity effect found in overt slips. Conclusion: Lexical bias is best treated as a joint product of interactive activation and a context-sensitive monitor. The review specifies tests that separate feedback strength from detection criteria in future English production studies. The synthesis also derives reporting standards for completed, interrupted and repaired errors, and proposes deadline, position and frequency manipulations that estimate formation and survival separately in English.",
+      "keywords": [
+        "lexical bias",
+        "speech errors",
+        "spoonerisms",
+        "self-monitoring",
+        "phonological encoding",
+        "English production"
+      ],
+      "code": "viwqNstD6BZ1"
+    },
+    {
+      "slug": "wh-question-filler-gap-distance-english-sentence-processing",
+      "title": "Holding the question open: filler-gap distance and plausibility in English processing",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
@@ -30,28 +52,29 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T16:21:00Z",
       "published_long": "26 December 2026, 16:21 UTC (GMT)",
-      "abstract": "Objective: This study examines how English readers resolve relative clause attachment ambiguity when prosodic phrasing, noun phrase length, referential context and print exposure act together. Method: A cue-competition simulation generated attachment choices and reading-time costs for 96,000 simulated readers across twenty-four conditions, with weights calibrated from published experimental findings. Results: Neutral sentences favoured low attachment by about two to one, a prosodic boundary flipped the majority toward high attachment, a longer second noun phrase added a smaller shift, and referential context produced the largest swing of over fifty percentage points. Stacked congruent cues approached ninety percent agreement without reaching certainty, while contradicted commitments carried the highest reanalysis cost. Conclusion: Attachment choice in English is a graded competition among pragmatic, prosodic and structural cues, and writers or teachers who manage those cues deliberately can steer interpretation far more reliably than grammar rules alone suggest. The model also predicts a measurable reading-time penalty when prosodic and referential cues conflict, even when the final interpretation matches the reader's first choice, and it identifies the cue combinations most worth testing in future listening and eye-tracking experiments with human readers of English.",
+      "abstract": "Objective: This study examines how English readers link a fronted filler phrase to its distant gap in wh-questions, and how distance, plausibility and reading experience jointly determine processing cost. Method: A factorial simulation crossed three levels of filler-gap distance with two levels of filler plausibility and two levels of reader experience, generating filled-gap surprise and true-gap integration costs for 48,000 simulated readers with parameters calibrated from published findings. Results: Readers predicted gaps actively, so an overt object at an early verb cost about ninety-six milliseconds when the filler was plausible and far less when it was implausible. Integration cost at the true gap rose steadily with intervening referents, while semantic fit and experience each reduced that burden. Conclusion: English filler-gap processing is an active, cue-driven search in which grammar limits prediction, plausibility gates commitment and distance taxes memory, giving writers and teachers concrete levers for easing long-distance questions. The simulation also predicts that a distant true gap sharpens early gap prediction rather than weakening it, so filled-gap surprise grows with distance, and it identifies that interaction, together with the compensating benefit of plausibility over long dependencies, as the predictions most worth testing in human reading experiments.",
       "keywords": [
-        "relative clause attachment",
-        "prosodic phrasing",
+        "filler-gap dependency",
+        "wh-questions",
         "sentence processing",
-        "referential context",
-        "English parsing",
-        "ambiguity resolution"
+        "active gap filling",
+        "locality",
+        "English syntax"
       ],
-      "code": "xttdXd8koaCy"
+      "code": "XwZsznV47pFf"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 92147,
+  "batch_inbox_bytes": 139402,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-p2UrpI1QACvV",
-    "Dragonfly-xttdXd8koaCy"
+    "Dragonfly-S3Cux8e6VPxh",
+    "Dragonfly-viwqNstD6BZ1",
+    "Dragonfly-XwZsznV47pFf"
   ]
 }
