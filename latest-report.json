@@ -1,57 +1,134 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "high-variability-phonetic-training-english-vowel-perception-learners",
+      "title": "High-variability phonetic training for English vowel perception: talkers, feedback and transfer",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T12:00:00Z",
+      "published_long": "24 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Many learners hear two English vowels as one category, so words such as ship and sheep blur together in listening. The objective of this review is to explain how high-variability phonetic training improves English vowel perception and when gains transfer to new talkers and production. The method synthesises laboratory training studies, meta-analyses and classroom implementations, comparing talker variability, phonetic contexts, identification tasks and feedback schedules. The result is that training with many voices, varied contexts and immediate feedback produces durable perception gains, with smaller and less certain transfer to pronunciation. Effects grow when learners identify real words, meet unfamiliar voices during practice, and revisit contrasts across spaced sessions rather than one long block. The conclusion is that teachers should treat vowel perception as trainable listening, sequence contrasts deliberately, and test generalisation with new speakers. This contribution offers a novel classroom framework linking talker variability, feedback, spacing and transfer checks for English vowel perception teaching. Headphones, short frequent sessions and unfamiliar test voices make the approach feasible in ordinary classrooms without specialist laboratory equipment or native-speaker teachers.",
+      "keywords": [
+        "high-variability phonetic training",
+        "english vowels",
+        "speech perception",
+        "pronunciation teaching",
+        "talker variability"
+      ],
+      "code": "kBqpAOXSkdBh"
+    },
+    {
+      "slug": "language-related-episodes-collaborative-writing-english-pairs",
+      "title": "Language-related episodes in collaborative English writing: what pair talk reveals and teaches",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T12:00:00Z",
+      "published_long": "24 December 2026, 12:00 UTC (GMT)",
+      "abstract": "When two learners write one English text together, their talk about words and grammar becomes visible learning in progress. The objective of this review is to explain language-related episodes in collaborative English writing and how pair talk teaches both partners. The method synthesises classroom studies coding lexis, form and mechanics episodes, comparing task types, pair patterns and resolution quality. The result is that collaborative pairs produce more episodes, resolve most correctly and write more accurate texts than dominant or passive pairs. Lexis episodes dominate, form episodes need task pressure, and unresolved episodes mark exactly where teacher feedback should land next. The conclusion is that teachers should design tasks that force language talk, train collaborative patterns and harvest unresolved episodes for teaching. This contribution offers a novel framework linking episode type, pair pattern and feedback timing in collaborative English writing instruction. Recorded pair talk, sampled briefly and coded simply, gives writing teachers assessment evidence that finished drafts alone cannot provide.",
+      "keywords": [
+        "language-related episodes",
+        "collaborative writing",
+        "pair talk",
+        "languaging",
+        "english writing"
+      ],
+      "code": "1F0GLtTKeUUj"
+    },
+    {
+      "slug": "lexical-coverage-thresholds-english-reading-text-selection",
+      "title": "Lexical coverage and English reading: choosing texts learners can actually understand",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T12:00:00Z",
+      "published_long": "24 December 2026, 12:00 UTC (GMT)",
+      "abstract": "A reading text can defeat learners through vocabulary density alone, however interesting its topic or clear its layout. The objective of this review is to explain lexical coverage in English reading and how teachers should choose texts learners understand. The method synthesises coverage experiments, vocabulary size studies and text-profiling research, comparing ninety-five and ninety-eight percent benchmarks. The result is that comprehension rises steadily with coverage, without a magic cliff, while ninety-eight percent suits independent reading best. Ninety-five percent can work with dictionary support, teacher guidance and familiar topics, but unknown words then interrupt every few lines. The conclusion is that text selection should profile vocabulary load, match support to coverage and build word knowledge toward independent reading. This contribution offers a novel framework linking lexical coverage, vocabulary size, support conditions and English reading text selection decisions. Profiling tools, unknown-word counts and honest support labels turn text choice from guesswork into a defensible professional judgement.",
+      "keywords": [
+        "lexical coverage",
+        "english reading",
+        "vocabulary size",
+        "text selection",
+        "comprehension thresholds"
+      ],
+      "code": "2aFwessEhZVB"
+    },
+    {
+      "slug": "library-self-checkout-screens-teach-english-polite-requests-borrowers",
+      "title": "Library self checkout screens teach English polite requests to borrowers",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:00:00Z",
+      "published_long": "26 December 2026, 13:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine library self checkout screens teaching English polite requests at a public library lending hall and to ask what the practice teaches. The method reviews scholarship on functional grammar, vocabulary learning and visual grammar, then codes a declared composite case from seventy one composite library sessions across weekday and weekend hours. The result shows that polite forms reached 56 of 71 cases, screen reading reached 59 of 71 cases and help seeking reached 48 of 71 cases. Evidence also links the self checkout screen with self service against human help and with the daily work of a borrower facing a frozen screen. The conclusion is that ordinary scenes carry teachable structure, so teaching polite requests in public services can borrow the pattern while respecting local limits and the risk of replacing staff with machines entirely. Attention to glass, plastic and a stack of due date slips keeps the account material rather than merely thematic. The review also weighs politeness against frustration against screen commands against spoken requests before offering guidance for practice.",
+      "keywords": [
+        "library self checkout",
+        "polite requests",
+        "library borrowers",
+        "screen language",
+        "public library english"
+      ],
+      "code": "DHeaPfEVyPvh"
+    },
+    {
+      "slug": "willingness-to-communicate-english-classrooms-situational-confidence",
+      "title": "Willingness to communicate in English classrooms: situational confidence, interlocutors and task design",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T12:00:00Z",
+      "published_long": "24 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Some learners who can speak English still choose silence when an opportunity to talk appears in class. The objective of this review is to explain willingness to communicate in English classrooms through situational confidence, interlocutors and task design. The method synthesises the pyramid model, dynamic studies and classroom research, comparing trait questionnaires with moment-by-moment measures of speaking readiness. The result is that willingness fluctuates within minutes, rising with familiar partners, known topics, supportive correction and rehearsal before public performance. Perceived competence and anxiety predict readiness more strongly than measured proficiency alone, especially when learners face the whole class. The conclusion is that teachers should engineer low-risk speaking turns, rotate partners gradually and protect rehearsal time before demanding spontaneous speech. This contribution offers a novel framework connecting situational confidence, interlocutor choice and task design to everyday English speaking participation. Silence then becomes diagnostic information about audience, topic and partner, guiding the next teaching move rather than labelling the learner.",
+      "keywords": [
+        "willingness to communicate",
+        "english speaking",
+        "communicative confidence",
+        "classroom interaction",
+        "task design"
+      ],
+      "code": "tThirJtz24Ik"
+    }
+  ],
   "rejected": [
     {
-      "file": "airport-lost-property-desk-teaches-english-past-tense-travellers.json",
+      "file": "television-wall-mounting-installers-english-stud-finding-cable-concealment-viewing-angles.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'describing-a-missing-suitcase-at-an-airport-luggage-desk-in-english' title 'Describing a missing suitcase at an airport luggage desk in English' (title word overlap 43%/23%, must be under 40%; shared words: ['airport', 'desk', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: airport-lost-property-desk-teaches-english-past-tense-travellers | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'describing-a-missing-suitcase-at-an-airport-luggage-desk-in-english' title 'Describing a missing suitcase at an airport luggage desk in English' (title word overlap 43%/23%, must be under 40%; shared words: ['airport', 'desk', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: television-wall-mounting-installers-english-stud-finding-cable-concealment-viewing-angles | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "hotel-reception-keys-teach-english-comparative-adjectives-guests.json",
+      "file": "water-softener-installers-english-hardness-tests-salt-regeneration-bypass-valves.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'english-job-interview-hotel-reception-review' title 'At the Front Desk: An English Job Interview for Hotel Reception' (title word overlap 43%/25%, must be under 40%; shared words: ['english', 'hotel', 'reception']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hotel-reception-keys-teach-english-comparative-adjectives-guests | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'english-job-interview-hotel-reception-review' title 'At the Front Desk: An English Job Interview for Hotel Reception' (title word overlap 43%/25%, must be under 40%; shared words: ['english', 'hotel', 'reception']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "museum-cloakroom-tickets-teach-english-possessive-pronouns-visitors.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: museum-cloakroom-tickets-teach-english-possessive-pronouns-visitors | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "off-site-catering-chefs-english-transport-temperatures-buffet-timing-venue-setup.json",
-      "reasons": [
-        "abstract too similar to published 'bakery-production-leads-english-dough-fermentation-proofing-schedules-oven-loading' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: off-site-catering-chefs-english-transport-temperatures-buffet-timing-venue-setup | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'bakery-production-leads-english-dough-fermentation-proofing-schedules-oven-loading' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "oven-cleaning-specialists-english-caustic-safety-racks-filters-home-ventilation.json",
-      "reasons": [
-        "abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: oven-cleaning-specialists-english-caustic-safety-racks-filters-home-ventilation | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "pressure-washing-operators-english-driveways-patios-sealant-advice-runoff-control.json",
-      "reasons": [
-        "abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pressure-washing-operators-english-driveways-patios-sealant-advice-runoff-control | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: water-softener-installers-english-hardness-tests-salt-regeneration-bypass-valves | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'burglar-alarm-installers-english-detectors-sirens-monitoring-contracts' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 299858,
+  "batch_inbox_bytes": 344840,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-kBqpAOXSkdBh",
+    "Dragonfly-1F0GLtTKeUUj",
+    "Dragonfly-2aFwessEhZVB",
+    "Dragonfly-DHeaPfEVyPvh",
+    "Dragonfly-tThirJtz24Ik"
+  ]
 }
