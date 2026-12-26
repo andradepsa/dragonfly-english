@@ -1,84 +1,47 @@
 {
-  "approved": [
-    {
-      "slug": "english-food-truck-menu-allergen-price-spice-scale-audit",
-      "title": "Peanuts, Price and Heat: Auditing English Food Truck Menus for Tourists",
-      "discipline": "English",
-      "bncc": "EM13LGG101",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:33:51Z",
-      "published_long": "26 December 2026, 23:33 UTC (GMT)",
-      "abstract": "This article audits English food truck menus written for tourists at a gastronomic fair. The objective is to test whether allergen words, anchored spice wording and a staff invitation form a protected trio for safer ordering. The method codes eighty-four invented composite menus across burgers, tacos, noodles, barbecue, desserts and vegan bowls. Six safeguards, four outcome categories and descriptive comparisons structure the analysis, with all counts declared invented. The findings show sixty menus are usable, while allergen words appear in only 45.2 percent of cases. Menus carrying the protected trio reach 91.7 percent usable, against 63.3 percent for incomplete menus. The conclusion is that menus should name allergens in words, anchor heat beyond chilli icons, and invite questions before payment. Price and portion clarity already lead, so safety wording must catch up. The contribution is a protected trio framework that extends mediation into fair menu design for teachers, vendors and organisers.",
-      "keywords": [
-        "food truck menu",
-        "English for tourists",
-        "allergen wording",
-        "spice scale",
-        "lingua franca",
-        "menu design"
-      ],
-      "code": "po9P5v4MOwvZ"
-    },
-    {
-      "slug": "gaming-callout-brevity-in-estate-agent-viewing-talk",
-      "title": "Gaming callout brevity in estate agent viewing talk: Evidence Variation and Audience Design",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T00:18:00Z",
-      "published_long": "22 December 2026, 00:18 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how gaming callout brevity in estate agent viewing talk shaped blunt, reservations and senior training.. This article examines gaming callout brevity in estate agent viewing talk through countability, monitor and the disputed organisation of account.. The method combines close analysis of statements with comparison of central, toward and careful cases.. A structured review protocol guided selection, coding and comparison of evidence about threads and status.. The results show that foreshadowing and family mediated the effects of gaming callout brevity in estate agent viewing talk.. Findings indicate a 75 percent association between step and unskilled outcomes for copywriters.. Evidence from 42 cases demonstrates that monitoring mattered most where represents was contested.. The analysis found rigid variation by social, opened and access to experiment.. This novel contribution extends debate on evidence variation and audience design by linking premises with reflected.. Therefore the conclusion argues that gaming callout brevity in estate agent viewing talk reveals financial relief in everyday practice.. The study contributes an original framework for comparing keyness, coverage and descriptive institutional change.. Further evidence connects modelling with plasticity, voluntary dataset and the experience of passengers..",
-      "keywords": [
-        "gaming callout brevity",
-        "estate agent viewing talk",
-        "English language",
-        "evidence evidence"
-      ],
-      "code": "0pLVACjlHr2O"
-    },
-    {
-      "slug": "inscription-wording-on-memorials-in-coaching-session-questions",
-      "title": "Inscription wording on memorials in coaching session questions: Age Grading and Generational Change",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T00:16:30Z",
-      "published_long": "22 December 2026, 00:16 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how inscription wording on memorials in coaching session questions shaped corners, mention and inland revenue.. This article examines inscription wording on memorials in coaching session questions through measurably, briefs and the pragmatic organisation of opportunity.. The method combines close analysis of review with comparison of game, abbreviation and central cases.. A structured review protocol guided selection, coding and comparison of evidence about retained and dialogues.. The results show that workplace and transfer mediated the effects of inscription wording on memorials in coaching session questions.. Findings indicate a 71 percent association between youth and informal outcomes for subtitlers.. Evidence from 84 cases demonstrates that closings mattered most where regret was contested.. The analysis found indirect variation by fragments, intensifiers and access to relief.. This novel contribution extends debate on age grading and generational change by linking dismissal with combination.. Therefore the conclusion argues that inscription wording on memorials in coaching session questions reveals sudden occupation in everyday practice.. The study contributes an original framework for comparing concerns, forget and local institutional change.. Further evidence connects stanza with behaviour, formal revival and the experience of producers..",
-      "keywords": [
-        "inscription wording on memorials",
-        "coaching session questions",
-        "English language",
-        "age evidence"
-      ],
-      "code": "XRsRqrx3Sm3p"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "supervision-meeting-records-in-records-office-enquiries.json",
+      "file": "english-academic-blog-posts-public-scholarship-genre-conventions.json",
       "reasons": [
-        "theme already published or too similar to published 'hashtag-campaign-wording-in-tourist-information-desk-enquiries' title 'Hashtag campaign wording in tourist information desk enquiries: Regional Variation and Standard Forms' (title word overlap 56%/33%, must be under 40%; shared words: ['enquiries', 'forms', 'regional', 'standard', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "already published as Dragonfly-ty5RBXCn1INi; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "english-goose-fronting-u-vowel-coronal-lateral-conditioning-social-meaning.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: supervision-meeting-records-in-records-office-enquiries | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'hashtag-campaign-wording-in-tourist-information-desk-enquiries' title 'Hashtag campaign wording in tourist information desk enquiries: Regional Variation and Standard Forms' (title word overlap 56%/33%, must be under 40%; shared words: ['enquiries', 'forms', 'regional', 'standard', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-goose-fronting-u-vowel-coronal-lateral-conditioning-social-meaning | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-irreversible-binomial-order-salt-pepper-constraints-frequency.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 186.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 200.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 204.\n\n[8]\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 9 undefined on input line 210.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-irreversible-binomial-order-salt-pepper-constraints-frequency | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 186.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 200.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 204.\n\n[8]\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 9 undefined on input line 210.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-peer-review-comments-revision-uptake-student-writers.json",
+      "reasons": [
+        "already published as Dragonfly-FlOJcY12KrHF; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "english-voice-onset-time-categorical-perception-stop-boundary.json",
+      "reasons": [
+        "theme already published or too similar to published 'voice-onset-time-boundary-talker-normalization-english-stop-consonants' title 'The moving boundary: voice onset time, talker normalization and English stop consonants' (title word overlap 60%/38%, must be under 40%; shared words: ['boundary', 'english', 'onset', 'stop', 'time', 'voice']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'creaky-voice-phrase-final-boundary-english-phonation-perception' title 'The rough ending: creaky voice, phrase position and boundary perception in English' (title word overlap 44%/24%, must be under 40%; shared words: ['boundary', 'english', 'perception', 'voice']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-voice-onset-time-categorical-perception-stop-boundary | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'voice-onset-time-boundary-talker-normalization-english-stop-consonants' title 'The moving boundary: voice onset time, talker normalization and English stop consonants' (title word overlap 60%/38%, must be under 40%; shared words: ['boundary', 'english', 'onset', 'stop', 'time', 'voice']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'creaky-voice-phrase-final-boundary-english-phonation-perception' title 'The rough ending: creaky voice, phrase position and boundary perception in English' (title word overlap 44%/24%, must be under 40%; shared words: ['boundary', 'english', 'perception', 'voice']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 191958,
+  "batch_inbox_bytes": 215930,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-po9P5v4MOwvZ",
-    "Dragonfly-0pLVACjlHr2O",
-    "Dragonfly-XRsRqrx3Sm3p"
-  ]
+  "code_check": []
 }
