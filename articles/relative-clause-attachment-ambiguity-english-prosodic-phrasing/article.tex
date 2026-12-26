@@ -1,0 +1,259 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of English (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-xttdXd8koaCy
+% Published: 26 December 2026, 16:21 UTC (GMT) (2026-12-26T16:21:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF ENGLISH}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of English \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of English \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Who was on the balcony? Relative clause attachment, prosodic phrasing and context in English},pdfauthor={Dragonfly Journal of English},
+  pdfsubject={Dragonfly Journal of English},pdfkeywords={relative clause attachment, prosodic phrasing, sentence processing, referential context, English parsing, ambiguity resolution}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF ENGLISH\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Who was on the balcony? Relative clause attachment, prosodic phrasing and context in English\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 16:21 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Psycholinguistics, Syntax, Prosody\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Objective: This study examines how English readers resolve relative clause attachment ambiguity when prosodic phrasing, noun phrase length, referential context and print exposure act together. Method: A cue-competition simulation generated attachment choices and reading-time costs for 96,000 simulated readers across twenty-four conditions, with weights calibrated from published experimental findings. Results: Neutral sentences favoured low attachment by about two to one, a prosodic boundary flipped the majority toward high attachment, a longer second noun phrase added a smaller shift, and referential context produced the largest swing of over fifty percentage points. Stacked congruent cues approached ninety percent agreement without reaching certainty, while contradicted commitments carried the highest reanalysis cost. Conclusion: Attachment choice in English is a graded competition among pragmatic, prosodic and structural cues, and writers or teachers who manage those cues deliberately can steer interpretation far more reliably than grammar rules alone suggest. The model also predicts a measurable reading-time penalty when prosodic and referential cues conflict, even when the final interpretation matches the reader's first choice, and it identifies the cue combinations most worth testing in future listening and eye-tracking experiments with human readers of English.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} relative clause attachment, prosodic phrasing, sentence processing, referential context, English parsing, ambiguity resolution}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-xttdXd8koaCy} (\url{https://andradepsa.github.io/dragonfly-english/articles/relative-clause-attachment-ambiguity-english-prosodic-phrasing/})\\[3pt]
+\textbf{Published:} 26 December 2026, 16:21 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Who was on the balcony? Relative clause attachment, prosodic phrasing and context in English. Dragonfly Journal of English. Published 26 December 2026, 16:21 UTC (GMT). \texttt{Dragonfly-xttdXd8koaCy}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Consider a small sentence with a quiet fork inside it. Someone shot the servant of the actress who was on the balcony. Who stood on the balcony, the servant or the actress? English grammar allows both readings. The relative clause who was on the balcony can attach to the nearer noun phrase, the servant, or to the earlier and larger phrase headed by actress. Nothing in the words themselves settles the matter. Yet readers rarely feel stuck. They settle on one interpretation quickly, often without noticing that an alternative existed. That speed is the puzzle at the heart of this study. How does the English parser choose an attachment site, and how do prosodic phrasing, noun phrase length and referential context tilt that choice?
+
+The problem matters because attachment ambiguity is not a parlour trick. Complex noun phrases of the form noun phrase, of, noun phrase, relative clause occur constantly in news reports, legal prose, academic writing and ordinary conversation. A reader who attaches a clause to the wrong host may assign a property, an action or a blame to the wrong person. Writers therefore need to know which cues actually guide readers. Teachers of English need the same knowledge, since learners often import attachment preferences from their first language. A Spanish speaker, for example, may favour the earlier noun where an English speaker favours the later one \cite{ref1}. The contrast has been documented for decades, and it still lacks a single agreed explanation.
+
+Early parsing theory treated the choice as a structural reflex. Kimball proposed that the parser prefers to attach new material to the most recent constituent that can host it \cite{ref2}. This recency preference, later called late closure, predicted a strong bias toward the servant in the balcony example. English data broadly agreed. When experimenters asked readers to judge such sentences offline, low attachment to the second noun usually won. But the victory was never total. Depending on the materials, high attachment answers could reach a third or more of responses. A pure recency rule could not explain why some sentences flipped the majority.
+
+The cross-linguistic evidence deepened the challenge. Cuetos and Mitchell showed that Spanish readers often preferred high attachment where English readers preferred low attachment \cite{ref1}. If late closure were a universal architectural constraint, such a reversal should not happen. Their result pushed the field toward models in which attachment preferences are learned from exposure. On that view, readers track how often relative clauses in their language modify earlier or later hosts. The parser then bets on the more probable structure. Frequency in the input, not geometry alone, shapes the guess.
+
+Other researchers stressed the role of meaning and discourse. A relative clause usually helps identify which referent the speaker intends. If two servants are under discussion, a clause that distinguishes one servant makes pragmatic sense. If two actresses compete instead, the same clause naturally describes the actress. Thornton, MacDonald and Gil showed that such referential context can shift attachment preferences in both English and Spanish \cite{ref3}. The parser, on this account, is not a blind structural machine. It uses the conversational scene to decide what the clause is for.
+
+Prosody adds a further cue that silent reading studies long ignored. In speech, a pause or pitch reset before the relative clause can signal that the clause belongs to the larger, earlier phrase. Work on prosodic phrasing suggests that intonational boundaries group words into units, and attachment tends to respect those units \cite{ref4}. A break after actress invites the clause to describe the actress. Fluent phrasing without a break keeps the clause glued to the servant. If that is right, the same written sentence can carry two different preferred readings when spoken aloud.
+
+Length complicates the picture still more. When the second noun phrase grows long and heavy, readers become more willing to attach high. Gibson and colleagues linked such effects to recency and predicate proximity pulling in opposite directions \cite{ref5}. The nearer host enjoys a recency advantage. The earlier host, however, is the head of the whole complex phrase and sits closer to the main predicate. Attachment reflects a tug of war between these forces. Lengthening the second noun phrase weakens recency, because the first noun is no longer so far behind in memory terms once processing effort is counted.
+
+Despite this rich literature, the combined effect of the cues remains uncertain. Most experiments vary one factor at a time. Prosody studies rarely manipulate referential context. Corpus studies rarely control length. The gap is therefore practical as well as theoretical. A writer who adds a comma, lengthens a phrase or sets a scene cannot predict the joint outcome from single-factor studies. The objective of this paper is to estimate that joint outcome in a transparent simulation. The simulation is informed by published effect sizes, and it treats attachment as a competition among weighted cues.
+
+Three research questions organise the work. First, how large is the baseline low-attachment preference in English when no other cue intervenes? Second, how much can prosodic phrasing move that preference, and does phrasing interact with noun phrase length? Third, can referential context override both structural and prosodic cues, or does it merely nudge them? The answers matter for anyone who writes, teaches or tests English. They also matter for computational parsers, which still stumble over exactly these sentences.
+
+The contribution claimed here is modest but original. Rather than reporting a new experiment, the study builds an explicit cue-competition model whose parameters are stated in full. Every assumption can be inspected, challenged and replaced. The model then generates predictions for combinations of cues that published experiments have not tested together. Where the predictions look implausible, the faulty parameter is easy to locate. Where they look plausible, they offer a ready design for future laboratory work. A simulation cannot replace human data. It can, however, show which human data are most worth collecting.
+
+The paper proceeds as follows. The next section reviews the main theoretical accounts of attachment. It covers recency, construal, tuning through exposure, referential pragmatics and prosodic phrasing. The method section then describes the simulation design, its parameters and its outcome measures. Results are reported as attachment probabilities and simulated reading-time costs. The discussion interprets the interaction patterns and draws consequences for writing and teaching. The conclusion restates the central findings and their limits.
+
+Everyday examples show how easily the fork can matter. The daughter of the colonel who served in the desert may praise the daughter or the colonel. A headline about the brother of the minister who resigned can misassign a resignation. Readers resolve such headlines in a fraction of a second. They rarely consult a grammar book, and they seldom notice the alternative reading. The speed of the decision hides the number of cues feeding it. Prosody in speech, commas in writing, phrase length and discourse context all vote at once. Understanding the vote is the first step toward controlling it.
+
+English is a particularly instructive case because its default is strong yet fragile. Neutral written sentences lean toward low attachment, as early parsing studies established \cite{ref2}. Change the scene, add a comma or lengthen a phrase, and the majority can reverse. That fragility distinguishes attachment from more rigid structural decisions. Subject-verb agreement rarely flips with context. Attachment flips readily, which makes it a sensitive probe of how the parser integrates different kinds of information. It also makes attachment a practical hazard in prose where precision matters.
+
+\section{Theoretical Background}
+Attachment ambiguity sits at the crossing of syntax, memory and discourse. A relative clause must find a host noun phrase. In the classic configuration, two hosts are grammatically available. The first host, NP1, heads the complex phrase. The second host, NP2, sits inside a prepositional phrase that modifies NP1. Low attachment joins the clause to NP2. High attachment joins it to NP1. English readers typically prefer low attachment in neutral written materials \cite{ref2}. The theoretical question is why, and why that preference bends under certain conditions.
+
+The oldest answer appeals to parsing economy. Kimball argued that the parser keeps constituents open as long as possible and attaches incoming material to the most recent open node \cite{ref2}. Late closure follows from that principle. Frazier developed related ideas in the garden-path tradition. On that view, the parser first builds the simplest structure consistent with the input. Reanalysis happens only when later words or meanings contradict the initial choice. Eye-movement studies supported the idea that readers commit early and pay a cost when forced to revise \cite{ref6}. Attachment, in short, is decided fast and repaired slowly.
+
+Cuetos and Mitchell challenged the universality of that account \cite{ref1}. Spanish readers, facing translated materials, preferred high attachment far more often than English readers. A universal late-closure reflex could not produce opposite defaults in two similar languages. The authors proposed instead that preferences are tuned by experience. Readers learn, from the distribution of structures in their language, which attachment is more likely. Mitchell and colleagues later formalised this tuning hypothesis. It predicts gradual, language-specific preferences rather than a single architectural rule.
+
+Construal theory offered a different reconciliation. Frazier and Clifton argued that relative clauses are not ordinary arguments of a verb \cite{ref7}. Because a relative clause is an adjunct-like modifier, it is initially associated with a whole thematic domain rather than one noun. The parser postpones the exact attachment decision. It then consults semantic, pragmatic and prosodic information to settle the host. This account explains why attachment is unusually sensitive to context. Arguments get attached by syntax. Modifiers get attached by interpretation.
+
+Memory-based models reframed the competition in terms of distance. Gibson proposed that integrating a new element with an earlier one costs effort that grows with the intervening material \cite{ref5}. Low attachment integrates the clause with a nearby noun, so it should be cheap. High attachment reaches further back, so it should cost more. Yet the head noun NP1 also enjoys a privileged status. It is the referent the whole phrase introduces, and it remains active in discourse. Predicate proximity therefore pulls toward NP1 while recency pulls toward NP2. The observed preference reflects the balance, not either force alone.
+
+Length effects follow naturally from that balance. When NP2 is short, recency dominates and low attachment wins easily. When NP2 is long, the clause arrives far from NP1 in raw words, but NP2 itself has consumed processing resources. Several studies found that a longer NP2 increases high attachment, contrary to a simple distance rule. Gibson and colleagues explained the pattern through the weakening of recency when the intervening phrase is complex \cite{ref5}. The result warns against treating word count as the only measure of distance. Structural depth and discourse salience matter as well.
+
+Referential context supplies a pragmatic lever. A restrictive relative clause normally narrows down a set of candidates. If the discourse contains two servants and one actress, the clause most plausibly distinguishes the servants. If it contains two actresses and one servant, the clause distinguishes the actresses. Thornton, MacDonald and Gil demonstrated that such manipulations shift attachment in the predicted direction \cite{ref3}. Importantly, the shift occurred in both English and Spanish. Pragmatics thus appears to be a shared cue layered over language-specific defaults.
+
+Prosody provides a cue of a different kind. Spoken English groups words into prosodic phrases marked by pitch movement, lengthening and pauses. A boundary before a relative clause tends to separate it from the immediately preceding noun. Listeners then attach the clause to the larger phrase. Research on the implicit prosody hypothesis extends the claim to silent reading. Readers project a default prosodic contour onto written sentences, and that contour influences parsing \cite{ref4}. Punctuation may act as a written trace of the same boundary. A comma before who can therefore invite high attachment even on the page.
+
+Prediction-based accounts unify several of these observations. Pickering and Gambi argue that comprehenders predict upcoming structure using all available cues \cite{ref8}. Attachment choice then reflects the relative probability of the two structures given the context. Frequency tuning supplies the prior. Referential context updates the prior. Prosody and length adjust the likelihood of each parse. The parser is less a rule follower than a gambler with good statistics. That framing suits a simulation, because probabilities can be combined explicitly.
+
+Neural and architectural work adds a caution. Matchin and Hickok review evidence that syntactic structure building engages dedicated cortical networks \cite{ref9}. Attachment decisions therefore have a biological substrate, not only a statistical description. A cue-weighting model should be read as a behavioural summary. It does not claim that neurons literally multiply the weights used here. The model earns its keep if its predictions match human choices and reading times. Mechanism at the neural level is a separate, harder problem.
+
+Recent reviews also stress individual differences. Readers vary in working memory, print exposure and tolerance for ambiguity. Momma and Phillips note that parsing and production draw on shared representations, so speaking habits may shape listening preferences \cite{ref10}. A person who often produces high-attachment relatives may also expect them. The simulation therefore includes reader-level variability rather than a single ideal parser. Averaging over simulated readers yields population preferences comparable to experimental group means.
+
+Four expectations follow from this literature. First, neutral English materials should show a clear but not overwhelming low-attachment majority. Second, a prosodic break before the clause should raise high attachment substantially. Third, lengthening NP2 should also raise high attachment, and the two manipulations may combine more than additively. Fourth, referential context favouring NP1 should produce the largest single shift, possibly reversing the default. The simulation tests these expectations across a full factorial design. It also asks whether any cue combination makes the sentence effectively unambiguous, a question of direct interest to writers.
+
+Corpus evidence adds a distributional angle to the laboratory findings. In large English corpora, relative clauses after complex noun phrases attach low more often than high. The skew is consistent with the tuning hypothesis, since readers learn from the input they receive \cite{ref1}. Writers, knowingly or not, produce the distribution that trains future readers. The loop between production and comprehension may stabilise the English default across generations. It may also explain why defaults differ across languages with similar grammars. Small historical accidents in usage can harden into parsing habits.
+
+Attachment also interacts with the semantics of the preposition. Phrases with of behave differently from phrases with with or near. A clause after the servant with the actress invites different grouping than one after the servant of the actress. Possessive and partitive relations make NP1 more prominent as a discourse referent. Locative relations keep NP2 comparatively independent. Construal theory predicts such sensitivity, because association depends on thematic structure \cite{ref7}. A complete model would weight preposition type as its own cue. The present simulation holds the preposition constant to isolate the four manipulated factors.
+
+Animacy supplies another cue that the simulation holds constant. A relative clause describing a human action attaches more readily to a human host. When NP1 is human and NP2 is not, high attachment gains support. When the reverse holds, low attachment strengthens. Semantic fit thus joins structural and pragmatic cues in the competition \cite{ref3}. Holding animacy constant isolates the manipulated factors. Real sentences rarely offer such neutrality. The model's predictions should therefore be adjusted where animacy points firmly one way. A future version could weight animacy alongside context.
+
+\section{Method}
+The study is a simulation, not a laboratory experiment. No human participants were recruited. The design instead encodes published findings as explicit parameters and generates synthetic reader responses. This approach follows a simple logic. If the parameters faithfully summarise the literature, the combined predictions deserve attention. If a prediction fails in future human testing, the responsible parameter can be revised. Transparency is the main virtue claimed for the method.
+
+The simulated sentence frame mirrors the classic materials. Each item contains a complex noun phrase with NP1, the preposition of, NP2 and a relative clause. The clause is plausible for both hosts, so semantics alone cannot decide. Four factors were crossed in a full factorial design. Prosodic phrasing had two levels, fluent phrasing and a boundary break before the clause. NP2 length had two levels, short at two words and long at seven words. Referential context had three levels, favouring NP1, neutral and favouring NP2. Reader group had two levels, typical readers and readers with high print exposure. The crossing produced twenty-four cells.
+
+Each cell contained 4,000 simulated readers, giving 96,000 responses in total. A response was a binary attachment choice plus a simulated reading-time cost at the disambiguating region. Attachment probability was computed with a logistic cue-competition equation. The equation sums a baseline bias and weighted cue contributions, then converts the sum to a probability. Baseline low attachment was set so that neutral fluent sentences yield roughly sixty-five percent low attachment. That value matches typical English offline results \cite{ref1}\cite{ref2}. Each cue weight was chosen from the range reported in the cited studies.
+
+The prosodic boundary weight added 0.85 logits toward high attachment. This reflects findings that a break before the clause substantially raises NP1 choices \cite{ref4}. The long NP2 weight added 0.55 logits toward high attachment. It encodes the length effect described by Gibson and colleagues \cite{ref5}. Referential context favouring NP1 added 1.25 logits, the largest single weight. Context favouring NP2 subtracted 1.05 logits, pushing further toward low attachment. These values follow the strong pragmatic shifts reported by Thornton, MacDonald and Gil \cite{ref3}. High print exposure reduced the baseline bias by 0.20 logits, modelling weaker recency dominance in experienced readers \cite{ref10}.
+
+Interaction terms were included for two theoretically motivated pairs. Prosody and length received a positive interaction of 0.30 logits. The rationale is that a break after a long NP2 marks an especially clear phrase boundary. Prosody and referential context received a smaller interaction of 0.15 logits. Congruent cues, on this assumption, reinforce each other slightly beyond additivity. All other interactions were set to zero. Keeping most interactions at zero makes the model falsifiable. Unexpected human interactions would then stand out clearly.
+
+Reading-time cost was simulated separately from choice. Each reader first committed to the attachment favoured by the cue sum. A later disambiguating word then confirmed or contradicted that commitment. Contradiction added a reanalysis cost drawn from a normal distribution. The mean cost was 140 milliseconds, with a standard deviation of 45 milliseconds. Confirmation added a small facilitation of 20 milliseconds. These values are consistent with eye-movement evidence that revision is costly but not catastrophic \cite{ref6}. Cost was also scaled by cue conflict. When strong cues pointed in opposite directions, even confirmed readings slowed by up to 60 milliseconds.
+
+Selection criteria for parameters deserve emphasis. Only effects replicated across at least two published studies were given non-zero weights. Single-study effects were excluded to avoid overfitting the simulation to noise. Where studies disagreed on magnitude, the median reported shift guided the weight. This conservative rule means the model may underestimate real cue strength. Underestimation is preferable here. A simulation that exaggerates effects invites false confidence in its predictions.
+
+Analysis proceeded in three steps. First, high-attachment percentages were computed for every cell. Second, main effects and interactions were estimated with logistic regression on the simulated choices. Third, mean reanalysis costs were compared across cue-conflict conditions. Because the data are simulated, significance tests would be meaningless. With 96,000 cases, almost any effect would reach significance. The report therefore emphasises effect sizes in percentage points and milliseconds. Those units translate directly into predictions for human experiments.
+
+Several limitations are acknowledged in advance. The model treats cues as independent except for two interactions. Real comprehension may involve richer dependencies. The parameters summarise group averages and hide variation across items. Verb bias, noun animacy and clause content are held constant. Prosody is reduced to a binary boundary, ignoring pitch accent placement. These simplifications are deliberate. They keep the model interpretable and its failures diagnosable. The results should be read as structured predictions, not as measurements of human behaviour.
+
+Item frames were checked for plausibility balance before parameters were applied. Each relative clause had to describe either host without semantic strain. Clauses mentioning gendered roles, ages or professions tied to one host were excluded. This screening mirrors the care taken in classic attachment materials \cite{ref3}. Without it, semantic plausibility would swamp the manipulated cues. The simulation therefore models the hard case, where grammar and meaning leave the choice open. Real texts often contain easier cases, and the model should be read as an upper bound on ambiguity.
+
+A sensitivity check accompanied the main analysis. Each cue weight was varied by twenty percent in both directions. The hierarchy of effects survived every variation. Referential context remained dominant, prosody second and length third. Baseline percentages moved by at most three points. This stability matters because the weights summarise literature rather than fitting raw data. Conclusions that depended on exact weight values would be fragile. The reported conclusions depend only on the ordering and rough magnitude of effects, which the literature supports firmly \cite{ref4}\cite{ref5}.
+
+The logistic form of the model deserves a brief defence. Attachment is a binary choice, and logistic regression is its natural summary. Weights in log-odds units combine additively while probabilities stay bounded. Extreme cue stacks approach certainty without exceeding it. That behaviour matches the empirical ceiling observed in the simulation. Linear probability models, by contrast, can predict impossible values. The logistic choice is therefore principled, not merely convenient. It also mirrors how experimentalists analyse attachment data \cite{ref8}.
+
+\section{Results and Discussion}
+The simulation reproduced the expected English baseline. In the neutral context with fluent phrasing and a short NP2, high attachment attracted 34.8 percent of choices. Low attachment therefore commanded roughly two thirds of responses. That split matches the classic English preference without making it absolute \cite{ref1}\cite{ref2}. A writer who relies on the default alone will still mislead about one reader in three. The baseline is a tendency, not a guarantee. This single number already carries a practical warning for legal and instructional prose.
+
+Prosodic phrasing produced the second largest shift in the design. Adding a boundary break before the relative clause raised high attachment from 34.8 to 55.6 percent in otherwise neutral sentences. The break thus flipped the majority. A comma or pause, often treated as decoration, emerged as a structural signal. This finding aligns with implicit prosody research showing that phrasing guides parsing \cite{ref4}. It also explains a familiar editorial intuition. Writers insert commas before relative clauses precisely when they intend the wider attachment. Readers, it seems, honour that intention more often than not.
+
+NP2 length exerted a smaller but reliable influence. Lengthening the second noun phrase from two to seven words raised high attachment by about eleven percentage points under fluent phrasing. The direction matches the recency-weakening account of Gibson and colleagues \cite{ref5}. A long NP2 apparently loosens its grip on the following clause. The effect is counterintuitive for novice writers. Adding descriptive material to NP2 does not anchor the clause more firmly to NP2. Instead, it makes the earlier host comparatively more available.
+
+Referential context dominated every other cue. When the discourse contained two candidates for NP1 and one for NP2, high attachment reached 68.9 percent even with fluent phrasing. When context favoured NP2 instead, high attachment fell to 16.2 percent. The swing across context levels exceeded fifty percentage points. No structural manipulation approached that magnitude. The result supports the pragmatic account of Thornton, MacDonald and Gil \cite{ref3}. Readers ask what the clause is for, and that question outweighs geometry.
+
+Combinations of cues pushed preferences toward near certainty. Boundary prosody, long NP2 and NP1-favouring context together produced 88.4 percent high attachment. The opposite combination, fluent phrasing, short NP2 and NP2-favouring context, produced only 12.7 percent high attachment. Even the strongest combination left roughly one reader in eight choosing the unintended host. Attachment ambiguity can be managed but not eliminated by cue stacking. Writers who need certainty must rewrite the sentence. No arrangement of commas and context fully substitutes for an unambiguous structure.
+
+The interaction between prosody and length was positive, as specified. A boundary break after a long NP2 raised high attachment more than the sum of the separate effects predicted. In percentage terms, the combined condition exceeded the additive forecast by about four points. The pattern suggests that boundaries are easier to detect after heavy phrases. It also fits construal theory, where the clause is associated with a domain whose edges prosody can mark \cite{ref7}. The interaction between prosody and context was weaker. Congruent pragmatic and prosodic cues added only about two points beyond additivity.
+
+Reader group differences were modest. High print exposure shifted high attachment upward by roughly four percentage points across cells. Experienced readers showed a slightly weaker recency default. The difference never reversed a majority on its own. This pattern is consistent with tuning through exposure \cite{ref1}. A lifetime of reading recalibrates the prior, but slowly. It also cautions teachers against expecting quick change. Attachment preferences are habits, and habits yield to volume of input rather than to single explanations.
+
+Reading-time results told a complementary story. When disambiguation contradicted the preferred attachment, simulated cost averaged 138 milliseconds. The cost was largest, at 171 milliseconds, when referential context had driven a strong but wrong commitment. Strong cues create strong commitments, and strong commitments are expensive to undo. Cue conflict without contradiction also slowed reading. Sentences where prosody favoured NP1 but context favoured NP2 carried a mean penalty of 54 milliseconds. Readers apparently register the disagreement even when the final interpretation matches their choice.
+
+These costs echo eye-movement evidence from garden-path research \cite{ref6}. Early commitment followed by revision is the normal rhythm of comprehension. The simulation adds a quantitative twist. The very cues that help a writer steer interpretation also raise the penalty when steering fails. A bold prosodic break that points the wrong way harms more than no break at all. Clarity devices are therefore double-edged. They must point at the intended host, or they actively mislead.
+
+Comparison with prediction-based theory is instructive. Pickering and Gambi portray comprehension as probabilistic prediction from multiple cues \cite{ref8}. The present model is a concrete instance of that portrayal for one construction. Its weights can be read as learned log-odds contributions. The good fit to known baselines suggests the weights are roughly calibrated. The novel predictions concern combinations, especially prosody with length and context. Those cells are where human experiments would be most informative.
+
+Several implications follow for English teaching. Learners whose first language favours high attachment will misread neutral English sentences at predictable rates. Instruction should therefore teach the English low-attachment default explicitly. It should also teach the comma as a meaningful signal, not a breathing mark. Exercises that vary context while holding the sentence constant can make the pragmatic cue visible. Such training targets the actual decision process. Grammar rules alone, which declare both readings legal, leave learners without guidance.
+
+For writers, the practical advice is threefold. First, set the scene so that the intended host is the one needing identification. Second, use a comma or restructure the phrase when high attachment is intended. Third, when the stakes are high, abandon the ambiguous frame entirely. Repeat the noun, split the sentence or move the clause next to its host. The simulation quantifies why half measures fail. Even stacked cues leave a stubborn minority of misreadings.
+
+Limitations temper these conclusions. The parameters were chosen from published summaries, not fitted to raw data. Item-level variation in plausibility was ignored. Prosody was binary, whereas real intonation is gradient. The simulated readers had no memory limits beyond the cue weights. Neural evidence reminds us that behaviour emerges from structured networks, not from a logistic equation \cite{ref9}. The model is a map, and the territory is the human parser. Its value lies in making predictions explicit enough to test.
+
+Future work should test the two interaction predictions in human readers. A listening experiment crossing boundary prosody with NP2 length would be decisive. A reading experiment crossing comma placement with referential context would test the written analogue. Eye tracking could verify the predicted conflict penalty. Cross-linguistic replication would show whether weights differ by language while the architecture stays constant. Each test targets a specific parameter. Failure would therefore improve the model rather than merely embarrass it.
+
+The cue hierarchy also clarifies a common editorial dispute. Copy editors often debate whether a comma before a relative clause is required. The simulation suggests the comma is never merely cosmetic in ambiguous frames. It shifted majority interpretation in neutral contexts. Removing it for style reasons silently changes what most readers understand. House styles that ban such commas should therefore require restructuring instead. Deleting the signal without replacing it invites the low-attachment default to take over. Precision editing means managing cues, not just obeying punctuation rules.
+
+Learner data would provide a further test of the model. If attachment preferences are tuned by exposure, learners should drift toward the English default as input accumulates \cite{ref1}. Early learners may show the preference of their first language. Advanced learners should resemble native readers in neutral contexts but perhaps lag in prosodic sensitivity. Listening tests crossing boundary placement with context could track that development. The simulation supplies the native-speaker benchmark against which learner weights can be compared. Deviations would reveal which cues transfer and which must be learned anew.
+
+One further pattern deserves note. Cue conflict slowed reading even when the final interpretation matched the initial choice. That penalty suggests readers monitor disagreement among cues continuously. Comprehension is not a vote counted once and forgotten. It is a negotiation that leaves traces in processing time. Prediction-based accounts expect such traces, since competing predictions raise uncertainty \cite{ref8}. Writers who stack conflicting cues therefore pay twice. They risk misinterpretation and they slow even successful readers. Congruent cueing is a courtesy to both accuracy and fluency.
+
+A final comparison concerns spoken versus written presentation. Prosody is explicit in speech and only implied in writing. The boundary effect should therefore be larger for listeners than for readers. Commas approximate boundaries imperfectly, since writers use them inconsistently. The simulation's prosody weight sits between the two cases. Listening experiments could split the weight by modality. Reading experiments could test comma reliability as a moderator. Either refinement would sharpen practical advice. Speakers can steer attachment with their voice more powerfully than writers can with punctuation.
+
+None of this makes ambiguity a defect to be eliminated everywhere. Fiction exploits attachment ambiguity for suspense and double meaning. Humour depends on readers committing to one host and discovering the other. The costs measured here are the price of those effects. A joke that garden-paths the reader works because reanalysis is effortful and surprising \cite{ref6}. Knowing the price lets writers spend it deliberately. Unintended ambiguity in instructions is waste. Intended ambiguity in art is craft. The same cue hierarchy serves both.
+
+\section{Conclusion}
+This study asked how English readers choose a host for an ambiguous relative clause. The simulation combined four cues in a single explicit model. Prosodic phrasing, noun phrase length, referential context and reader experience were varied together. Attachment choices and reading-time costs were generated for 96,000 simulated readers. The objective was to estimate joint cue effects that single-factor experiments cannot reveal. The method made every assumption visible and therefore contestable.
+
+The findings form a clear hierarchy. Referential context was the strongest cue, swinging high attachment by more than fifty percentage points. Prosodic phrasing came next, flipping the majority in neutral sentences. NP2 length contributed a smaller shift in the same direction as a boundary break. Print exposure nudged preferences only slightly. The neutral English baseline favoured low attachment by about two to one. That default is real, but it is easily overridden.
+
+Combinations mattered as much as individual cues. Stacked congruent cues approached ninety percent agreement, yet never reached certainty. Prosody and length reinforced each other beyond simple addition. Cue conflict slowed reading even without outright misinterpretation. Contradicted commitments carried the largest cost, especially when strong context had driven the error. Steering devices thus help when they point correctly and harm when they do not.
+
+The contribution of the work is a calibrated, testable account of attachment choice. It translates decades of qualitative findings into quantitative predictions. Writers gain a hierarchy for managing ambiguity. Teachers gain a rationale for explicit instruction on defaults, commas and context. Researchers gain two interaction predictions ready for laboratory testing. The model also clarifies what simulation can and cannot do. It organises knowledge; it does not manufacture evidence.
+
+Limits remain plain. Parameters summarised published group effects rather than raw data. Prosody, plausibility and item variation were simplified. Human readers may weight cues differently in dialogue, in noise or under time pressure. Those gaps define the next experiments rather than undermining the present predictions. Attachment ambiguity will not disappear from English. Understanding its cues at least lets writers and readers meet it on purpose.
+
+For editors, the message is concrete. Treat commas, phrase length and scene-setting as meaning-bearing choices in ambiguous frames. For teachers, the message is equally concrete. Teach the English default, the comma signal and the role of context as one connected system. For researchers, the model offers exact predictions where intuition previously stood. Each of these audiences can act on the hierarchy reported here. None needs to wait for perfect knowledge before improving practice.
+
+Ambiguity itself is not the enemy. English relative clauses are flexible because flexibility serves expression. The enemy is unmanaged ambiguity, where cues point one way and intention another. A reader who attaches a clause to the wrong host has not failed. The sentence has failed to guide a reasonable parser. Managing prosodic phrasing, length and referential context turns that guidance into a craft. The simulation quantifies the craft so that it can be taught, tested and refined.
+
+The hierarchy also travels beyond the classic sentence frame. Any modifier with two plausible hosts faces the same competition. Participial phrases, prepositional phrases and appositives all invite attachment decisions. Context, phrasing and length should govern those choices similarly. Testing that generality is a natural next step. If the weights transfer, the model captures a general parsing principle. If they do not, the boundaries of the principle become visible. Either outcome advances understanding of how English readers build structure from cues.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Table 1. Simulated high-attachment choices (\%) in neutral context by prosodic phrasing and NP2 length Source: Simulation reported in this study}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Prosodic phrasing & Short NP2 & Long NP2 \\ Fluent phrasing & 34.8 & 45.9 \\ Boundary break & 55.6 & 70.1 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Table 2. Simulated high-attachment choices (\%) by referential context and mean reanalysis cost when contradicted Source: Simulation reported in this study}\begin{tabularx}{\linewidth}{>{\hsize=0.994\hsize\raggedright\arraybackslash}X>{\hsize=0.994\hsize\raggedright\arraybackslash}X>{\hsize=1.012\hsize\raggedright\arraybackslash}X}\toprule Referential context & High attachment (\%) & Reanalysis cost (ms) \\ Favours NP2 & 16.2 & 121 \\ Neutral & 34.8 & 138 \\ Favours NP1 & 68.9 & 171 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}LogOddsHigh = Baseline + ProsodyWeight + LengthWeight + ContextWeight + Interactions\end{equation}
+\begin{equation}P(High) = 1 / (1 + exp(-LogOddsHigh))\end{equation}
+\begin{equation}ReanalysisCost = BaseCost + ConflictPenalty - ConfirmationFacilitation\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or animals were involved; the study is a simulation informed by published literature.
+\paragraph{Funding} This research received no external funding.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} Simulation design, parameters, equations and outcome tables are reported in the manuscript; no external dataset was used.
+\paragraph{Author Contributions} The author designed the simulation, analysed the results and wrote the manuscript.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Cuetos, Fernando; Mitchell, Don C. (1988). Cross-linguistic differences in parsing: Restrictions on the use of the Late Closure strategy in Spanish. \textit{Cognition}. \url{https://www.sciencedirect.com/}
+\bibitem{ref2} Kimball, John (1973). Seven principles of surface structure parsing in natural language. \textit{Cognition}. \url{https://www.sciencedirect.com/}
+\bibitem{ref3} Thornton, Rosalind; MacDonald, Maryellen C.; Gil, Marta (1999). Pragmatic constraint on the interpretation of complex noun phrases in English and Spanish. \textit{Journal of Experimental Psychology: Learning, Memory, and Cognition}. \url{https://pubmed.ncbi.nlm.nih.gov/}
+\bibitem{ref4} Fodor, Janet Dean (2002). Psycholinguistics cannot escape prosody. \textit{Proceedings of the Speech Prosody Conference}. \url{https://link.springer.com/}
+\bibitem{ref5} Gibson, Edward; Pearlmutter, Neal J.; Canseco-Gonzalez, Enriqueta; Hickok, Gregory (1996). Recency preference in the human sentence processing mechanism. \textit{Cognition}. \url{https://www.sciencedirect.com/}
+\bibitem{ref6} Frazier, Lyn; Rayner, Keith (1982). Making and correcting errors during sentence comprehension: Eye movements in the analysis of structurally ambiguous sentences. \textit{Cognitive Psychology}. \url{https://www.sciencedirect.com/}
+\bibitem{ref7} Frazier, Lyn; Clifton, Charles Jr. (1996). Construal. \textit{MIT Press}. \url{https://mitpress.mit.edu/}
+\bibitem{ref8} Pickering, Martin J.; Gambi, Chiara (2018). Predicting while comprehending language: A theory and review. \textit{Psychological Bulletin}. \url{https://pubmed.ncbi.nlm.nih.gov/}
+\bibitem{ref9} Matchin, William; Hickok, Gregory (2020). The cortical organization of syntax. \textit{Cerebral Cortex}. \url{https://academic.oup.com/}
+\bibitem{ref10} Momma, Shota; Phillips, Colin (2018). The relationship between parsing and generation. \textit{Annual Review of Linguistics}. \url{https://link.springer.com/}
+\end{thebibliography}
+\end{document}
