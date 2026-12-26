@@ -1,35 +1,51 @@
 {
   "approved": [
     {
-      "slug": "english-choir-rehearsal-email-part-learning-tracks",
-      "title": "English choir rehearsal emails sharing part learning tracks",
+      "slug": "vocabulary-learning-strategies-spaced-repetition",
+      "title": "Vocabulary Learning Strategies in English: Spaced Repetition, Retrieval and Depth of Processing",
       "discipline": "English",
-      "bncc": "EM13LGG101",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:28:00Z",
-      "published_long": "26 December 2026, 01:28 UTC (GMT)",
-      "abstract": "The objective of this review is to examine English choir rehearsal emails that share part learning tracks with soprano, alto, tenor and bass singers before weekly practice. The method reviews research on genre, discourse circulation and community literacy, then applies a declared coding protocol to an illustrative corpus of rehearsal email patterns. The result is a four part framework of part, track, schedule and welcome. Evidence from the coding shows that singers practise when their own line is one tap away, while a folder of twelve unnamed files defeats beginners. Welcome language also decides retention, because new singers read tone before they read notes. The conclusion argues that the rehearsal email is a practice room that fits in a pocket. Therefore choir leaders should name files by part and page, repeat schedule changes in the subject line, and write welcomes that nervous singers can believe. The framework supports community music where confidence, not audition, keeps sections full.",
+      "published_at": "2026-12-21T13:29:00Z",
+      "published_long": "21 December 2026, 13:29 UTC (GMT)",
+      "abstract": "The objective of this article is to examine vocabulary learning strategies in english spaced repetition retrieval and depth of processing and to connect investigation results with classroom decision-making. For examination candidates, it defines the area as evidence-based techniques for retaining English words, from retrieval training to spaced review and rich encoding, and it explains why the contrast with rereading word lists, which feels fluent while producing uncertain long-term retention matters for trainees and practitioners. The approach reviews theoretical accounts, classroom studies and assessment evidence, with awareness to retrieval practice effects and spacing schedules and forgetting curves. Cases such as flashcards reviewed at expanding intervals illustrate the choices learners must make in real period and under social pressure, particularly under time pressure. Results from the reviewed investigations reveal that focused noticing, meaningful practice and timely commentary develop achievement more than explanation alone. Evidence also indicates uneven development, since control in planned assignments regularly appears well before control in spontaneous use, as reading logs repeatedly confirm. Across contexts, the discussion therefore proposes staged teaching cycles for self-study coaching and examination preparation, revisiting vocabulary strategies across a term rather than in a single lesson, which is why sequencing deserves care. In conclusion, the article contributes a practical framework for teaching, assessing and researching vocabulary strategies with greater precision and fairness.",
       "keywords": [
-        "choir email",
-        "part learning tracks",
-        "English rehearsal",
-        "soprano alto tenor bass",
-        "community singing"
+        "vocabulary strategies",
+        "spaced repetition",
+        "retrieval practice",
+        "memory",
+        "English learning"
       ],
-      "code": "2VyElPSvcOtf"
+      "code": "Wq2RQ0NeGm3I"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "video-captions-accuracy-and-reading-speed.json",
+      "reasons": [
+        "title too similar to published 'abbreviations-acronyms-and-their-first-mention' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'choice', 'learner', 'register', 'variation']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: video-captions-accuracy-and-reading-speed | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'abbreviations-acronyms-and-their-first-mention' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'choice', 'learner', 'register', 'variation']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'abbreviations-acronyms-and-their-first-mention' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "virtual-exchange-telecollaboration-english.json",
+      "reasons": [
+        "title too similar to published 'virtual-exchange-english-learners-structured-online-dialogue' (title word overlap 50%/33%, must be under 50%; shared words: ['across', 'borders', 'english', 'exchange', 'virtual']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: virtual-exchange-telecollaboration-english | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'virtual-exchange-english-learners-structured-online-dialogue' (title word overlap 50%/33%, must be under 50%; shared words: ['across', 'borders', 'english', 'exchange', 'virtual']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46478,
+  "batch_inbox_bytes": 142797,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-2VyElPSvcOtf"
+    "Dragonfly-Wq2RQ0NeGm3I"
   ]
 }
