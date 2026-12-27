@@ -1,10 +1,23 @@
 {
   "approved": [],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "english-minimal-pairs-ship-sheep-live-leave-brazilian-learners.json",
+      "reasons": [
+        "already published as Dragonfly-fMmPOFRQPb85; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "english-word-stress-noun-verb-pairs-brazilian-learners.json",
+      "reasons": [
+        "already published as Dragonfly-EMDVhV97pxqB; redundant inbox copy removed"
+      ]
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 87691,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
