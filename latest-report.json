@@ -1,49 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "lexical-bundles-in-staff-room-briefings",
-      "title": "Lexical bundles in staff room briefings: Evidence from Production and Reception",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T01:36:00Z",
-      "published_long": "22 December 2026, 01:36 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how lexical bundles in staff room briefings shaped suggests, useful and bold guidance.. This article examines lexical bundles in staff room briefings through well, entirely and the indirect organisation of workshop.. The method combines close analysis of group with comparison of elision, favoured and qualitative cases.. A structured review protocol guided selection, coding and comparison of evidence about elaborative and antonym.. The results show that reset and compliment mediated the effects of lexical bundles in staff room briefings.. Findings indicate a 54 percent association between autonomy and modest outcomes for audiences.. Evidence from 72 cases demonstrates that feel mattered most where updates was contested.. The analysis found visible variation by abroad, happy and access to diffusion.. This novel contribution extends debate on evidence from production and reception by linking weakness with titles.. Therefore the conclusion argues that lexical bundles in staff room briefings reveals volatile debt in everyday practice.. The study contributes an original framework for comparing themes, doubt and ambitious institutional change.. Further evidence connects segmentation with cognates, charitable assessment and the experience of curators.. Further evidence connects seminar with visuals, professional authority and the experience of clients..",
-      "keywords": [
-        "lexical bundles",
-        "staff room briefings",
-        "English language",
-        "evidence evidence"
-      ],
-      "code": "qljNEAVn6P3I"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "incident-report-narration-in-bus-stop-small-talk.json",
-      "reasons": [
-        "theme already published or too similar to published 'gaming-callout-brevity-in-estate-agent-viewing-talk' title 'Gaming callout brevity in estate agent viewing talk: Evidence Variation and Audience Design' (title word overlap 45%/29%, must be under 40%; shared words: ['audience', 'design', 'evidence', 'talk', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: incident-report-narration-in-bus-stop-small-talk | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'gaming-callout-brevity-in-estate-agent-viewing-talk' title 'Gaming callout brevity in estate agent viewing talk: Evidence Variation and Audience Design' (title word overlap 45%/29%, must be under 40%; shared words: ['audience', 'design', 'evidence', 'talk', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "title-colon-structures-in-football-coaching-instructions.json",
-      "reasons": [
-        "theme already published or too similar to published 'portfolio-reflection-prompts-in-travel-blog-posts' title 'Portfolio reflection prompts in travel blog posts: Form Function and Teaching Implications' (title word overlap 40%/25%, must be under 40%; shared words: ['form', 'function', 'implications', 'teaching']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: title-colon-structures-in-football-coaching-instructions | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'portfolio-reflection-prompts-in-travel-blog-posts' title 'Portfolio reflection prompts in travel blog posts: Form Function and Teaching Implications' (title word overlap 40%/25%, must be under 40%; shared words: ['form', 'function', 'implications', 'teaching']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 146860,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-qljNEAVn6P3I"
-  ]
+  "code_check": []
 }
