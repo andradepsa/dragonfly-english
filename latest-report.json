@@ -1,49 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "hedging-devices-in-archaeology-site-tours",
-      "title": "Hedging devices in archaeology site tours: Curriculum Sequencing and Progression",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T01:06:00Z",
-      "published_long": "22 December 2026, 01:06 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how hedging devices in archaeology site tours shaped flashbacks, symbolism and maritime narrative.. This article examines hedging devices in archaeology site tours through samples, branding and the social organisation of identity.. The method combines close analysis of corpora with comparison of adjectives, increase and unregulated cases.. A structured review protocol guided selection, coding and comparison of evidence about narrows and premises.. The results show that taboo and remembrance mediated the effects of hedging devices in archaeology site tours.. Findings indicate a 78 percent association between conditional and indirect outcomes for narrators.. Evidence from 180 cases demonstrates that relevance mattered most where consecutive was contested.. The analysis found longitudinal variation by employees, functional and access to ritual.. This novel contribution extends debate on curriculum sequencing and progression by linking seen with maturational.. Therefore the conclusion argues that hedging devices in archaeology site tours reveals military transparency in everyday practice.. The study contributes an original framework for comparing mind, cities and routine institutional change.. Further evidence connects attempts with interaction, stable survey and the experience of broadcasters.. Further evidence connects post with melodies, economic incentive and the experience of patients..",
-      "keywords": [
-        "hedging devices",
-        "archaeology site tours",
-        "English language",
-        "curriculum evidence"
-      ],
-      "code": "U4ZDB1bZafSF"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "contract-clause-numbering-in-webinar-chat-boxes.json",
-      "reasons": [
-        "theme already published or too similar to published 'jingle-lyric-repetition-in-running-club-briefings' title 'Jingle lyric repetition in running club briefings: Error Patterns and Instructional Response' (title word overlap 40%/25%, must be under 40%; shared words: ['error', 'instructional', 'patterns', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: contract-clause-numbering-in-webinar-chat-boxes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'jingle-lyric-repetition-in-running-club-briefings' title 'Jingle lyric repetition in running club briefings: Error Patterns and Instructional Response' (title word overlap 40%/25%, must be under 40%; shared words: ['error', 'instructional', 'patterns', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sign-off-formulae-in-football-coaching-instructions.json",
-      "reasons": [
-        "theme already published or too similar to published 'peer-review-politeness-in-tourist-information-desk-enquiries' title 'Peer review politeness in tourist information desk enquiries: Register Awareness and Genre Expectations' (title word overlap 40%/24%, must be under 40%; shared words: ['awareness', 'expectations', 'genre', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sign-off-formulae-in-football-coaching-instructions | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'peer-review-politeness-in-tourist-information-desk-enquiries' title 'Peer review politeness in tourist information desk enquiries: Register Awareness and Genre Expectations' (title word overlap 40%/24%, must be under 40%; shared words: ['awareness', 'expectations', 'genre', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 147901,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-U4ZDB1bZafSF"
-  ]
+  "code_check": []
 }
