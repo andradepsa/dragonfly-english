@@ -1,44 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "few-versus-a-few-polarity-expectation-focus-english-quantifiers",
-      "title": "Few versus a few in English: polarity, expectation standards and quantifier focus",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:28:00Z",
-      "published_long": "27 December 2026, 00:28 UTC (GMT)",
-      "abstract": "The objective of this study is to explain why few and a few frame the same small number in opposite emotional directions. The method is a structured diagnostic analysis of fifty-six constructed minimal contexts crossing polarity tests, continuation types and expectation standards, checked against semantic, discourse and processing research. The results show a clean grammatical split: few licenses polarity items, takes positive tags and focuses the absent set, while a few asserts positive existence and focuses the present set. Evaluation interacted with expectation, so identical cardinalities felt like shortfall under high standards and attainment under low standards. Boundary cases at zero confirmed the existential commitment of a few and the purely shortfall meaning of few. The conclusion is that cardinality is shared, polarity differs, and evaluation is computed from form plus a contextual standard. This account yields practical guidance for learners, writers, editors and critical readers of quantity reporting in English.",
-      "keywords": [
-        "few",
-        "a few",
-        "quantifier polarity",
-        "downward monotonicity",
-        "expectation standard",
-        "English quantifiers"
-      ],
-      "code": "mI51BK4MgrZZ"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "great-vowel-shift-push-chain-diphthongization-english-long-vowels.json",
+      "file": "aviation-english-standard-phraseology-readback-hearback-plain-language-safety.json",
       "reasons": [
-        "theme already published or too similar to published 'historical-english-great-vowel-shift' title 'The Great Vowel Shift and the History of English Pronunciation' (title word overlap 67%/31%, must be under 40%; shared words: ['english', 'great', 'shift', 'vowel']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'aviation-english-radiotelephony-phraseology' title 'Aviation English: Radiotelephony Phraseology, Clarity and Safety' (title word overlap 50%/25%, must be under 40%; shared words: ['aviation', 'english', 'phraseology']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: great-vowel-shift-push-chain-diphthongization-english-long-vowels | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'historical-english-great-vowel-shift' title 'The Great Vowel Shift and the History of English Pronunciation' (title word overlap 67%/31%, must be under 40%; shared words: ['english', 'great', 'shift', 'vowel']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aviation-english-standard-phraseology-readback-hearback-plain-language-safety | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'aviation-english-radiotelephony-phraseology' title 'Aviation English: Radiotelephony Phraseology, Clarity and Safety' (title word overlap 50%/25%, must be under 40%; shared words: ['aviation', 'english', 'phraseology']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90636,
+  "batch_inbox_bytes": 47166,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-mI51BK4MgrZZ"
-  ]
+  "code_check": []
 }
