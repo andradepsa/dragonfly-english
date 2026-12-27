@@ -1,73 +1,25 @@
 {
-  "approved": [
-    {
-      "slug": "degree-constructions-too-enough-excess-sufficiency-english",
-      "title": "Too heavy to lift, strong enough to try: degree constructions, excess and sufficiency in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:17:26Z",
-      "published_long": "26 December 2026, 23:17 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how English degree constructions with too and enough relate a gradable property to a purpose, a limit, and an implied outcome. The method is a structured diagnostic analysis of constructed contexts varying adjective type, infinitival complement, polarity, and the standard against which excess or sufficiency is judged. The results show that too marks a degree exceeding a threshold for a salient consequence, while enough marks a degree reaching a threshold for a salient requirement. Both constructions therefore encode more than high degree: they encode a relation between measurement and action. The findings also show that missing complements are recovered from context, and that evaluation changes when the purpose changes. A new framework is proposed in which scale, threshold, and purpose jointly determine interpretation. The conclusion is that too and enough are compact instruments for reasoning about limits in English. This contribution connects degree semantics with practical judgement about what can, should, or must be done.",
-      "keywords": [
-        "degree constructions",
-        "too",
-        "enough",
-        "excess",
-        "sufficiency",
-        "gradable adjectives"
-      ],
-      "code": "Aromqbxo726t"
-    },
-    {
-      "slug": "echo-questions-incredulity-focus-prosody-english-dialogue",
-      "title": "You did what? Echo questions, incredulity, focus and prosody in English dialogue",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:17:26Z",
-      "published_long": "26 December 2026, 23:17 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how English echo questions turn a prior utterance into an object of scrutiny without simply asking for unknown information. The method is a structured diagnostic analysis of constructed dialogue contexts varying focus placement, intonation contour, wh-form, and the epistemic relation between speakers. The results show that echo questions divide into at least three functional profiles: hearing checks, incredulity challenges, and requests for elaboration, each with distinct prosodic and sequential signatures. Focus on the questioned constituent narrows the issue under discussion, while a wide rise invites repetition of the whole turn. The findings also show that identical word strings change force when the prior claim is expected, surprising, or socially risky. A new framework is proposed in which echoic form, prosodic prominence, and sequential position jointly determine interpretation. The conclusion is that echo questions are not defective interrogatives but precise instruments for managing evidence, alignment, and accountability in English dialogue. This contribution extends question theory beyond information seeking towards the public testing of what has just been said.",
-      "keywords": [
-        "echo questions",
-        "incredulity",
-        "focus",
-        "prosody",
-        "dialogue",
-        "repair"
-      ],
-      "code": "BqvNpNBB9AFr"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "english-foreign-headline-brazilian-neighbourhood-violence-resident-voice-audit.json",
+      "file": "english-bus-station-announcements-delays-platforms.json",
       "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n[5]\n\nLaTeX Warning: Citation `ref2' on page 6 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref7' on page 6 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref1' on page 6 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref3' on page 6 undefined on input line 158.\n\n[6]\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 164.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 166.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-foreign-headline-brazilian-neighbourhood-violence-resident-voice-audit | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n[5]\n\nLaTeX Warning: Citation `ref2' on page 6 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref7' on page 6 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref1' on page 6 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref3' on page 6 undefined on input line 158.\n\n[6]\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 164.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 166.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-a0cfBAaT2QF2; redundant inbox copy removed"
+      ]
     },
     {
-      "file": "supplementary-relative-clauses-at-issue-appositive-english-discourse.json",
+      "file": "english-complaint-calls-apologies-refunds-repair.json",
       "reasons": [
-        "theme already published or too similar to published 'relative-clauses-defining-nondefining-english' title 'Defining and Non-Defining Relative Clauses in English: Identification and Comment' (title word overlap 43%/19%, must be under 40%; shared words: ['clauses', 'english', 'relative']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: supplementary-relative-clauses-at-issue-appositive-english-discourse | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'relative-clauses-defining-nondefining-english' title 'Defining and Non-Defining Relative Clauses in English: Identification and Comment' (title word overlap 43%/19%, must be under 40%; shared words: ['clauses', 'english', 'relative']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-YWwEYOW0UOPJ; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 171671,
+  "batch_inbox_bytes": 89303,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Aromqbxo726t",
-    "Dragonfly-BqvNpNBB9AFr"
-  ]
+  "code_check": []
 }
