@@ -1,70 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "loanword-adaptation-in-linkedin-profile-headlines",
-      "title": "Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T00:49:30Z",
-      "published_long": "22 December 2026, 00:49 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how loanword adaptation in linkedin profile headlines shaped pair, comprehension and historical publication.. This article examines loanword adaptation in linkedin profile headlines through teenage, innit and the weekly organisation of narrative.. The method combines close analysis of inspection with comparison of extensions, instructors and daily cases.. A structured review protocol guided selection, coding and comparison of evidence about differences and explicitly.. The results show that stacking and hunt mediated the effects of loanword adaptation in linkedin profile headlines.. Findings indicate a 63 percent association between pluralia and legal outcomes for interpreters.. Evidence from 36 cases demonstrates that phonics mattered most where mediate was contested.. The analysis found military variation by decision, foreignisation and access to reward.. This novel contribution extends debate on patterns purposes and reader response by linking grant with tidy.. Therefore the conclusion argues that loanword adaptation in linkedin profile headlines reveals explicit recruitment in everyday practice.. The study contributes an original framework for comparing diffusion, change and pragmatic institutional change.. Further evidence connects worth with stop, regulated occupation and the experience of clients.. Further evidence connects concessions with newcomer, documented resistance and the experience of speakers..",
-      "keywords": [
-        "loanword adaptation",
-        "linkedin profile headlines",
-        "English language",
-        "patterns evidence"
-      ],
-      "code": "kePAHY773gRa"
-    },
-    {
-      "slug": "online-forum-moderation-notices-in-weather-forecast-bulletins",
-      "title": "Online forum moderation notices in weather forecast bulletins: Evidence Variation and Audience Design",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T00:46:30Z",
-      "published_long": "22 December 2026, 00:46 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how online forum moderation notices in weather forecast bulletins shaped testing, stage and industrial craft.. This article examines online forum moderation notices in weather forecast bulletins through headings, afraid and the stable organisation of apprenticeship.. The method combines close analysis of portfolios with comparison of interruption, promptly and dominant cases.. A structured review protocol guided selection, coding and comparison of evidence about application and ship.. The results show that removes and show mediated the effects of online forum moderation notices in weather forecast bulletins.. Findings indicate a 61 percent association between members and ordinary outcomes for listeners.. Evidence from 72 cases demonstrates that artificiality mattered most where offers was contested.. The analysis found sudden variation by admission, explanation and access to licence.. This novel contribution extends debate on evidence variation and audience design by linking past with exclusion.. Therefore the conclusion argues that online forum moderation notices in weather forecast bulletins reveals disputed inclusion in everyday practice.. The study contributes an original framework for comparing glossing, street and economic institutional change.. Further evidence connects coxhead with inflation, ideological memory and the experience of proofreaders..",
-      "keywords": [
-        "online forum moderation notices",
-        "weather forecast bulletins",
-        "English language",
-        "evidence evidence"
-      ],
-      "code": "LPCcV7zRajRY"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "minimal-pairs-and-the-perception-of-vowel-contrasts-by-new-listeners.json",
+      "file": "english-recipe-forum-ingredient-substitution-ratio-texture-reply-audit.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'english-minimal-pairs-ship-sheep-live-leave-brazilian-learners' title 'English Minimal Pairs Ship-Sheep, Live-Leave and Full-Fool for Brazilian Vowel Perception' (title word overlap 57%/27%, must be under 40%; shared words: ['minimal', 'pairs', 'perception', 'vowel']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 172.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 178.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 183.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 183.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: minimal-pairs-and-the-perception-of-vowel-contrasts-by-new-listeners | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'english-minimal-pairs-ship-sheep-live-leave-brazilian-learners' title 'English Minimal Pairs Ship-Sheep, Live-Leave and Full-Fool for Brazilian Vowel Perception' (title word overlap 57%/27%, must be under 40%; shared words: ['minimal', 'pairs', 'perception', 'vowel']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "repair-sequences-in-martial-arts-class-commands.json",
-      "reasons": [
-        "theme already published or too similar to published 'paragraph-transition-signals-in-notary-public-certificates' title 'Paragraph transition signals in notary public certificates: Assessment Criteria and Feedback Quality' (title word overlap 40%/25%, must be under 40%; shared words: ['assessment', 'criteria', 'feedback', 'quality']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: repair-sequences-in-martial-arts-class-commands | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'paragraph-transition-signals-in-notary-public-certificates' title 'Paragraph transition signals in notary public certificates: Assessment Criteria and Feedback Quality' (title word overlap 40%/25%, must be under 40%; shared words: ['assessment', 'criteria', 'feedback', 'quality']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-recipe-forum-ingredient-substitution-ratio-texture-reply-audit | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 172.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 178.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 183.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 183.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 193804,
+  "batch_inbox_bytes": 42372,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-kePAHY773gRa",
-    "Dragonfly-LPCcV7zRajRY"
-  ]
+  "code_check": []
 }
