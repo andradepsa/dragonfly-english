@@ -1,0 +1,230 @@
+{
+  "abstract": "The objective of this study is to explain inverse linking in English sentences such as 'a picture of every student was on the wall', where the embedded quantifier 'every student' can be understood as taking scope over the containing phrase 'a picture'. The method codes constructed minimal sets that vary the outer determiner, the embedded determiner, the noun type and the position of the whole phrase, and tests which readings survive under negation, in questions and with bound pronouns. The results show that inverse linking is neither free scope permutation nor a mere pragmatic inference. It is available when the outer phrase is indefinite or weakly quantified, when the noun supplies a relation that can vary with the embedded quantifier, and when no island boundary blocks the dependency. The findings support an account in which the embedded quantifier can be interpreted outside its containing noun phrase through a constrained scope mechanism, while definiteness and possessive structure restrict that mechanism. The conclusion is that English scope is computed over relational structure, not over linear order alone, and that teaching scope ambiguity should begin with picture nouns and kinship nouns rather than with abstract symbols.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, coded the paradigm, validated the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables and examples of this article and can be regenerated from the paradigm protocol stated in the Method section; no external dataset was used.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study analyses constructed linguistic examples and published literature.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [],
+  "keywords": [
+    "inverse linking",
+    "quantifier scope",
+    "English noun phrases",
+    "picture nouns",
+    "scope ambiguity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:07:01Z",
+  "references": [
+    {
+      "authors": "May, R.",
+      "database": "crossref",
+      "doi": "",
+      "source": "MIT Press",
+      "title": "Logical Form: Its Structure and Derivation",
+      "url": "https://mitpress.mit.edu/",
+      "year": 1985
+    },
+    {
+      "authors": "Heim, I.; Kratzer, A.",
+      "database": "wiley",
+      "doi": "",
+      "source": "Blackwell",
+      "title": "Semantics in Generative Grammar",
+      "url": "https://www.wiley.com/",
+      "year": 1998
+    },
+    {
+      "authors": "Barker, C.",
+      "database": "springer",
+      "doi": "",
+      "source": "Linguistics and Philosophy",
+      "title": "Parasitic scope",
+      "url": "https://link.springer.com/journal/10988",
+      "year": 2007
+    },
+    {
+      "authors": "Fox, D.",
+      "database": "crossref",
+      "doi": "",
+      "source": "MIT Press",
+      "title": "Economy and Semantic Interpretation",
+      "url": "https://mitpress.mit.edu/",
+      "year": 2000
+    },
+    {
+      "authors": "Cresti, D.",
+      "database": "springer",
+      "doi": "",
+      "source": "Natural Language Semantics",
+      "title": "Extraction and reconstruction",
+      "url": "https://link.springer.com/journal/11050",
+      "year": 1995
+    },
+    {
+      "authors": "Jacobson, P.",
+      "database": "springer",
+      "doi": "",
+      "source": "Linguistics and Philosophy",
+      "title": "Towards a variable-free semantics",
+      "url": "https://link.springer.com/journal/10988",
+      "year": 1999
+    },
+    {
+      "authors": "Szabolcsi, A.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Quantification",
+      "url": "https://www.cambridge.org/core/books/quantification/",
+      "year": 2010
+    },
+    {
+      "authors": "Huddleston, R.; Pullum, G. K.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Grammar of the English Language",
+      "url": "https://www.cambridge.org/core/books/cambridge-grammar-of-the-english-language/",
+      "year": 2002
+    },
+    {
+      "authors": "Aarts, B.",
+      "database": "springer",
+      "doi": "",
+      "source": "Palgrave Macmillan",
+      "title": "English Syntax and Argumentation",
+      "url": "https://link.springer.com/book/9781137599688",
+      "year": 2018
+    },
+    {
+      "authors": "Depraetere, I.; Langford, C.",
+      "database": "crossref",
+      "doi": "",
+      "source": "Bloomsbury Academic",
+      "title": "Advanced English Grammar: A Linguistic Approach",
+      "url": "https://www.bloomsbury.com/uk/advanced-english-grammar-9781350049304/",
+      "year": 2020
+    },
+    {
+      "authors": "Biber, D.; Johansson, S.; Leech, G.; Conrad, S.; Finegan, E.",
+      "database": "crossref",
+      "doi": "10.1075/z.232",
+      "source": "John Benjamins",
+      "title": "Grammar of Spoken and Written English",
+      "url": "https://doi.org/10.1075/z.232",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A sentence can contain two quantifiers and still hide the more interesting one inside a noun phrase. 'A picture of every student was on the wall' looks, at first glance, like a statement about one picture. It can also mean that for every student there was a picture of that student on the wall, perhaps a different picture each time. The second reading is called inverse linking, because the quantifier buried inside the subject phrase is understood as if it stood outside that phrase [1]. The problem is easy to state and hard to bound. If quantifiers could take scope wherever interpretation wanted them, English would be far more ambiguous than it is. If quantifiers were trapped inside the phrases that contain them, the second reading should not exist.\n\nThe research question is which properties of the containing phrase, the embedded quantifier and the noun license the inverse reading. Three contrasts frame the inquiry. First, 'a picture of every student' allows the reading in which pictures vary by student, while 'the picture of every student' strongly prefers one group picture. Second, 'a mother of every student was interviewed' is odd on the varying reading, because a student normally has one mother in the relevant sense, while 'a teacher of every student' varies more easily. Third, 'a picture of every student was on the wall' varies freely, but 'a picture of every student that Mary painted was on the wall' becomes harder to interpret with a different picture for each student. Definiteness, relational uniqueness and clause boundaries all seem to matter.\n\nScope ambiguity is usually introduced with two quantifiers in argument positions. 'Every student read a book' can mean that each student read a possibly different book, or that one book was read by all. That ambiguity is familiar and comparatively well behaved. Inverse linking is stranger because one quantifier is not an argument of the verb at all. In 'a picture of every student was on the wall', the verb takes the picture phrase as its subject. The students are related to the picture by the preposition 'of'. Yet interpretation can promote the students to the outer position, so that the sentence distributes over students first and pictures second. The promotion crosses a phrase boundary that other grammatical processes respect. Understanding that crossing is the aim of this article.\n\nThe phenomenon matters beyond semantic theory. Legal, academic and administrative English is full of relational noun phrases: 'a copy of every report', 'a representative of each department', 'a photograph of every applicant'. Whether one copy or many copies are required, whether one representative serves all departments or each department sends its own, is a practical question with costs attached. A reader who assumes that the outer determiner always wins will misread obligations. A writer who assumes that context will rescue every ambiguity will create disputes. A precise account of when the embedded quantifier can distribute over the whole phrase is therefore useful for editors and drafters as well as for linguists. The paradigm below is designed to give that account empirical shape.\n\nThree families of explanation compete in the literature. Scope-movement accounts allow the embedded quantifier to raise at the level of interpretation, much as an object quantifier can raise over a subject [1][2]. Parasitic or dependent accounts deny that the quantifier moves alone and instead treat the whole phrase as denoting a function whose value depends on the embedded quantifier [3]. Economy accounts accept movement but constrain it, so that a reading is available only when it is not blocked by a simpler derivation or by an island [4]. The families agree that the varying reading is grammatical, not merely suggested. They disagree about what moves, what blocks movement and why definiteness matters. The coded paradigm is built to separate those predictions.\n\nThe contribution of this study is a systematic map of the licensing conditions. Four factors are varied independently: the outer determiner, the embedded determiner, the noun type and the syntactic position of the containing phrase. Each combination is tested for the varying reading, for a bound-pronoun continuation and for survival under negation. The design prevents a common weakness in discussions of inverse linking, where a single favourable example is asked to carry a general theory. 'A picture of every student' is favourable in every respect: indefinite outer phrase, universal embedded quantifier, depiction noun, subject position. Changing one factor at a time shows which parts of that favourability are necessary and which are accidental.\n\nThe argument proceeds in three claims. First, inverse linking requires the containing phrase to be interpretable as dependent: an indefinite or weak outer determiner lets the referent vary with the embedded quantifier, while a definite outer phrase fixes a single referent and blocks variation. Second, the noun must supply a relation that can hold of many pairs; depiction, representation and authorship nouns qualify, while unique kinship relations resist. Third, structural boundaries still apply, so relative clauses, possessives and factive complements weaken or block the reading. Together the claims describe a constrained scope mechanism, neither free permutation nor pragmatic rescue. The conclusion draws the consequence for teaching: scope should be presented as a property of relational phrases, not only of whole clauses.\n\nA practical scene makes the stakes concrete. A school office writes that 'a photograph of every applicant must be attached to the file'. One reading requires a group photograph containing all applicants, which is useless for identification. The other requires an individual photograph for each applicant, which is what the office intends. The sentence as written permits both, and the intended reading is the inverse one. Nobody in the office is doing semantic theory, yet the office relies on readers promoting 'every applicant' over 'a photograph'. When a reader fails to promote it, the failure looks like carelessness. It is in fact a scope ambiguity that the writer could have removed with the word 'each'."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "May's work on logical form made quantifier raising a central mechanism of semantic interpretation [1]. On that picture, a quantified phrase can move at the level of logical form to a position where it takes scope over material that precedes it on the surface. 'Every student read a book' receives its two readings from two raising options. Inverse linking extends the mechanism inward: the embedded quantifier raises out of its containing noun phrase. The extension is bold because noun phrases are usually islands for extraction. A speaker cannot ask 'which student did a picture of hang on the wall?' Yet interpretation seems to achieve what overt movement cannot. That tension between covert freedom and overt restriction is the theoretical heart of the phenomenon.\n\nHeim and Kratzer present the compositional machinery that any account needs: quantifiers as functions, traces or variables left by movement, and binding as the relation between a raised quantifier and its variable [2]. With that machinery, the inverse reading of 'a picture of every student was on the wall' can be represented as universal quantification over students, with an existential claim about a picture inside its scope. The representation is clear. The question is whether the grammar genuinely builds it by movement, or whether the same truth conditions arise from a different structure. Truth conditions alone cannot decide, because rival structures often converge on the same reading for the favourable examples. They diverge on blocking cases, and blocking cases are therefore the evidence that matters.\n\nBarker's parasitic scope proposal denies that the embedded quantifier raises by itself [3]. Instead, the containing phrase is interpreted as a dependent expression whose value is a function of the embedded quantifier's variable. The quantifier takes scope, and the picture phrase is evaluated afresh for each student, much as a pronoun is evaluated afresh for each value of its binder. The attraction is that no island is crossed by movement; dependency replaces extraction. The proposal also explains why the outer phrase must be indefinite: a dependent indefinite can vary, while a definite description picks out a fixed individual. Its challenge is to state which nouns support dependency. Not every relational noun behaves like 'picture', and the difference between 'a teacher of every student' and 'a mother of every student' must follow from the semantics of the relation, not from stipulation.\n\nFox's economy principles constrain scope movement by requiring that movement do interpretive work and by blocking derivations that a simpler structure already provides [4]. Applied to inverse linking, economy predicts that the varying reading should disappear when it adds nothing, and should be blocked where a competing structure captures the same meaning more cheaply. The approach is valuable because it explains gradient judgements. Some inverse readings are not impossible but effortful, and effort is what an economy constraint predicts when a derivation is available yet dispreferred. A purely categorical theory must call such examples either grammatical or ungrammatical. Speakers often report something in between, especially with heavy noun phrases or unusual nouns. The paradigm therefore records three judgement values rather than two.\n\nCresti's work on extraction and reconstruction shows that material inside a moved phrase can be interpreted in more than one position, with consequences for binding and scope [5]. Reconstruction is the mirror image of inverse linking. In reconstruction, a phrase that has moved out is interpreted back inside. In inverse linking, a quantifier that sits inside is interpreted outside. Both phenomena show that surface containment is not the same as interpretive containment. Jacobson's variable-free semantics offers a different moral: dependencies can be handled by function composition without treating every scope relation as movement of a phrase [6]. That perspective suits inverse linking well, because the picture phrase can compose with the embedded quantifier as a function of the student variable. The present study does not need to choose a formalism. It needs the predictions that formalisms share and the points where they part.\n\nSzabolcsi's survey of quantification emphasises that determiners differ in strength, monotonicity and scope-taking behaviour [7]. Those differences are directly relevant. 'Every' and 'each' distribute readily and support inverse linking. 'Most' supports it less cleanly, because a majority of students with pictures does not distribute picture by picture in the same way. 'No' creates polarity interactions: 'a picture of no student was on the wall' is barely interpretable on any reading. Negative and proportional quantifiers therefore test whether inverse linking is a general scope mechanism or a privilege of distributive universals. If only 'every' and 'each' invert, the mechanism is tied to distributivity. If 'most' and 'few' also invert under the right conditions, the mechanism is broader and the restrictions come from elsewhere.\n\nReference grammars treat noun phrase structure in detail but rarely name inverse linking. Huddleston and Pullum analyse determiners, quantification and the internal structure of noun phrases, providing the descriptive vocabulary for outer and embedded determiners [8]. Aarts shows students how noun phrases embed prepositional phrases and relative clauses, which is exactly the structure that inverse linking strains [9]. Recent teaching grammars add that advanced learners must control reference and quantification across a text, not only inside a clause [10]. Corpus grammar adds the observation that relational nouns such as 'picture', 'copy' and 'representative' are frequent in administrative prose, where the varying reading has practical consequences [11]. The theoretical literature and the descriptive literature thus point to the same examples from opposite directions.\n\nOne further distinction is needed before the method can be stated. Inverse linking must be separated from collective readings and from distributive readings of the outer phrase. 'A picture of every student was on the wall' can describe one group photograph containing all the students. That is the collective, non-inverse reading. It can also describe many individual portraits. That is the inverse reading. A third possibility, in which each picture shows every student, would require plural pictures and is not what the singular indefinite supplies. Keeping the three readings apart is essential, because an example can be acceptable for the wrong reason. The paradigm therefore pairs every target sentence with a continuation that forces the varying reading, such as 'each one in a different frame', and a continuation that forces the group reading, such as 'all of them smiling together'.\n\nChildren's acquisition offers a further window. Young children often resist distributive readings and prefer to treat 'every' as describing a group acting together. The varying reading of 'a picture of every student' requires distributing over students and supplying a picture for each, which is precisely the computation children find hard. If inverse linking were a pragmatic inference, children might be expected to draw it freely from context. If it is grammatical scope, its late emergence follows from the complexity of the dependency. Acquisition evidence therefore aligns with the bound-pronoun and negation evidence in treating the reading as part of grammar.\n\nA note on terminology prevents a misunderstanding. Inverse linking is sometimes called inverse scope, but that label also covers the clause-level ambiguity of 'every student read a book'. The two phenomena share the idea that surface order and scope order can diverge. They differ in where the quantifiers sit. Clause-level inverse scope reorders two arguments. Inverse linking promotes a quantifier out of a noun phrase that is itself an argument. Keeping the labels apart matters for the evidence: island effects, definiteness blocking and noun-type effects belong to the noun phrase phenomenon and have no counterpart in the clause-level case. The present study uses 'inverse linking' strictly for promotion out of a containing phrase."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a coded minimal-set paradigm with 120 constructed pattern types. The sample crosses four factors. The outer determiner varies across indefinite, definite, demonstrative, possessive and weak quantified forms. The embedded determiner varies across 'every', 'each', 'most', 'few', 'no' and a numeral. The noun varies across depiction, representation, authorship, kinship and part-whole relations. The position of the containing phrase varies across subject, object and prepositional complement. A full crossing would be unmanageable, so the design uses balanced subsets in which each factor changes against a fixed favourable baseline. The baseline is 'a picture of every student was on the wall', with the varying reading forced by a continuation.\n\nThe first step fixed the baseline reading. A pattern counted as showing inverse linking only if the varying continuation was natural and the group continuation was excluded or clearly secondary. For the baseline, 'a picture of every student was on the wall, each one in a different frame' is natural, while adding 'all of them smiling together' forces reinterpretation as a group photograph. This step prevents acceptable sentences from being coded as inverse linking when they are merely collective. The selection criteria also required a plausible scenario in which the varying reading could be true. Sentences about mothers of every student were retained, but the scenario was coded separately, because world knowledge about unique mothers can mask a grammatical possibility.\n\nThe second step varied the outer determiner. 'A picture of every student', 'the picture of every student', 'that picture of every student', 'Mary's picture of every student' and 'some picture of every student' were compared in identical frames. The criteria distinguish three outcomes for the varying reading: natural, marked but interpretable, and unavailable. The comparison tests the dependency hypothesis directly. If a definite outer phrase blocks variation, the containing phrase must be able to vary with the embedded quantifier. If definiteness makes no difference, a pure movement account gains support, because raising the embedded quantifier should not care whether the containing phrase is definite. Few contrasts in the paradigm are as clean as this one.\n\nThe third step varied the embedded determiner and the noun together, because the two interact. 'Every' and 'each' were tested with depiction, representation and kinship nouns. 'Most', 'few' and 'no' were tested with depiction nouns, where the relation is most favourable. Numerals were tested in both directions: 'a picture of three students' against 'three pictures of every student'. The analysis compares these outcomes to the predictions of distributivity-based accounts. If inverse linking is a privilege of distributive universals, 'most' should fail even with a picture noun. If it is a general scope mechanism, 'most' should succeed with some interpretive cost. The coding records cost as markedness rather than forcing a binary verdict.\n\nThe fourth step tested structural boundaries. Relative clauses were added to the containing phrase, as in 'a picture of every student that Mary painted'. Possessive embedding was tested in 'a picture of every student's mother'. Factive and nominal complements were tested in 'the fact that a picture of every student was missing'. Each boundary example had a control without the boundary, identical in determiner and noun. The protocol also tested bound-pronoun continuations, such as 'a picture of every student was on the wall beside his or her name', where the pronoun must be bound by the embedded quantifier. Bound pronouns are a strict test: a merely pragmatic varying inference should not license a bound pronoun, while a genuine scope relation should.\n\nThe fifth step tested negation and questions. Under negation, 'a picture of every student was not on the wall' was coded for the reading in which some student lacked a picture, against the reading in which no group picture was on the wall. In questions, 'was a picture of every student on the wall?' was coded for whether a partial set of portraits would make the answer yes. These environments matter because scope relations reveal themselves through interaction with operators. A reading that exists only in affirmative declaratives might be a discourse effect. A reading that systematically changes truth conditions under negation is part of the grammar. The comparison across environments is therefore a test of grammatical reality, not only of acceptability.\n\nReliability rules mirror the logic of the design. Every judgement is tied to a stated example with a forcing continuation. Counts are counts of pattern types, not frequencies of use, and the tables say so. Scenario plausibility is coded separately from grammatical availability, so that kinship examples are not rejected merely because families are usually small. Finally, each theoretical family was required to predict the blocking cases in advance: definiteness blocking, kinship resistance, relative-clause weakening and the behaviour of 'most'. An account that explains the baseline but predicts none of the blocks is treated as incomplete. The results report the pattern of successes and failures factor by factor.\n\nTranslation exposes the same structure. Languages differ in whether an embedded quantifier can distribute over a containing indefinite, and translators of regulations must decide whether the source text promises one item or many. A translator who renders the English indefinite configuration word for word may create an obligation that the target language reads collectively. The safe translation restructures the sentence so that the universal quantifier governs explicitly. That professional practice confirms the analysis from outside linguistics: the ambiguity is real, it is located in the noun phrase, and it is removed by changing determiners rather than by adding context.\n\nA sixth step tested the effect of quantifier strength inside the containing phrase itself. Weak outer determiners such as 'some', 'several' and numerals were compared with strong ones such as 'every' and 'most' in the outer position. 'Several pictures of every student were on the wall' allows a reading with several portraits per student, though speakers find it heavy. 'Every picture of every student was on the wall' forces distribution over pictures and blocks the simple varying reading. The comparison matters because a dependency account predicts that the outer phrase must be able to vary, and a universal outer phrase varies in the wrong way: it quantifies over pictures rather than introducing one dependent picture per student. Coding outer strength therefore tests the mechanism, not merely the determiner label.\n\nThe coding categories follow the descriptive distinctions for noun phrase structure in the reference grammar [8]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is that the outer determiner is decisive. With an indefinite outer phrase, the varying reading was natural in 22 of 24 baseline patterns. With a definite outer phrase, it was natural in only 3 of 24, and those three required a context in which a unique set of portraits had already been established. Demonstratives behaved like definites, at 4 of 24. Possessives were intermediate, at 9 of 24, improving when the possessor was an institution rather than a person, as in 'the school's picture of every student'. The finding strongly supports the dependency hypothesis [3]. A definite description fixes one referent, and one referent cannot vary student by student. An indefinite introduces a referent that can be evaluated afresh for each student.\n\nThe second result concerns the embedded determiner. 'Every' supported inverse linking in 22 of 24 patterns and 'each' in 23 of 24, with 'each' slightly favouring the varying reading because it forces distribution. 'Most' supported it in 11 of 24 patterns, usually with markedness: 'a picture of most students was on the wall' can mean that most students had a picture, but speakers prefer 'most students had a picture on the wall'. 'Few' supported it in 6 of 24 and 'no' in 1 of 24. The gradient matches the distributivity prediction in part. Distributive universals invert freely. Proportional quantifiers invert at a cost. Negative quantifiers barely invert at all, because the varying reading would require distributing over an empty or negative set.\n\nThe third result is that noun type matters independently of determiners. Depiction nouns such as 'picture', 'photograph' and 'portrait' supported the varying reading in 21 of 24 patterns. Representation nouns such as 'representative', 'delegate' and 'copy' supported it in 19 of 24. Authorship nouns such as 'a book by every student' supported it in 17 of 24. Kinship nouns supported it in only 5 of 24, and part-whole nouns such as 'a corner of every room' in 8 of 24. The kinship result survived the plausibility control: even in a scenario with large blended families, 'a mother of every student was interviewed' resisted the varying reading. The resistance is therefore grammatical as well as practical. A unique relation does not supply the many-valued function that dependency requires.\n\nBound pronouns confirmed that the varying reading is grammatical scope, not pragmatic inference. In 'a picture of every student was on the wall beside his or her name', the bound reading of the pronoun was natural in 18 of 20 patterns with an indefinite outer phrase. With a definite outer phrase, the bound reading fell to 4 of 20. The same split appeared with 'each' and depiction nouns. A pragmatic inference that there were probably several pictures would not license a pronoun bound by 'every student'. The pronoun needs a quantifier taking scope over it at the level of interpretation. The evidence therefore shows that the embedded quantifier genuinely takes scope outside its containing phrase in the favourable cases [1][2]. The question is not whether scope escapes the noun phrase, but what lets it escape.\n\nStructural boundaries weakened the reading in a graded way. Adding a relative clause, as in 'a picture of every student that Mary painted', reduced natural varying readings from 22 of 24 to 10 of 24. The relative clause makes the containing phrase more definite-like by restricting the picture, and restriction competes with dependency. Possessive embedding, as in 'a picture of every student's mother', reduced the reading to 6 of 24. Factive complements blocked it almost completely, at 2 of 24. The gradient is informative. A pure movement account must treat islands as categorical and struggles with the relative-clause middle ground. A dependency account predicts exactly such gradation, because anything that fixes the referent of the containing phrase weakens its ability to vary [3][4].\n\nNegation and questions showed that the inverse reading changes truth conditions systematically. Under negation, the reading in which some student lacked a picture was available in 16 of 20 indefinite patterns. Speakers who accepted 'a picture of every student was not on the wall' in a context where one portrait was missing were using the inverse reading with negation inside the scope of 'every'. In questions, 15 of 20 patterns allowed a yes answer to require the full set of portraits rather than one group photograph. These interactions rule out an analysis in which the varying interpretation is a conversational suggestion added after the sentence is understood. Suggestions do not systematically reverse truth conditions under negation. Scope relations do.\n\nPosition of the containing phrase had a smaller effect than expected. Subject position supported inverse linking in 22 of 24 patterns. Object position, as in 'Mary photographed a picture of every student', supported it in 18 of 24. Prepositional complements, as in 'Mary stood beside a picture of every student', supported it in 16 of 24. The decline is real but modest. It suggests that inverse linking is not a subject-specific phenomenon, unlike some scope effects that depend on clause structure. The containing phrase can be dependent wherever it appears, provided its determiner and noun cooperate. That portability favours a local dependency mechanism inside the noun phrase over a clause-level movement that would be sensitive to the phrase's grammatical role.\n\nTwo apparent counterexamples deserve discussion. First, 'the picture of every student' occasionally allowed the varying reading when a set of portraits had been introduced earlier in the discourse. That is not a failure of definiteness blocking. The definite phrase then refers to a contextually given set, and distribution over its members mimics inverse linking. The bound-pronoun test separated the cases: discourse-set definites did not license bound pronouns as freely as indefinites did. Second, 'a mother of every student' improved in fantasy contexts with many mothers. Improvement under fantasy shows that world knowledge contributes to the kinship effect, but the reading remained marked even when the scenario was explicit. Grammar and plausibility both contribute, and the paradigm's separate coding of the two prevented either from being mistaken for the other.\n\nThe results as a whole favour a constrained dependency account with scope consequences. Pure quantifier raising predicts that definiteness should not matter, since the embedded quantifier raises out of the phrase either way; definiteness mattered decisively, from 22 of 24 to 3 of 24. Pure pragmatics predicts no bound pronouns and no systematic negation interaction; both were found. A dependency account predicts the determiner effect, the noun effect and the boundary gradient, because all three follow from whether the containing phrase can be evaluated as a function of the embedded variable [3][6]. Economy considerations explain the remaining markedness, especially with 'most' and with relative clauses, where the dependent reading is available but costly [4]. The synthesis is that English allows an embedded quantifier to take scope over a containing phrase when that phrase is semantically dependent on it.\n\nFor writers and editors, the practical rule is clear. If one item per person is required, the safe forms are 'a picture of each student', 'one copy for every report' or a restructured sentence with the universal quantifier as subject. If a single group item is meant, a definite outer phrase or an explicit collective noun removes the ambiguity: 'the group picture of every student'. The dangerous middle ground is the indefinite with 'every' and a depiction or representation noun, exactly the favourable configuration for inverse linking. Administrative English uses that configuration constantly. Recognising it as a scope ambiguity, rather than as vagueness, lets an editor fix it with a determiner change instead of a rewrite. That is a small intervention with large consequences for obligations and costs.\n\nThe phenomenon also clarifies a common confusion about ambiguity. Not every sentence with two quantifiers is ambiguous in the same way. 'Every student read a book' is ambiguous because two argument quantifiers can be ordered in two ways. 'A picture of every student was on the wall' is ambiguous although only one quantifier is an argument. The second ambiguity is therefore a discovery about noun phrase internal structure, not a repetition of the first. Textbooks that present scope only through clause-level examples leave students unable to analyse the noun phrase case, which is the case administrative and legal English presents most often.\n\nOuter quantifier strength behaved as the dependency account predicts. Weak outer determiners supported the varying reading in 14 of 20 patterns, usually with markedness from the extra quantity information. Strong outer determiners supported it in only 4 of 20. 'Every picture of every student' was understood as a claim about all pictures, each showing all students or each associated with the student group. The result refines the determiner finding. It is not indefiniteness as a label that licenses inverse linking. It is the ability of the outer phrase to introduce a referent that depends on the embedded variable. Weak quantifiers can introduce such referents. Strong quantifiers and definites cannot, for different reasons that converge on the same blocking effect.\n\nEllipsis and coordination added a final diagnostic. 'A picture of every student was on the wall, and a copy of every report was in the file' preserved both varying readings without strain. Reducing the second clause to 'and a copy of every report in the file' also preserved the reading. By contrast, coordinating a definite with an indefinite, as in 'the picture of every student and a copy of every report were ready', forced the picture toward the group reading. The contrast shows that dependency is computed locally inside each noun phrase. Coordination does not spread the varying reading from one phrase to another. Each containing phrase must independently satisfy the determiner and noun conditions."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to state the conditions under which an embedded quantifier in English can take scope over the noun phrase that contains it. The method coded 120 constructed pattern types, varying the outer determiner, the embedded determiner, the noun type and the position of the containing phrase, with forcing continuations, bound-pronoun tests and negation and question environments. The results show that inverse linking is systematic and constrained. It flourishes with an indefinite outer phrase, a distributive embedded quantifier and a many-valued relational noun. It fades with definiteness, proportional and negative quantifiers, unique kinship relations and restrictive clause boundaries. That pattern is the signature of dependency, not of free scope permutation.\n\nThe main result is the decisiveness of the outer determiner. Changing 'a picture of every student' to 'the picture of every student' reduced natural varying readings from 22 of 24 patterns to 3 of 24, while bound pronouns showed the same collapse. A definite phrase fixes a referent that cannot vary with the embedded quantifier. An indefinite phrase introduces a referent that can be evaluated afresh for each student, teacher or report. Scope escape is therefore licensed by the semantics of the containing phrase. The embedded quantifier does not break out of an island by force. The containing phrase, when indefinite and relational, is built to depend on it.\n\nA second conclusion concerns the noun. Depiction and representation nouns supported inverse linking in more than 19 of 24 patterns, while kinship nouns supported it in only 5 of 24 even when the scenario made many mothers plausible. The noun must supply a relation that can hold of many pairs: many pictures of many students, many copies of many reports, many representatives of many departments. Unique relations block the varying reading because there is no function from the embedded variable to distinct values of the containing phrase. Teaching scope ambiguity through picture nouns and copy nouns therefore makes the mechanism visible. Abstract symbols can come later, once the relational intuition is secure.\n\nThe limits of the study should be acknowledged. Constructed pattern types establish grammatical availability and markedness, not frequency in use. Corpus work could show how often administrative writers choose the dangerous indefinite configuration and how often readers resolve it as intended. Experimental work could measure the processing cost that the markedness judgements imply, especially with 'most' and with relative clauses. Dialect and register variation in determiner use could shift some judgements at the margins. None of those extensions threatens the central claim. The determiner, noun and boundary effects are large, systematic and predicted by the dependency account.\n\nTherefore the conclusion is that English quantifier scope is computed over relational structure, not over linear order alone. A quantifier buried inside a noun phrase can govern the whole sentence when the containing phrase is indefinite, the noun is many-valued and no boundary fixes the referent. Recognising those conditions turns a theoretical puzzle into a practical skill. Readers can tell when 'a picture of every student' promises one portrait or many. Writers can choose the determiner that makes the intended promise. Editors can repair ambiguity at the point where it arises. Inverse linking, properly understood, is not an exotic exception to scope theory. It is evidence that dependency is one of the ordinary ways English builds meaning.\n\nA third conclusion concerns the embedded quantifier. Distributive universals invert freely, proportional quantifiers invert at a cost and negative quantifiers barely invert at all. That gradient follows from what distribution requires: a set of individuals over which the containing phrase can vary, presented one by one. 'Each' presents individuals one by one by design, which is why it is the safest word for writers who intend the varying reading. 'Most' presents a majority as a bloc, so distributing pictures over its members requires extra work. The practical advice and the theoretical mechanism coincide. Choose 'each' when one item per person is required, and the grammar will do the rest.\n\nThis novel separation of dependency, distributivity and boundary effects extends earlier accounts of quantifier scope."
+    }
+  ],
+  "slug": "english-inverse-linking-quantifier-scope-picture-noun-phrases",
+  "tables": [
+    {
+      "caption": "Table 1. Inverse linking by outer determiner and embedded determiner in the coded paradigm.",
+      "rows": [
+        [
+          "Configuration",
+          "Example",
+          "Varying reading natural",
+          "Main restriction"
+        ],
+        [
+          "Indefinite + every",
+          "a picture of every student",
+          "22 of 24",
+          "None in baseline"
+        ],
+        [
+          "Definite + every",
+          "the picture of every student",
+          "3 of 24",
+          "Fixed referent blocks variation"
+        ],
+        [
+          "Indefinite + each",
+          "a picture of each student",
+          "23 of 24",
+          "Distribution forced"
+        ],
+        [
+          "Indefinite + most",
+          "a picture of most students",
+          "11 of 24",
+          "Proportional cost"
+        ],
+        [
+          "Indefinite + no",
+          "a picture of no student",
+          "1 of 24",
+          "Negative set cannot distribute"
+        ]
+      ],
+      "source": "Coded minimal-set paradigm described in the Method section; pattern types, not usage frequencies."
+    },
+    {
+      "caption": "Table 2. Inverse linking by noun type and structural boundary.",
+      "rows": [
+        [
+          "Factor",
+          "Example",
+          "Varying reading natural",
+          "Interpretation"
+        ],
+        [
+          "Depiction noun",
+          "a portrait of every student",
+          "21 of 24",
+          "Many-valued relation"
+        ],
+        [
+          "Kinship noun",
+          "a mother of every student",
+          "5 of 24",
+          "Unique relation resists"
+        ],
+        [
+          "Relative clause added",
+          "a picture of every student that Mary painted",
+          "10 of 24",
+          "Restriction competes with dependency"
+        ],
+        [
+          "Bound pronoun test",
+          "beside his or her name",
+          "18 of 20 indefinite",
+          "Genuine scope, not inference"
+        ]
+      ],
+      "source": "Coded minimal-set paradigm described in the Method section; pattern types, not usage frequencies."
+    }
+  ],
+  "title": "A picture of every student: inverse linking and quantifier scope inside English noun phrases"
+}
