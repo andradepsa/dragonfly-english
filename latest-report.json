@@ -1,12 +1,125 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "english-contrastive-reduplication-salad-salad-prototype-focus",
+      "title": "Salad-salad and coffee-coffee: contrastive reduplication, prototype meaning and focus in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T01:14:51Z",
+      "published_long": "27 December 2026, 01:14 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how English contrastive reduplication, as in salad-salad, coffee-coffee and awake-awake, narrows a word to its prototypical or most salient sense. The method combines a review of morphological and semantic scholarship with a structured analysis of constructed minimal pairs, testing which hosts accept doubling, which readings arise, and which contextual contrasts license the construction. The results show that doubling is neither simple repetition for emphasis nor a fixed lexical compound: the first copy carries focal stress, the second anchors the category, and interpretation selects a central exemplar against a salient alternative such as a metaphorical, peripheral, diluted or merely nominal instance. Evidence from nouns, adjectives, verbs and proper names indicates a gradient construction whose acceptability depends on category structure, contrast availability and shared knowledge between speaker and hearer. The conclusion is that contrastive reduplication is a productive pragmatic device for prototype focus in English, contributing a novel account of how repetition can restrict rather than intensify meaning, and therefore extending current models of word formation beyond derivation and compounding.",
+      "keywords": [
+        "contrastive reduplication",
+        "English morphology",
+        "prototype semantics",
+        "focus",
+        "lexical cloning",
+        "pragmatics"
+      ],
+      "code": "jsgGh7mNEmmd"
+    },
+    {
+      "slug": "english-headlinese-article-omission-present-tense-headline-grammar",
+      "title": "Mayor resigns amid scandal: article omission, present tense and the grammar of English headlinese",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T01:14:51Z",
+      "published_long": "27 December 2026, 01:14 UTC (GMT)",
+      "abstract": "The objective of this study is to explain headlinese, the compressed grammar of English newspaper headlines, in which articles and auxiliaries are omitted, the present tense reports past events, and noun strings replace clauses, as in Mayor resigns amid scandal. The method combines a review of news-discourse scholarship with a structured analysis of constructed headline and body-text pairs, testing which omissions headlines license, which they resist, and how readers recover the missing material. The results show that headlinese is not careless abbreviation but a register with its own rules: omission targets recoverable grammatical words, tense choice signals recency and relevance rather than clock time, and word order is reorganised to front the most newsworthy participant. Evidence from ambiguity, humour and learner error indicates that readers apply headline-specific expectations that differ from body-text grammar. The conclusion is that headlinese is a systematic variety of written English, contributing a novel synthesis of its syntactic, semantic and pragmatic conditions, and therefore clarifying how register reshapes grammar under pressure of space, speed and attention.",
+      "keywords": [
+        "headlinese",
+        "English headlines",
+        "article omission",
+        "news discourse",
+        "register",
+        "present tense"
+      ],
+      "code": "Kd9eaaP9EpmK"
+    },
+    {
+      "slug": "english-middle-construction-fabric-washes-well-patient-subject-genericity",
+      "title": "This fabric washes well: patient subjects, implicit agents and genericity in the English middle construction",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T01:14:51Z",
+      "published_long": "27 December 2026, 01:14 UTC (GMT)",
+      "abstract": "The objective of this study is to explain the English middle construction, in which a patient appears as subject of an active verb, as in this fabric washes well, the book reads easily and the car handles smoothly. The method is a structured comparison of minimal pairs across verb classes, adverbial modifiers, tense and aspect, and discourse contexts, testing which combinations the construction licenses and which it rejects. The results show that middles are neither passives without an auxiliary nor intransitives with an omitted object: they attribute a dispositional property to the subject, imply a generic agent whose identity is irrelevant, and normally require a modifier or modal support that makes the property informative. Evidence from perception, creation, consumption and transfer verbs indicates that acceptability tracks whether the subject's properties can be understood as responsible for how the event unfolds. The conclusion is that the middle is a distinct voice-like construction in English, contributing a novel synthesis of its syntactic, semantic and pragmatic conditions, and therefore clarifying how English assigns responsibility for events without naming an agent.",
+      "keywords": [
+        "middle construction",
+        "English syntax",
+        "genericity",
+        "implicit agent",
+        "voice",
+        "argument structure"
+      ],
+      "code": "VnNBOQXkdcEa"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "english-building-surveyors-defects-urgency-repair-costs.json",
+      "reasons": [
+        "already published as Dragonfly-plfCrDgLsPHQ; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "english-dispensing-opticians-lens-choices-frame-fitting.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'english-building-surveyors-defects-urgency-repair-costs' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'english for' like 74 already published in this discipline ['english-for-medical-communication', 'english-for-a-cooking-class-where-knives-and-timing-matter', 'english-for-a-neighbourhood-litter-pick-and-reporting-fly-tipping']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-dispensing-opticians-lens-choices-frame-fitting | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'english-building-surveyors-defects-urgency-repair-costs' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. repeated series theme: title starts with 'english for' like 74 already published in this discipline ['english-for-medical-communication', 'english-for-a-cooking-class-where-knives-and-timing-matter', 'english-for-a-neighbourhood-litter-pick-and-reporting-fly-tipping']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "haiku-syllable-counting-in-residents-committee-minutes.json",
+      "reasons": [
+        "theme already published or too similar to published 'interview-probe-phrasing-in-school-newsletter-columns' title 'Interview probe phrasing in school newsletter columns: Professional Norms and Lay Understanding' (title word overlap 40%/25%, must be under 40%; shared words: ['lay', 'norms', 'professional', 'understanding']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: haiku-syllable-counting-in-residents-committee-minutes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'interview-probe-phrasing-in-school-newsletter-columns' title 'Interview probe phrasing in school newsletter columns: Professional Norms and Lay Understanding' (title word overlap 40%/25%, must be under 40%; shared words: ['lay', 'norms', 'professional', 'understanding']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "scam-text-warnings-english-bank-impersonation-links-reporting.json",
+      "reasons": [
+        "abstract too similar to published 'blood-donation-eligibility-messages-english-deferral-iron-appointments' (abstract similarity 0.59, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: scam-text-warnings-english-bank-impersonation-links-reporting | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'blood-donation-eligibility-messages-english-deferral-iron-appointments' (abstract similarity 0.59, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "smoke-carbon-monoxide-alarm-english-testing-placement-escape-plans.json",
+      "reasons": [
+        "abstract too similar to published 'blood-donation-eligibility-messages-english-deferral-iron-appointments' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "theme already published or too similar to published 'computer-adaptive-placement-testing-english-programmes' title 'Computer Adaptive Placement Testing for English Language Programmes' (title word overlap 43%/21%, must be under 40%; shared words: ['english', 'placement', 'testing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: smoke-carbon-monoxide-alarm-english-testing-placement-escape-plans | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'blood-donation-eligibility-messages-english-deferral-iron-appointments' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. theme already published or too similar to published 'computer-adaptive-placement-testing-english-programmes' title 'Computer Adaptive Placement Testing for English Language Programmes' (title word overlap 43%/21%, must be under 40%; shared words: ['english', 'placement', 'testing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "subject-line-brevity-in-astronomy-society-lectures.json",
+      "reasons": [
+        "theme already published or too similar to published 'interview-probe-phrasing-in-school-newsletter-columns' title 'Interview probe phrasing in school newsletter columns: Professional Norms and Lay Understanding' (title word overlap 40%/25%, must be under 40%; shared words: ['lay', 'norms', 'professional', 'understanding']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: subject-line-brevity-in-astronomy-society-lectures | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'interview-probe-phrasing-in-school-newsletter-columns' title 'Interview probe phrasing in school newsletter columns: Professional Norms and Lay Understanding' (title word overlap 40%/25%, must be under 40%; shared words: ['lay', 'norms', 'professional', 'understanding']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 427418,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-jsgGh7mNEmmd",
+    "Dragonfly-Kd9eaaP9EpmK",
+    "Dragonfly-VnNBOQXkdcEa"
+  ]
 }
