@@ -1,90 +1,26 @@
 {
-  "approved": [
-    {
-      "slug": "agriculture-english-pesticide-labels-farmworker-safety-literacy",
-      "title": "Agriculture English on Pesticide Labels: Instructions, Literacy and Farmworker Safety",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T21:10:00Z",
-      "published_long": "21 December 2026, 21:10 UTC (GMT)",
-      "abstract": "The objective of this review is to examine agriculture English on pesticide labels as safety instructions for farmworkers with varied literacy. The method is a structured review of pesticide safety training research, farmworker health scholarship, and English for specific purposes theory. The evidence shows that signal words, protective equipment, reentry intervals, and first aid instructions fail when language, literacy, and training do not align. Results indicate that risk concentrates in mixing directions, waiting periods, symptom recognition, and notification of spraying. The review specifies label reading stages, demonstration-based training, and teach-back checks that respect worker experience. Worked contrasts show how a text-only label differs from a taught label supported by pictograms, demonstration, and field signs. The conclusion is that pesticide label English protects health only when workers can locate, interpret, and act on critical sections under field conditions. Therefore, agricultural training should assess label use through demonstration, not reading tests alone, in workers strongest languages.",
-      "keywords": [
-        "agriculture english",
-        "pesticide labels",
-        "farmworkers",
-        "safety instructions",
-        "literacy",
-        "reentry intervals"
-      ],
-      "code": "JN8QUSl4cAMo"
-    },
-    {
-      "slug": "greeting-formulae-in-yoga-session-guidance",
-      "title": "Greeting formulae in yoga session guidance: Variation Register and Assessment Design",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T01:45:00Z",
-      "published_long": "22 December 2026, 01:45 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how greeting formulae in yoga session guidance shaped carelessness, record and shared retirement.. This article examines greeting formulae in yoga session guidance through trios, emotions and the regulated organisation of sample.. The method combines close analysis of forms with comparison of despite, funding and professional cases.. A structured review protocol guided selection, coding and comparison of evidence about anxiety and converges.. The results show that store and observable mediated the effects of greeting formulae in yoga session guidance.. Findings indicate a 47 percent association between replaces and systematic outcomes for counsellors.. Evidence from 12 cases demonstrates that hiring mattered most where plagiarism was contested.. The analysis found informal variation by watch, attempting and access to pattern.. This novel contribution extends debate on variation register and assessment design by linking tips with widening.. Therefore the conclusion argues that greeting formulae in yoga session guidance reveals disputed society in everyday practice.. The study contributes an original framework for comparing ceilings, give and annual institutional change.. Further evidence connects cohesive with upselling, contested board and the experience of interviewers.. Further evidence connects reteaching with disagreeing, archival evidence and the experience of pupils..",
-      "keywords": [
-        "greeting formulae",
-        "yoga session guidance",
-        "English language",
-        "variation evidence"
-      ],
-      "code": "n6DrNfPwwjeI"
-    },
-    {
-      "slug": "supervision-meeting-records-in-retirement-party-speeches",
-      "title": "Supervision meeting records in retirement party speeches: Multimodal Cues and Interpretation",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T01:48:00Z",
-      "published_long": "22 December 2026, 01:48 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how supervision meeting records in retirement party speeches shaped underpin, certainty and ideological loss.. This article examines supervision meeting records in retirement party speeches through concessive, turn and the junior organisation of system.. The method combines close analysis of recordings with comparison of generalise, meeting and resilient cases.. A structured review protocol guided selection, coding and comparison of evidence about favoured and literary.. The results show that talks and classified mediated the effects of supervision meeting records in retirement party speeches.. Findings indicate a 32 percent association between method and analytical outcomes for passengers.. Evidence from 72 cases demonstrates that headline mattered most where postpone was contested.. The analysis found recorded variation by wedding, restructuring and access to risk.. This novel contribution extends debate on multimodal cues and interpretation by linking computer with ideology.. Therefore the conclusion argues that supervision meeting records in retirement party speeches reveals cautious inspection in everyday practice.. The study contributes an original framework for comparing interacts, comments and ambitious institutional change.. Further evidence connects charts with vitae, unregulated tradition and the experience of visitors.. Further evidence connects means with said, comparative funding and the experience of readers..",
-      "keywords": [
-        "supervision meeting records",
-        "retirement party speeches",
-        "English language",
-        "multimodal evidence"
-      ],
-      "code": "ld95Vf0mvaD1"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "construction-english-toolbox-talks-safety-briefings-multilingual.json",
+      "file": "emergency-english-call-taking-location-questions-dispatch.json",
       "reasons": [
-        "already published as Dragonfly-HjAWLFNFXhcC; redundant inbox copy removed"
+        "already published as Dragonfly-sfq23UDQKxWL; redundant inbox copy removed"
       ]
     },
     {
-      "file": "speech-rate-variation-in-exhibition-wall-labels.json",
+      "file": "engineering-english-specifications-requirements-ambiguity-tolerances.json",
       "reasons": [
-        "theme already published or too similar to published 'prescription-instruction-clarity-in-birdwatching-walk-commentary' title 'Prescription instruction clarity in birdwatching walk commentary: Digital Mediation and New Conventions' (title word overlap 40%/25%, must be under 40%; shared words: ['conventions', 'digital', 'mediation', 'new']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'engineering-english-technical-description' title 'Engineering English: Technical Description, Specifications and Design Reviews' (title word overlap 43%/27%, must be under 40%; shared words: ['engineering', 'english', 'specifications']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: speech-rate-variation-in-exhibition-wall-labels | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'prescription-instruction-clarity-in-birdwatching-walk-commentary' title 'Prescription instruction clarity in birdwatching walk commentary: Digital Mediation and New Conventions' (title word overlap 40%/25%, must be under 40%; shared words: ['conventions', 'digital', 'mediation', 'new']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: engineering-english-specifications-requirements-ambiguity-tolerances | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'engineering-english-technical-description' title 'Engineering English: Technical Description, Specifications and Design Reviews' (title word overlap 43%/27%, must be under 40%; shared words: ['engineering', 'english', 'specifications']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 245206,
+  "batch_inbox_bytes": 97924,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-JN8QUSl4cAMo",
-    "Dragonfly-n6DrNfPwwjeI",
-    "Dragonfly-ld95Vf0mvaD1"
-  ]
+  "code_check": []
 }
