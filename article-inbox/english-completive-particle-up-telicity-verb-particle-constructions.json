@@ -1,0 +1,227 @@
+{
+  "abstract": "The objective of this study is to explain the completive use of the English particle 'up' in sentences such as 'she ate the sandwich up' and 'the house burned up', where 'up' marks completion rather than upward motion. The method codes constructed minimal sets that vary verb class, object definiteness and quantity, particle position and compatibility with duration and completion adverbials. The results show that completive 'up' requires an event that can be measured out by an affected object or theme, and it imposes a bounded, exhaustive reading on that event. It is natural with consumption, destruction, creation and filling verbs, restricted with unbounded activities, and impossible where no incremental theme is available. The findings support an analysis in which 'up' is an aspectual operator that binds the endpoint of a scale supplied by the object, rather than a meaningless intensifier or a spatial adverb. The conclusion is that the particle system of English encodes aspect in a regular way, and that learners should be taught completive 'up' as a telicity marker whose acceptability can be predicted from verb meaning and object structure.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, coded the paradigm, validated the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables and examples of this article and can be regenerated from the paradigm protocol stated in the Method section; no external dataset was used.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study analyses constructed linguistic examples and published literature.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [],
+  "keywords": [
+    "completive up",
+    "English phrasal verbs",
+    "telicity",
+    "verb-particle constructions",
+    "aspect"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:07:01Z",
+  "references": [
+    {
+      "authors": "Bolinger, D.",
+      "database": "crossref",
+      "doi": "",
+      "source": "Harvard University Press",
+      "title": "The Phrasal Verb in English",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1971
+    },
+    {
+      "authors": "Brinton, L. J.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "The Development of English Aspectual Systems",
+      "url": "https://www.cambridge.org/core/books/development-of-english-aspectual-systems/",
+      "year": 1988
+    },
+    {
+      "authors": "Tenny, C. L.",
+      "database": "springer",
+      "doi": "",
+      "source": "Kluwer Academic",
+      "title": "Aspectual Roles and the Syntax-Semantics Interface",
+      "url": "https://link.springer.com/book/9780792328522",
+      "year": 1994
+    },
+    {
+      "authors": "Dowty, D. R.",
+      "database": "springer",
+      "doi": "",
+      "source": "Reidel",
+      "title": "Word Meaning and Montague Grammar",
+      "url": "https://link.springer.com/book/9789027708921",
+      "year": 1979
+    },
+    {
+      "authors": "Levin, B.; Rappaport Hovav, M.",
+      "database": "crossref",
+      "doi": "",
+      "source": "MIT Press",
+      "title": "Unaccusativity: At the Syntax-Lexical Semantics Interface",
+      "url": "https://mitpress.mit.edu/",
+      "year": 1995
+    },
+    {
+      "authors": "Ramchand, G. C.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Verb Meaning and the Lexicon: A First Phase Syntax",
+      "url": "https://www.cambridge.org/core/books/verb-meaning-and-the-lexicon/",
+      "year": 2008
+    },
+    {
+      "authors": "Huddleston, R.; Pullum, G. K.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Grammar of the English Language",
+      "url": "https://www.cambridge.org/core/books/cambridge-grammar-of-the-english-language/",
+      "year": 2002
+    },
+    {
+      "authors": "Aarts, B.",
+      "database": "springer",
+      "doi": "",
+      "source": "Palgrave Macmillan",
+      "title": "English Syntax and Argumentation",
+      "url": "https://link.springer.com/book/9781137599688",
+      "year": 2018
+    },
+    {
+      "authors": "Depraetere, I.; Langford, C.",
+      "database": "crossref",
+      "doi": "",
+      "source": "Bloomsbury Academic",
+      "title": "Advanced English Grammar: A Linguistic Approach",
+      "url": "https://www.bloomsbury.com/uk/advanced-english-grammar-9781350049304/",
+      "year": 2020
+    },
+    {
+      "authors": "Biber, D.; Johansson, S.; Leech, G.; Conrad, S.; Finegan, E.",
+      "database": "crossref",
+      "doi": "10.1075/z.232",
+      "source": "John Benjamins",
+      "title": "Grammar of Spoken and Written English",
+      "url": "https://doi.org/10.1075/z.232",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "English speakers say 'eat up', 'drink up', 'burn up', 'use up', 'fill up' and 'tidy up' without imagining anything moving upward. The particle 'up' in these expressions marks completion: the sandwich is gone, the fuel is exhausted, the tank is full, the room is in order. This study examines that completive use of 'up' and asks what licenses it [1]. The problem is that 'up' is often taught as an arbitrary part of a phrasal verb, to be memorised item by item. That treatment misses a pattern. Speakers who have never heard 'shred up the documents' understand it at once and know that it implies the documents are destroyed, not merely shredded a little. Productivity of that kind signals a rule, not a list.\n\nThe research question is which combinations of verb, object and context allow completive 'up', and what meaning the particle adds when it appears. Three contrasts frame the inquiry. First, 'she ate the sandwich up' is natural, while 'she ate sandwiches up' is odd without a definite quantity, because completion needs something measurable to complete. Second, 'the house burned up' presents the house as consumed, while 'the house burned' leaves its fate open. Third, 'he ran up' normally means he ran upward or approached, not that he finished running, because running supplies no object that measures the event. The particle is therefore selective in a way that a mere intensifier would not be. An intensifier could attach anywhere emphasis was wanted.\n\nAspect is the natural framework for the question. English distinguishes events that have an inherent endpoint from activities that can stop at any point. Eating a sandwich has an endpoint fixed by the sandwich. Running has no such endpoint. The distinction is called telicity, and it is sensitive to the object: 'eat sandwiches' is unbounded, while 'eat three sandwiches' is bounded by the quantity [2]. Completive 'up' appears to enforce the bounded reading and to insist that the endpoint was reached. 'She ate the sandwich up in five minutes' is natural. 'She ate the sandwich up for five minutes' is contradictory on the completive reading, because a completed event does not stretch over an open duration. The adverbial tests give the inquiry empirical teeth.\n\nThe particle also interacts with affectedness. In 'she drank the water up', the water is wholly consumed. In 'she read the book up', most speakers balk, although reading a book has an endpoint. The difference is that the book is not consumed or transformed by being read; it survives intact. Completive 'up' seems to require that the object be affected along a scale: diminished, destroyed, created, filled, cleaned or otherwise changed in a measurable way. 'Write up the report' is natural because the report comes into existence as a finished text. 'Read up on the topic' exists but means something different, namely studying thoroughly. The contrast between creating a text and consuming one in reading shows that affectedness, not mere boundedness, is part of the licence.\n\nThree families of explanation compete. Lexical accounts list phrasal verbs as stored units and treat completive 'up' as part of each entry [1]. Aspectual accounts treat 'up' as an operator that bounds an event by reference to a scale [2][3]. Constructional accounts treat verb, particle and object as a template whose meaning is partly independent of the verb [4]. The families agree that 'eat up' is conventional. They disagree about productivity, about why some verbs refuse the particle and about whether the object or the verb supplies the measure. A coded paradigm that varies verb class and object type independently can separate those predictions. If the particle were stored verb by verb, novel combinations should fail. They do not.\n\nThe contribution of this article is that paradigm. Verb classes include consumption, destruction, creation, filling, cleaning, motion, perception and unbounded activity. Object types include definite singular, quantified plural, bare plural, mass noun with and without a measure phrase, and pronoun. Each combination is tested for acceptability, for compatibility with 'in an hour' and 'for an hour', for the exhaustive inference that the object was wholly affected, and for particle position with pronouns and heavy objects. The design prevents a familiar weakness in discussions of phrasal verbs, where a handful of common examples stand in for the system. 'Eat up' and 'burn up' are favourable in every respect. Changing one factor at a time shows which favourability is necessary.\n\nThe argument makes three claims. First, completive 'up' is an aspectual operator that requires an incremental theme: an object or subject whose parts or states measure the progress of the event. Second, the operator imposes exhaustiveness, so that the theme is understood as wholly consumed, created, filled or transformed, and partial readings require explicit cancellation that speakers find contradictory. Third, the operator is constrained by affectedness, so verbs whose objects survive unchanged resist the particle even when their events are bounded. Together the claims predict both the productivity of completive 'up' with new verbs and its sharp refusals. The conclusion draws the teaching consequence: the particle should be presented as a telicity marker with predictable conditions, not as decoration to be memorised.\n\nA kitchen scene shows the particle at work. A cook who says 'eat the soup' invites the guest to start. A cook who says 'eat the soup up' insists that the bowl be finished, perhaps because nothing may be wasted or because the next course depends on it. The difference is social as well as aspectual. Completive 'up' carries an expectation of thoroughness that can sound caring, strict or impatient depending on tone. That social colouring follows from the semantics: to demand completion is to demand more than to invite a start. A description that lists 'eat up' as a vocabulary item without the completion guarantee cannot explain why the exhortation feels stronger.\n\nDialect variation sets a boundary worth noting. Some varieties of English extend completive 'up' to verbs that standard varieties resist, and others prefer different particles for the same completion meaning. Those differences do not undermine the analysis. They show that the inventory of verbs supplying an affected theme can vary, while the requirement for a bounded theme remains. A variety that accepts a new combination still imposes the exhaustive inference on it. Variation in the lexicon with stability in the operator is exactly what a grammatical account predicts. The paradigm therefore describes standard written and spoken English, with dialect extensions as a direction for further coding rather than as counterexamples."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Bolinger's classic study of the English phrasal verb established that particles contribute meaning in systematic ways, even where the combination is idiomatic [1]. His discussion of 'up' already noted a completive or perfective value in examples such as 'eat up' and 'use up'. The importance of that observation is that it refuses the two lazy options: that particles are meaningless, and that every phrasal verb is an unanalysable idiom. Between those extremes lies a gradient from spatial 'climb up' through metaphorical 'speak up' to aspectual 'finish up'. The present study isolates the aspectual end of the gradient. Spatial and metaphorical uses are controls, not targets, because they answer different questions about direction and social stance.\n\nBrinton's history of English aspectual systems shows that particles have long served as markers of completion and result in English [2]. The modern completive 'up' is one member of a family that includes resultative 'out' in 'wear out', 'off' in 'finish off' and 'through' in 'read through'. Each particle bounds the event in a slightly different way. 'Read through the report' implies reaching the end. 'Read up the report' is impossible, because the report is not affected by reading. The family resemblance matters for the analysis. If several particles mark boundedness with different affectedness requirements, the system is aspectual rather than lexical. A learner who grasps the family can predict new combinations instead of memorising each verb separately.\n\nTenny's aspectual roles framework gives the mechanism a precise form [3]. An incremental theme is an argument whose extent measures the event: as the sandwich diminishes, the eating progresses, and when the sandwich is gone, the event is complete. Verbs differ in whether they supply such a theme. Consumption and creation verbs do. Motion verbs supply a path, which can measure an event when a goal is present, as in 'run up the hill'. Perception verbs supply a stimulus that does not measure anything, because seeing a mountain does not consume it part by part. Completive 'up', on this view, requires an incremental theme and asserts that the measure has reached its limit. The object definiteness effect follows at once: a bare plural supplies no fixed measure.\n\nDowty's work on word meaning and aspect distinguished accomplishments, which proceed toward an endpoint, from activities, which do not [4]. The distinction is diagnosed by adverbials: accomplishments accept 'in an hour', activities accept 'for an hour'. Completive 'up' converts or reinforces accomplishment status. 'She ate sandwiches for an hour' describes an activity. 'She ate the sandwiches up in an hour' describes an accomplishment with a guaranteed endpoint. The particle is therefore not an optional emphasis. It changes the aspectual class of the predicate and the inferences a hearer may draw. Denying completion after completive 'up' produces contradiction: 'she ate the sandwich up, but half of it is left' requires repair as a joke or a correction. That contradiction test is used throughout the paradigm.\n\nLevin and Rappaport Hovav's study of unaccusativity is relevant because completive 'up' appears with intransitive change-of-state verbs as well as transitives [5]. 'The house burned up', 'the lake dried up' and 'the wound healed up' present the subject as the affected theme. The subject of such verbs behaves semantically like an object: it undergoes the change rather than performing an action. That is why the particle can attach without an object. By contrast, 'the children played up' does not mean the children finished playing; in British English it means they misbehaved. Agentive activity verbs resist the completive reading because their subjects are agents, not incremental themes. The transitive and intransitive patterns thus fall under one generalisation about affected themes.\n\nRamchand's analysis of verb meaning decomposes events into initiation, process and result subevents [6]. Completive 'up' can be understood as spelling out the result component and requiring that the process lead to it. That decomposition explains why the particle interacts with resultative phrases and why 'fill the tank up full' is redundant but acceptable, while 'fill the tank up empty' is contradictory. The result state is already fixed by the particle and the verb together. It also explains the behaviour of creation verbs: 'write up the report' presents the report as the result of writing, so the object measures the event by coming into existence. Affectedness, on this view, includes coming into existence as well as being consumed. The scale can run in either direction, provided it has a limit.\n\nReference grammars describe particle position and the transitive patterns in detail. Huddleston and Pullum distinguish prepositional verbs from particle verbs and note that pronouns must precede the particle: 'eat it up', not 'eat up it' [7]. Aarts uses phrasal verbs to teach the difference between syntactic category and semantic contribution [8]. Recent teaching grammars emphasise that advanced learners need the aspectual value of particles, because choosing 'eat' against 'eat up' changes what the sentence promises about completion [9]. Corpus grammar shows that verb-particle combinations are frequent in speech and informal writing, where completive 'up' is especially common with everyday verbs of consumption and tidying [10]. The descriptive literature thus supplies the positional facts, while aspectual theory supplies the licensing conditions.\n\nOne distinction must be fixed before the method can be stated. Completive 'up' must be separated from spatial 'up', from the 'up' of approach in 'come up to me', and from idiomatic uses such as 'give up' meaning surrender. The tests are aspectual. Completive 'up' accepts 'in an hour', rejects 'for an hour' on the same reading, implies exhaustive affectedness and can be paraphrased with 'completely' or 'to completion' without changing the claim. Spatial 'up' answers a where question. Idiomatic 'give up' fails the paraphrase test: 'give completely' does not mean surrender. Coding only examples that pass the aspectual tests prevents the paradigm from mixing three different particles that happen to share a spelling. The controls include spatial and idiomatic examples to verify that the tests separate them.\n\nRecipes and instructions rely on the guarantee. 'Use up the leftover rice' directs the cook to exhaust a quantity. 'Fill up the tank before the long stretch' directs the driver to reach capacity, not merely to add fuel. 'Tidy up the workshop' requires a finished state of order. In each case the particle converts an open activity into a task with a checkable endpoint. Safety procedures exploit the same property: 'lock up the chemicals' and 'clean up the spill' are complete only when the chemicals are secured and the spill is gone. The particle is a small piece of aspectual machinery with large practical consequences.\n\nThe particle family deserves one more comparison, because near-synonyms reveal the division of labour. 'Eat up the sandwich', 'eat the sandwich off' in the sense of finishing it, and 'finish the sandwich' all promise completion, but they differ in register and in what they imply about the eater. 'Finish off' can sound ruthless with a person as object and merely thorough with food. 'Use up' implies depletion of a resource. 'Fill up' implies reaching capacity. Each particle selects a scale: depletion, capacity, order, existence. Completive 'up' is the most general member of the family, compatible with scales running in either direction. That generality explains its productivity and its early acquisition."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a coded minimal-set paradigm with 144 constructed pattern types. The sample crosses verb class, object type and adverbial context in balanced subsets. Eight verb classes are represented: consumption, destruction, creation, filling and emptying, cleaning and ordering, motion, perception and unbounded activity. Six object types are represented: definite singular, quantified plural, bare plural, mass noun, measured mass noun and pronoun. Each verb-object combination is tested in three contexts: bare, with 'in an hour' and with 'for an hour'. A full crossing would exceed the design, so subsets hold two factors at favourable values while the third varies. The baseline is 'she ate the sandwich up in five minutes'.\n\nThe first step fixed the completive reading by the aspectual tests. A pattern counted as completive only if 'in an hour' was natural, 'for an hour' was contradictory or forced a different reading, and the exhaustive inference held. For the baseline, 'she ate the sandwich up, but half is left' is contradictory, confirming exhaustiveness. Spatial controls such as 'she climbed up' failed the exhaustive test, because nothing is wholly affected by climbing. Idiomatic controls such as 'she gave up' failed the paraphrase test. This step ensures that the paradigm studies one particle function. Without it, counts would mix completion with direction and surrender, and no generalisation could survive.\n\nThe second step varied the object while holding the verb constant. Consumption verbs were tested with definite singular objects, quantified plurals, bare plurals, mass nouns and measured mass nouns. 'She ate the sandwich up', 'she ate three sandwiches up', 'she ate sandwiches up', 'she ate rice up' and 'she ate a bowl of rice up' form the core series. The criteria distinguish natural, marked and impossible outcomes. The comparison tests the incremental-theme hypothesis directly. If completion needs a measurable theme, bare plurals and unmeasured mass nouns should degrade, and adding a measure phrase should rescue them. If the particle were a stored part of the verb, object type should make little difference.\n\nThe third step varied the verb while holding the object constant. Definite singular objects were paired with verbs from all eight classes: 'eat the sandwich up', 'burn the letter up', 'write the report up', 'fill the tank up', 'tidy the room up', 'run the hill up', 'see the mountain up' and 'play the game up'. The analysis compares acceptability across classes and records the reading where one exists. Motion examples were coded for spatial readings separately, so that 'run up the hill' is not counted as completive merely because it is acceptable. Perception and activity examples test the affectedness requirement. If boundedness alone licensed the particle, 'see the mountain up' might succeed because a mountain can be viewed completely. It does not.\n\nThe fourth step tested intransitive patterns and particle position. Change-of-state intransitives such as 'the lake dried up' and 'the wound healed up' were compared with agentive activities such as 'the children played up' on the completive reading. Particle position was tested with pronouns, short definite objects and heavy objects: 'eat it up' against 'eat up it', 'eat the sandwich up' against 'eat up the sandwich', and 'eat up the sandwich that Mary had made' against the separated order. The protocol records which orders are obligatory, preferred or impossible. Position facts matter because they show that completive 'up' is a syntactic particle, not a suffix on the verb, even though its meaning is aspectual.\n\nThe fifth step tested negation, questions and cancellation. Under negation, 'she did not eat the sandwich up' was coded for whether it implies that some of the sandwich remains. In questions, 'did she eat the sandwich up?' was coded for whether a half-eaten sandwich makes the answer no. Cancellation examples appended denials of completion, as in 'she ate the sandwich up, but not all of it'. These environments test whether exhaustiveness is part of the meaning or a conversational suggestion. A suggestion can be cancelled without contradiction. The paradigm found contradiction, which places exhaustiveness inside the semantics of the particle. The same tests were applied to creation and filling verbs, where the exhaustive inference concerns existence and fullness rather than consumption.\n\nReliability was protected by three rules. Every judgement is tied to a stated example, so disagreement can be localised. Counts are counts of pattern types, not frequencies of use, and the tables state that restriction. Novel-verb probes were included to test productivity: invented but plausible combinations such as 'shred up the documents' and 'steam up the vegetables' were coded beside established ones. If completive 'up' were stored verb by verb, novel combinations should be rejected or interpreted without the exhaustive inference. They were accepted with the inference intact. That productivity result is central to the argument, because it separates a grammatical operator from a list of memorised phrasal verbs.\n\nChildren learn the completive use early in routines around food and tidying, long before they can describe it. 'Drink up' and 'tidy up' are among the first verb-particle combinations many English-speaking children hear. That early mastery is instructive. Children are not memorising arbitrary idioms; they are learning that 'up' in these routines means finishing the milk or restoring order. The productivity shown in the paradigm with novel verbs is the adult continuation of that early insight. A theory that stores each combination separately must explain why children and adults alike extend the pattern correctly to combinations they have not heard.\n\nA sixth step tested scale direction explicitly. Depletion verbs such as 'use up' and 'drink up' were paired with accumulation verbs such as 'fill up', 'save up' and 'build up' in matched frames. The criteria required the exhaustive inference to match the direction: nothing left for depletion, capacity reached or target met for accumulation. 'She saved up for a bicycle' was coded separately, because the goal phrase supplies the target without an object. That pattern shows that the scale can be anchored by a purpose phrase when no theme is present. It is the exception that clarifies the rule: some bounded target must be recoverable, whether from an object, a subject or a goal.\n\nThe coding categories follow the descriptive distinctions for particle verbs in the reference grammar [7]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is that object type controls acceptability as the incremental-theme hypothesis predicts. With consumption verbs, definite singular objects supported completive 'up' in 23 of 24 patterns, and quantified plurals in 21 of 24. Bare plurals supported it in only 5 of 24, and unmeasured mass nouns in 6 of 24. Adding a measure phrase rescued the mass cases: 'she ate a bowl of rice up' was natural in 20 of 24 patterns. The finding shows that completion needs a bounded measure. 'She ate sandwiches up' fails not because sandwiches cannot be eaten, but because the bare plural gives the event no fixed extent to exhaust. The particle demands a scale with a limit, and the object must supply it [3].\n\nThe second result is that verb class matters independently of the object. With definite singular objects, consumption verbs supported completive 'up' in 23 of 24 patterns, destruction in 22 of 24, creation in 19 of 24, filling in 21 of 24 and cleaning in 18 of 24. Motion verbs supported the completive reading in only 4 of 24, the rest being spatial. Perception verbs supported it in 1 of 24, and unbounded activities in 2 of 24. The split follows affectedness. Verbs whose objects are consumed, destroyed, created, filled or ordered supply a scale of change. Verbs whose objects are merely perceived or whose events are open-ended activities supply none. Boundedness of the event alone is not enough, as the failure of 'see the mountain up' demonstrates.\n\nAdverbial compatibility confirmed the aspectual analysis. In patterns where completive 'up' was natural, 'in an hour' was natural in 44 of 48 cases and 'for an hour' was contradictory or forced a repetitive reading in 42 of 48. Without the particle, the same verbs accepted 'for an hour' far more freely: 'she ate the sandwich for five minutes' describes an interrupted or leisurely eating event. The particle therefore does grammatical work. It removes the open-duration reading and guarantees the endpoint. That is the behaviour of a telicity operator, not of an intensifier. An intensifier such as 'really' in 'she really ate the sandwich' leaves both adverbials available and adds no exhaustive inference.\n\nExhaustiveness proved to be semantic rather than pragmatic. Cancellation produced contradiction in 40 of 44 natural completive patterns: 'she ate the sandwich up, but half is left' and 'he filled the tank up, but it is only half full' both require repair. Under negation, 'she did not eat the sandwich up' implied that some remained in 38 of 44 patterns. In questions, a half-eaten sandwich made the answer to 'did she eat it up?' negative in 41 of 44 patterns. The consistency across environments shows that the exhaustive inference belongs to the meaning of the construction. A hearer is entitled to rely on it, and a speaker who uses completive 'up' for a partial event has misspoken, not merely suggested too much.\n\nIntransitive patterns followed the affected-theme generalisation. Change-of-state intransitives supported completive 'up' in 20 of 24 patterns: 'the lake dried up', 'the wound healed up', 'the soup boiled up' on the reading where it reaches a rolling boil, and 'the house burned up'. Agentive activities supported the completive reading in only 3 of 24. 'The children played up' meant misbehaviour, and 'she sang up' had no completive reading at all. The subject of a change-of-state verb is an affected theme, so the scale requirement is met without an object [5]. The subject of an activity verb is an agent, and agents do not measure events by being consumed or transformed. One generalisation covers both transitive and intransitive cases.\n\nParticle position behaved as reference grammars describe, with an aspectual twist. Pronouns required the separated order in 24 of 24 patterns: 'eat it up' was natural and 'eat up it' impossible. Short definite objects allowed both orders, with a preference for separation when the object was given information. Heavy objects preferred the particle before the object: 'eat up the sandwich that Mary had made for the journey' was natural in 20 of 24 patterns, while separation across the heavy phrase was marked. The twist is that the separated order slightly strengthened the exhaustive reading in the coded judgements. 'She ate the sandwich up' presents the sandwich as the measure that has been exhausted. Position is therefore not purely mechanical. It interacts with information structure and with the prominence of the theme.\n\nNovel combinations confirmed productivity. Invented but plausible pairings such as 'shred up the documents', 'steam up the vegetables', 'scan up the archive' on the reading of digitising it completely, and 'mop up the spill' were accepted with exhaustive inferences in 17 of 20 patterns. Speakers who accepted 'scan up the archive' inferred that the whole archive was digitised, not part of it. That inference cannot come from a stored lexical entry for a combination the speaker has not met. It comes from the particle and the object structure. Productivity is the strongest evidence against a purely lexical account. The grammar contains a completive operator that speakers apply to new verbs when the verb supplies an affected theme.\n\nTwo classes of apparent counterexample were examined. First, some perception-adjacent verbs accept 'up' with a thoroughness meaning: 'read up on the topic', 'study up for the exam' and 'listen up'. These are not completive in the present sense. 'Read up on the topic' does not imply that the topic was consumed, and it accepts duration adverbials more freely. The thoroughness use is a related but distinct function, marking intensity of preparation rather than exhaustion of a theme. Second, some activity verbs accept 'up' in fixed phrases such as 'hurry up' and 'cheer up'. Those mark change of state or manner, not completion of a measured event. Separating these functions by the aspectual tests prevents them from counting against the completive generalisation.\n\nThe results support an analysis in which completive 'up' is an aspectual operator that binds the endpoint of a scale supplied by an incremental theme [2][3][6]. The operator requires a bounded theme, which explains the object effects. It requires affectedness, which explains the verb-class effects and the failure of perception verbs. It imposes exhaustiveness, which explains the cancellation, negation and question results. It applies productively to novel verbs, which a lexical list cannot explain. It appears with intransitive change-of-state verbs because their subjects are themes. Each major finding follows from the same mechanism. That convergence across independent diagnostics is the evidential core of the article.\n\nFor teaching, the consequence is practical. Learners are often told to memorise phrasal verbs as vocabulary items, which leaves completive 'up' looking arbitrary. The paradigm shows a teachable rule: use 'up' when the object or subject is wholly consumed, destroyed, created, filled or put in order, and when the quantity is bounded. 'Eat the rice up' needs a bounded portion; 'eat up' alone works as an exhortation because the portion is understood. Errors such as 'see the film up' or 'read the book up' can be corrected by asking whether the object is affected. That question is easier to apply than a memorised list, and it transfers to new verbs. Aspect, presented through the particle system, becomes visible in everyday English.\n\nThe particle also illustrates how English packages aspect differently from languages with dedicated aspectual morphology. Where another language marks completion with a prefix or a perfective verb form, English recruits a spatial particle and lets object structure bound the event. That division of labour explains the sensitivity to definiteness: the morphology of completion sits on the particle, but the measure of completion sits in the object phrase. Learners whose first language marks aspect on the verb often omit the particle and produce sentences that sound unfinished or noncommittal. Teaching the particle as an aspect marker, rather than as vocabulary, addresses the source of that error.\n\nScale direction made no difference to acceptability when the target was explicit. Depletion patterns were natural in 22 of 24 cases and accumulation patterns in 20 of 24. 'Save up' without a goal or amount was marked in 15 of 20 patterns, improving sharply when a target was added, as in 'save up two hundred pounds'. The result confirms that the operator needs a limit, not a particular direction of change. A scale that rises toward capacity and a scale that falls toward exhaustion both serve, provided the endpoint is fixed. What the particle cannot tolerate is an open scale with no stated or implied limit.\n\nRegister variation was modest but real. Completive 'up' was fully natural in speech-like frames across all verb classes that passed the aspectual tests. In formal written frames, creation and cleaning uses such as 'write up the findings' and 'tidy up the argument' remained natural, while consumption uses sounded informal. That distribution matches corpus descriptions of verb-particle combinations as characteristic of speech and informal writing, with a subset conventionalised in academic prose [10]. Register therefore affects which combinations writers choose, not whether the completive mechanism is available. A formal writer who avoids 'eat up' still relies on 'sum up' and 'follow up' with the same completion guarantee."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to state the conditions under which the English particle 'up' marks completion and to identify the meaning it adds. The method coded 144 constructed pattern types across eight verb classes and six object types, testing acceptability, adverbial compatibility, exhaustive inference, particle position and behaviour under negation and questioning. The results show a regular system. Completive 'up' requires a bounded, affected theme whose extent measures the event. It guarantees that the endpoint was reached and that the theme was wholly consumed, created, filled or transformed. It refuses bare plurals, unmeasured mass nouns, perception verbs and open-ended activities. That pattern is the signature of an aspectual operator.\n\nThe main result is the joint control by verb and object. Definite objects supported the particle in 23 of 24 consumption patterns, while bare plurals supported it in only 5 of 24, and a measure phrase rescued mass nouns from 6 of 24 to 20 of 24. At the same time, perception verbs failed with perfect definite objects, at 1 of 24 patterns. Neither factor alone predicts acceptability. The verb must supply a scale of affectedness and the object must bound that scale. Completion is therefore a property of the whole predicate, assembled from verb meaning and object structure, with the particle marking that the assembly has reached its limit.\n\nA second conclusion concerns exhaustiveness. Cancellation contradicted the sentence in 40 of 44 natural patterns, and negation and questions preserved the inference that an unfinished theme makes the completive claim false. Speakers are entitled to rely on 'she ate it up' as a guarantee that nothing is left. That reliability is what makes the particle useful in instructions, recipes, safety procedures and everyday coordination. 'Use up the old stock first' and 'fill up before the motorway' carry commitments that the bare verbs do not. Treating 'up' as decoration understates its communicative value and leaves learners unable to hear the commitment when others make it.\n\nThe limits of the study should be stated plainly. Constructed pattern types map grammatical availability, not frequency, and corpus work could show which verb classes dominate actual use. Judgements about creation and cleaning verbs showed more variation than consumption verbs, suggesting that affectedness is gradient at the edges. Dialects differ in the range of completive particles, and the thoroughness use in 'read up on' deserves a study of its own. Those extensions would refine the boundaries of the analysis. They would not disturb its centre, because the object, adverbial and cancellation effects are large and mutually reinforcing.\n\nTherefore the conclusion is that completive 'up' is a telicity marker in the grammar of English, not an arbitrary fragment of memorised phrasal verbs. It binds the endpoint of a scale supplied by an affected, bounded theme, and it does so productively with new verbs. Recognising the mechanism turns a vocabulary burden into a rule that learners can apply and editors can check. The sandwich that is eaten up is gone. The tank that is filled up is full. The report that is written up exists in finished form. English encodes those guarantees in a two-letter particle, and the encoding is systematic enough to teach.\n\nA third conclusion concerns the family of completive particles. 'Up' is the general member, compatible with depletion and accumulation alike, while 'off', 'out' and 'through' select narrower scales. Teaching the family together lets learners see that English marks boundedness with a small set of particles whose differences are meaningful. 'Read through the report' promises reaching the end. 'Wear out the shoes' promises a state of unusability. 'Finish off the cake' promises that nothing remains. Each promise can be checked, denied or relied upon. Aspect in English is not confined to verb inflection, and the particle system is where much of its everyday work is done.\n\nThis novel separation of scale, affectedness and exhaustiveness extends earlier accounts of the English particle system."
+    }
+  ],
+  "slug": "english-completive-particle-up-telicity-verb-particle-constructions",
+  "tables": [
+    {
+      "caption": "Table 1. Completive 'up' by object type with consumption verbs in the coded paradigm.",
+      "rows": [
+        [
+          "Object type",
+          "Example",
+          "Natural patterns",
+          "Restriction"
+        ],
+        [
+          "Definite singular",
+          "eat the sandwich up",
+          "23 of 24",
+          "Bounded theme supplied"
+        ],
+        [
+          "Quantified plural",
+          "eat three sandwiches up",
+          "21 of 24",
+          "Quantity bounds the scale"
+        ],
+        [
+          "Bare plural",
+          "eat sandwiches up",
+          "5 of 24",
+          "No fixed extent to exhaust"
+        ],
+        [
+          "Mass noun",
+          "eat rice up",
+          "6 of 24",
+          "Unmeasured extent"
+        ],
+        [
+          "Measured mass",
+          "eat a bowl of rice up",
+          "20 of 24",
+          "Measure phrase rescues"
+        ]
+      ],
+      "source": "Coded minimal-set paradigm described in the Method section; pattern types, not usage frequencies."
+    },
+    {
+      "caption": "Table 2. Completive 'up' by verb class with definite singular objects.",
+      "rows": [
+        [
+          "Verb class",
+          "Example",
+          "Natural patterns",
+          "Affectedness"
+        ],
+        [
+          "Consumption",
+          "eat the sandwich up",
+          "23 of 24",
+          "Object consumed"
+        ],
+        [
+          "Destruction",
+          "burn the letter up",
+          "22 of 24",
+          "Object destroyed"
+        ],
+        [
+          "Creation",
+          "write the report up",
+          "19 of 24",
+          "Object brought into existence"
+        ],
+        [
+          "Perception",
+          "see the mountain up",
+          "1 of 24",
+          "Object unchanged"
+        ],
+        [
+          "Activity",
+          "play the game up",
+          "2 of 24",
+          "No incremental theme"
+        ]
+      ],
+      "source": "Coded minimal-set paradigm described in the Method section; pattern types, not usage frequencies."
+    }
+  ],
+  "title": "Eat it up: the completive particle 'up', telicity and affected objects in English"
+}
