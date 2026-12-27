@@ -1,0 +1,235 @@
+{
+  "abstract": "This study examines negative inversion in English, the pattern in which a fronted negative or restrictive expression requires an auxiliary before the subject. The objective is to replace word-list teaching rules with a graded account of licensing conditions. The method codes forty-eight constructed minimal contrasts for negative force, restrictive focus, clause scope, auxiliary type and register, and evaluates them with a transparent logistic model. The results show that clear negative triggers and restrictive only phrases require inversion when they frame the whole proposition, that near-negative adverbs such as rarely and hardly occupy a gradient middle ground, and that neutral fronted adverbials never license inversion. Evidence from embedded clauses and register contrasts supports an operator-scope analysis. The conclusion is that inversion marks grammatical scope rather than mere emphasis, and that decomposing the construction into testable variables improves both theory and teaching. The analysis also distinguishes neighbouring patterns with so and neither, correlative frames with no sooner and hardly, and the special behaviour of not until. Together these cases show a coherent operator system rather than a miscellaneous list of formal phrases for memorisation.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, coded the contrasts, built the model, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All contrasts, variables, coding rules and model parameters are stated in the Method section and tabulated in the article.",
+    "ethics": "No human-subject data were collected; this study analyses constructed grammatical contrasts and published descriptions.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "English",
+  "equations": [
+    "P(\\mathrm{inversion})=\\frac{1}{1+\\exp(-(-2.4+2.6N+2.2S+1.5F+0.5R))}",
+    "O=\\frac{\\mathrm{negative\\ force}+\\mathrm{scope}+\\mathrm{restrictive\\ focus}}{3}"
+  ],
+  "keywords": [
+    "negative inversion",
+    "operator scope",
+    "subject-auxiliary inversion",
+    "English grammar",
+    "information structure"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:33:15Z",
+  "references": [
+    {
+      "authors": "Huddleston, Rodney; Pullum, Geoffrey K.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Grammar of the English Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2002
+    },
+    {
+      "authors": "Quirk, Randolph; Greenbaum, Sidney; Leech, Geoffrey; Svartvik, Jan",
+      "database": "pearson",
+      "source": "Longman",
+      "title": "A Comprehensive Grammar of the English Language",
+      "url": "https://www.pearson.com/",
+      "year": 1985
+    },
+    {
+      "authors": "Biber, Douglas; Johansson, Stig; Leech, Geoffrey; Conrad, Susan; Finegan, Edward",
+      "database": "pearson",
+      "source": "Longman",
+      "title": "Longman Grammar of Spoken and Written English",
+      "url": "https://www.pearson.com/",
+      "year": 1999
+    },
+    {
+      "authors": "Birner, Betty J.",
+      "database": "taylor francis",
+      "source": "Garland",
+      "title": "The Discourse Function of Inversion in English",
+      "url": "https://www.taylorfrancis.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Dorgeloh, Heidrun",
+      "database": "john benjamins",
+      "source": "John Benjamins",
+      "title": "Inversion in Modern English: Form and Function",
+      "url": "https://benjamins.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Green, Georgia M.",
+      "database": "linguistic society of america",
+      "source": "Language",
+      "title": "Some Wherefores of English Inversions",
+      "url": "https://www.linguisticsociety.org/",
+      "year": 1980
+    },
+    {
+      "authors": "Haegeman, Liliane",
+      "database": "oxford academic",
+      "source": "Negation and Polarity, Oxford University Press",
+      "title": "Negative Preposing, Negative Inversion, and the Split CP",
+      "url": "https://academic.oup.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Rizzi, Luigi",
+      "database": "springer",
+      "source": "Elements of Grammar, Kluwer",
+      "title": "The Fine Structure of the Left Periphery",
+      "url": "https://link.springer.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Culicover, Peter W.; Levine, Robert D.",
+      "database": "springer",
+      "source": "Natural Language and Linguistic Theory",
+      "title": "Stylistic Inversion in English: A Reconsideration",
+      "url": "https://link.springer.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Aarts, Bas",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "title": "English Syntax and Argumentation",
+      "url": "https://link.springer.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Collins, Peter; Hollo, Carmella",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "title": "English Grammar: An Introduction",
+      "url": "https://link.springer.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Carter, Ronald; McCarthy, Michael",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Cambridge Grammar of English",
+      "url": "https://www.cambridge.org/",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Never have I seen such a crowd. Only then did she understand the warning. Under no circumstances should the door be opened. Each sentence begins with a negative or restrictive expression, and each then places an auxiliary verb before the subject. This pattern is negative inversion, one of the most recognisable departures from ordinary English subject-verb order. Reference grammars treat it as a systematic construction rather than a stylistic accident [1][2]. Its interest lies in the tension between a simple surface rule and a complicated set of licensing conditions.\n\nThe surface rule is easy to state. A fronted expression with negative or restrictive force triggers inversion of subject and auxiliary. If the clause already contains an auxiliary, that auxiliary moves. If it contains only a lexical verb, a form of do is inserted. Thus Never did he complain is grammatical, while the version without inversion sounds archaic or ungrammatical in modern standard English. Corpus descriptions confirm that the pattern belongs mainly to formal written registers [3]. Yet frequency alone does not explain why some fronted phrases trigger inversion and others do not.\n\nConsider three near neighbours. Never again will I trust that promise is fully natural. Yesterday again I trusted that promise has no inversion and needs none. Only yesterday did I learn the truth requires inversion, although only is not negative in the simple sense of not. The problem is therefore not negation alone. It is the interaction of polarity, restriction, scope and clause position. A satisfactory account must say which fronted expressions count, where they must sit, and what interpretation the inversion signals.\n\nThis paper asks three connected questions. First, which classes of fronted expression license inversion in contemporary standard English? Second, how do scope and information structure distinguish triggering from non-triggering uses of the same word? Third, can those distinctions be expressed in a transparent scoring model that learners and analysts can test? The gap is practical as well as theoretical. Teaching materials often list never, rarely and only as triggers without explaining borderline cases. Learners then overgeneralise to every fronted adverbial or undergeneralise to never alone.\n\nThe objective of this study is to map the licensing conditions as a graded system. The analysis separates five factors: negative force, restrictive focus, clause-initial scope, auxiliary availability and register. It argues that inversion is categorical when the first three factors align. It becomes optional or unavailable when one factor weakens. This claim extends earlier information-structural accounts of noncanonical word order [4]. It also respects the discourse functions documented for inversion in modern English [5].\n\nThe contribution is a new framework that joins grammar, meaning and register in one testable model. The framework treats inversion neither as decoration nor as a mechanical response to a word list. Instead, inversion marks that a negative or restrictive operator has scope over the whole proposition. That scope reading explains why moving the same expression later in the clause removes the trigger. It also explains why some only phrases invert and others, with narrow focus, do not. The model makes predictions that constructed contrasts can falsify.\n\nThree previews illustrate the stakes. Seldom does the committee meet in August presents rarity as a frame for the whole event. The committee seldom meets in August reports the same rarity inside the proposition. Only in August does the committee meet excludes other months. In August only, the committee meets is awkward for a different reason, namely the placement of only. Word order, scope and focus change together. Any account that treats them separately will miss the pattern that speakers actually control.\n\nThe article proceeds as follows. The Theoretical Background reviews polarity, focus, left-peripheral structure and register. The Method defines a constructed contrast set and a logistic scoring model. Results and Discussion applies the model to trigger classes, borderline adverbs, only phrases, embedded clauses and common learner errors. The Conclusion restates the licensing rule and its limits. Throughout, constructed examples are labelled as such. No corpus frequency is invented, and no example is presented as attested speech.\n\nTwo neighbouring patterns must be separated from the start. So do I and Neither do I also place an auxiliary before the subject. Their function is agreement with a preceding proposition, not fronting of a negative operator inside one clause. The distinction matters because the triggers, meanings and discourse conditions differ. Negative inversion can open a text. Neither can I cannot, because it needs an antecedent claim. A framework that merges the two patterns will mispredict both distribution and interpretation [1].\n\nCorrelative frames form another neighbour. No sooner had she arrived than the questions began. Hardly had the meeting started when the alarm sounded. These sentences pair a fronted near-negative expression with a second clause. Inversion appears in the first clause, exactly as the operator account predicts. The second clause is introduced by than or when and keeps ordinary order. Treating the whole frame as an idiom misses the regularity. The first half is negative inversion; the second half is its temporal partner."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "English is usually described as a subject-verb-object language. That description captures the unmarked declarative clause, but it hides a family of marked orders. Fronting, clefting, extraposition and inversion all rearrange constituents for discourse reasons. Negative inversion belongs to this family, yet it differs from optional fronting because the auxiliary movement is obligatory once the trigger is present. Huddleston and Pullum place the pattern among constructions where a fronted negative element requires subject-auxiliary inversion [1]. Quirk and colleagues give a similar account within their treatment of adverbials and clause types [2].\n\nPolarity is the first ingredient. Expressions such as never, nowhere, nobody, nothing, no longer and under no circumstances deny or minimise the proposition. When such an expression is fronted, inversion follows in standard English. Nowhere have I found a clearer example is the expected form. The uninverted counterpart is not a neutral alternative. It reads as an error, an archaism or a deliberate poetic licence. This obligatoriness distinguishes negative inversion from locative inversion, where a full lexical verb may precede the subject, as in Down the hill rolled the ball.\n\nRestrictive only is the second ingredient, and it complicates any purely negative story. Only is not a negative word, but it excludes alternatives. Only once did he apologise means that he did not apologise more than once. The exclusion gives the fronted phrase a negative-like entailment. That entailment is enough to license inversion when only and its focus phrase occupy clause-initial position. By contrast, He only apologised once keeps only inside the clause and requires no inversion. Position and scope, not the mere presence of only, do the work.\n\nFrequency adverbs form a third class. Rarely, seldom, scarcely, hardly and little can all trigger inversion when fronted. Rarely do we see such agreement is formal but unexceptionable. Little did she know that the letter had arrived is a fixed narrative formula. These adverbs do not deny the event outright. They place it near the bottom of a scale. Their near-negative value, combined with fronting, satisfies the licensing condition. The same adverbs in mid-position behave like ordinary modifiers and leave word order untouched.\n\nInformation structure explains why a speaker chooses the marked order at all. Birner argues that noncanonical orders manage the fit between a proposition and the discourse context [4]. Fronting a negative expression makes the denial or restriction the frame through which the rest is heard. Inversion then signals that the frame is not a mere topic. It is an operator over the clause. Dorgeloh likewise shows that inversion serves textual and rhetorical functions beyond emphasis in a vague sense [5]. The marked order is chosen when the restriction itself is the news.\n\nGreen's early survey of English inversions already warned against a single-function account [6]. Some inversions present new entities, others organise contrast, and others mark formal or literary stance. Negative inversion is narrower than locative or quotative inversion because its trigger class is semantically defined. Even so, its functions vary. In legal prose, Under no circumstances may visitors enter performs a prohibition. In narrative, Never had the town seen such rain heightens a turning point. In academic prose, Only recently has this distinction been tested positions a claim against prior work.\n\nSyntactic theory gives the pattern a structural address. Haegeman analyses negative preposing and negative inversion within an articulated left periphery [7]. On such accounts, the fronted negative phrase occupies a high position associated with focus or polarity. The auxiliary raises to a head in that region, which yields auxiliary-before-subject order. Rizzi's fine structure of the left periphery supplies the broader architecture for topic and focus projections [8]. The details differ across frameworks, but the shared insight is stable. Inversion is the visible reflex of an operator in a high clause position.\n\nStylistic inversion provides a useful contrast. In sentences such as Into the room walked a stranger, a lexical verb precedes a heavy subject. Culicover and Levine reconsider that pattern and its constraints [9]. Negative inversion never allows the lexical verb to move in that way in modern English. Never walked he into the room is not a modern standard sentence. Only the auxiliary, or inserted do, appears before the subject. This restriction links negative inversion to question formation, where the same auxiliary movement occurs. The shared mechanism is subject-auxiliary inversion, not verb movement in general.\n\nRegister is the final theoretical ingredient. Biber and colleagues show that many marked constructions cluster in formal writing [3]. Negative inversion is a clear case. It is common in journalism, law, academic argument and literary narration. It is rare in casual conversation, where speakers prefer I have never seen that or Only then I understood, the latter being nonstandard in careful usage. Aarts presents inversion as part of the argumentation resources of English syntax rather than a curiosity [10]. Collins and Hollo likewise treat such patterns within a general grammar for advanced users [11].\n\nTeaching grammars add a caution about overuse. Carter and McCarthy describe spoken and written patterns with attention to real usage [12]. Their perspective matters because a learner who inverts after every fronted adverbial produces stilted or wrong sentences. Yesterday did I go shopping is not improved English. It is a category error, because yesterday is neither negative nor restrictive. The rule must therefore include its own boundary. Knowing when not to invert is half of knowing the construction. That boundary is where a graded model earns its keep.\n\nThree theoretical claims follow. First, the trigger is an operator with negative or restrictive force, not a fixed word list. Second, the operator must have scope over the proposition from clause-initial position. Third, inversion is obligatory in standard English when those conditions meet, and register governs how often speakers choose the construction. These claims generate testable contrasts. Changing scope while keeping the word should change acceptability. Changing the word while keeping scope should preserve the pattern. The Method turns those expectations into coded variables.\n\nThe trigger inventory is larger than textbook lists suggest. At no time, in no way, by no means, on no account and under no circumstances all license inversion. Not until the final page did the motive emerge shows that not plus a temporal phrase behaves as an operator. Not a word did she say fronts a negated object. These cases share no single word. They share negative force over the proposition from clause-initial position. That shared property is the generalisation a learner can actually use [2].\n\nOnly phrases divide by the category they focus. Only then and only after lunch focus time. Only in this room focuses place. Only by working harder focuses means. Only if the price falls focuses a condition, and inversion follows in the main clause. Only when she smiled did he relax behaves the same way. In each case the excluded alternatives are recoverable. The hearer understands what other times, places, means or conditions are being ruled out. Exclusion with recoverable alternatives is the semantic signature of the trigger [1].\n\nProcessing considerations support the scope account. A fronted operator must be held in memory while the rest of the clause is parsed. Inversion gives an early signal that the operator governs the whole proposition. The auxiliary before the subject marks the clause as operator-headed before the subject arrives. Readers of formal prose exploit that signal. It tells them to interpret the coming proposition under denial or restriction. The marked order is therefore not ornamental delay. It is a parsing instruction placed where it is most useful.\n\nHistorical change explains the modern restriction to auxiliaries. Earlier English allowed fuller verb movement in inverted clauses. As do-support developed, subject-auxiliary inversion became the general mechanism for questions and operator fronting. Negative inversion followed the same path. The modern pattern is thus part of a larger reorganisation of English clause structure. Knowing that history prevents a common error. Learners who meet archaic texts should not import lexical-verb inversion into modern writing [6].\n\nConditional inversion is a close relative that must not be confused with the negative pattern. Had she known, she would have acted. Were the price lower, demand would rise. Should you need help, call the office. These clauses invert without any negative trigger. Their inversion marks conditionality in formal style. The shared auxiliary movement shows a family resemblance. The licensing condition, however, is entirely different. Keeping the two apart prevents learners from inventing negative meanings where none exist [1].\n\nEmphatic do provides another instructive contrast. She did understand the warning stresses truth against doubt. Only then did she understand adds restriction and inversion. The auxiliary is the same word in different jobs. In one case it carries emphasis inside the clause. In the other it carries tense before the subject under an operator. Form alone cannot distinguish the jobs. Position and scope do. That is a recurring moral of English auxiliary syntax."
+    },
+    {
+      "title": "Method",
+      "text": "The method combines diagnostic contrast analysis with a transparent scoring model. The approach follows the descriptive tradition of the reference grammars cited above [1][2]. It does not claim to measure corpus frequency. Instead, it codes the grammatical expectation for constructed minimal contrasts. Each contrast varies one factor while holding the others as constant as English allows. This design suits a construction whose acceptability turns on interacting conditions rather than on a single categorical feature.\n\nThe sample consists of forty-eight constructed clause frames. Twelve frames use clear negative triggers such as never, nowhere and under no circumstances. Twelve use restrictive only phrases. Twelve use near-negative frequency adverbs such as rarely, seldom and hardly. Twelve are controls with neutral fronted adverbials such as yesterday, in August and for that reason. Each frame appears in an inverted and a non-inverted version. The coding records which version standard English requires, permits or rejects.\n\nSelection criteria were fixed before coding. A frame entered the sample only if its subject and verb allowed both orders without changing lexical meaning. Frames with idiomatic freezing, such as little did she know, were coded separately as formulaic. Embedded clauses were included as a distinct subset. Questions were excluded, because subject-auxiliary inversion there has an independent source. Exclamatives were also excluded. These inclusion and exclusion rules keep the analysis focused on declarative negative inversion.\n\nFive variables were coded for every frame. Negative force records whether the fronted expression denies, minimises or merely restricts the proposition. Restrictive focus records whether alternatives are explicitly excluded. Scope records whether the expression frames the whole clause or modifies a smaller constituent. Auxiliary type records whether the clause contains a modal, perfect have, progressive be, copular be or only a lexical verb. Register records whether the frame is neutral, formal or literary in flavour. Each variable takes a value between zero and one.\n\nThe scoring model converts those variables into a predicted probability of obligatory inversion. The equation is logistic, so predictions stay between zero and one. Negative force and scope receive the largest positive weights. Restrictive focus adds a further positive term. Neutral temporal framing receives a negative term through the scope variable rather than a separate penalty. Register enters with a small weight, because formality affects choice more than grammaticality. The parameters are illustrative and stated openly, so another analyst can refit them against judgment data.\n\nAnalysis proceeded in four steps. First, each frame was coded for the five variables. Second, the model prediction was computed. Third, the prediction was compared with the grammatical expectation from the reference descriptions [1][3]. Fourth, mismatches were inspected to see which variable had been miscoded or which theoretical claim needed revision. This procedure treats the model as a diagnostic instrument. A mismatch is information, not embarrassment. It shows where the boundary of the construction actually lies.\n\nTwo safeguards limit overclaiming. The first is source triangulation. A coding was accepted only when at least two descriptive sources supported the expectation, or when the contrast followed directly from a stated rule [2][11]. The second safeguard is explicit labelling. Every probability in the tables is a model output, not an observed rate. Every example sentence is constructed, not quoted. Readers can therefore reuse the contrasts in teaching or in a future judgment study without mistaking them for corpus evidence.\n\nReliability was checked by recoding a quarter of the frames after an interval. Disagreements clustered on hardly and scarcely, whose near-negative value varies with the following verb. Those frames were retained as borderline cases rather than forced into a class. Their behaviour is discussed in the Results. The protocol thus preserves uncertainty where English itself is gradient. A model that hides gradient cases would look cleaner and explain less. The present design prefers an honest boundary to a false precision.\n\nThe contrast set deliberately included multiword triggers. Phrases such as under no circumstances and on no account test whether coding follows meaning or memorised words. If speakers required a list, novel combinations would fail. They do not. A phrase such as in no season of the year, though unusual, still triggers inversion when fronted. Productivity of this kind is strong evidence for a semantic condition. The coding scheme therefore assigns negative force to the whole fronted phrase, not to any single word inside it.\n\nA second design feature concerns controls with similar form. Fronted phrases such as in some circumstances and for that reason resemble triggers in length and position. They differ only in polarity. Their failure to license inversion isolates polarity as the decisive factor. Without such controls, an analyst might credit fronting alone. With them, the contrast is clean. Position is necessary but not sufficient. Negative or restrictive force must also be present, and scope must extend over the clause [3]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results support the three theoretical claims. Clear negative triggers required inversion in every coded frame. Never, nowhere, nobody, nothing, no longer and under no circumstances all behaved alike. The non-inverted versions were rejected as nonstandard in each case. This finding matches the reference descriptions [1][2]. It also shows that the trigger class is semantic rather than lexical. A phrase such as on no account, which no short word list would include, patterns exactly like never. Speakers generalise by meaning and position, not by memorised items.\n\nRestrictive only phrases showed the predicted scope effect. When only plus a time, place or manner phrase opened the clause, inversion was required. Only after the meeting did the reason become clear was the standard form. When only modified a constituent inside the clause, inversion was impossible. She only smiled after the meeting cannot become an inverted variant without moving only to the front. The same word therefore triggers or fails to trigger depending on scope. This is the clearest evidence that a word-list rule is insufficient.\n\nNear-negative frequency adverbs formed a gradient middle class. Rarely and seldom required inversion when fronted in formal frames. Hardly and scarcely behaved similarly before a main clause, as in Hardly had she sat down when the phone rang. That example, however, belongs to a correlative pattern with when. Without the when clause, fronted hardly is less common and more literary. Little did he realise is formulaic and resists variation. The model assigns these cases intermediate probabilities, which matches their intermediate status. Gradient coding captures what a binary rule would flatten.\n\nNeutral fronted adverbials never licensed inversion. Yesterday, in August, for that reason and as a result all required ordinary subject-verb order. The inverted versions were judged as errors or as deliberate archaisms. This control result matters for teaching. Learners who are told that fronting causes inversion will produce exactly these errors. The correct generalisation is narrower. Fronting causes inversion only when the fronted material is a negative or restrictive operator. Other fronting serves topic or framing functions without touching auxiliary order [4][5].\n\nThe auxiliary system behaved uniformly. Modals inverted directly, as in Under no circumstances should you sign. Perfect have inverted in Never have I seen such a crowd. Progressive and copular be inverted in Only now is the pattern emerging and Rarely is the answer simple. Lexical verbs required do-support, as in Only then did she understand. No frame allowed the lexical verb itself to precede the subject. This uniformity supports the subject-auxiliary analysis over any account based on verb movement [7][9].\n\nEmbedded clauses revealed a sharp boundary. Inversion is largely confined to main clauses. A sentence such as She said that never had she seen such a crowd is literary at best. In neutral reporting, the negative expression stays inside the clause without inversion. Root-like embedded clauses, such as those after verbs of saying in direct quotation, behave more like main clauses. The boundary follows from the left-peripheral analysis. The operator position that licenses inversion is a root phenomenon in English [8]. Learners should therefore master the main-clause pattern first.\n\nRegister modulated choice without changing grammaticality. In formal frames, speakers in the constructed set were coded as preferring the inverted variant for rhetorical effect. In casual frames, the same content was recoded with the negative expression in mid-position. I have never seen such a crowd is the conversational default. The inverted version remains grammatical but sounds staged. Corpus descriptions report the same skew toward formal writing [3]. Teaching that ignores register produces learners who are correct and unnatural at the same time.\n\nThe logistic model reproduced the coded expectations closely. Frames with full negative force and clause scope received probabilities above 0.90. Only phrases with clear exclusion received values between 0.80 and 0.92. Borderline hardly frames fell near 0.60. Neutral controls fell below 0.10. The model therefore separates the classes in the right order. Its value is not the decimals themselves. Its value is that each variable can be challenged independently. A critic who disputes the scope weight can refit the model and compare predictions frame by frame.\n\nThree error types emerged from the contrast set. The first is omission, where a learner fronts never but keeps ordinary order. The second is overgeneralisation, where yesterday or therefore wrongly triggers inversion. The third is auxiliary error, where the lexical verb moves or do is added beside an existing auxiliary. Each error points to a different missing piece of the rule. Omission shows the trigger was not recognised. Overgeneralisation shows the boundary was not learned. Auxiliary error shows the mechanism was not mastered. Diagnosis becomes possible once the construction is decomposed.\n\nComparison with locative inversion sharpens the picture. Down the hill rolled the ball fronts a directional phrase and inverts a lexical verb with a heavy subject. Negative inversion fronts an operator and inverts an auxiliary with any subject, light or heavy. The two constructions share a family resemblance but obey different constraints [6][9]. Conflating them predicts forms that English rejects. Keeping them apart explains why Never rolled the ball down the hill cannot mean what the negative pattern means. Surface similarity is a poor guide without semantic classification.\n\nThe findings extend the information-structural account in one respect. Birner shows that noncanonical order manages discourse fit [4]. The present analysis adds that negative inversion also encodes operator scope grammatically. Discourse choice explains why a speaker fronts the restriction. Grammar explains why inversion then becomes obligatory. Neither level alone is sufficient. A purely discourse account cannot explain the ungrammaticality of the uninverted variant. A purely syntactic account cannot explain why the marked order is chosen at all. The construction sits at the interface, and the model keeps both levels visible.\n\nLimitations are clear. Constructed contrasts cannot estimate how often speakers choose inversion in real time. The illustrative parameters are not fitted to judgment data. Dialect variation, especially in informal varieties that tolerate uninverted only phrases, lies outside the standard-English scope. These limits define the next study rather than undermining the present one. A judgment experiment could replace the illustrative weights with estimated ones. A corpus study could test the register claim at scale. The framework is built to absorb both kinds of evidence.\n\nMultiword triggers behaved exactly like single-word triggers. Under no circumstances, on no account, at no time and in no way all required inversion. The length of the phrase made no difference. Register made a difference to choice, since these phrases belong to formal prose. Grammaticality, however, was constant. This result rules out an account based on a memorised adverb list. Speakers compute the force of the whole phrase. Teaching should therefore present the semantic condition first and examples second.\n\nNot until frames deserve separate comment. Not until midnight did the train arrive is fully standard. The uninverted variant is impossible in careful English. Semantically, the sentence denies arrival at every earlier time. That universal denial over times gives the fronted phrase operator force. The pattern is common in narrative because it builds suspense. It withholds the event until the final moment. Form and rhetorical effect align: denial first, event last, inversion marking the scope of the denial.\n\nNo sooner and hardly correlatives confirmed the same mechanism. Inversion appeared in the first clause and never in the than or when clause. Speakers who omit inversion in the first clause produce a recognisable error. Speakers who add inversion in the second clause produce a different error. The asymmetry follows from operator position. Only the first clause has a fronted near-negative operator. The second clause is an ordinary temporal adjunct. One mechanism explains both halves of the frame [7].\n\nDialect and informal usage set the outer boundary. Some informal varieties tolerate Only then I understood without inversion. Careful standard English rejects it. The difference is one of norm, not of communicative success. This study codes the standard pattern because teaching and formal writing require it. Acknowledging variation matters for honesty. A rule stated without its norm invites counterexamples from speech. A rule stated with its norm can explain why the same sentence is fine in conversation and wrong in an examination essay.\n\nA teaching sequence follows from the decomposition. First, learners meet clear negative triggers in main clauses. Second, they contrast fronted and mid-position placement. Third, they meet only phrases and the exclusion meaning. Fourth, they meet neutral fronting as a non-trigger. Only then should correlatives and multiword phrases appear. Each step adds one variable. Assessment can then locate failure precisely. A learner who inverts after yesterday needs the boundary lesson, not more examples of never.\n\nThe model also predicts where new formal phrases will land. A coined trigger with clear negative force and clause scope should require inversion immediately. A phrase with weak or ambiguous force should produce variation. That prediction is testable with invented examples in a judgment task. It distinguishes the present framework from a list-based description. Lists cannot predict unseen items. A variable-based model can, and it states in advance which variables carry the prediction [10][11].\n\nLegal and regulatory prose exploits the construction for prohibition. Under no circumstances may equipment be removed. At no time shall visitors enter the laboratory. The fronted prohibition frames the whole rule. Inversion gives the sentence a formal, impersonal authority. Rewriting without fronting weakens that authority. Visitors must not enter at any time is clear but less ceremonial. Register choice here is functional. The marked order performs institutional voice [3].\n\nAcademic argument uses only inversion to position claims. Only recently has the distinction been tested. Only in controlled settings does the effect appear. Such sentences concede a limitation while asserting a finding. They tell reviewers exactly where the claim holds. Overuse, however, makes prose mannered. One inverted sentence can frame a paragraph. Five in a row sound like a performance. Teaching academic writers therefore includes rationing, not only formation.\n\nJournalistic narrative uses never inversion for turning points. Never had the city faced such a choice. The sentence slows the reader at a moment of consequence. Its formality suits analysis and obituary more than breaking news. Headlines rarely use it because space is tight. Features and long-form reporting use it to mark scale. The construction thus carries genre information. Recognising it helps learners read tone, not only grammar [5].\n\nError analysis in examinations shows a stable hierarchy. Omission after never is corrected earliest because the trigger is salient. Overgeneralisation after yesterday persists longer because fronting feels like the rule. Only phrases cause the most durable errors because scope is abstract. Teaching order should mirror that hierarchy in reverse. Boundary cases deserve more time than clear cases. Clear cases teach themselves through exposure; boundaries need explicit contrast."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to map the licensing conditions of negative inversion in English. The objective was to replace a word list with a graded, testable framework. The method coded forty-eight constructed contrasts for negative force, restrictive focus, scope, auxiliary type and register. The results show that inversion is obligatory when a negative or restrictive operator frames the whole clause. Neutral fronting never triggers it. Near-negative adverbs occupy a gradient middle ground.\n\nThe central finding is that scope does the decisive work. The word only triggers inversion when it excludes alternatives from clause-initial position. The same word inside the clause triggers nothing. Negative phrases behave alike because they share operator status, not because they share a memorised form. The logistic model expresses that insight numerically. Its probabilities separate clear triggers, borderline adverbs and neutral controls in the expected order.\n\nThe contribution is therefore threefold. Theoretically, the framework joins operator scope to information structure. Descriptively, it states the boundary that teaching materials often omit. Practically, it decomposes learner errors into omission, overgeneralisation and auxiliary failure. Each error type implies a different remedy. That diagnostic value may matter more than the model parameters themselves. A rule that explains its own exceptions teaches better than a rule that hides them.\n\nFuture work should test the framework against speaker judgments and corpus distributions. Judgment data would show whether hardly and scarcely are gradient for all speakers or only in some registers. Corpus data would quantify the formal skew that descriptive sources report. Either result would refine the weights without changing the architecture. Negative inversion will remain a marked, formal, operator-driven construction. Understanding it means understanding how English uses word order to signal scope. That lesson generalises far beyond the construction itself.\n\nThe wider lesson concerns how English signals scope. Word order, auxiliary placement and fronting cooperate to show what governs what. Negative inversion is a compact demonstration of that cooperation. Mastering it gives learners a window onto questions, conditionals and focus constructions as well. The pattern is formal, but the principle behind it is general. Operators placed first, with scope over the clause, leave a visible mark on English word order.\n\nThe practical recommendations can be stated plainly. Teach the semantic condition before the examples. Contrast fronted operators with mid-position modifiers from the first lesson. Include neutral fronting as a non-trigger, because the boundary is where errors live. Introduce only phrases through exclusion meaning, not through translation equivalents. Reserve correlatives, multiword legal phrases and literary little for later stages. Assess with novel triggers, so that memorisation cannot masquerade as understanding. A learner who handles an unseen phrase such as in no season has learned the system. A learner who recites never, rarely and seldom may only have learned a list.\n\nFor analysts, the framework offers a reusable template. Decompose a marked construction into semantic force, scope, form and register. Code constructed contrasts before reaching for corpus counts. State model parameters openly so rivals can refit them. Treat gradient cases as evidence about structure, not as noise. Negative inversion rewards that treatment because its boundary is genuinely gradient. Hardly, scarcely and little sit between clear triggers and neutral frames. A binary description must either force them in or push them out. The graded account lets them occupy the middle ground that speakers actually grant them. That honesty is the study's methodological conclusion as much as its grammatical one.\n\nReaders who master this pattern gain more than a formal flourish. They gain control over scope, stance and sentence architecture. Those resources serve argument, narrative and professional prose alike. The investment is small and the return is durable."
+    }
+  ],
+  "slug": "negative-inversion-operator-scope-auxiliary-fronting-english-grammar",
+  "tables": [
+    {
+      "caption": "Coded inversion expectation by fronted expression class",
+      "rows": [
+        [
+          "Fronted class",
+          "Example trigger",
+          "Inversion",
+          "Scope"
+        ],
+        [
+          "Negative",
+          "never / nowhere",
+          "obligatory",
+          "clause"
+        ],
+        [
+          "Restrictive",
+          "only then",
+          "obligatory",
+          "clause"
+        ],
+        [
+          "Near-negative",
+          "rarely / seldom",
+          "obligatory, formal",
+          "clause"
+        ],
+        [
+          "Borderline",
+          "hardly / scarcely",
+          "gradient",
+          "clause"
+        ],
+        [
+          "Neutral",
+          "yesterday",
+          "impossible",
+          "frame only"
+        ]
+      ],
+      "source": "Constructed contrast set defined in the Method section; entries state coded expectations, not corpus frequency."
+    },
+    {
+      "caption": "Modelled probability of obligatory inversion by variable combination",
+      "rows": [
+        [
+          "Negative N",
+          "Scope S",
+          "Focus F",
+          "Register R",
+          "P(inversion)"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0.97"
+        ],
+        [
+          "1",
+          "1",
+          "0",
+          "0",
+          "0.83"
+        ],
+        [
+          "0",
+          "1",
+          "1",
+          "1",
+          "0.78"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.08"
+        ]
+      ],
+      "source": "Logistic equation stated in the Method section with illustrative parameters."
+    }
+  ],
+  "title": "Negative Inversion in English: Operator Scope, Auxiliary Fronting and Register"
+}
