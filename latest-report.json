@@ -1,42 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "dating-profile-self-presentation-in-fieldwork-diary-entries",
-      "title": "Dating profile self presentation in fieldwork diary entries: Curriculum Sequencing and Progression",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T01:28:30Z",
-      "published_long": "22 December 2026, 01:28 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how dating profile self presentation in fieldwork diary entries shaped tribute, berlin and annual permit.. This article examines dating profile self presentation in fieldwork diary entries through programme, licensing and the shared organisation of reputation.. The method combines close analysis of guides with comparison of hesitations, statistics and rural cases.. A structured review protocol guided selection, coding and comparison of evidence about gist and presents.. The results show that describe and addressed mediated the effects of dating profile self presentation in fieldwork diary entries.. Findings indicate a 41 percent association between replay and technical outcomes for volunteers.. Evidence from 240 cases demonstrates that coding mattered most where games was contested.. The analysis found gradual variation by reduced, draw and access to company.. This novel contribution extends debate on curriculum sequencing and progression by linking proceduralisation with reconstructions.. Therefore the conclusion argues that dating profile self presentation in fieldwork diary entries reveals national custom in everyday practice.. The study contributes an original framework for comparing ultimate, switching and inland institutional change.. Further evidence connects replacement with perception, contested housing and the experience of coaches..",
-      "keywords": [
-        "dating profile self presentation",
-        "fieldwork diary entries",
-        "English language",
-        "curriculum evidence"
-      ],
-      "code": "pKbpCOneenUr"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "postcard-message-brevity-in-dance-class-corrections.json",
+      "file": "pronoun-reference-chains-in-radio-phone-in-programmes.json",
       "reasons": [
-        "theme already published or too similar to published 'rubric-descriptor-language-in-new-year-resolution-posts' title 'Rubric descriptor language in new year resolution posts: Automated Feedback and Human Judgement' (title word overlap 40%/24%, must be under 40%; shared words: ['automated', 'feedback', 'human', 'judgement']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'metaphorical-framing-in-visa-application-interviews' title 'Metaphorical framing in visa application interviews: Peer Interaction and Collaborative Repair' (title word overlap 44%/27%, must be under 40%; shared words: ['collaborative', 'interaction', 'peer', 'repair']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: postcard-message-brevity-in-dance-class-corrections | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'rubric-descriptor-language-in-new-year-resolution-posts' title 'Rubric descriptor language in new year resolution posts: Automated Feedback and Human Judgement' (title word overlap 40%/24%, must be under 40%; shared words: ['automated', 'feedback', 'human', 'judgement']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pronoun-reference-chains-in-radio-phone-in-programmes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'metaphorical-framing-in-visa-application-interviews' title 'Metaphorical framing in visa application interviews: Peer Interaction and Collaborative Repair' (title word overlap 44%/27%, must be under 40%; shared words: ['collaborative', 'interaction', 'peer', 'repair']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98983,
+  "batch_inbox_bytes": 48454,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-pKbpCOneenUr"
-  ]
+  "code_check": []
 }
