@@ -1,10 +1,23 @@
 {
   "approved": [],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "maritime-english-bridge-communication-smcp-crew-safety.json",
+      "reasons": [
+        "already published as Dragonfly-S5bkbUDh1LU6; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "pilots-controllers-emergency-plain-language-fault-description.json",
+      "reasons": [
+        "already published as Dragonfly-wWjSzzqSO4Hm; redundant inbox copy removed"
+      ]
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 93339,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
