@@ -1,80 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "bare-plural-definite-generic-kind-reference-english",
-      "title": "Tigers, the tiger, a tiger: bare plural and definite generics and kind reference in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:44:00Z",
-      "published_long": "26 December 2026, 23:44 UTC (GMT)",
-      "abstract": "The objective of this study is to compare bare plural generics, definite singular generics and indefinite singular generics in English across property types and predicate classes. The method codes ninety six diagnostic frames holding kind and property constant while varying grammatical form, with exception probes, proportion probes and novel kind preambles. The results show convergence for essential and characteristic properties, but sharp divergence for striking low prevalence properties, accidental majority properties, kind level predicates, stage level predicates and novel kinds. Evidence indicates that bare plurals denote kinds through realisations, definite singulars denote an established kind as a unique entity and indefinite singulars generalise over arbitrary instances. The conclusion is that English provides three routes to generality, with register and exception tolerance following from the route chosen. This contribution offers a diagnostic profile for writing, teaching and critical reading of generic claims. Novel kinds, subkind modification, negation and register ratings further confirm that definiteness presupposes an established kind, while bare plurals introduce kinds freely and indefinite singulars require an arbitrary instance that can bear the property in question.",
-      "keywords": [
-        "generics",
-        "kind reference",
-        "bare plurals",
-        "definite generics",
-        "English semantics",
-        "generalisation"
+      "file": "free-verse-lineation-in-cover-letter-openings.json",
+      "reasons": [
+        "theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 40%/25%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "code": "3ReTm9XwEdh6"
-    },
-    {
-      "slug": "english-cognate-object-construction-event-individuation-modification",
-      "title": "Sleep a deep sleep: cognate objects, event individuation and modification in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:53:00Z",
-      "published_long": "26 December 2026, 23:53 UTC (GMT)",
-      "abstract": "The objective of this study is to explain why English cognate objects such as sleep a deep sleep usually need modification, and why that need varies by verb and noun. The method codes ninety six diagnostic frames across verb groups, noun types, modifier types, and determiner types, holding the surrounding clause constant. The results show that pure event nouns are weak when bare and improve sharply with classifying, bounding, manner, or relative clause restriction. Work and routine nouns need little help because they already denote an identifiable type, while life structure nouns gain most from evaluative modification. Empty adjectives add nothing, a possessive can anchor the episode, and established light verb phrases preempt several bodily and motion cases. The conclusion is that event individuation, rather than decoration or bare syntactic licensing, predicts acceptability. A cognate object must present the event as a bounded, discriminable unit that earns its place beyond the verb. This contribution gives teachers, editors, and grammarians a diagnostic for new examples and advances the wider study of event packaging in English.",
-      "keywords": [
-        "cognate objects",
-        "English transitivity",
-        "event individuation",
-        "modification",
-        "unergative verbs",
-        "construction grammar"
-      ],
-      "code": "rf6hQiCUyLOG"
-    },
-    {
-      "slug": "english-even-focus-particle-scalar-presupposition-additivity",
-      "title": "Even the intern solved it: scalar presupposition, additivity and focus in English even",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:53:00Z",
-      "published_long": "26 December 2026, 23:53 UTC (GMT)",
-      "abstract": "The objective here is to pin down the contribution of even in English, using cases such as even the intern solved it to expose scalar presupposition, additivity, and focus. The method applies cancellation, negation, and question tests to eighty four constructed frames varying association site, context, polarity, and clause type. Results show a double requirement in central uses: background alternatives must be in play, and the highlighted case must rank as extreme among them. Shifting the particle shifts the comparison set, denying the clause flips the expectation ordering, and questioning leaves the background ranking intact. Concessive and minimising patterns fall out as endpoint configurations rather than separate senses. The conclusion therefore treats even as an instruction to assemble alternatives around a focused element and to mark that element as noteworthy. Where fellow members also satisfy the predicate, additivity is salient; where likelihood or difficulty orders the set, scalarity is salient. Teachers and editors gain a usable diagnostic instead of a one word gloss",
-      "keywords": [
-        "even",
-        "focus particles",
-        "scalar presupposition",
-        "additivity",
-        "alternatives",
-        "English pragmatics"
-      ],
-      "code": "mJPzNuJVXj6r"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: free-verse-lineation-in-cover-letter-openings | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 40%/25%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 126857,
+  "batch_inbox_bytes": 48751,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-3ReTm9XwEdh6",
-    "Dragonfly-rf6hQiCUyLOG",
-    "Dragonfly-mJPzNuJVXj6r"
-  ]
+  "code_check": []
 }
