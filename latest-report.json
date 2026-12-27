@@ -1,73 +1,49 @@
 {
   "approved": [
     {
-      "slug": "english-syllabic-consonants-schwa-deletion-sonority-spelling-perception",
-      "title": "English Syllabic Consonants: Schwa Deletion, Sonority, Spelling and Perception",
+      "slug": "consonant-cluster-simplification-in-peer-review-reports",
+      "title": "Consonant cluster simplification in peer review reports: Evidence from Production and Reception",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T02:18:20Z",
-      "published_long": "27 December 2026, 02:18 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how English syllabic consonants arise through schwa deletion, sonority constraints, spelling expectations, and listener perception. Words such as button, bottle, rhythm, and cotton often lose an unstressed vowel, leaving a nasal or lateral consonant to carry a syllable. The method combines phonological analysis, controlled pronunciation contrasts, acoustic reasoning about duration and voicing, and a diagnostic procedure for teaching and dictionary transcription. Results show that syllabic status is gradient rather than absolute. Evidence indicates that preceding consonant type, stress distance, speech rate, dialect, and orthographic transparency jointly predict whether speakers retain schwa, produce a syllabic consonant, or insert a glottal gesture. The findings also show that listeners recover the missing vowel from consonant duration, nasal murmur, lateral resonance, and lexical context. The conclusion is that syllabic consonants should be taught as a prosodic repair with perceptual cues, not as silent letters or careless mumbling. This contribution advances English pronunciation teaching, speech recognition design, and transcription practice by linking sonority, spelling, and perception in one testable framework for classroom and laboratory use.",
+      "published_at": "2026-12-22T04:27:00Z",
+      "published_long": "22 December 2026, 04:27 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how consonant cluster simplification in peer review reports shaped easily, priorities and bold experiment.. This article examines consonant cluster simplification in peer review reports through length, source and the documented organisation of guidance.. The method combines close analysis of review with comparison of props, rituals and careful cases.. A structured review protocol guided selection, coding and comparison of evidence about subtitles and print.. The results show that converges and curricula mediated the effects of consonant cluster simplification in peer review reports.. Findings indicate a 91 percent association between workload and shared outcomes for subtitlers.. Evidence from 30 cases demonstrates that friday mattered most where function was contested.. The analysis found implicit variation by enjoyment, distances and access to programme.. This novel contribution extends debate on evidence from production and reception by linking state with enters.. Therefore the conclusion argues that consonant cluster simplification in peer review reports reveals regional committee in everyday practice.. The study contributes an original framework for comparing interview, sketches and agricultural institutional change.. Further evidence connects swaps with intends, closed compromise and the experience of curators..",
       "keywords": [
-        "syllabic consonants",
-        "schwa deletion",
-        "sonority",
-        "English pronunciation",
-        "speech perception"
+        "consonant cluster simplification",
+        "peer review reports",
+        "English language",
+        "evidence evidence"
       ],
-      "code": "QAdIfCeyeudK"
-    },
-    {
-      "slug": "english-t-glottaling-glottal-replacement-position-social-meaning-intelligibility",
-      "title": "English T-Glottaling: Glottal Replacement, Position, Social Meaning and Intelligibility",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T02:18:20Z",
-      "published_long": "27 December 2026, 02:18 UTC (GMT)",
-      "abstract": "The objective of this study is to explain English t-glottaling, the replacement or reinforcement of /t/ by a glottal stop, across position, dialect, social meaning, and intelligibility. The method combines phonological analysis of word-final, intervocalic, pre-consonantal, and pre-syllabic-nasal contexts with diagnostic listening contrasts and a framework for teaching recognition without forcing one production norm. Results show that glottaling is systematically conditioned rather than careless omission. Evidence indicates that following segment, stress, lexical frequency, speech style, region, age, and audience jointly predict whether speakers produce an oral stop, a glottally reinforced stop, a full glottal replacement, a flap, or deletion. Findings also show that listeners recover /t/ from abrupt vowel offset, creak, duration, and lexical context, although ambiguity rises before vowels and in isolated words. The conclusion is that t-glottaling should be taught as a rule-governed English consonant variant with social evaluation, not as dropped letters. This contribution advances pronunciation teaching, dialect description, assessment fairness, and speech recognition by separating structural licensing, perceptual cues, and stigma in one testable account.",
-      "keywords": [
-        "t-glottaling",
-        "glottal replacement",
-        "English dialects",
-        "lenition",
-        "intelligibility"
-      ],
-      "code": "Aq2ThgCQZM2W"
+      "code": "NDe957CnmpvL"
     }
   ],
   "rejected": [
     {
-      "file": "crane-operators-signallers-blind-lifts-english-radio.json",
+      "file": "charity-appeal-framing-in-hotel-booking-websites.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/12 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]'] with references about the exact theme and cite each in the text)",
-        "duplicate slug 'crane-operators-signallers-blind-lifts-english-radio' (already published or in this batch as 'Crane Operators and Signallers on Blind Lifts: English Radio Words When the Load Cannot Be Seen'); use a different slug/topic or controlled republish with republish=true and the same code",
-        "theme already published or too similar to published 'crane-operators-signallers-blind-lifts-english-radio' title 'Crane Operators and Signallers on Blind Lifts: English Radio Words When the Load Cannot Be Seen' (title word overlap 100%/100%, must be under 40%; shared words: ['be', 'blind', 'cannot', 'crane', 'english', 'lifts', 'load', 'operators', 'radio', 'seen', 'signallers', 'when', 'words']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'crane-operators-signallers-blind-lifts-english-radio' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 40%/25%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: crane-operators-signallers-blind-lifts-english-radio | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/12 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]'] with references about the exact theme and cite each in the text)\n2. duplicate slug 'crane-operators-signallers-blind-lifts-english-radio' (already published or in this batch as 'Crane Operators and Signallers on Blind Lifts: English Radio Words When the Load Cannot Be Seen'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'crane-operators-signallers-blind-lifts-english-radio' title 'Crane Operators and Signallers on Blind Lifts: English Radio Words When the Load Cannot Be Seen' (title word overlap 100%/100%, must be under 40%; shared words: ['be', 'blind', 'cannot', 'crane', 'english', 'lifts', 'load', 'operators', 'radio', 'seen', 'signallers', 'when', 'words']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'crane-operators-signallers-blind-lifts-english-radio' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: charity-appeal-framing-in-hotel-booking-websites | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 40%/25%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "search-rescue-helicopter-winch-crew-english-intercom.json",
+      "file": "table-heading-labels-in-police-interview-transcripts.json",
       "reasons": [
-        "already published as Dragonfly-RjJKd0NdjS9V; redundant inbox copy removed"
-      ]
+        "theme already published or too similar to published 'metaphorical-framing-in-dementia-cafe-conversations' title 'Metaphorical framing in dementia cafe conversations: Teacher Talk and Learner Autonomy' (title word overlap 44%/27%, must be under 40%; shared words: ['autonomy', 'learner', 'talk', 'teacher']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: table-heading-labels-in-police-interview-transcripts | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'metaphorical-framing-in-dementia-cafe-conversations' title 'Metaphorical framing in dementia cafe conversations: Teacher Talk and Learner Autonomy' (title word overlap 44%/27%, must be under 40%; shared words: ['autonomy', 'learner', 'talk', 'teacher']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 185607,
+  "batch_inbox_bytes": 147965,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-QAdIfCeyeudK",
-    "Dragonfly-Aq2ThgCQZM2W"
+    "Dragonfly-NDe957CnmpvL"
   ]
 }
