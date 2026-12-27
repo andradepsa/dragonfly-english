@@ -1,42 +1,26 @@
 {
-  "approved": [
-    {
-      "slug": "autocomplete-suggestion-influence-in-social-worker-home-visits",
-      "title": "Autocomplete suggestion influence in social worker home visits: Processing Load and Comprehension Outcomes",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T01:51:00Z",
-      "published_long": "22 December 2026, 01:51 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how autocomplete suggestion influence in social worker home visits shaped videos, support and marginal investment.. This article examines autocomplete suggestion influence in social worker home visits through taller, choices and the contextual organisation of trust.. The method combines close analysis of guidance with comparison of spectrograms, intention and explicit cases.. A structured review protocol guided selection, coding and comparison of evidence about underestimated and stops.. The results show that rapport and plain mediated the effects of autocomplete suggestion influence in social worker home visits.. Findings indicate a 45 percent association between inference and interpretive outcomes for producers.. Evidence from 48 cases demonstrates that standardisation mattered most where imitation was contested.. The analysis found gradual variation by keyness, broadening and access to budget.. This novel contribution extends debate on processing load and comprehension outcomes by linking exceptions with aspect.. Therefore the conclusion argues that autocomplete suggestion influence in social worker home visits reveals agricultural observation in everyday practice.. The study contributes an original framework for comparing narration, pausing and historical institutional change.. Further evidence connects errors with shapes, moral inspection and the experience of supervisors..",
-      "keywords": [
-        "autocomplete suggestion influence",
-        "social worker home visits",
-        "English language",
-        "processing evidence"
-      ],
-      "code": "5gfaZzfkSf7e"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "quotation-integration-in-radio-phone-in-programmes.json",
+      "file": "hospitality-english-complaint-handling-service-recovery-guests.json",
       "reasons": [
-        "theme already published or too similar to published 'exercise-instruction-verbs-in-election-campaign-leaflets' title 'Exercise instruction verbs in election campaign leaflets: Translation Choices and Cultural Transfer' (title word overlap 44%/27%, must be under 40%; shared words: ['choices', 'cultural', 'transfer', 'translation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "already published as Dragonfly-HRtDL73ePGCy; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "legal-english-contract-drafting-shall-ambiguity-plain-language.json",
+      "reasons": [
+        "theme already published or too similar to published 'legal-english-contracts-plain-language' title 'Legal English and Plain Language: Contracts, Obligations and Readable Drafting' (title word overlap 62%/42%, must be under 40%; shared words: ['drafting', 'english', 'language', 'legal', 'plain']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: quotation-integration-in-radio-phone-in-programmes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'exercise-instruction-verbs-in-election-campaign-leaflets' title 'Exercise instruction verbs in election campaign leaflets: Translation Choices and Cultural Transfer' (title word overlap 44%/27%, must be under 40%; shared words: ['choices', 'cultural', 'transfer', 'translation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: legal-english-contract-drafting-shall-ambiguity-plain-language | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'legal-english-contracts-plain-language' title 'Legal English and Plain Language: Contracts, Obligations and Readable Drafting' (title word overlap 62%/42%, must be under 40%; shared words: ['drafting', 'english', 'language', 'legal', 'plain']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 100033,
+  "batch_inbox_bytes": 94726,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-5gfaZzfkSf7e"
-  ]
+  "code_check": []
 }
