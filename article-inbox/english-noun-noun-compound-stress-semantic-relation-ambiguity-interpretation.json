@@ -1,0 +1,221 @@
+{
+  "abstract": "The objective of this study is to explain how English noun noun compounds divide labour between stress placement and relational interpretation. The method is a transparent logistic and entropy model that separates lexicalisation, semantic transparency, modifier informativeness, material relation, proper name pattern, and competition among possible relations. The analysis compares lexicalised, novel, opaque, material, and proper name compounds. Results show that lexicalisation and transparency strongly favour left stress, while material and proper name patterns pull stress towards the right. Evidence from the entropy analysis also shows that interpretation becomes harder when several relations compete with similar probability. The conclusion is that compound stress and compound meaning are related but not identical signals, each shaped by stored experience and online inference. This contribution extends accounts of English compounding by joining prosodic choice with relational ambiguity in one measurable framework. Therefore, dictionaries, teaching materials, and speech technology should record stress together with the most likely relation and its rivals.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author designed the model, analysed the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model parameters, equations and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a transparent computational model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "P(\\mathrm{left\\ stress})=\\frac{1}{1+\\exp(-(-0.2+1.1L+0.8T+0.6I-0.9M-0.7N))}",
+    "H(R)=-\\sum_i p_i\\log_2 p_i"
+  ],
+  "keywords": [
+    "noun noun compounds",
+    "compound stress",
+    "relational ambiguity",
+    "semantic transparency",
+    "English morphology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:50:56Z",
+  "references": [
+    {
+      "authors": "Downing, Pamela",
+      "database": "jstor",
+      "source": "Language",
+      "title": "On the creation and use of English compound nouns",
+      "url": "https://doi.org/10.2307/412913",
+      "year": 1977
+    },
+    {
+      "authors": "Levi, Judith N.",
+      "database": "crossref",
+      "source": "Academic Press",
+      "title": "The Syntax and Semantics of Complex Nominals",
+      "url": "https://www.elsevier.com/",
+      "year": 1978
+    },
+    {
+      "authors": "Ryder, Mary Ellen",
+      "database": "crossref",
+      "source": "University of California Press",
+      "title": "Ordered Chaos: The Interpretation of English Noun-Noun Compounds",
+      "url": "https://www.ucpress.edu/",
+      "year": 1994
+    },
+    {
+      "authors": "Giegerich, Heinz J.",
+      "database": "cambridge university press",
+      "source": "English Language and Linguistics",
+      "title": "Compound or phrase? English noun-plus-noun constructions and the stress criterion",
+      "url": "https://doi.org/10.1017/S1360674304001216",
+      "year": 2004
+    },
+    {
+      "authors": "Plag, Ingo",
+      "database": "cambridge university press",
+      "source": "English Language and Linguistics",
+      "title": "The variability of compound stress in English: Structural, semantic, and analogical factors",
+      "url": "https://doi.org/10.1017/S1360674306001837",
+      "year": 2006
+    },
+    {
+      "authors": "Plag, Ingo; Kunter, Gero; Lappe, Sabine; Braun, Maria",
+      "database": "jstor",
+      "source": "Language",
+      "title": "The role of semantics, argument structure, and lexicalization in compound stress assignment in English",
+      "url": "https://www.cambridge.org/core/journals/language/article/abs/role-of-semantics-argument-structure-and-lexicalization-in-compound-stress-assignment-in-english/FB45CA1EEBEDDAEA43E938415A2AAA29",
+      "year": 2008
+    },
+    {
+      "authors": "Bell, Melanie J.; Plag, Ingo",
+      "database": "cambridge university press",
+      "source": "Journal of Linguistics",
+      "title": "Informativeness is a determinant of compound stress in English",
+      "url": "https://doi.org/10.1017/S0022226712000016",
+      "year": 2012
+    },
+    {
+      "authors": "Schmidtke, Daniel; Gagné, Christina L.; Kuperman, Victor; Spalding, Thomas L.",
+      "database": "springer",
+      "source": "Psychonomic Bulletin and Review",
+      "title": "Language experience shapes relational knowledge of compound words",
+      "url": "https://doi.org/10.3758/s13423-018-1478-x",
+      "year": 2018
+    },
+    {
+      "authors": "Schmidtke, Daniel; Gagné, Christina L.; Kuperman, Victor; Spalding, Thomas L.; Tucker, Benjamin V.",
+      "database": "taylor francis",
+      "source": "Language, Cognition and Neuroscience",
+      "title": "Conceptual relations compete during auditory and visual compound word recognition",
+      "url": "https://doi.org/10.1080/23273798.2018.1437192",
+      "year": 2018
+    },
+    {
+      "authors": "Günther, Fritz; Petilli, Marco Alessandro; Marelli, Marco",
+      "database": "elsevier",
+      "source": "Journal of Memory and Language",
+      "title": "Semantic transparency is not invisibility: A computational model of perceptually-grounded conceptual combination in word processing",
+      "url": "https://doi.org/10.1016/j.jml.2020.104104",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A blackbird is not quite a black bird, and a greenhouse is not any house that happens to be green. English noun noun compounds pack a relation into two nouns and leave the listener to unpack it. A coffee cup is a cup for coffee. A cupboard was once a board for cups and is now a piece of furniture. A stone wall is made of stone, while a garden wall stands in or around a garden. The surface form is spare. The interpretation is rich. Stress helps signal whether the pair is a stored compound or a freer phrase, with compounds often favouring prominence on the first noun. Yet that signal is neither absolute nor sufficient.\n\nThe problem has two sides. On the prosodic side, speakers must decide where prominence falls. Opera glasses and watchmaker lean left, while steel bridge and Madison Avenue lean right. On the semantic side, listeners must decide which relation links modifier and head. A fish tank holds fish, a shark tank may hold sharks or describe a television contest, and a thought tank is metaphorical. The same two-noun template can express purpose, material, location, possession, resemblance, and many other relations. A theory of compounding must explain both the sound pattern and the meaning search.\n\nThose sides are often studied apart. Stress research asks which compounds take left prominence and which take right. Interpretation research asks how readers select a relation and how competition slows recognition. The separation is understandable, because the methods differ. It is also incomplete. A highly lexicalised compound is stored as a unit, tends to take left stress, and often has a settled meaning. A novel compound is built online, may take more variable stress, and forces the listener to compare relations. Storage, sound, and meaning therefore change together as a compound becomes familiar.\n\nThe gap addressed here is the joint behaviour of stress and relational ambiguity. If left stress merely marked compoundhood, interpretation should become easy whenever stress falls left. It does not. A novel left-stressed compound can still be ambiguous. If transparency merely marked easy meaning, opaque compounds should always be hard. They are not, once they are lexicalised and recognised whole. The interaction matters. Lexicalisation can rescue opacity. Transparency can help a novel form. Material and proper name patterns can pull stress right even when the relation is clear. A useful model must separate those effects instead of treating compoundhood as one switch.\n\nThe objective of this study is to formalise that interaction. The method combines a logistic model of left stress with an entropy measure of relational competition. No new speakers are recorded and no invented corpus counts are presented as observations. Instead, qualitative findings from compounding research become explicit parameters. The model then computes probabilities for defined compound types. That approach makes the argument inspectable. Readers can see which factor moves stress, which factor moves interpretation, and where the two outcomes diverge.\n\nThree predictions follow. First, lexicalised transparent compounds should show the strongest left stress. Second, material and proper name compounds should show weaker left stress, even when their meanings are familiar. Third, interpretation difficulty should rise with relational entropy, regardless of stress alone. A compound with one dominant relation should be easier than a compound split among purpose, location, and material readings. Experience should sharpen that distribution, because frequent readers learn which relations are plausible for which modifier and head.\n\nThis contribution is novel in joining prosody and relational competition in a single framework. The ingredients are established: compound stress is variable and partly semantic, relational meanings compete during recognition, and language experience shapes that competition. The new approach assigns each ingredient a measurable role. It also yields practical advice. Dictionaries should not record stress as an isolated fact when the relation explains the pattern. Teachers should present compounds as relation puzzles, not only as vocabulary items. Speech systems should predict stress from lexicalisation and relation type, not from spelling alone.\n\nEnglish compounding is productive enough to matter daily. New terms for technology, food, work, and climate appear as noun pairs before dictionaries catch up. Listeners must pronounce them and interpret them at first encounter. That first encounter reveals the grammar at work. The modifier narrows the head, stress signals unit status, and context selects a relation. When those cues align, the new compound feels obvious. When they conflict, speakers hesitate, stress varies, and misunderstanding follows. Modelling that alignment is the aim of the present study.\n\nEveryday examples show the range. A birthday cake is a cake for a birthday, not a cake made of birthdays. A chocolate cake may be flavoured with chocolate, shaped like chocolate, or served with it. A cake knife cuts cake, while a knife cake would be a cake shaped as a knife or made for a knife enthusiast. Reversing modifier and head changes the relation and the referent. Stress changes with familiarity as well. A new bakery item may be announced with careful prominence, then settle into a left-stressed unit once customers know it. The compound becomes a label, and the label carries its history in sound.\n\nThe theoretical stakes extend beyond pronunciation. Compounds test how grammar stores and creates meaning. If every compound were listed, novel forms would be unexplained. If every compound were computed from parts, opaque idioms would be unexplained. English clearly does both. Speakers store frequent units and compute new ones by analogy and relation inference. Stress and entropy expose different parts of that dual system. Stress reflects how unit-like the pair feels. Entropy reflects how settled its internal relation is. A mature theory needs both measures, because storage and inference can advance at different speeds for the same item.\n\nThere is also a literacy stake. Readers meet unfamiliar compounds in science, news, and technical prose, where a wrong relation can distort a claim. A carbon tax, a carbon budget, and a carbon sink share a modifier but demand different relations. Skilled reading selects those relations rapidly, often without noticing the work. Less skilled reading may treat the modifier as a simple adjective and miss the mechanism. Teaching compound interpretation as relation selection could therefore support comprehension across subjects. The model gives teachers a language for that work: dominant relation, rival relations, transparency, and lexicalisation.\n\nA final motivation is fairness to learners. English compounds look deceptively simple because both parts may be known words. A learner who knows carbon and sink may still miss the climate sense of carbon sink. A learner who knows shark and tank may choose the literal relation in a business headline. Those errors are not vocabulary failures alone. They are relation-selection failures under competition. Naming entropy and rival relations gives learners a strategy beyond memorisation. It also gives teachers a diagnostic. If the learner cannot generate the right relation, teach candidate generation. If the learner generates it but ranks it last, teach contextual ranking.\n\nThat strategy has roots in the earliest compound research, where novel forms were understood through context and shared knowledge [1]. The present model updates that insight with stress probabilities and relational entropy. It asks not only whether a compound can be understood, but how settled its sound and meaning are. Those are different questions with different evidence. A listener may pronounce a new compound confidently while still debating its relation. A reader may grasp the relation while hesitating over stress. Separating the signals prevents either hesitation from being mistaken for general failure. It also shows where instruction or technology should intervene."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Early work on English compounds stressed their creativity and contextual dependence. Downing showed that speakers create and interpret novel noun noun compounds by drawing on shared knowledge and discourse purpose [1]. A compound coined for one occasion can be understood if the relation is recoverable from context. That insight remains essential. Compound meaning is not fully listed in the two nouns. It is inferred under constraints. The modifier and head suggest possible relations, while the situation selects among them. Novelty is therefore normal, not a defect in the lexicon.\n\nLevi's account of complex nominals tried to systematise the relations that compounds can express [2]. Purpose, material, location, and other predicate-like links recur across examples. A finite inventory helps analysis, even if real interpretation is more fluid. Ryder later emphasised ordered chaos in compound interpretation, where general schemas and specific knowledge interact [3]. Those views agree on a central point. The relation is real but underspecified. Listeners must supply a link that the surface form only hints at. That underspecification is the source of both flexibility and ambiguity.\n\nStress was once treated as a cleaner diagnostic. The compound stress rule placed main prominence on the left member, distinguishing compounds from phrases. Giegerich questioned that criterion by showing that noun plus noun constructions do not divide neatly by stress alone [4]. Some compounds take right stress, and some phrases can lean left under focus or lexicalisation. Stress is therefore a cue, not a verdict. It signals degree of unit status along a continuum. That continuum view fits the present model, where left stress is a probability rather than a categorical label.\n\nPlag showed that compound stress varies with structural, semantic, and analogical factors [5]. Lexicalised items, argument relations, and resemblance to stored neighbours all matter. Later large-scale work by Plag and colleagues tested semantics, argument structure, and lexicalisation across thousands of compounds [6]. Semantics emerged as a strong influence, and lexicalisation also played a clear role. Those findings undermine a purely mechanical rule. Speakers do not apply one stress template to every noun pair. They draw on the history and meaning of the pair, including similar pairs already stored.\n\nInformativeness adds a communicative pressure. Bell and Plag argue that stress can reflect how informative the modifier is relative to the head [7]. A modifier that sharply distinguishes a subtype deserves prominence. A predictable modifier may receive less. That idea links prosody to information structure inside the word. It also explains why novel compounds can attract left stress when the modifier does the main work of identification. The listener needs the modifier early and clearly. Prominence helps mark the feature that separates this kind of head from others.\n\nInterpretation research supplies the other half of the framework. Schmidtke and colleagues show that language experience shapes relational knowledge of compound words [8]. Experienced readers can consider more possible relations, yet they are also more precise about the most plausible one. That pairing is subtle. Experience widens the candidate set while sharpening the ranking. A novice may see only one relation and be wrong. An expert may see several and choose well. Entropy captures that state by measuring how probability is spread across rivals.\n\nCompetition among relations has measurable processing costs. Schmidtke and colleagues found that greater entropy among conceptual relations slows compound recognition in auditory and visual tasks [9]. The result holds across input modes, which suggests a central interpretive stage. Listeners and readers do not merely decode two nouns. They evaluate relation candidates against one another. When one candidate dominates, selection is fast. When candidates are evenly matched, selection takes longer and errors become more likely. That finding gives the entropy term a direct psychological interpretation.\n\nSemantic transparency complicates the story in a productive way. Günther and colleagues argue that transparency is not invisibility, because constituent meanings can remain active even in compounds whose whole meaning is not fully compositional [10]. A speaker may know that a buttercup is not a cup while still activating cup-related information. Transparency is therefore graded and dynamic. It can support left stress by making the compound feel analysable, while lexicalisation supports left stress by making it feel stored. Those routes can coincide or diverge. The model below separates them so that their combined effect can be examined.\n\nAnalogy binds storage and computation together. A new compound is interpreted partly through neighbours that share a modifier or head. A reader who knows coffee cup, tea cup, and measuring cup has a schema for purpose and contents. A reader who knows cupboard, cupcake, and cup holder has a looser family with drifted meanings. Neighbourhood structure can therefore help or mislead. Plag's analogical factors in stress assignment point in the same direction [5]. Speakers do not consult a rule in isolation. They consult a lexicon organised by resemblance, frequency, and meaning. The present weights summarise that consultation without modelling each neighbour explicitly.\n\nHeadedness is another quiet constraint. In English noun noun compounds, the right noun usually names the kind of thing denoted. A coffee cup is a cup, a garden wall is a wall, and a shark tank is a tank in its literal use. That right headedness guides relation search. The listener asks what kind of head this is and how the modifier restricts it. Exocentric cases such as redhead or pickpocket belong to other patterns and are excluded here. Within endocentric compounds, headedness explains why reversal is so disruptive. Knife cake must be a cake first, however strange the modifier relation becomes. Grammar supplies the category; inference supplies the link.\n\nFrequency and familiarity must be distinguished. A compound can be frequent because its referent is common, because its parts are common, or because a phrase has become a slogan. Lexicalisation in the model means storage as a unit with settled stress and meaning. Frequency usually promotes that storage, but a frequent transparent phrase may remain analysable. Conversely, a rare technical term may be stored firmly by specialists. That distinction matters for prediction across audiences. What is lexicalised for engineers may be novel for general readers, with stress and interpretation following expertise. The model allows the lexicalisation weight to vary by community, just as relational knowledge does [8].\n\nOrthography is an imperfect guide to that process. Compounds may be written solid, hyphenated, or open, and spelling often lags behind lexicalisation. A pair written as two words can still behave as a unit in stress and meaning. A solid spelling can remain analysable to speakers who feel its parts. That mismatch warns against using spaces as evidence of compoundhood. The present model therefore treats spelling as a clue at most. Storage, transparency, relation, and stress carry the explanatory weight. Dictionaries that normalise spelling should still record those properties, because readers meet variants across sources and need to recognise the same unit.\n\nRelation inventories remain useful if treated as candidate sets rather than fixed labels. Purpose, material, location, possession, and resemblance recur because human artefacts and environments recur. New domains add new candidates, such as data source, platform, or climate function. The candidate set therefore grows with culture. Entropy handles that growth naturally, because added candidates enter the distribution with their own probabilities. A fixed taxonomy would need revision for each domain. A probabilistic candidate model needs only new priors. That flexibility suits a productive process whose outputs cannot be listed in advance."
+    },
+    {
+      "title": "Method",
+      "text": "The method combines two transparent calculations. The first is a logistic model of left stress. The second is an entropy calculation for relational competition. No new experiment is reported, and no invented reaction times are presented as data. Published findings supply the direction of each effect. The model supplies explicit weights and computes the consequences for defined compound types. That design suits a question about interaction, because the separate effects are already documented while their joint behaviour needs clarification.\n\nThe stress outcome is the probability of main prominence on the first noun. The intercept is minus 0.2, giving a near-even baseline for a novel opaque compound with no special pattern. Lexicalisation adds 1.1, because stored units tend to behave as single prosodic words. Semantic transparency adds 0.8, because an analysable modifier head relation supports compound status. Modifier informativeness adds 0.6, following evidence that distinguishing modifiers attract prominence [7]. A material relation subtracts 0.9, reflecting the rightward pull in examples such as steel bridge. A proper name pattern subtracts 0.7, reflecting examples such as Madison Avenue. Each value is an assumption open to revision.\n\nCompound types are selected to isolate those factors. A lexicalised transparent compound represents the classic stored unit. A novel transparent compound tests analysability without storage. A novel opaque compound tests the baseline where neither storage nor transparency helps. A lexicalised opaque compound tests whether storage can rescue opacity. A material compound tests the rightward pull of substance readings. A proper name compound tests the pattern found in street and institution names. Comparing those types shows whether stress follows meaning, storage, or construction pattern.\n\nRelational entropy is computed from a probability distribution over candidate relations. If one relation has probability 0.85 and two rivals share the remainder, entropy is low at about 0.75 bits. If the leading relation has probability 0.70, entropy rises to about 1.18 bits. If three relations are split as 0.40, 0.30, and 0.30, entropy reaches about 1.57 bits. Higher entropy means stronger competition and, by the cited evidence, slower recognition [9]. The calculation does not claim that speakers consciously assign numbers. It summarises the shape of their candidate ranking.\n\nInclusion criteria focus on binary noun noun compounds in English. Adjective noun phrases are used only as contrasts, not as model cases. Compounds with a verbal head, such as truck driver, are excluded because argument structure introduces a different relation set. Possessive constructions are excluded for the same reason. Proper name patterns are included as a limiting case because they reveal a construction-specific stress tendency. These boundaries keep the comparison clean. A larger model could add frequency, length, spelling, and neighbourhood analogy.\n\nThe protocol has four steps. First, define the stress factors and assign weights from the literature. Second, compute left stress probabilities for the selected compound types. Third, compute entropy for representative relation distributions. Fourth, compare the two outcomes to see where stress and interpretation align or diverge. Sensitivity reasoning then asks which weight changes would reverse a conclusion. Exact probabilities would move with new estimates. The ordering is the central result, because it follows from the direction and relative size of the factors.\n\nLimits are clear. The weights are not fitted to a pronunciation corpus, and the entropy examples are illustrative distributions rather than norming data. Analogy to neighbouring compounds is discussed but not separately parameterised. Frequency is folded into lexicalisation, although the two are not identical. Those simplifications are acceptable for a first joint model, provided the claims stay modest. The model shows that storage, transparency, informativeness, material relation, and proper name pattern are sufficient to generate the expected stress ordering. It also shows why interpretation needs a separate entropy term. Future work can fit both parts to corpus stress labels and relation judgements for the same items.\n\nParameter values can be defended by the false predictions they block. Without lexicalisation, opaque stored compounds would be predicted to behave like novel ones, contrary to their stable stress. Without transparency, novel analysable compounds would lose their leftward pull. Without informativeness, the model would miss why a distinguishing modifier attracts prominence [7]. Without material and proper name penalties, it would overpredict left stress for steel bridge and Madison Avenue. Each term therefore corresponds to a documented pattern. Removing a term should worsen the ordering in a specific place. That is the test of whether the model is explanatory or merely decorative.\n\nA fitted version is straightforward to imagine. Pronunciation dictionaries and speech corpora can supply stress labels for thousands of compounds. Norming studies can supply relation judgements and transparency ratings for the same items. Frequency, length, and neighbourhood measures can be added as controls. A mixed-effects logistic model could then estimate stress weights, while entropy predicts recognition latency or paraphrase disagreement. Crucially, both outcomes should be measured on identical compounds. That design would test whether stress and entropy share variance through lexicalisation or remain partly independent. The present framework specifies the variables and the expected directions for that study.\n\nExperimental manipulation could go further. Researchers can teach participants novel compounds with controlled relations and varying exposure. Stress production can be recorded as familiarity grows. Relation judgements can track whether entropy falls as one reading is reinforced. Material and purpose relations can be contrasted while holding the nouns constant. Such a study would watch lexicalisation happen rather than infer it from dictionary status. The model predicts leftward stress drift with exposure, faster entropy reduction for transparent relations, and resistance in material patterns. Those predictions are specific enough to fail, which is what makes them useful.\n\nAnalogy can be added later without changing the core design. A neighbourhood term would reward compounds whose modifier or head appears in many left-stressed stored items. That term would likely absorb part of the lexicalisation effect, because storage and neighbourhood density grow together. Separating them would require item-level data. The present model keeps lexicalisation as the summary term and notes analogy as a mechanism beneath it. That choice is transparent rather than evasive. It tells future researchers exactly where refinement should begin. A model that hides analogy inside an unexplained intercept would be harder to improve."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The stress results show a clear ordering. A lexicalised transparent compound has a modelled left stress probability of 0.909. Storage and analysability reinforce one another, producing the classic compound pattern. A novel transparent compound reaches 0.769, still strongly left leaning. Transparency and informativeness can therefore signal unit status before the item is fully stored. A lexicalised opaque compound reaches 0.711. Storage rescues opacity to a large degree, though not completely. A novel opaque compound sits at 0.599, only modestly above chance. That ordering matches the view that compound stress is gradient and multiply determined [4][5][6].\n\nMaterial and proper name patterns pull in the opposite direction. A novel material compound falls to 0.426, below the halfway point. A proper name pattern falls further to 0.289. Those values capture the rightward tendency in steel bridge and Madison Avenue without treating them as exceptions to be memorised one by one. The relation itself carries prosodic information. Material modifiers often behave more like descriptive phrases, because the substance can be predicated of the head. Proper names identify by convention rather than by descriptive narrowing. In both cases, the modifier does less compound-like work, and stress follows that difference.\n\nInformativeness helps explain why some novel compounds sound immediately compound-like. When a modifier distinguishes a new subtype, left prominence marks the distinguishing feature [7]. A listener hearing a novel term for a device, dish, or workplace role needs that feature early. Stress therefore serves communication, not only classification. The model gives informativeness a smaller weight than lexicalisation, which seems right. A useful modifier can invite compound treatment, but repeated storage settles it. Over time, a successful coinage moves from online construction to lexical unit, and its stress should stabilise leftwards unless a material or proper name pattern resists.\n\nEntropy results add the interpretive dimension. A dominant relation distribution of 0.85, 0.10, and 0.05 gives entropy near 0.75 bits. Selection should be comparatively easy. A distribution of 0.70, 0.15, and 0.15 gives about 1.18 bits, a moderate competition. A near tie of 0.40, 0.30, and 0.30 gives about 1.57 bits, the hardest case. Those numbers align with evidence that relational competition slows recognition [9]. They also show why two compounds with similar stress can differ sharply in difficulty. Stress may announce that a unit is present, while entropy measures whether its internal relation is settled.\n\nExperience changes the entropy profile rather than simply lowering it. Schmidtke and colleagues found that experienced readers consider more relations yet rank the best one more precisely [8]. In entropy terms, experience can add low-probability candidates while concentrating mass on the winner. The distribution becomes richer and sharper at once. That pattern explains expert flexibility. A skilled reader can entertain a metaphorical reading of shark tank without losing the literal one. A less experienced reader may lock onto the first relation or fail to generate the right one. Teaching should therefore build candidate generation and ranking together.\n\nTransparency and lexicalisation can also diverge in instructive ways. A transparent novel compound may be easy to interpret but variable in stress across speakers. An opaque lexicalised compound may be hard to analyse but stable in pronunciation. Günther and colleagues' argument that constituent meanings remain active helps explain the middle ground [10]. Speakers may feel the parts inside a stored whole, even when the whole meaning has drifted. That feeling can support analogy, wordplay, and occasional reanalysis. It does not erase storage. The model keeps both forces visible instead of forcing a choice between composition and listing.\n\nPractical consequences follow for reference works and technology. A dictionary entry that gives only spelling and definition misses the stress pattern that marks unit status. An entry that gives stress without relation misses why material and proper name cases differ. Speech synthesis that applies one compound rule will mispronounce the right-leaning types. Language teaching that lists compounds as vocabulary blocks misses the relation puzzle that makes new items learnable. A better record would include stress probability, dominant relation, and main rival relations. That record would serve pronunciation, comprehension, and coinage at once.\n\nAlternative explanations remain possible. Analogy to specific neighbours may outweigh the general factors for some items. Frequency, word length, and spelling may shift stress in ways the model folds into lexicalisation. Dialect and speech rate may also matter. Those possibilities argue for fitting the model to labelled data, not for abandoning it. The present results show that a small set of motivated factors reproduces the expected ordering and separates stress from interpretation. That separation is the central finding. Compoundhood is not one property. It is a bundle of storage, sound, and meaning that can come apart.\n\nThe gap between novel transparent and lexicalised opaque compounds is small, at 0.769 against 0.711. That near tie is theoretically revealing. Two different routes lead to similar stress. One route is analysability without storage. The other is storage without analysability. A single-factor theory would struggle to explain why both lean left. The joint model expects the tie, because transparency and lexicalisation have comparable weights. It also predicts different behaviour under pressure. The novel transparent item should be easier to paraphrase, while the lexicalised opaque item should be faster to recognise as a whole. Stress alone cannot tell those histories apart. Interpretation measures can.\n\nMaterial compounds expose a different tension. Their relation is often clear, yet stress leans right. Clarity of meaning therefore does not guarantee compound-like prosody. A steel bridge is easy to understand precisely because steel describes the substance in a phrase-like way. The modifier behaves almost like an adjective, and prominence follows the head. Proper names go further. Madison Avenue is clear as a label, but its first element does not descriptively narrow a class of avenues in the ordinary way. Convention identifies the place. Stress marks that conventional, phrase-like status. Meaning, storage, and sound again come apart in patterned ways.\n\nEntropy also clarifies why context matters so much for novel compounds. Context can collapse a near tie by making one relation salient. A headline about oceans makes shark tank literal; a headline about investors makes it metaphorical. The compound itself has not changed, but the relation distribution has. Entropy should therefore be computed for an item in context, not only for an item in isolation. Dictionary norms give a baseline distribution. Discourse updates that baseline. Skilled readers perform the update rapidly, while ambiguous headlines exploit the delay for humour. The model accommodates that by treating entropy as a state of the interpreter, not a fixed label on the word.\n\nFor teaching, the results suggest a two-question routine. First, ask what kind of thing the head names. Second, ask how the modifier restricts that kind, and what rival restriction could compete. Stress can be practised after those questions, as a signal of how settled the unit feels. Learners who only memorise compounds as blocks may pronounce known items well and fail on new ones. Learners who practise relation selection can approach novelty with a strategy. That strategy transfers across subjects, from history terms to science vocabulary. Compounding then becomes a reading tool rather than a list of exceptions.\n\nFor speech technology, the joint model argues against a single stress rule. A synthesiser should estimate lexicalisation from frequency and dictionary status, transparency from constituent semantics, and relation type from context. Material and proper name patterns need explicit handling. Uncertainty should be retained when entropy is high, because a confident wrong relation can mislead listeners. The same caution applies to automatic paraphrase. Expanding a compound into a phrase requires choosing a relation, and that choice should carry a confidence score. The model supplies the factors for such a score and the reasons to distrust a silent guess."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to explain how English noun noun compounds divide labour between stress placement and relational interpretation. The method combined a logistic model of left stress with an entropy model of competition among possible relations. Lexicalisation, semantic transparency, modifier informativeness, material relation, and proper name pattern were separated as factors. Results showed that lexicalised transparent compounds strongly favoured left stress, at 0.909. Novel transparent compounds also leaned left, at 0.769, while material and proper name patterns pulled stress rightwards, to 0.426 and 0.289. Evidence from entropy showed that interpretation became harder as rival relations approached a tie, rising from about 0.75 to 1.57 bits. The conclusion is that compound stress and compound meaning are related but not identical signals. Each is shaped by stored experience and online inference. This contribution joins prosodic choice with relational ambiguity in one measurable framework. Reference works, classroom materials, and speech systems should consequently store stress alongside the leading relation and its competitors. Future work can fit the weights to pronunciation corpora and relation judgements for the same compounds. Until then, the model clarifies why a new noun pair can sound like a unit before its meaning is settled, or mean clearly while resisting compound stress.\n\nThe practical message is to record and teach compounds as structured units. Stress tells listeners how settled the unit is. Relation tells them how its parts connect. Entropy tells them how much competition remains. Those three signals together explain pronunciation, comprehension, and the feel of novelty. A compound that is stored, transparent, and relationally dominant will sound and read as one thing. A compound that is novel, opaque, or split among rivals will demand work. English speakers perform that work constantly and usually invisibly. Making it visible is the contribution of the model, and the basis for better dictionaries, teaching, and speech systems.\n\nThat visibility matters beyond linguistics. Compound terms name the objects, risks, and institutions that public argument must handle. Misreading a relation can turn a purpose into a material, a metaphor into a literal claim, or a label into a description. Stress can mislead in the opposite direction, making a phrase sound settled before its meaning is. Careful readers and speakers therefore need both signals. The framework offered here keeps them distinct while showing how they interact. Lexicalisation, transparency, informativeness, material relation, proper name pattern, and relational entropy together explain the pattern. That joint explanation is the study's contribution to English compounding.\n\nThe same point applies to new coinages in public life. A fresh compound can spread because its stress sounds like a label before its relation is agreed. Debate then continues inside a form that already feels established. Recognising that sequence helps readers slow down where it matters. They can accept the label while still asking how modifier and head connect. That discipline is valuable in science, policy, and news. It prevents a catchy noun pair from smuggling an unexamined relation into argument. Compound awareness is therefore a small but real form of critical literacy.\n\nIn short, a compound is settled only when its sound, storage, and relation point the same way. When they diverge, speakers hesitate for intelligible reasons. Measuring that divergence turns hesitation into evidence about the lexicon. It also gives practical guidance for anyone who must pronounce, teach, define, or synthesise a new English compound."
+    }
+  ],
+  "slug": "english-noun-noun-compound-stress-semantic-relation-ambiguity-interpretation",
+  "tables": [
+    {
+      "caption": "Modelled probability of left stress by compound type",
+      "rows": [
+        [
+          "Compound type",
+          "Lexicalised",
+          "Transparent",
+          "Special pattern",
+          "Probability of left stress"
+        ],
+        [
+          "Lexicalised transparent",
+          "Yes",
+          "Yes",
+          "None",
+          "0.909"
+        ],
+        [
+          "Novel transparent",
+          "No",
+          "Yes",
+          "None",
+          "0.769"
+        ],
+        [
+          "Lexicalised opaque",
+          "Yes",
+          "No",
+          "None",
+          "0.711"
+        ],
+        [
+          "Novel opaque",
+          "No",
+          "No",
+          "None",
+          "0.599"
+        ],
+        [
+          "Novel material",
+          "No",
+          "Yes",
+          "Material",
+          "0.426"
+        ],
+        [
+          "Proper name pattern",
+          "No",
+          "No",
+          "Proper name",
+          "0.289"
+        ]
+      ],
+      "source": "Author's logistic model with parameters stated in the Method section"
+    },
+    {
+      "caption": "Relational entropy for representative candidate distributions",
+      "rows": [
+        [
+          "Relation distribution",
+          "Leading relation",
+          "Entropy in bits",
+          "Expected selection"
+        ],
+        [
+          "0.85, 0.10, 0.05",
+          "Dominant",
+          "0.75",
+          "Easy"
+        ],
+        [
+          "0.70, 0.15, 0.15",
+          "Clear",
+          "1.18",
+          "Moderate"
+        ],
+        [
+          "0.40, 0.30, 0.30",
+          "Near tie",
+          "1.57",
+          "Hard"
+        ]
+      ],
+      "source": "Author's entropy calculation from the stated relation probabilities"
+    }
+  ],
+  "title": "Left Stress and Hidden Relations: Stress Placement and Relational Ambiguity in English Noun Noun Compounds"
+}
