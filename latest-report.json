@@ -1,189 +1,56 @@
 {
   "approved": [
     {
-      "slug": "english-exceptional-case-marking-believe-him-to-be-raising-object",
-      "title": "I believe him to be honest: exceptional case marking in English infinitives",
+      "slug": "english-inverse-linking-quantifier-scope-picture-noun-phrases",
+      "title": "A picture of every student: inverse linking and quantifier scope inside English noun phrases",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:50:00Z",
-      "published_long": "27 December 2026, 01:50 UTC (GMT)",
-      "abstract": "The objective of this study is to explain exceptional case marking in English, as in I believe him to be honest, where the subject of an infinitive bears accusative case from the matrix verb. The method combines a coded paradigm of constructed minimal sets with the descriptive and theoretical literature on raising, control and case theory. The paradigm varies the matrix verb, the infinitive type, the embedded subject and the availability of passivisation. The results show three stable findings. First, only a defined class of verbs licenses the pattern, including believe, expect and consider, while hope and want behave differently. Second, the accusative noun phrase is thematically the embedded subject but syntactically accessible to the matrix clause. Third, passivisation, expletive subjects and idiom chunks show that the embedded clause lacks the boundary found in finite clauses. The conclusion is that exceptional case marking is neither ordinary objecthood nor a stylistic Latinism. It is case assignment across a defective clause boundary. This account contributes a unified description usable in grammar teaching, editing and further research on infinitives.",
+      "published_at": "2026-12-27T02:07:01Z",
+      "published_long": "27 December 2026, 02:07 UTC (GMT)",
+      "abstract": "The objective of this study is to explain inverse linking in English sentences such as 'a picture of every student was on the wall', where the embedded quantifier 'every student' can be understood as taking scope over the containing phrase 'a picture'. The method codes constructed minimal sets that vary the outer determiner, the embedded determiner, the noun type and the position of the whole phrase, and tests which readings survive under negation, in questions and with bound pronouns. The results show that inverse linking is neither free scope permutation nor a mere pragmatic inference. It is available when the outer phrase is indefinite or weakly quantified, when the noun supplies a relation that can vary with the embedded quantifier, and when no island boundary blocks the dependency. The findings support an account in which the embedded quantifier can be interpreted outside its containing noun phrase through a constrained scope mechanism, while definiteness and possessive structure restrict that mechanism. The conclusion is that English scope is computed over relational structure, not over linear order alone, and that teaching scope ambiguity should begin with picture nouns and kinship nouns rather than with abstract symbols.",
       "keywords": [
-        "exceptional case marking",
-        "English infinitives",
-        "raising to object",
-        "accusative subject",
-        "believe him to be"
+        "inverse linking",
+        "quantifier scope",
+        "English noun phrases",
+        "picture nouns",
+        "scope ambiguity"
       ],
-      "code": "TxtELOoIjQ9W"
+      "code": "JWzLit9RnOH3"
     },
     {
-      "slug": "english-needs-washed-participle-complement-regional-grammar-variation",
-      "title": "The car needs washed: participle complements after need and want in regional English",
+      "slug": "english-specificational-copular-sentences-connectivity-reversal-identity",
+      "title": "The culprit is John: specificational copular sentences, reversal and connectivity in English",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:43:26Z",
-      "published_long": "27 December 2026, 01:43 UTC (GMT)",
-      "abstract": "The objective of this study is to explain the regional English construction in which need and want take a past participle directly, as in the car needs washed and the baby wants fed, without the infinitive or gerund that standard English requires. The method codes a paradigm of constructed minimal sets varying the matrix verb, the participle, the subject type and the presence of an expressed agent, and compares the pattern with the published dialect literature. The results show three findings. First, the construction is rule-governed: need and want license it, the participle must denote a completable action affecting the subject, and the subject is understood as the patient of that action. Second, its distribution is regional and social, centred in parts of Scotland, northern England, the American Midland and Appalachia, and it carries stigma out of proportion to its grammatical regularity. Third, the construction is not a careless omission of to be, because its meaning, restrictions and history differ from the standard alternatives. The conclusion is that needs washed is a legitimate dialect grammar with its own licensing conditions. The account contributes a unified description for dialect study, teaching and editing.",
+      "published_at": "2026-12-27T02:07:01Z",
+      "published_long": "27 December 2026, 02:07 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how English specificational copular sentences, such as 'the culprit is John' and 'what John bought was a bicycle', differ from ordinary predicational sentences such as 'John is tall'. The method codes a paradigm of constructed minimal sets for reversibility, agreement, pronoun case, binding, negative polarity licensing and question congruence, and compares the predictions of equation, inversion and small-clause analyses. The results show that specification is not simple identity between two referential expressions. Reversal is often possible but changes information structure, agreement tracks the precopular description in a restricted set of cases, and connectivity effects appear only where the postcopular phrase can be interpreted inside the description. The findings support an analysis in which a variable-containing description is matched with a value, while word order and agreement are settled by separate syntactic choices. The conclusion is that teaching and description should separate three questions that are often merged: what the sentence specifies, which phrase occupies subject position, and which dependencies survive across the copula. That separation predicts both the flexibility and the sharp limits of English specificational sentences.",
       "keywords": [
-        "needs washed",
-        "dialect grammar",
-        "participle complement",
-        "English variation",
-        "need and want"
+        "specificational copular sentences",
+        "English copula",
+        "pseudo-cleft",
+        "connectivity effects",
+        "predication and equation"
       ],
-      "code": "F6cDAxIj2S1G"
-    },
-    {
-      "slug": "english-stripping-ellipsis-bare-remnant-too-not-coordination",
-      "title": "John likes tea, and Mary too: stripping ellipsis and bare remnants in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:50:00Z",
-      "published_long": "27 December 2026, 01:50 UTC (GMT)",
-      "abstract": "The objective of this study is to explain stripping in English, as in John likes tea, and Mary too, where a bare remnant survives while the rest of its clause is silent. The method combines a coded paradigm of constructed minimal sets with the descriptive and theoretical literature on ellipsis and coordination. The paradigm varies the remnant category, the polarity marker, the coordinator and the relation between the two clauses. The results show three stable findings. First, stripping remnants are focused constituents, most often subjects, objects or adjuncts, and they require a parallel antecedent. Second, the markers too, also and not are not decoration; they license the ellipsis and fix its polarity. Third, stripping is clausal ellipsis under identity, not coordination of small phrases, which explains its sensitivity to voice, auxiliaries and binding. The conclusion is that stripping is neither fragmentary speech nor a stylistic shortcut. It is a full clause reduced by deletion around a contrastive remnant. This account contributes a unified description usable in grammar teaching, editing and further research on ellipsis.",
-      "keywords": [
-        "stripping ellipsis",
-        "English coordination",
-        "bare remnants",
-        "too and not",
-        "clausal ellipsis"
-      ],
-      "code": "Cpaf1Hka9NYu"
-    },
-    {
-      "slug": "english-subcomparative-deletion-degree-clause-ellipsis-comparison",
-      "title": "Taller than the door is wide: subcomparative deletion in English degree clauses",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:50:00Z",
-      "published_long": "27 December 2026, 01:50 UTC (GMT)",
-      "abstract": "The objective of this study is to explain subcomparative deletion in English, as in the ladder is taller than the door is wide, where the standard of comparison is built on a different adjective from the matrix predicate. The method combines a coded paradigm of constructed minimal sets with the descriptive and theoretical literature on degree semantics and comparative clauses. The paradigm varies the adjective pair, the scale type, the subject of the than-clause, the presence of auxiliaries and the availability of a phrasal paraphrase. The results show three stable findings. First, subcomparatives require two gradable predicates whose degrees can be ordered on commensurable scales, even when the adjectives differ. Second, the than-clause is a full degree clause with its own subject and predicate, not a reduced noun phrase. Third, deletion targets the degree expression inside that clause, which explains why the adjective survives while its measure phrase cannot. The conclusion is that subcomparative deletion is neither ordinary comparative ellipsis nor a stylistic shortcut. It is the visible residue of degree abstraction over a second scale. This account contributes a unified description usable in grammar teaching, editing and further experimental research on comparison.",
-      "keywords": [
-        "subcomparative deletion",
-        "English comparatives",
-        "degree semantics",
-        "than-clause",
-        "gradable adjectives"
-      ],
-      "code": "8XrRUgk5r9IH"
-    },
-    {
-      "slug": "newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly",
-      "title": "Newsletter Welcome Sequences Onboarding Subscribers and Setting Expectations Clearly",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "For doctoral candidates, newsletter Welcome Sequences Onboarding Subscribers and Setting Expectations Clearly is both a linguistic problem and a social one, as this article on newsletter welcome sequences onboarding subscribers and setting expectations clearly demonstrates. The aim is to explain how text organisation interacts with genre conventions, audience design and rhetorical moves during ordinary communication. The review method compares classroom observation with writing drafts, prioritising transparent designs and authentic language data. Findings reveal that audience design underpins progress in secondary school classrooms, particularly when learners compare alternatives and explain their choices. A related result is that stance and evaluation develops unevenly across genres, audiences and levels of formality. This synthesis contributes a novel, practice-facing model for teachers, assessors and materials writers. The conclusion recommends assessing text organisation through purposeful tasks rather than isolated items alone. Therefore, sustained attention to newsletter Welcome Sequences Onboarding Subscribers and Setting Expectations Clearly can widen participation and support more independent study habits in English education. Attention to rhetorical moves, stance and evaluation and listener response keeps the argument grounded in observable communication rather than in prescription or intuition alone.",
-      "keywords": [
-        "text organisation",
-        "genre conventions",
-        "audience design",
-        "rhetorical moves",
-        "stance and evaluation"
-      ],
-      "code": "sFWdyOfN2cvL"
+      "code": "d52iR3xWFwx7"
     }
   ],
-  "rejected": [
-    {
-      "file": "card-game-instruction-clarity-in-thesis-acknowledgement-pages.json",
-      "reasons": [
-        "theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/25%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: card-game-instruction-clarity-in-thesis-acknowledgement-pages | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/25%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "cycle-hire-docking-instructions-english-unlocking-bikes-return-docks-overtime-charges.json",
-      "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'bulky-waste-collection-booking-english-sofas-mattresses-kerbside' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cycle-hire-docking-instructions-english-unlocking-bikes-return-docks-overtime-charges | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'bulky-waste-collection-booking-english-sofas-mattresses-kerbside' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "evacuation-announcement-clarity-in-library-reading-group-discussions.json",
-      "reasons": [
-        "theme already published or too similar to published 'quiz-question-phrasing-in-linkedin-profile-headlines' title 'Quiz question phrasing in linkedin profile headlines: Motivation Confidence and Willingness to Communicate' (title word overlap 40%/24%, must be under 40%; shared words: ['communicate', 'confidence', 'motivation', 'willingness']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: evacuation-announcement-clarity-in-library-reading-group-discussions | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'quiz-question-phrasing-in-linkedin-profile-headlines' title 'Quiz question phrasing in linkedin profile headlines: Motivation Confidence and Willingness to Communicate' (title word overlap 40%/24%, must be under 40%; shared words: ['communicate', 'confidence', 'motivation', 'willingness']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "fishing-rod-licences-english-riverbank-rules-catch-returns-annual-renewals.json",
-      "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'bulky-waste-collection-booking-english-sofas-mattresses-kerbside' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fishing-rod-licences-english-riverbank-rules-catch-returns-annual-renewals | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'bulky-waste-collection-booking-english-sofas-mattresses-kerbside' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "idiom-variation-in-cooking-programme-narration.json",
-      "reasons": [
-        "theme already published or too similar to published 'prescription-instruction-clarity-in-birdwatching-walk-commentary' title 'Prescription instruction clarity in birdwatching walk commentary: Digital Mediation and New Conventions' (title word overlap 44%/27%, must be under 40%; shared words: ['conventions', 'digital', 'mediation', 'new']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: idiom-variation-in-cooking-programme-narration | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'prescription-instruction-clarity-in-birdwatching-walk-commentary' title 'Prescription instruction clarity in birdwatching walk commentary: Digital Mediation and New Conventions' (title word overlap 44%/27%, must be under 40%; shared words: ['conventions', 'digital', 'mediation', 'new']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "mark-scheme-annotations-in-funeral-eulogy-delivery.json",
-      "reasons": [
-        "theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/27%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'mark-scheme-annotations-in-rsvp-response-messages' title 'Mark scheme annotations in rsvp response messages: Multimodal Cues and Interpretation' (title word overlap 44%/27%, must be under 40%; shared words: ['annotations', 'mark', 'response', 'scheme']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mark-scheme-annotations-in-funeral-eulogy-delivery | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/27%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'mark-scheme-annotations-in-rsvp-response-messages' title 'Mark scheme annotations in rsvp response messages: Multimodal Cues and Interpretation' (title word overlap 44%/27%, must be under 40%; shared words: ['annotations', 'mark', 'response', 'scheme']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "public-swimming-pool-notices-english-lane-speeds-session-times-locker-refunds.json",
-      "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'english-announcements-at-a-swimming-pool-about-lane-etiquette' title 'English announcements at a swimming pool about lane etiquette' (title word overlap 57%/29%, must be under 40%; shared words: ['english', 'lane', 'pool', 'swimming']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'bulky-waste-collection-booking-english-sofas-mattresses-kerbside' (abstract similarity 0.72, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: public-swimming-pool-notices-english-lane-speeds-session-times-locker-refunds | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'english-announcements-at-a-swimming-pool-about-lane-etiquette' title 'English announcements at a swimming pool about lane etiquette' (title word overlap 57%/29%, must be under 40%; shared words: ['english', 'lane', 'pool', 'swimming']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'bulky-waste-collection-booking-english-sofas-mattresses-kerbside' (abstract similarity 0.72, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "school-crossing-patrol-signs-english-stop-signals-waiting-children-driver-duties.json",
-      "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'bulky-waste-collection-booking-english-sofas-mattresses-kerbside' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: school-crossing-patrol-signs-english-stop-signals-waiting-children-driver-duties | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'bulky-waste-collection-booking-english-sofas-mattresses-kerbside' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "vocabulary-guessing-in-probation-officer-meetings.json",
-      "reasons": [
-        "theme already published or too similar to published 'inscription-wording-on-memorials-in-coaching-session-questions' title 'Inscription wording on memorials in coaching session questions: Age Grading and Generational Change' (title word overlap 44%/27%, must be under 40%; shared words: ['age', 'change', 'generational', 'grading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vocabulary-guessing-in-probation-officer-meetings | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'inscription-wording-on-memorials-in-coaching-session-questions' title 'Inscription wording on memorials in coaching session questions: Age Grading and Generational Change' (title word overlap 44%/27%, must be under 40%; shared words: ['age', 'change', 'generational', 'grading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 658329,
+  "batch_inbox_bytes": 87834,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-TxtELOoIjQ9W",
-    "Dragonfly-F6cDAxIj2S1G",
-    "Dragonfly-Cpaf1Hka9NYu",
-    "Dragonfly-8XrRUgk5r9IH",
-    "Dragonfly-sFWdyOfN2cvL"
+    "Dragonfly-JWzLit9RnOH3",
+    "Dragonfly-d52iR3xWFwx7"
   ]
 }
