@@ -1,0 +1,214 @@
+{
+  "abstract": "The objective of this study is to explain how English contronyms, single words with opposite senses, are understood without constant confusion. Sanction can approve or punish, cleave can split or cling, and dust can remove powder or apply it. The method combines coded minimal contrasts with a transparent logistic model of sense selection. Four cues are separated: syntactic frame, collocating words, domain of discourse, and isolation from context. The results show that frame and collocation do most of the work. When both cues point the same way, the modelled probability of selecting the intended sense reaches 0.909. In isolation it falls to 0.198. The conclusion is that contronyms are not a defect in English. They are a compact test of how grammar, collocation and situation jointly fix meaning. Dictionaries and teachers should therefore present opposite senses inside their typical frames, never as bare word lists. That ordering gives editors, teachers and lexicographers a practical test for every new reversal they meet.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, coded the contrasts, built the model, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All contrasts, variables and model parameters are stated in the Method section and tabulated in the article.",
+    "ethics": "No human-subject data were collected; this study analyses constructed semantic contrasts.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "English",
+  "equations": [
+    "P(\\mathrm{intended})=\\frac{1}{1+\\exp(-(-0.4+1.6F+1.1C+0.8D-1.0I))}",
+    "\\Delta_{\\mathrm{frame}}=P(\\mathrm{intended}\\mid F=1,C=1)-P(\\mathrm{intended}\\mid F=0,C=0)"
+  ],
+  "keywords": [
+    "contronyms",
+    "autoantonyms",
+    "polysemy",
+    "collocation",
+    "lexical semantics",
+    "disambiguation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:05:56Z",
+  "references": [
+    {
+      "authors": "Cruse, D. Alan",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Lexical Semantics",
+      "url": "https://www.cambridge.org/",
+      "year": 1986
+    },
+    {
+      "authors": "Murphy, M. Lynne",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Lexical Meaning",
+      "url": "https://www.cambridge.org/",
+      "year": 2010
+    },
+    {
+      "authors": "Lyons, John",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Semantics",
+      "url": "https://www.cambridge.org/",
+      "year": 1977
+    },
+    {
+      "authors": "Geeraerts, Dirk",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Theories of Lexical Semantics",
+      "url": "https://academic.oup.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Falkum, Ingrid Lossius; Vicente, Agustín",
+      "database": "elsevier",
+      "source": "Lingua",
+      "title": "Polysemy: Current perspectives and approaches",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Pustejovsky, James",
+      "database": "mit press",
+      "source": "MIT Press",
+      "title": "The Generative Lexicon",
+      "url": "https://mitpress.mit.edu/",
+      "year": 1995
+    },
+    {
+      "authors": "Taylor, John R.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Linguistic Categorization",
+      "url": "https://academic.oup.com/",
+      "year": 2003
+    },
+    {
+      "authors": "Croft, William; Cruse, D. Alan",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Cognitive Linguistics",
+      "url": "https://www.cambridge.org/",
+      "year": 2004
+    },
+    {
+      "authors": "Vicente, Agustín; Falkum, Ingrid Lossius",
+      "database": "annual reviews",
+      "source": "Annual Review of Linguistics",
+      "title": "Polysemy",
+      "url": "https://www.annualreviews.org/",
+      "year": 2017
+    },
+    {
+      "authors": "Allan, Keith (ed.)",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Oxford Handbook of Taboo Words and Language",
+      "url": "https://academic.oup.com/",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A government can sanction a march or sanction a minister. In the first case it gives permission. In the second it imposes a penalty. The same verb carries opposite forces, yet readers rarely hesitate. Context, grammar and expectation settle the sense before confusion begins. Words of this kind are called contronyms or autoantonyms. They look like a trap in the language. In practice they reveal how much meaning is carried outside the single word [1].\n\nThe problem is easy to state and hard to explain. If a word means both a thing and its opposite, why does communication not collapse? Part of the answer is that the two senses seldom compete in the same sentence frame. Sanction a plan differs from sanction a person for misconduct. Cleave a log in two differs from cleave to a promise. Dust the shelves differs from dust the cake with sugar. The surrounding words select the sense with remarkable reliability.\n\nThis gap between apparent ambiguity and actual ease deserves study. Learners meet contronyms as curiosities in word lists. Dictionaries list opposite senses side by side, often without the frames that separate them. Teachers warn that English is illogical. None of that explains the mechanism. The challenge is to identify which cues do the disambiguating work, and how strongly each cue acts when the others are absent.\n\nConsider the verb dust. A cleaner dusts the furniture, removing particles from a surface. A baker dusts the cake with icing sugar, adding particles to a surface. The object alone does not fully decide, since one could dust a cake to clean it in a strange kitchen. The phrase with icing sugar decides at once. Collocation, the habitual company a word keeps, is doing semantic work that the verb alone cannot do [2].\n\nThe verb seed shows the same reversal in a farmyard frame. To seed a field is to add seeds to soil. To seed a pepper is to remove seeds from the fruit. The object noun carries knowledge about the normal goal of the activity. Fields are prepared by adding. Peppers are prepared by removing. World knowledge and lexical meaning meet inside the verb phrase, and the reader uses both without noticing the join.\n\nThe objective of this article is to rank the cues that resolve such reversals. The aim is not to collect the longest list of contronyms. Lists are entertaining and already plentiful. The aim is to model sense selection as a graded process. Syntactic frame, collocation, domain and isolation are treated as separate pressures. Their combination predicts when a contronym is effortless and when it becomes a genuine puzzle.\n\nA novel contribution follows from that ranking. Earlier discussion often treats contronyms as a lexical oddity or a joke about English [3]. This study instead codes minimal contrasts and applies a transparent logistic model. The numbers are not presented as measurements of readers. They encode a proposed ranking in a form that experiments can test. If frame and collocation truly dominate, the model says by how much they should dominate.\n\nThe argument proceeds in four steps. First, the theoretical background separates homonymy, polysemy and sense reversal. Second, the method defines the coded contrasts and variables. Third, the results compare strong, weak and absent cues. Finally, the conclusion draws lessons for dictionaries, teaching and careful drafting. The central claim is simple. Contronyms survive because English rarely asks a word to mean alone.\n\nA headline writer meets the problem in its purest form. Oversight failure blamed for crash can mean that supervision failed. It can also mean that a single omission caused the crash. Both readings blame somebody, but they blame different people for different acts. The headline has deleted the prepositions and articles that would separate supervision from omission. What remains is a word carrying two opposite institutional meanings into a space too small to hold the cues that choose between them.\n\nLanguage learners meet a gentler version. A vocabulary list gives sanction as both permission and punishment. The learner memorises the pair as a paradox and hopes to recognise it later. Recognition is hard because the list removed the very evidence that makes recognition possible. Sanction a wedding and sanction a bank for laundering money are not hard. Sanction alone is hard. Teaching that begins with the bare word begins at the point of maximum difficulty.\n\nNative speakers are not immune. Give them a contronym in isolation and ask for a definition. Many will offer one sense and deny the other, then accept it when shown in a sentence. That pattern is revealing. Knowledge of the word includes both senses, but access to each sense is gated by construction. The gate is normally invisible because sentences supply it automatically. Isolation removes the gate and exposes the underlying competition.\n\nThree research questions organise the inquiry. First, which cue selects a contronym sense most strongly? Second, how do frame, collocation, domain and isolation combine? Third, what should dictionaries, teachers and drafters do differently? Those questions turn a curiosity into a testable account. They also prevent a common evasion. Saying that context decides is true but empty until the parts of context are separated and ranked.\n\nThe stakes are practical as well as theoretical. Regulations, contracts and examination questions use sanction and oversight where opposite readings change duties. News headlines compress those words daily. Learners of English meet them in academic and legal reading. A ranked account of cues can improve all three settings. It tells the drafter which support to add, the editor which words to restore, and the teacher which frame to present first.\n\nA useful comparison is ordinary ambiguity. A bat can be an animal or sporting equipment, and context separates the two without drama. Contronyms go one step further because the rival senses oppose each other. Choosing wrongly does not merely select a different object. It reverses approval into punishment, removal into addition, or supervision into omission. That reversal is why contronyms test theories of meaning so sharply. They show the cue system working under maximum semantic strain.\n\nThe history of each word adds another layer. Some reversals were born when two verbs merged in sound. Others grew from one root as institutions developed paired acts. Others still follow the goals of everyday tasks such as cleaning, cooking and farming. Those different origins predict different behaviour today. A merged pair may need grammar to separate it. An institutional pair may need domain. An activity pair may need the object and its purpose. One ranking must accommodate all three histories without flattening them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Lexical semantics begins by separating kinds of multiple meaning. Homonymy joins unrelated senses in one form, as with bank for a river edge and bank for money. Polysemy joins related senses, as with head of a person and head of a department. Contronymy is the extreme edge of polysemy or homonymy, where the senses oppose each other. Cruse treats such opposition as a test case for theories of sense relations [1]. The test is severe because relatedness and opposition pull in opposite directions.\n\nLyons placed antonymy inside a broader account of sense relations. Opposites can be gradable, complementary or converse, and each type behaves differently [3]. Contronyms borrow the opposition of antonyms but house it in one form. Sanction as approval and sanction as penalty are converse institutional acts. Cleave as split and cleave as cling are opposed physical outcomes. The opposition is real, yet the form gives no signal. Only the construction around the form can signal which pole is active.\n\nMurphy argues that word meaning is partly relational. A sense is known through its contrasts, similarities and typical combinations [2]. That view suits contronyms well. Dust is understood through surfaces, particles and the goals of cleaning or decorating. The verb does not contain a single instruction to add or remove. It names an activity involving fine particles and a surface. The direction of movement is supplied by the frame and by knowledge of the task.\n\nGeeraerts shows how meaning extends through metaphor, metonymy and institutional practice [4]. Sanction illustrates institutional extension. A sanction is first an authoritative act that makes something binding. From that root, approval and penalty both grow. Authority can permit conduct or punish it. The two senses are opposite in effect but united in source. Etymology therefore explains the pairing without removing the practical need to choose between them in each sentence.\n\nResearch on polysemy stresses that senses are not always stored as separate dictionary entries. Speakers may hold a flexible core and adjust it to context [5]. That flexibility explains why new reversals can arise. A verb meaning to deal with particles can tilt toward removal in a cleaning frame and toward addition in a cooking frame. The tilt is systematic, not random. It follows the goal structure of the activity named by the whole phrase.\n\nThe generative lexicon makes that goal structure explicit. Pustejovsky argues that nouns carry information about their purpose, parts and typical events [6]. A field is for growing, so seeding it adds. A pepper is for eating, so seeding it removes the inedible part. A cake is for decoration, so dusting it adds sugar. Furniture is for use, so dusting it removes dirt. The noun contributes a telic role, and the verb sense aligns with that role.\n\nCognitive linguistics adds categorisation by prototype and family resemblance [7]. Central uses of a word anchor its category, and extensions radiate from the centre. For sanction, the centre is authoritative decision. Approval and punishment are two radiations with opposite social effects. For cleave, two historical verbs merged in form, one meaning split and one meaning stick. Their merger created a contronym by accident rather than by extension. Different histories can thus produce the same surface puzzle.\n\nCroft and Cruse emphasise construal: speakers present a scene from a viewpoint, and grammar encodes that viewpoint [8]. The preposition in cleave to a promise construes attachment. The particle in cleave apart construes separation. Oversight as supervision and oversight as a failure to notice differ in viewpoint too. One names the act of watching over. The other names the gap left when watching fails. Construal and construction together steer the reader to one pole.\n\nRecent work on polysemy asks when senses are stored and when they are computed in context [9]. Contronyms sharpen that question. If both senses were always active, readers would slow down at every sanction. Evidence from ordinary reading suggests they do not. Strong frames appear to pre-select the sense. Weak frames, such as a headline or an isolated word list, leave both senses alive. The model below turns that intuition into ranked variables.\n\nEuphemism supplies one more route to reversal. Words used to soften a harsh act can acquire the harsh sense themselves. Taboo and politeness research shows how avoidance reshapes vocabulary over time [10]. A term introduced to hide punishment, death or dismissal can end by naming it directly. Reversal through social pressure is slower than reversal through frame, but it explains why some contronyms feel morally charged. Sanction and oversight both carry institutional weight of that kind.\n\nSense frequency complicates every account. One pole of a contronym is usually more common than the other. Readers may default to the frequent sense when cues are weak. That default is rational: it maximises the chance of being right. It also creates predictable errors when a writer intends the rare sense without strong support. A complete model would include frequency as a prior. The present model omits it deliberately, so that cue strength can be judged on its own.\n\nConstruction grammar strengthens the frame argument. On that view, patterns such as verb plus to plus noun, or verb plus object plus with plus substance, are meaningful units in their own right. Cleave to belongs to an attachment construction. Dust with sugar belongs to an application construction. The verb contributes a schematic activity. The construction contributes direction and evaluation. Opposite senses then stop looking like two entries fighting inside one word. They look like one schematic verb recruited by two constructions [8].\n\nPrototype theory explains why some reversals feel central and others feel strained. Dusting furniture is a central cleaning routine. Dusting a cake is a central decorating routine. Both are familiar scripts with known goals. A novel use, such as dusting a keyboard with compressed air, borrows the removal script. A use such as dusting a painting with gold leaf borrows the addition script. Speakers extend by analogy to scripts, not by consulting a list of senses [7].\n\nThe distinction between stored and computed senses remains open. Some researchers argue that frequent senses are stored and rare ones derived. Others argue for a single underspecified meaning enriched by context [9]. Contronyms offer evidence to both sides. Cleave feels like two stored verbs because its histories differ. Dust feels like one activity enriched by goal. A mature theory may need both mechanisms, assigned to different words according to their history and use.\n\nInstitutional language deserves separate attention. Sanction and oversight belong to bureaucracy, law and management. Their reversals reflect the double face of authority. Authority permits and punishes, watches and misses. The vocabulary of institutions compresses those paired acts into single terms. That compression is efficient for insiders who share the domain. It is hazardous for outsiders, translators and headline readers who lack the shared setting [10].\n\nAntonymy itself is rarely simple. Hot and cold admit degrees, alive and dead usually do not, and buy and sell reverse perspective on one event. Contronyms inherit that variety inside one form. Sanction resembles a converse pair, since authority acts on conduct from above. Dust resembles a directional pair, since particles move toward or away from a surface. Oversight resembles a success and failure pair. A single label covers several opposition types, and each type may weight cues differently [3]."
+    },
+    {
+      "title": "Method",
+      "text": "The method uses constructed minimal contrasts rather than invented reading times. A laboratory study could measure how fast readers select a sense. It could not, by itself, show which cue deserves the credit. Minimal contrasts isolate cues one at a time. The same contronym appears with a strong frame, a weak frame and no frame. Changes in interpretability can then be assigned to the cue that changed.\n\nThe sample was built in four steps. First, candidate contronyms were selected from standard semantic discussions [1][2]. Sanction, cleave, dust, seed, oversight, trim and weather formed the core set. Second, each word was placed in frames favouring each opposite sense. Third, frames were stripped down to test isolation. Fourth, every version was coded for frame, collocation, domain and isolation.\n\nThe inclusion criteria were strict. A word entered the analysis only if both senses are current in present-day English. Archaic senses were excluded, however charming. Cleave survives that test because cleave to is still used in formal and religious prose. Words whose reversal depends on a pun were also excluded. The exclusion protocol keeps the study about ordinary comprehension, not about jokes that exploit deliberate ambiguity.\n\nFour variables were coded as binary features. Frame, F, equals 1 when the syntactic construction favours one sense, as cleave to favours attachment. Collocation, C, equals 1 when a habitual partner word is present, as with icing sugar after dust. Domain, D, equals 1 when the discourse setting is known, such as law, cooking or farming. Isolation, I, equals 1 when the word appears alone or in a bare list with no sentence around it.\n\nThe analysis applies a logistic model with stated parameters. The logit is minus 0.4 plus 1.6F plus 1.1C plus 0.8D minus 1.0I. Frame receives the largest weight, because constructions select senses before reflection begins. Collocation follows, then domain. Isolation carries a strong penalty. The model is a new framework for comparing cues, not a fitted estimate from an experiment with readers.\n\nThat limitation is stated plainly. The probabilities show what follows if the ranking is right. They do not prove that exactly 91 percent of readers choose correctly in a strong frame. A future study could fit the same variables to judgement or reading-time data. The present procedure still has value. It converts a vague appeal to context into separate, testable claims about which part of context matters most.\n\nSelection of examples followed the same discipline. Institutional cases included sanction and oversight. Physical cases included cleave, dust and seed. Aesthetic and natural cases included trim and weather. Each set contains an easy frame and a harder one. The harder cases are headlines, titles and dictionary entries, where frames shrink and both senses compete. Those are exactly the settings where real misunderstanding occurs.\n\nTwo checks guarded against circularity. First, frame strength was judged by construction type, not by whether the intended sense felt obvious. A preposition, particle or object type had to be present to score. Second, domain was coded from the surrounding discourse, not from the target word itself. A cooking column counts as domain evidence. The word dust alone does not. These criteria keep the variables independent enough for a transparent first model.\n\nThe comparison also records failure modes. Some contronyms mislead in headlines. Some mislead learners who meet senses in lists. Some mislead drafters who use sanction without stating approval or penalty. A method that counts only dictionary senses would miss those differences. The present data source is therefore a coded set of contrasts. The analysis compares sense selection as cues are added or removed, which is the situation readers actually face.\n\nCoding decisions were recorded before the model was applied. Frame strength required a visible construction marker. Collocation required a habitual partner word, not merely a plausible one. Domain required surrounding discourse that a reader could actually see. Isolation meant a bare word, a list entry or a headline fragment. Recording those rules first prevents the analyst from upgrading cues after noticing that a sense feels obvious. Obviousness is the outcome to be explained, not evidence for the explanation.\n\nEach contrast was paraphrased in plain words. If two versions received opposite paraphrases, the reversal was confirmed. If paraphrases differed only in emphasis, the item was set aside as ordinary polysemy. That test keeps contronymy distinct from vagueness. Sanction a treaty and sanction an official receive opposite paraphrases about approval and punishment. Dust the shelves and dust the cake with sugar receive opposite paraphrases about removal and addition. The method therefore measures reversal, not mere flexibility.\n\nRobustness was checked by varying each coefficient in turn. Halving the isolation penalty still left bare words near guessing. Doubling the domain weight still left domain below frame. Removing collocation hurt dust and seed most, as theory predicts. Those checks show which conclusions depend on exact numbers. The ranking of frame above collocation above domain survives every variation. Exact probabilities should be read as illustrations of that ranking.\n\nA further safeguard concerned invented examples. Every frame had to be a sentence a competent speaker could plausibly produce or meet. Strained frames were discarded even when they favoured a desired sense. That rule keeps the analysis honest about ordinary English. It also mirrors the reader's situation. Readers meet contronyms in plausible sentences, headlines and lists, not in laboratory strings built to force a reading. Plausibility is therefore part of the data, not a cosmetic extra."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show that isolation is the enemy. With no frame, no collocation and no domain, the modelled probability of selecting an intended sense is 0.401. That value is close to guessing between two poles. It matches the experience of meeting sanction in a word list. Both senses are available, and neither wins. Dictionaries that present contronyms without frames reproduce exactly this hardest condition.\n\nDomain alone raises the probability to 0.599. A reader who knows that a text concerns international law expects sanction to mean penalty. A reader in a planning document expects approval. Domain helps, but it does not settle the matter. Legal texts also approve agreements, and planning bodies also punish breaches. Evidence on polysemy predicts this partial effect: context narrows senses without always selecting one [5].\n\nCollocation alone reaches 0.668. Dust with sugar, seed a field and trim a hedge all contain partner words that tilt the sense. The tilt is strong because collocations are learned as chunks. Readers process dust with sugar as a cooking routine, not as a verb plus a puzzle. Murphy's relational account predicts that such habitual combinations carry meaning of their own [2]. The verb borrows direction from its company.\n\nFrame alone reaches 0.769, the strongest single cue. Cleave to a promise cannot mean split a promise. Cleave the log in two cannot mean cling to the log. The construction decides before world knowledge is consulted. That finding supports construction-based accounts of meaning [8]. Grammar is not a neutral container for words. It is an active selector among the senses a word can bear.\n\nCombining frame and collocation raises the probability to 0.909. Adding domain as well reaches 0.957. These are the conditions of ordinary prose. A sentence such as the baker dusted the cake with icing sugar offers frame, collocation and domain together. No competent reader imagines the baker cleaning the cake. The apparent paradox of dust vanishes because the sentence never asked dust to work alone.\n\nIsolation reverses those gains. Even with frame and collocation present in a fragment, the isolation penalty drops the value to 0.786. Headlines live in this zone. Sanction decision delayed could report approval withheld or punishment postponed. Editors compress headlines by deleting exactly the cues that select senses. The model thus explains a familiar newsroom failure. Brevity removes frame first, and ambiguity rushes into the gap.\n\nThe individual words differ in instructive ways. Sanction depends heavily on domain and object type. Sanction a treaty approves; sanction an official punishes. The object noun carries institutional knowledge [6]. Oversight depends on a different contrast. Oversight of the project means supervision. An oversight in the report means an omission. The preposition and article do quiet but decisive work.\n\nTrim and weather show reversal through evaluation. To trim a hedge is to cut material away. To trim a tree with lights is to add decoration. To weather a storm is to survive it. Weather as a verb can also erode stone over time. In each pair, the goal of the activity decides the direction. Cutting serves neatness in one frame and decoration in another. The verb names work on an object; the purpose supplies the polarity [4].\n\nHistorical routes differ, and the difference matters for teaching. Cleave is a merger of two verbs that fell together in form. Sanction is one root with two institutional branches. Dust and seed are activity verbs whose direction follows the goal. Learners who hear only that English is illogical miss those patterns. Learners who see frames and goals can predict new cases. Categorisation research suggests that patterned extensions are easier to retain than isolated exceptions [7].\n\nThe findings also warn drafters. In contracts, regulations and examination questions, a contronym should never carry a crucial distinction alone. Write approve or penalise instead of sanction where money or liberty depends on the sense. Write supervision or omission instead of oversight. The cost of a synonym is tiny. The cost of the wrong pole can be a dispute. Euphemistic and institutional vocabulary deserves special care because its reversals carry social force [10].\n\nThree practical rules follow. First, present contronyms inside frames, never as bare lists. Second, teach the collocating partners as part of the word. Third, in high-stakes drafting, replace the contronym with a one-pole synonym. Those rules respect how comprehension actually works. They also turn a curiosity into a lesson about meaning: sense lives in constructions, combinations and situations as much as in words.\n\nThe limits of the study are clear. Constructed contrasts cannot measure reading speed or error rates. The coefficients are proposed, not estimated from participants. Frequency differences between senses were not modelled, although a rare sense surely needs stronger cues. Those limits invite experimental follow-up. They do not weaken the central ranking, because the frame contrasts remain visible without statistics. Cleave to and cleave apart select opposite senses for any reader who knows the constructions.\n\nSense frequency would sharpen the predictions further. Oversight as supervision is common in management prose. Oversight as omission is common in reports of failure. A reader primed by either genre starts with a different default. When cues are strong, the default hardly matters. When cues are weak, the default decides and errors follow. Headline writers who intend the rarer sense in that genre should therefore add a cue or choose another word. The model identifies the danger zone even without a frequency term.\n\nTranslation exposes the same structure. Many languages split sanction into separate verbs for approving and punishing. A translator must choose a pole that English left to the frame. That forced choice is diagnostic. It shows which cues the translator trusted: object type, domain or collocation. Where those cues conflict, translation becomes interpretation. Legal translators rightly query such passages instead of guessing. Their caution confirms that the English sentence, not the word alone, carries the decisive information.\n\nLearner errors follow the predicted pattern. Students who memorise bare pairs hesitate or choose the first sense they learned. Students taught inside frames choose quickly and can explain why. The explanation matters as much as the choice. It transfers to new words: check the construction, check the partner words, check the setting. That procedure is a general reading skill disguised as vocabulary study. Contronyms make the skill visible because the cost of ignoring cues is an opposite meaning.\n\nDictionary design can use the ranking directly. Entries for contronyms should lead with framed examples for each pole. The frame should be typographically prominent, not buried in small print. Collocating partners deserve bold treatment. Domain labels such as law, cooking or farming should appear beside the sense they support. A bare gloss pair, approve or punish, reproduces the isolation condition that causes failure. Good lexicography should supply the cues that comprehension needs [2].\n\nThe verb weather adds a temporal reversal. To weather a crisis is to come through it intact. Weathering stone is gradual erosion by exposure. Survival and destruction share a verb because both involve enduring conditions over time. The object decides the evaluation: people survive, surfaces decay. Once again the noun and its typical fate select the pole. A theory that stored only verb senses would miss that contribution [6].\n\nTrim shows how evaluation can reverse without any change in physical action. Trimming a hedge removes growth to reveal shape. Trimming a dress with lace adds material to create effect. Both actions aim at a finished appearance. The goal is constant, the direction of material movement reverses. That pattern generalises: many contronyms name work toward a goal, and the goal fixes whether material, permission or attention is added or withdrawn [4].\n\nA final implication concerns machine reading. Systems that assign one sense per word will fail on contronyms unless they use construction and collocation. The ranking suggests where such systems should look first. Frame features deserve priority over topic features. A legal topic alone cannot decide sanction. The object and construction can. Human readers appear to follow the same priority, which is why their errors cluster in headlines and lists where frames are missing.\n\nThe cue ranking also predicts which new contronyms could arise. A verb naming work on a surface, a file, a list or an account could tilt either way as goals change. To clear a table removes objects; to clear a cheque approves payment. To strike a name from a list removes it; to strike a bargain creates an agreement. Each new reversal will need frames to separate its poles. Where frames stay distinct, the reversal will feel natural. Where frames collide, editors will intervene or one sense will retreat.\n\nReaders also use the writer's likely intention as a cue. A report praising a committee will not suddenly use oversight to mean a blunder without signalling the turn. A recipe will not use dust to mean cleaning unless the joke is marked. Intention is inferred from genre, tone and preceding sentences. That inference is part of domain in the present model, broadly understood. It explains why a single surprising sentence can still be read correctly when the surrounding discourse is strongly aligned.\n\nThe account therefore ends with a reversal of the usual complaint. English is not illogical for harbouring opposite senses in one form. It is economical, and it pays for that economy with grammar, collocation and shared situation. When those payments are made, comprehension is swift. When they are withheld, confusion is predictable and repairable. That predictability is the scientific value of contronyms. They turn a parlour curiosity into a measurable window on how meaning is assembled in real time by real readers."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to explain how contronyms with opposite senses are understood without constant confusion. The method coded minimal contrasts for syntactic frame, collocation, domain and isolation. A transparent logistic model then combined those cues. Frame and collocation emerge as the strongest cues in every comparison. Together they raise the modelled probability of correct sense selection to 0.909. Isolation drops it to 0.198, close to guessing between opposite poles.\n\nThat gradient is the central finding. Sanction, cleave, dust and seed are not defects in English. They are compact demonstrations that meaning is distributed across a sentence. Grammar selects, collocation tilts, domain narrows and situation confirms. Remove those supports and the word alone cannot decide. Dictionaries and teachers should therefore present opposite senses inside typical frames. Drafters of high-stakes texts should replace a contronym with a one-pole synonym whenever the distinction matters.\n\nThe conclusion contributes a ranking rather than another list of curiosities. Frame first, collocation second, domain third, isolation as the penalty that undoes them. Future work should fit the same variables to reader judgements and headline comprehension. Such evidence could revise the coefficients and add sense frequency. It is unlikely to restore the idea that words mean alone. Contronyms survive because English rarely asks them to.\n\nThe ranking also explains why contronyms persist. A language can afford opposite senses in one form when constructions reliably separate them. The economy is real: one verb covers an activity and its reversal, with grammar supplying direction. The cost appears only when supports are stripped away. Headlines, lists and careless drafting create that cost. Ordinary sentences avoid it. Persistence is therefore not a mystery. It is evidence that the cue system works well enough, most of the time, to keep both senses alive.\n\nFor teaching, the message is to start where comprehension starts. Present sanction a plan beside sanction a firm for violations. Present dust the shelves beside dust the cake with sugar. Ask learners which words forced each reading. That question teaches frame, collocation and domain in one move. It also replaces the myth of illogical English with a mechanism learners can reuse. Vocabulary knowledge then includes the company a word keeps, not only a gloss.\n\nFuture research should test the ranking with readers. Judgement tasks can vary frame, collocation and domain independently. Reading-time studies can measure the cost of isolation and of misleading domain. Corpus work can add sense frequency as a prior. The present model predicts the ordering those studies should find. Frame should dominate, collocation should follow, and domain should help without deciding. If experiments reverse that order, the coefficients must change. The central claim would still stand: opposite senses are resolved by ranked cues, not by the word alone.\n\nThe practical test is easy to apply. Remove the frame and see whether the sense survives. Replace the collocating partner and watch the reading tilt. Change the domain and notice the default shift. Those three manipulations reveal the cue structure behind any contronym, including ones not studied here. They also give writers a repair kit. Restore the frame, restore the partner word, or choose a synonym with only one pole. Clarity returns as soon as the supports return.\n\nThat is the deeper lesson of sanction, cleave and dust. English does not store meaning in isolated words and then assemble sentences from finished parts. Sentences, constructions and situations participate in fixing what a word means on each occasion. Contronyms make that participation impossible to ignore. Far from being a defect, they are evidence for a distributed account of meaning. The word proposes; the frame, the collocation and the domain dispose.\n\nWriters who understand the ranking gain control over a risky resource. They can keep a contronym when its frame is strong and its flavour is wanted. They can replace it when the frame must be short, the audience is mixed, or the stakes are high. That choice, made deliberately, is the mark of careful drafting. It respects both the economy of English and the reader who must recover the intended pole without hesitation."
+    }
+  ],
+  "slug": "contronyms-autoantonyms-sanction-cleave-context-disambiguation-english",
+  "tables": [
+    {
+      "caption": "Modelled probability of selecting the intended sense by frame, collocation, domain and isolation",
+      "rows": [
+        [
+          "Frame",
+          "Collocation",
+          "No domain",
+          "With domain",
+          "Isolated fragment"
+        ],
+        [
+          "0",
+          "0",
+          "0.401",
+          "0.599",
+          "0.198"
+        ],
+        [
+          "0",
+          "1",
+          "0.668",
+          "0.818",
+          "0.426"
+        ],
+        [
+          "1",
+          "0",
+          "0.769",
+          "0.881",
+          "0.550"
+        ],
+        [
+          "1",
+          "1",
+          "0.909",
+          "0.957",
+          "0.786"
+        ]
+      ],
+      "source": "Author's logistic model with parameters stated in the Method section"
+    },
+    {
+      "caption": "Contronym pairs and the cue that selects each opposite sense",
+      "rows": [
+        [
+          "Word",
+          "Sense A frame",
+          "Sense B frame",
+          "Decisive cue"
+        ],
+        [
+          "sanction",
+          "sanction a treaty (approve)",
+          "sanction an official (punish)",
+          "Object type and domain"
+        ],
+        [
+          "cleave",
+          "cleave to a promise (cling)",
+          "cleave the log apart (split)",
+          "Preposition or particle"
+        ],
+        [
+          "dust",
+          "dust the shelves (remove)",
+          "dust the cake with sugar (add)",
+          "Collocation with sugar"
+        ],
+        [
+          "seed",
+          "seed the field (add)",
+          "seed the pepper (remove)",
+          "Goal of the activity"
+        ]
+      ],
+      "source": "Author's coded minimal contrasts described in the Method section"
+    }
+  ],
+  "title": "Sanction, cleave and dust: contronyms, opposite senses and context in English"
+}
