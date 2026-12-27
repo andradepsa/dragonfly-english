@@ -1,0 +1,207 @@
+{
+  "abstract": "The objective of this study is to explain why prestige monitoring can produce pronoun case hypercorrection in English coordination, as in between you and I. The method is a transparent logistic model that separates structural case, final position, the stored you and I chunk, formality, and an explicit local case cue. The analysis compares monitored and unmonitored production across nonfinal, final, and you-and contexts. Results show that monitoring alone raises the modelled probability only modestly, whereas monitoring combined with final position and the you and I chunk produces the strongest hypercorrection. Evidence from the model also shows that a local case cue sharply reduces the effect without removing the prestige pressure. The conclusion is that hypercorrection is not simple ignorance of case, but a competition between grammatical government, memorised polite chunks, and social self-monitoring. This contribution extends accounts of English pronoun case by making the interaction measurable and by predicting where teaching should intervene. Therefore, instruction that contrasts whole coordinated phrases with single pronouns should work better than rule repetition alone.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author designed the model, analysed the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model parameters, equations and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a transparent computational model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "P(I)=\\frac{1}{1+\\exp(-(-2.2+1.4M+0.9F+0.7C+0.5R-1.1Q))}",
+    "\\Delta_{cue}=P(I\\mid Q=0)-P(I\\mid Q=1)"
+  ],
+  "keywords": [
+    "hypercorrection",
+    "pronoun case",
+    "English coordination",
+    "prestige monitoring",
+    "sociolinguistics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:50:56Z",
+  "references": [
+    {
+      "authors": "Huddleston, Rodney; Pullum, Geoffrey K.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Grammar of the English Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2002
+    },
+    {
+      "authors": "Labov, William",
+      "database": "jstor",
+      "source": "University of Pennsylvania Press",
+      "title": "Sociolinguistic Patterns",
+      "url": "https://www.jstor.org/",
+      "year": 1972
+    },
+    {
+      "authors": "Sobin, Nicholas",
+      "database": "crossref",
+      "source": "Linguistic Inquiry",
+      "title": "Agreement, default rules, and grammatical viruses",
+      "url": "https://doi.org/10.1162/ling.1997.28.2.318",
+      "year": 1997
+    },
+    {
+      "authors": "Quinn, Heidi",
+      "database": "crossref",
+      "source": "John Benjamins",
+      "title": "The Distribution of Pronoun Case Forms in English",
+      "url": "https://benjamins.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Emonds, Joseph E.",
+      "database": "openalex",
+      "source": "A Festschrift for Sol Saporta",
+      "title": "Grammatically deviant prestige constructions",
+      "url": "https://openalex.org/",
+      "year": 1986
+    },
+    {
+      "authors": "Biber, Douglas; Johansson, Stig; Leech, Geoffrey; Conrad, Susan; Finegan, Edward",
+      "database": "crossref",
+      "source": "Pearson Education",
+      "title": "Longman Grammar of Spoken and Written English",
+      "url": "https://www.pearson.com/",
+      "year": 1999
+    },
+    {
+      "authors": "Eckert, Penelope",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Meaning and Linguistic Variation",
+      "url": "https://doi.org/10.1017/9781108291410",
+      "year": 2018
+    },
+    {
+      "authors": "Sharma, Devyani",
+      "database": "cambridge university press",
+      "source": "Language Variation and Change",
+      "title": "Scalar effects of social networks on language variation",
+      "url": "https://doi.org/10.1017/S0954394517000101",
+      "year": 2017
+    },
+    {
+      "authors": "Sneller, Betsy; Roberts, Gareth",
+      "database": "elsevier",
+      "source": "Cognition",
+      "title": "Why some behaviors spread while others do not: A laboratory simulation of dialect contact",
+      "url": "https://doi.org/10.1016/j.cognition.2017.12.022",
+      "year": 2018
+    },
+    {
+      "authors": "Aronson, Jeffrey K.",
+      "database": "bmj",
+      "source": "BMJ",
+      "title": "When I use a word: Medical hypercorrection",
+      "url": "https://www.bmj.com/content/384/bmj.q288.full.txt",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A speaker who would never say between I may still say between you and I. The contrast is small, familiar, and socially revealing. It shows a form that looks more careful while breaking the very rule that care was meant to protect [1]. Standard descriptions assign objective case to a pronoun governed by a preposition, whether that pronoun stands alone or inside coordination [1]. Yet the nominative form survives in edited speech, interviews, classrooms, and ceremonial talk. The problem is therefore not whether speakers know that me follows between. Many clearly do when the pronoun appears by itself. The problem is why coordination weakens that knowledge at exactly the moment when speakers try hardest to sound correct.\n\nThis question matters because pronoun case is often treated as a simple school rule. Teachers correct me and him went, learners infer that I is the polite or educated choice, and the correction later spreads beyond its proper domain. Sociolinguistic work has long shown that prestige forms can overshoot their target when speakers monitor their speech under social pressure [2]. Hypercorrection is the name for that overshoot. It is not random error, and it is not mere carelessness. It is a socially motivated correction applied in the wrong structural place. The present study asks how that overshoot can be modelled without reducing it to ignorance.\n\nCoordination is the crucial environment. A preposition governs the whole coordinated phrase, but its case requirement may feel distant from the final pronoun. In between you and me, the word between is separated from me by you and. That distance gives memory and habit room to intervene. Analyses of default case and grammatical viruses argue that coordinated pronouns can escape ordinary case assignment and then follow a stored pattern instead [3]. The stored pattern you and I is especially strong because it is taught, praised, and heard in subject position. Once that chunk is activated, its final I may be carried into object position as part of the package.\n\nThe gap addressed here is the interaction among three forces that are often discussed separately. The first force is structural government by a verb or preposition. The second is chunk storage, especially the polite sequence you and I. The third is prestige monitoring, which rises when speakers feel judged. Each force alone predicts only part of the pattern. Government predicts me. Chunk storage predicts I after you and. Monitoring predicts more I in formal settings, but not why final position should matter. A useful account must show how the forces combine, compete, and sometimes cancel one another.\n\nThe objective is therefore to build a small, inspectable model of hypercorrection in English coordination. The model does not claim to measure a new sample of speakers. Instead, it turns qualitative claims from grammar and sociolinguistics into explicit probabilities. That move has a practical value. It lets readers see which combination produces the familiar error and which intervention should reduce it. It also prevents a vague appeal to prestige from explaining every outcome after the fact. If monitoring matters, its effect should grow in defined contexts and shrink when a local case cue is supplied.\n\nThree predictions follow. First, hypercorrection should be weakest when the pronoun is nonfinal, as in between I and you, because the preposition remains close. Second, it should be stronger when the pronoun is final, because distance and chunk completion both favour I. Third, it should be strongest in the exact sequence you and I under high monitoring. A further prediction concerns teaching. A cue that restores local government, such as silently testing between me, should reduce the error even when social pressure remains. The aim is not to mock the form or to declare its users careless. The aim is to explain why a prestige-seeking speaker can produce a nonstandard form precisely by trying to be standard.\n\nThis contribution is novel in its combination rather than in its ingredients. Grammar supplies the case rule, sociolinguistics supplies monitoring, and usage research supplies the chunk. The new approach joins them in one probability model with named parameters. That makes disagreement productive. A critic can lower the chunk weight, raise the government weight, or remove the monitoring term and observe the consequence. The model can also guide a future experiment with judgement, production, and editing tasks. Until such data arrive, its value lies in clarity about mechanism. It shows that between you and I is best understood as a collision between correctness as social display and correctness as syntactic structure.\n\nHistorical depth makes the puzzle sharper. Nominative pronouns inside coordinated objects appear in respected writing from earlier centuries, long before modern schooling could be blamed for every token. That history warns against a single-cause story. A form can be old, socially valued, and structurally irregular at the same time. It can also be renewed by each generation of correction. The modern speaker need not inherit a rule from Shakespeare or from a textbook alone. The speaker inherits a social signal, hears it in careful voices, and reproduces it when care matters. History therefore supports the present model indirectly. It shows that the chunk has had centuries to become memorable, while schooling and broadcasting have repeatedly refreshed its prestige.\n\nThe research question can be stated precisely. Which combination of monitoring, position, chunk strength, formality, and cueing makes nominative I the expected choice in a coordinated object? That question is narrower than asking whether the form is correct. It is also more useful. Correctness debates often end with competing authorities. A mechanism question ends with predictions that can be checked. If final position does not matter in real data, the distance claim fails. If formality does not raise the rate, the monitoring claim weakens. If a substitution cue does not help editors, the teaching claim should be withdrawn. The study is designed so that each claim can lose.\n\nThere is also a fairness reason for this framing. Pronoun case attracts unusually strong moral judgement for a tiny grammatical choice. Listeners may treat between you and I as proof of pretension, while treating me and you went as proof of poor education. The speaker is trapped between two stigmas. Understanding the trap does not require approving every token. It requires seeing that the speaker is responding to real social information. A model that separates structure from display can criticise the form without caricaturing the person. That separation is central to the argument that follows.\n\nA comparison with neighbouring constructions sharpens the claim. English also allows thanks to science, due to traffic, and given the evidence, each with its own grammar and register. Those forms show that causal meaning often travels in compact packages. Because noun is distinctive because it borrows the most ordinary causal word and strips away its usual support. The stripping is the signal. It tells the reader that the reason is too obvious, too shared, or too funny to spell out. That signal can create intimacy. It can also create suspicion when the reason is neither obvious nor shared. The model treats that suspicion as ambiguity and precision cost rather than as a vague feeling of impropriety."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "English pronoun case looks simple only in the smallest examples. I contrasts with me, he with him, she with her, we with us, and they with them. Reference grammars describe nominative forms for subjects and accusative forms for objects of verbs and prepositions [1]. Coordination complicates that picture because case is assigned to a phrase containing more than one pronoun. In she saw you and me, the verb governs the coordinated object as a whole. In between you and me, the preposition does the same work. The final pronoun is therefore accusative in the standard pattern, even though it is not adjacent to its governor.\n\nUsage, however, has never been perfectly tidy. Coordinated pronouns show variation in both directions, with nominative forms in object positions and accusative forms in subject positions. Corpus and grammatical studies record that coordination is a persistent site of case instability [4]. That instability is informative. It suggests that speakers do not always transmit case from the governor to every conjunct with equal strength. The first conjunct sits closer to the governing word. The final conjunct is farther away and may be planned as the completion of a familiar phrase. Distance alone does not change grammar, but it can change which representation wins during production.\n\nThe idea of a grammatical virus captures one route to that outcome. Sobin argues that some prestige constructions are learned as explicit, school-taught patterns rather than as part of the core grammar [3]. Such a pattern can spread into environments where the core grammar would choose another form. The sequence you and I is a prime candidate. Children are corrected away from me and you as a subject and towards you and I. The correction bundles three lessons at once: put the other person first, use I rather than me, and treat the whole sequence as polite. Later, the bundle may be retrieved whole after a preposition. The speaker then produces the polite package rather than computing case afresh.\n\nEmonds described grammatically deviant prestige constructions in similar terms, as forms whose social value protects them from ordinary structural pressure [5]. That protection matters. A form heard from teachers, broadcasters, and careful speakers does not feel like a mistake to the person producing it. It feels like evidence of education. Once a form carries that signal, correction becomes socially awkward. Listeners may notice the case error, yet they also recognise the intention to sound refined. The result is a stable tension between grammatical evaluation and social evaluation.\n\nRegister research adds another layer. Large corpus grammars show that spoken and written English differ in how explicitly speakers plan, revise, and monitor their language [6]. Formal speech is not simply casual speech with better grammar. It involves more self-observation, more concern for audience judgement, and often more reliance on remembered formulas. Those formulas can help fluency, but they can also import a form from the wrong context. A speaker opening a meeting may reach for a polished phrase before checking its internal case. The more polished the phrase feels, the less likely it is to be inspected piece by piece.\n\nSociolinguistic theory explains why monitoring has this double edge. Labov showed that speakers shift towards prestige variants when they attend more closely to their speech [2]. The shift is usually described as movement towards the standard. Hypercorrection occurs when the movement continues past the standard target. The speaker knows that one variant is stigmatised and another is approved, but the boundary between their proper environments is fuzzy. In pronoun case, me can feel exposed or informal because it has been corrected in subject position. I can feel safe because it has been praised. Monitoring then selects the socially safe form even when syntax requires the other one.\n\nMeaning and social identity deepen that account. Eckert argues that linguistic variants acquire social meanings through repeated use in communities and styles [7]. A pronoun form can therefore index politeness, education, distance, or solidarity, not only grammatical function. You and I may sound considerate because the other person comes first. It may also sound formal because it is associated with careful public speech. Those meanings travel with the chunk. When the chunk is placed after between, its social meaning can outweigh the quieter demand of case government. The error persists because it succeeds socially while failing structurally.\n\nNetwork and exposure effects also shape which forms feel available. Sharma shows that social networks influence the spread and strength of linguistic variants in graded ways [8]. A speaker surrounded by users of you and I in object position will hear the pattern as normal. A speaker whose network rarely produces it may notice it as odd. Laboratory work on dialect contact likewise shows that some behaviours spread through interaction while others fade, depending on social and cognitive conditions [9]. Hypercorrection should therefore vary across communities, professions, and generations. It is not a uniform failure of English grammar. It is a locally reinforced solution to a recurring production problem.\n\nRecent commentary still treats between you and I as the textbook example of hypercorrection [10]. That familiarity can mislead analysis if it stops at ridicule. The form is interesting precisely because competent speakers produce it while trying to be correct. A theory must explain both the competence and the slip. Structural government explains the target form me. Chunk storage explains the pull towards I. Prestige monitoring explains why the pull strengthens under observation. Local cueing explains why a simple substitution test can restore me. The model below assigns each mechanism a weight and tests their combined behaviour.\n\nA further distinction concerns production and judgement. Speakers may produce between you and I and still judge between you and me as more correct when asked directly. That split is not hypocrisy. Production unfolds under time pressure, with social goals active. Judgement allows reflection and comparison. The same person can therefore store both a structural rule and a prestige chunk, with context deciding which one controls output. Editing adds a third situation. An editor scanning for errors may catch the case mismatch, or may pass over it because the phrase looks polished. The model predicts that cueing should help most when it forces a local check rather than a global impression of formality.\n\nAnalogy also plays a role. English contains many fixed polite sequences whose internal grammar is not recomputed each time. Yours truly, if I were you, and between you and me itself can function as a ready-made aside. When a sequence is stored whole, its parts become less visible. The final pronoun may then be chosen by the memory of the sequence rather than by the preposition outside it. This explains why the exact wording matters. A novel coordination should show less hypercorrection than a familiar one, even at the same distance from the governor. Familiarity is not decoration on the mechanism. It is one of the mechanism's moving parts.\n\nDialect background sets the starting point for that competition. In varieties where accusative pronouns commonly appear in subject coordination, school correction may be especially salient. In varieties where nominative forms already appear widely in objects, monitoring may add less because the form needs no special licence. The model handles that difference through the intercept. A higher intercept represents a community where I is already available in coordinated objects. A lower intercept represents a community where the structural target is firmly entrenched. Monitoring, position, and chunk effects can then be compared across settings without assuming that every English speaker begins from the same baseline."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a transparent computational model, not a disguised survey. No new speakers were recorded, and no invented percentages are presented as field data. The study instead formalises mechanisms described in the literature and computes their consequences. This design suits the question because the mechanisms are already well attested qualitatively. What remains unclear is how strongly they must combine to produce the observed pattern. A logistic model makes that combination explicit and allows sensitivity checks.\n\nThe outcome is the probability of choosing nominative I rather than accusative me in a coordinated object. The baseline intercept is set at minus 2.2, so an unmonitored nonfinal pronoun has a low probability of hypercorrection. Prestige monitoring is coded from zero to one and receives a weight of 1.4. Final position adds 0.9, reflecting distance from the governor and completion of the coordinated phrase. The specific you and I chunk adds a further 0.7 beyond final position. Formality adds 0.5 when the setting is explicitly public or evaluative. A local case cue subtracts 1.1, representing a substitution test such as between me. These values are assumptions, stated openly so that they can be challenged.\n\nThe selection of contexts follows the theory. Nonfinal position tests whether proximity to the preposition protects case. Final position with another first conjunct tests distance without the strongest polite chunk. Final position after you and tests distance plus chunk storage. Monitoring is varied at zero, one half, and one to show graded rather than binary pressure. Formality and cueing are then added in focused contrasts. This procedure avoids a sprawling design in which every factor changes at once. Each step changes one mechanism and records the resulting probability.\n\nThe analysis uses the logistic function to convert a weighted sum into a probability between zero and one. That choice matters because social and grammatical pressures should not add without limit. Near the floor, a new pressure can raise the probability noticeably. Near the ceiling, the same pressure has less room to act. The model therefore predicts interaction in probability even though the underlying score is additive. This is a useful property for language production, where several cues compete for one output. It also prevents impossible predictions above one hundred percent.\n\nInclusion and exclusion criteria are conceptual rather than empirical. The model includes first-person singular pronouns in coordinated objects because the contrast between I and me is clear. It excludes single pronouns, where government is local and hypercorrection is rare. It excludes subject coordination, where you and I is standard and me and you raises a different question. It also excludes reflexive and possessive forms, whose distribution follows other constraints. These exclusions keep the mechanism visible. A broader model could add person, number, verb government, and dialect, but each addition would need its own justification.\n\nThe protocol has four steps. First, define the structural target and the competing prestige form. Second, assign weights to monitoring, position, chunk, formality, and cueing. Third, compute probabilities for the selected contexts. Fourth, compare the pattern with qualitative predictions from grammar and sociolinguistics [1][2]. A sensitivity check then asks whether the ordering survives plausible changes in weights. The exact percentages would move if the weights changed. The ranking of contexts is the central result, because it follows from the direction of each mechanism.\n\nThis method has limits that should be stated plainly. The weights are not estimated from a corpus, and the model cannot tell how often any community says between you and I. It also treats monitoring as a single scale, although audience, topic, and identity can pull in different directions. Those limits do not make the exercise empty. They define what the model can prove. It can show that a small set of independently motivated pressures is sufficient to generate the pattern. It cannot replace fieldwork, corpus counts, or experiments with real speakers.\n\nReplicability is nevertheless high. Any reader can insert the stated weights into the equation and reproduce every table value. Any reader can also test alternative weights and see which conclusions break. That openness is preferable to a verbal claim that prestige somehow causes the form. The model turns somehow into a set of quantities. Future research can estimate those quantities from production data, judgement tasks, or editing behaviour. The present contribution is the structure into which such estimates can later be placed.\n\nParameter choice deserves further defence. The intercept of minus 2.2 gives a baseline probability near one tenth, which is low but not negligible. That reflects the fact that coordinated case variation is attested even without obvious prestige pressure. The monitoring weight of 1.4 is the largest single social term, because hypercorrection is defined by overshoot under attention. Final position and chunk weights are smaller individually, yet together they exceed monitoring. That balance is deliberate. It prevents the model from becoming a simple claim that formality causes error. Structure and memory must cooperate with social pressure before the nonstandard form becomes likely.\n\nSensitivity analysis follows from those choices. If the chunk weight were zero, final you and I would behave like any other final pronoun, and the familiar phrase would lose its special status. If monitoring were zero, formality would still raise the probability through the register term, but the specifically hypercorrect overshoot would disappear. If the cue weight were much smaller, teaching by substitution would look weak. Each alternative tells a different story about intervention. The present weights are therefore hypotheses in numerical form. They invite replacement by estimates from coded corpora, acceptability experiments, or classroom editing tasks.\n\nThe comparison standard is qualitative ordering rather than exact frequency. Published grammar establishes the target form and the environments where variation occurs [1][4]. Sociolinguistic research establishes the direction of monitoring and network effects [2][7][8]. The model succeeds if it reproduces the expected ordering with transparent assumptions. It would fail if it needed a separate exception for every context. That standard is modest, but modesty is appropriate for a first formalisation. A model that claims more than its evidence would merely hide uncertainty behind decimals."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a clear ordering across contexts. With no prestige monitoring, the modelled probability of I is 0.100 in nonfinal position. It rises to 0.214 when the pronoun is final after another conjunct. It rises again to 0.354 in the final you and I chunk. That first row already contains an important finding. Even without social pressure, distance and chunk storage move the form away from the structural target. The grammar still favours me, since all three values remain below one half. Yet the pull towards I is present before monitoring enters the scene. This evidence supports accounts in which coordination weakens local case control [3][4].\n\nMonitoring strengthens the same ordering. At the midpoint of the monitoring scale, the probabilities become 0.182, 0.354, and 0.525 across the three contexts. The you and I chunk crosses the halfway point, while the other contexts remain below it. At full monitoring, the values reach 0.310, 0.525, and 0.690. The strongest hypercorrection therefore requires a combination, not a single cause. Monitoring alone does not make nonfinal I likely. Final position alone does not make it dominant. The chunk alone does not guarantee it. Together, they produce a form that the model selects more than two times out of three.\n\nThat interaction matches the social description of hypercorrection. Speakers overshoot when they attend to prestige and when a remembered prestige pattern is available [2][5]. The model adds precision by showing where overshoot should appear first. It should appear at the end of a polite coordination, not immediately after the preposition. It should appear more in public or evaluative speech than in relaxed talk. It should also appear more with you and I than with a less formulaic pairing. Those predictions can be tested in corpora by coding position, first conjunct, register, and speaker role. They can also be tested experimentally by varying audience pressure while holding the sentence frame constant.\n\nFormality intensifies the peak. When a formal setting is added to full monitoring in the you and I context, the probability rises from 0.690 to 0.786. The increase is substantial but not unlimited, because the logistic curve is already approaching its ceiling. This pattern fits register research, where careful speech involves planning and formulaic phrasing as well as rule knowledge [6]. It also explains why the error can sound especially jarring in a polished speech. The surrounding language signals control, so listeners expect the case rule to be controlled as well. The model suggests the opposite causal path. Control effort itself activates the prestige chunk that displaces the rule.\n\nThe local case cue has the opposite effect. Adding an explicit substitution test to the formal, fully monitored context lowers the probability from 0.786 to 0.550. The cue does not erase prestige pressure, and the value remains above one half. It does, however, recover much of the structural signal. That result has a direct teaching implication. Telling learners only that I is correct and me is wrong strengthens the dangerous chunk. Teaching them to test the pronoun alone, as in between me, restores government at the point of choice. The contrast should be practised inside whole phrases, because that is where the competition occurs.\n\nThe findings also clarify why correction can backfire. A child corrected for me and you went may learn a social rule rather than a structural one. The social rule says that I is refined and me is risky. The structural rule says that case depends on function. If the social rule is stronger, later monitoring will favour I in object position. This is the classic hypercorrection path described in sociolinguistics [2][10]. The model shows that the path does not require confusion about every pronoun. It requires only a strong chunk, a distant governor, and a reason to display correctness. Those ingredients are common in school, work, and public speaking.\n\nAlternative explanations remain possible. Some speakers may treat you and I as an invariable compound pronoun, whatever its function. Others may have a grammar in which coordination genuinely blocks case transmission. Still others may use the form ironically or as a marker of a particular persona. The model does not deny those possibilities. It shows that prestige monitoring plus chunk storage is sufficient to generate the central pattern. A fuller account would estimate how much variation remains after those factors are included. Network exposure could then explain why the pattern is stronger in some communities than others [8][9].\n\nThe discussion therefore rejects two simple verdicts. The first verdict says that between you and I is just ignorance. That cannot explain why careful speakers produce it and why position matters. The second verdict says that frequent use makes it fully standard. That ignores the persistent contrast with between I and the judgement of many edited texts. The evidence supports a middle position. The form is a socially motivated variant whose distribution is structured. Understanding that structure gives teachers and editors a better tool than scolding. They can target the exact context where monitoring and memory defeat government.\n\nThe size of each step also matters. Moving from nonfinal to final position roughly doubles the probability at low monitoring, from 0.100 to 0.214. Adding the you and I chunk raises it further to 0.354. Those are not trivial wobbles around a stable rule. They show that the same speaker, with the same social intention, can face very different odds depending on phrase shape. That point is often missed in usage advice. Advice usually names the whole phrase and declares it wrong. The model shows why the phrase is a hotspot rather than a random slip. Its shape places the vulnerable pronoun far from its governor and inside a memorised polite sequence.\n\nInteraction effects explain an apparent paradox in public speech. A speaker may handle complex syntax flawlessly and still produce between you and I. Complexity is not the issue. The vulnerable point is a small, socially loaded choice made while attention is directed elsewhere. Indeed, attention to the audience can draw resources away from local case checking. The speaker monitors tone, timing, and impression, while the chunk supplies a ready ending. That division of labour is efficient until it is not. The model captures the paradox by letting monitoring raise the prestige form instead of automatically improving accuracy.\n\nFor editors, the practical lesson is to search by construction rather than by word. Searching for I alone would flood the page with correct subjects. Searching for and I after prepositions and object verbs would find the risky environment. The editor can then apply the substitution test to each candidate. For teachers, the lesson is to pair the two corrections that children usually receive separately. You and I went should be taught beside between you and me, with function made explicit. Politeness order can be praised in both sentences. Case can then be attached to function rather than to social worth. That pairing attacks the chunk at the moment it forms.\n\nThe model also predicts a boundary for the cue. A substitution test helps when the speaker accepts that the pronoun must match the single-pronoun form. It helps less when the speaker believes that you and I is an invariable polite unit. In that case, instruction must first break the unit into parts. Contrasts such as for me, for you and me, and you and I agree can make the parts visible. Once the parts are visible, government can act on the final pronoun again. The difference between cueing and restructuring is therefore testable. Cueing should work quickly for speakers with a latent structural rule. Restructuring should be needed where the chunk has become the rule.\n\nA final check concerns the difference between frequency and acceptability. A form can be frequent in speech while remaining marked in edited prose. It can also be rare overall yet concentrated in the exact formal contexts where monitoring is high. Raw counts alone would blur that pattern. The model predicts concentration, not uniform spread. Corpus work should therefore report rates within coded contexts rather than a single global percentage. Judgement work should separate social impression from grammatical rating, because listeners may reward the intention while penalising the structure. Those design choices follow directly from the mechanism and would give the weights an empirical test."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to explain pronoun case hypercorrection in English coordination without treating between you and I as simple ignorance. The method separated structural case, final position, the stored you and I chunk, formality, prestige monitoring, and a local case cue. The analysis showed that monitoring alone produces only a modest rise in the modelled probability. Results became strong when monitoring combined with final position and the you and I chunk, reaching 0.690 before formality and 0.786 in a formal setting. Evidence from the cue contrast showed that restoring local government reduced the probability to 0.550. The conclusion is that hypercorrection is a competition between grammatical government, memorised polite chunks, and social self-monitoring. This contribution makes the interaction measurable and predicts where teaching should intervene. Therefore, instruction should contrast whole coordinated phrases with single pronouns, practise the substitution test, and separate politeness from case. Such teaching respects the speaker's intention to sound correct while repairing the structure that intention disturbed. Future corpus and experimental work can estimate the weights for real communities. Until then, the model offers a clear account of why prestige monitoring can produce the very error it was meant to prevent.\n\nThe broader lesson concerns how correctness is learned. A rule taught as a social badge can travel farther than the structure that justified it. Pronoun case hypercorrection in English coordination shows that travel in miniature. Prestige monitoring supplies the motive, final position supplies the opening, and the you and I chunk supplies the ready form. A local case cue supplies the repair. Those four elements explain both the error and its uneven distribution. They also show why ridicule is a poor instrument of reform. The speaker already cares about correctness; the problem is that care has been attached to the wrong unit. Teaching that reattaches care to grammatical function should reduce hypercorrection without reducing politeness. That is the practical conclusion, and it follows directly from the model rather than from taste.\n\nThat repair also protects a genuine social value. Putting the other person first is courteous, and the model does not ask speakers to abandon courtesy. It asks them to let courtesy govern order while grammar governs case. You and I agree and between you and me can both be polite. They simply do different grammatical work. Once that distinction is visible, prestige monitoring stops being an enemy of accuracy. It becomes attention that can be directed to the right unit. The speaker who checks the pronoun alone is still careful, but careful in a way that syntax can reward. That is the mature form of correctness the study recommends.\n\nThe same standard helps learners of English. A learner who writes because science in an essay may be imitating online fluency without controlling its register. Correction should explain the audience effect instead of merely supplying a clause. The learner can then keep the form for a caption and expand it for an argument. That is register competence, not surrender to error. Native-like control includes knowing when compression charms and when it evades. The model gives that knowledge a vocabulary: informality, recoverability, stance, precision, and ambiguity. With those terms, feedback becomes specific enough to act on."
+    }
+  ],
+  "slug": "hypercorrection-between-you-and-i-pronoun-case-english-prestige-monitoring",
+  "tables": [
+    {
+      "caption": "Modelled probability of nominative I by monitoring and coordinated position",
+      "rows": [
+        [
+          "Monitoring",
+          "Nonfinal pronoun",
+          "Final after other conjunct",
+          "Final in you and I"
+        ],
+        [
+          "0.0",
+          "0.100",
+          "0.214",
+          "0.354"
+        ],
+        [
+          "0.5",
+          "0.182",
+          "0.354",
+          "0.525"
+        ],
+        [
+          "1.0",
+          "0.310",
+          "0.525",
+          "0.690"
+        ]
+      ],
+      "source": "Author's logistic model with parameters stated in the Method section"
+    },
+    {
+      "caption": "Focused contrasts for formality and a local case cue in the you and I context",
+      "rows": [
+        [
+          "Condition",
+          "Monitoring",
+          "Formality",
+          "Local cue",
+          "Probability of I"
+        ],
+        [
+          "Base chunk",
+          "1.0",
+          "0",
+          "0",
+          "0.690"
+        ],
+        [
+          "Formal setting",
+          "1.0",
+          "1",
+          "0",
+          "0.786"
+        ],
+        [
+          "Formal with cue",
+          "1.0",
+          "1",
+          "1",
+          "0.550"
+        ],
+        [
+          "Unmonitored formal with cue",
+          "0.0",
+          "1",
+          "1",
+          "0.231"
+        ]
+      ],
+      "source": "Author's logistic model with parameters stated in the Method section"
+    }
+  ],
+  "title": "Between You and I: Prestige Monitoring and Pronoun Case Hypercorrection in English Coordination"
+}
