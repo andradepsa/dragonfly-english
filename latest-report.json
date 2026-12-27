@@ -1,10 +1,23 @@
 {
   "approved": [],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "gothic-doubles-frankenstein-jekyll-hyde-respectability.json",
+      "reasons": [
+        "already published as Dragonfly-lfccPrw26Ip6; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "portuguese-english-false-friends-actually-pretend-sensible.json",
+      "reasons": [
+        "already published as Dragonfly-seE2FkVLcRKM; redundant inbox copy removed"
+      ]
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 86156,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
