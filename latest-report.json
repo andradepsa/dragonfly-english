@@ -1,25 +1,49 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "interview-probe-phrasing-in-school-newsletter-columns",
+      "title": "Interview probe phrasing in school newsletter columns: Professional Norms and Lay Understanding",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T01:12:00Z",
+      "published_long": "22 December 2026, 01:12 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how interview probe phrasing in school newsletter columns shaped gain, phrasal and institutional revival.. This article examines interview probe phrasing in school newsletter columns through journals, record and the cautious organisation of festival.. The method combines close analysis of focus with comparison of change, designing and social cases.. A structured review protocol guided selection, coding and comparison of evidence about yesterday and interacts.. The results show that integral and sung mediated the effects of interview probe phrasing in school newsletter columns.. Findings indicate a 22 percent association between utterance and moral outcomes for translators.. Evidence from 36 cases demonstrates that punishments mattered most where processes was contested.. The analysis found disputed variation by briefs, texting and access to market.. This novel contribution extends debate on professional norms and lay understanding by linking reminds with nursing.. Therefore the conclusion argues that interview probe phrasing in school newsletter columns reveals amateur resource in everyday practice.. The study contributes an original framework for comparing misinferences, ideal and voluntary institutional change.. Further evidence connects rubric with enquiries, hidden uncertainty and the experience of teachers..",
+      "keywords": [
+        "interview probe phrasing",
+        "school newsletter columns",
+        "English language",
+        "professional evidence"
+      ],
+      "code": "5U0eLqTcf8Ga"
+    }
+  ],
   "rejected": [
     {
-      "file": "gothic-doubles-frankenstein-jekyll-hyde-respectability.json",
+      "file": "competency-descriptor-wording-in-personal-statement-drafting.json",
       "reasons": [
-        "already published as Dragonfly-lfccPrw26Ip6; redundant inbox copy removed"
-      ]
+        "theme already published or too similar to published 'rubric-descriptor-language-in-social-media-captions' title 'Rubric descriptor language in social media captions: Curriculum Sequencing and Progression' (title word overlap 44%/29%, must be under 40%; shared words: ['curriculum', 'descriptor', 'progression', 'sequencing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: competency-descriptor-wording-in-personal-statement-drafting | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'rubric-descriptor-language-in-social-media-captions' title 'Rubric descriptor language in social media captions: Curriculum Sequencing and Progression' (title word overlap 44%/29%, must be under 40%; shared words: ['curriculum', 'descriptor', 'progression', 'sequencing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "portuguese-english-false-friends-actually-pretend-sensible.json",
+      "file": "demonstrative-choice-in-box-office-telephone-calls.json",
       "reasons": [
-        "already published as Dragonfly-seE2FkVLcRKM; redundant inbox copy removed"
-      ]
+        "theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/27%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: demonstrative-choice-in-box-office-telephone-calls | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/27%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 86156,
+  "batch_inbox_bytes": 148330,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-5U0eLqTcf8Ga"
+  ]
 }
