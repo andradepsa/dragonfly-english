@@ -1,0 +1,214 @@
+{
+  "abstract": "The objective of this study is to explain when English speakers split an infinitive, placing an adverb between to and the verb, and when that placement is clearer than every alternative. The split infinitive is often treated as a simple error, yet examples such as to boldly go, to really understand and to more than double differ sharply in meaning and acceptability. The method combines a coded set of constructed minimal contrasts with a transparent logistic model of placement choice. Four pressures are separated: ambiguity if the adverb moves, negation or degree scope, the weight of the adverb phrase, and formality of register. The results show that scope dominates taste. When movement creates ambiguity and the adverb carries negation or degree, the modelled probability of a clear split rises above 0.83. When neither pressure is present, it falls to 0.25 or below in formal prose. The conclusion is that the split infinitive is a scope device first and a style question second. Editors should therefore test movement, meaning and rhythm before applying any blanket ban.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, coded the contrasts, built the model, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All contrasts, variables and model parameters are stated in the Method section and tabulated in the article.",
+    "ethics": "No human-subject data were collected; this study analyses constructed grammatical contrasts.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "English",
+  "equations": [
+    "P(\\mathrm{split})=\\frac{1}{1+\\exp(-(-1.1+1.5A+1.2N+0.7W-0.6R))}",
+    "\\Delta_{\\mathrm{scope}}=P(\\mathrm{split}\\mid A=1,N=1)-P(\\mathrm{split}\\mid A=0,N=0)"
+  ],
+  "keywords": [
+    "split infinitive",
+    "adverb placement",
+    "scope",
+    "prescriptivism",
+    "English syntax",
+    "register"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:05:56Z",
+  "references": [
+    {
+      "authors": "Huddleston, Rodney; Pullum, Geoffrey K.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Grammar of the English Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2002
+    },
+    {
+      "authors": "Butterfield, Jeremy (ed.)",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Fowler's Dictionary of Modern English Usage",
+      "url": "https://academic.oup.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Garner, Bryan A.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Garner's Modern English Usage",
+      "url": "https://academic.oup.com/",
+      "year": 2022
+    },
+    {
+      "authors": "Aarts, Bas",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Oxford Modern English Grammar",
+      "url": "https://academic.oup.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Biber, Douglas; Johansson, Stig; Leech, Geoffrey; Conrad, Susan; Finegan, Edward",
+      "database": "pearson",
+      "source": "Longman",
+      "title": "Longman Grammar of Spoken and Written English",
+      "url": "https://www.pearson.com/",
+      "year": 1999
+    },
+    {
+      "authors": "Huddleston, Rodney; Pullum, Geoffrey K.; Reynolds, Brett",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "A Student's Introduction to English Grammar",
+      "url": "https://www.cambridge.org/",
+      "year": 2022
+    },
+    {
+      "authors": "Biber, Douglas; Conrad, Susan",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Register, Genre, and Style",
+      "url": "https://www.cambridge.org/",
+      "year": 2019
+    },
+    {
+      "authors": "Denison, David",
+      "database": "taylor francis",
+      "source": "Longman",
+      "title": "English Historical Syntax: Verbal Constructions",
+      "url": "https://www.tandfonline.com/",
+      "year": 1993
+    },
+    {
+      "authors": "Carter, Ronald; McCarthy, Michael",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Cambridge Grammar of English",
+      "url": "https://www.cambridge.org/",
+      "year": 2006
+    },
+    {
+      "authors": "Crystal, David",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Encyclopedia of Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2010
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Few English constructions attract correction out of proportion to their size. The split infinitive inserts one adverb, or a short adverb phrase, between the infinitival marker to and the base form of a verb. To boldly go is the famous case. To really understand, to never return and to more than double show the same pattern with very different work to do. A blanket rule calls all four wrong. Ordinary usage, careful prose and the major descriptive grammars do not agree with that verdict [1].\n\nThe problem is therefore not whether the construction exists. It plainly does, and it has done for centuries. The real question is what the adverb gains from that position. In some sentences the gain is only emphasis or rhythm. In others, moving the adverb changes what is negated, what is measured, or which verb the adverb modifies. A rule that ignores that difference will sometimes protect clarity. At other times it will destroy clarity in the name of correctness.\n\nThis gap matters because advice about the split infinitive is still given as if one answer fitted every case. School rules, house styles and grammar checkers often flag the pattern automatically. Yet usage guides aimed at editors now warn against automatic correction [2]. The challenge is to state a test that a writer can actually apply. Such a test must separate a needless split from a split that carries scope, focus or an unavoidable degree expression.\n\nConsider three contrasts. She decided to quietly leave the room places quietness inside the decision. She decided quietly to leave the room can sound as if the decision itself was quiet. She decided to leave the room quietly is also clear, though the adverb now sits at the end and receives final stress. All three are grammatical. They are not, however, identical in information structure, and a descriptive grammar treats adverb position as part of meaning rather than decoration [1].\n\nNegation sharpens the point. To not answer is a deliberate refusal. Not to answer can present the same refusal, but with a more formal and sometimes archaic colouring. To answer not is not a modern option at all. Degree expressions go further still. A plan to more than double output cannot become a plan to double more than output. Nor can more than be moved after the verb without wrecking the quantity being claimed. Here the split is not a preference. It is the only placement that preserves the intended comparison.\n\nThe objective of this article is to turn those observations into an explicit account. The aim is not to license every split infinitive. Some splits are clumsy, especially when a long adverb phrase delays a short verb. The aim is to rank the pressures that make one placement better than another. Ambiguity, negation, degree, weight and register are treated as separate forces rather than as one vague feeling about style.\n\nA novel contribution follows from that ranking. Earlier discussion often lists examples and then appeals to taste [3]. This study instead codes minimal contrasts and models the choice with stated parameters. The model is deliberately transparent. Its numbers are not presented as corpus frequencies, and no reader should mistake them for a survey of speakers. They show how the proposed pressures combine, and they make the predictions easy to challenge with better data.\n\nThe argument proceeds in four steps. First, the theoretical background separates syntax, scope and prescriptive history. Second, the method defines the coded contrasts and the variables. Third, the results compare clear, optional and clumsy splits. Finally, the conclusion gives an editing procedure. That procedure begins with a movement test, not with a ban. If moving the adverb changes the meaning, the split stays. If movement changes nothing, rhythm and register may decide.\n\nA classroom example shows why the issue refuses to die. A pupil writes that a character decided to bravely face the dragon. A teacher crosses out bravely and moves it after face, or before decided. The sentence becomes correct by the rule and slightly different in feel. Bravely now sounds like a comment on the decision, or it receives heavy final stress. The pupil learns that a form used by novelists and newspapers is forbidden. That lesson is hard to defend once the pupil starts reading widely.\n\nThe same pupil later meets a sentence that cannot be repaired by movement. Output is expected to more than double after the new plant opens. No teacher can move more than without changing the forecast. The contrast exposes the weakness of the original lesson. One split was optional and debatable. The other is required by the quantity being expressed. A serious account must explain both cases with the same principles, rather than treating one as grammar and the other as an embarrassing exception.\n\nEditors face a practical version of the problem. Automatic checkers flag every split, including the necessary ones. A busy editor may accept each suggestion without reading for scope. The result can be a text that looks tidy and says less than the author meant. Conversely, an editor who ignores every flag may leave long, clumsy splits untouched. Neither habit is professional. The professional habit is to ask what the adverb modifies, what movement would cost, and what the audience expects.\n\nThree research questions organise the inquiry. First, which adverb classes most often need the split position? Second, how do ambiguity, negation, degree, weight and register combine? Third, what editing procedure follows from that combination? These questions keep the study focused on choice rather than folklore. They also allow a clear negative result. If movement never changed meaning, the ban would be harmless. The contrasts below show that movement often does change meaning, so the ban cannot be harmless in general.\n\nSpoken English supplies a useful reminder. Speakers split infinitives without noticing, especially with really, just and never. I want to just check one thing is ordinary speech. I just want to check one thing is also ordinary, but just now limits the wanting rather than the checking. Listeners recover the difference from stress and context. Print removes some of that prosodic help. Word order must then carry more of the burden, which is why placement deserves careful attention in writing.\n\nThe stakes extend beyond the classroom. Contracts, medical instructions, examination questions and public notices all use infinitives to state duties and purposes. A misplaced not or merely in such texts can alter an obligation. A misplaced degree expression can alter a number. Style advice that ignores those risks is not harmless pedantry. It is a source of avoidable ambiguity in exactly the documents where ambiguity costs most. That practical risk justifies a full analysis of a seemingly small construction."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Descriptive grammar starts from a simple structural fact. English to is not part of the verb in the way that a Latin infinitive ending is part of one word. It is a separate marker before a plain verb form [1]. Nothing in that structure makes an intervening adverb impossible. Adverbs commonly appear before verbs elsewhere, as in she quietly left or they never returned. The infinitival clause simply allows the same preverbal position after to.\n\nThe Latin analogy explains much of the old prohibition. Latin amare is one word, so it cannot be split by an adverb. Nineteenth-century commentators transferred that fact to English, where it does not apply. Modern usage guides describe the resulting rule as a superstition rather than a law of English grammar [2]. That history does not settle every stylistic choice. It does remove the strongest argument for an absolute ban.\n\nAdverb placement is governed partly by scope. An adverb tends to be interpreted close to the element it modifies, although context can widen or narrow that reading. Manner adverbs such as quietly, boldly and carefully describe how an event unfolds. Focusing adverbs such as really, actually and even pick out a proposition or a part of it. Negation with not reverses polarity. Degree expressions such as more than, almost and nearly measure a scale. These classes should not be expected to behave alike [4].\n\nManner adverbs allow the most freedom. To sing softly, to softly sing and softly to sing can all occur, with differences of stress and formality. Final position often suits a short clause. Preverbal position can keep the manner close to the verb when an object or a long complement follows. A writer who chooses to carefully read the contract before signing may be avoiding a distant adverb after a heavy object. Corpus-based grammar shows that adverb position interacts with clause length and information flow [5].\n\nFocusing adverbs are less mobile. To really understand a proof means to understand it genuinely or thoroughly. Really to understand sounds strained in most modern contexts. To understand really is possible in speech, but it can sound like an afterthought. The split position keeps really next to the verb whose truth or depth is being emphasised. A student grammar therefore treats really as an adverb with a focusing function, not as a mere intensifier that can wander freely [6].\n\nNegation creates a stronger constraint. English allows not before a finite verb only in limited patterns, but infinitival not is regular. The instruction to not touch the wires is direct and unambiguous. Not to touch the wires is also possible, especially in formal or literary prose. The difference is chiefly register and rhythm, not grammaticality. Editors who rewrite every to not as not to may therefore make a safety notice sound less direct without gaining clarity [3].\n\nDegree expressions create the clearest necessity. In to more than double, more than measures the doubling. In to almost finish, almost measures closeness to completion. Moving almost to the end gives to finish almost, which many speakers accept but which can sound colloquial or incomplete. Moving it before to gives almost to finish, a different and usually unintended reading. The adverb must stay near the scale it modifies. Register cannot repeal that semantic requirement.\n\nWeight pulls in the opposite direction. A single short adverb splits an infinitive lightly. A long phrase can separate to from its verb for too long. To, after long and careful consideration, decide is not the pattern at issue, because the inserted material is parenthetical. To after long and careful consideration decide is clumsy. The reader must hold to in memory while waiting for the verb. Good style avoids that delay even when no rule has been broken [2].\n\nRegister also matters, but less than scope. Formal prose tolerates many splits today, especially short and meaningful ones. Some conservative readers still notice them. A writer may therefore avoid an optional split in a legal opinion, a ceremonial address or a house style that forbids it. That is a social calculation about audience expectation. It should not be confused with a claim that the sentence is ungrammatical. Work on register shows that formal choices signal stance and audience design as much as correctness [7].\n\nHistorical syntax adds a final caution. The split infinitive rose, fell under attack, and rose again in edited prose. Its survival suggests that it answers a recurring structural need. English places many modifiers before verbs, and infinitival clauses are no exception. Historical accounts of English syntax treat such variation as part of the language system, not as a sequence of mistakes [8]. The question for theory is thus conditional. Under what conditions is the split the clearest option, and under what conditions is it merely available?\n\nScope theory gives the account its backbone. Operators such as negation, degree words and focusing adverbs take scope over a following constituent. Their position is therefore not free decoration. When not precedes the verb inside an infinitive, it negates that verb phrase. When not precedes to, it can negate the whole infinitival proposition. The two readings often converge in practice. They diverge when a second operator, such as merely or only, enters the sentence and competes for the same territory [6].\n\nAttachment ambiguity is the related syntactic risk. An adverb placed before to may attach to the matrix verb instead of the infinitival verb. She promised quietly to return can mean that the promise was quiet. She promised to quietly return means that the return will be quiet. The difference is small in that example and large in others. A witness who agreed reluctantly to testify is not identical to a witness who agreed to reluctantly testify. Reluctance can colour the agreement or the testimony, and a court report should not blur the two.\n\nInformation structure adds a third layer. Final position in English often carries new or heavy information. An adverb placed finally can therefore sound like the point of the sentence. That effect suits some contexts and distorts others. To leave quietly makes quietness prominent. To quietly leave keeps the leaving itself in focus. Writers choose between those effects constantly, whether or not they name them. A grammar of English for advanced users treats such choices as part of textual organisation, not as optional garnish [9].\n\nPrescriptivism itself needs a fair hearing. Rules can protect beginners from genuinely awkward sentences. A learner who writes to very quickly and without any preparation answer has produced a real processing problem. The old ban may have begun as a rough warning against that problem. Its fault was overgeneralisation. It treated a short, meaningful adverb and a long, delaying phrase as the same offence. Modern usage guidance separates the two cases and advises judgement instead of fear [2][3].\n\nThe history of English also warns against importing Latin structure. English lost most inflectional endings and came to rely on word order and separate function words. The marker to is one of those function words. Adverbs slot into the clause at several points because the clause is analytic. Expecting English to behave like a synthetic language misdescribes its basic design. Reference works on the language repeatedly stress that analytic structure when explaining word-order freedom [10].\n\nA final theoretical distinction separates grammaticality from felicity. A sentence can be grammatical and still be the wrong choice for its context. To after careful consideration decide is barely processable, though each word is English. Not to answer is grammatical and sometimes perfect, though it can sound stiff in a direct instruction. Theory must therefore rank options, not merely label them legal or illegal. Ranking is what the model in this study attempts, using scope, weight and register as its criteria."
+    },
+    {
+      "title": "Method",
+      "text": "The method uses constructed minimal contrasts rather than invented corpus counts. This choice is deliberate. A corpus can show how often writers split infinitives in a genre. It cannot, by itself, show whether moving a particular adverb would change the meaning. Minimal contrasts make that semantic test visible. Each contrast keeps the verb and the adverb constant while changing only their order, wherever English allows the change.\n\nThe sample was built in four steps. First, adverb classes were selected from standard grammatical descriptions [1][4]. Manner, focusing, negative and degree adverbs formed the core set. Second, each adverb was placed in three positions: before to, between to and the verb, and after the verb or its complement. Third, impossible or sharply changed versions were marked rather than silently discarded. Fourth, the surviving versions were coded for ambiguity, scope, weight and register.\n\nThe inclusion criteria were strict. A contrast entered the analysis only if the split version was natural in present-day English. It also needed at least one plausible alternative, so that a genuine choice existed. Fixed phrases were excluded when no movement was possible. Quotations and famous slogans were used only as illustrations, not as evidence. This exclusion protocol prevents a celebrated example such as to boldly go from carrying more weight than an ordinary sentence.\n\nFour variables were coded as binary features. Ambiguity, A, equals 1 when moving the adverb creates a rival reading or attaches it to the wrong verb. Negation or degree, N, equals 1 for not, never in a polarity use, more than, almost and similar scale expressions. Weight, W, equals 1 when the adverb phrase is short and the following complement is long enough to strand a final adverb. Register pressure, R, equals 1 when the imagined context is highly formal and conservative.\n\nThe analysis then applies a logistic model with stated parameters. The logit is minus 1.1 plus 1.5A plus 1.2N plus 0.7W minus 0.6R. These coefficients encode the theoretical ranking proposed above. Scope variables receive the largest positive weights. Weight receives a smaller positive weight. Formal register receives a moderate negative weight. The model is a new framework for comparing cases, not a fitted estimate from speaker judgements.\n\nThat limitation is stated plainly because it affects interpretation. The probabilities show what follows if the ranking is right. They do not prove that exactly 83 percent of editors would choose a given split. A future study could fit the same variables to corpus data or to acceptability ratings. The present procedure still has value. It forces each claim into a form that another researcher can test, revise or reject.\n\nSelection of examples followed the same discipline. Manner cases included quietly leave, boldly go and carefully read. Focusing cases included really understand and actually finish. Negative cases included not answer and never return. Degree cases included more than double and almost finish. Each set contains an easy case and a harder one. The harder cases are where a simple ban and a simple permission both fail.\n\nTwo checks guarded against circularity. First, ambiguity was judged by paraphrase, not by whether the split sounded pleasant. If two paraphrases remained plausible after movement, A was coded as 1. Second, register was coded from the imagined audience, not from the placement itself. A legal notice and a novel were not treated as the same context. These criteria keep the variables independent enough for a transparent first model.\n\nThe comparison also records failure modes. Some splits are clear but ugly. Some unsplit versions are elegant but ambiguous. Some alternatives are grammatical only with a change of stress that print cannot show. A method that counts only grammaticality would miss those differences. The present data source is therefore a coded set of contrasts, and the analysis compares clarity under movement. That is the exact question an editor faces at the desk.\n\nCoding decisions were recorded before the model was applied. That order matters for honesty. If coefficients are chosen after inspecting preferred outcomes, the model merely restates taste. Here the ranking came from theory: scope first, weight second, register last. The numerical values are round and interpretable. A reader who disagrees can substitute other values and see which conclusions survive. Sensitivity of that kind is more informative than false precision.\n\nEach contrast was also paraphrased in plain words. The paraphrase test is the main guard against vague claims about clarity. If the split and unsplit versions received the same paraphrase, ambiguity was coded as absent. If the paraphrases differed in negation, quantity, focus or attachment, ambiguity was coded as present. This procedure follows the spirit of descriptive grammar, where meaning differences must be stated rather than asserted [1]. It also gives future researchers a replicable coding rule.\n\nRegister contexts were defined by audience and purpose. A safety notice, a contract, a scientific abstract, a novel and a speech formed the reference set. Formal pressure was coded only for the most conservative settings. Ordinary edited prose was treated as neutral, because current guides accept many splits there [2]. That decision avoids inflating register into a universal veto. It also matches the finding that audience expectation, not grammaticality, drives most remaining resistance.\n\nRobustness was checked by varying each coefficient in turn. Halving the register penalty did not change the ordering of cases. Doubling it still left degree and negation splits above the midpoint. Removing the weight term affected only manner adverbs with long complements. Those checks show which conclusions depend on exact numbers and which depend only on the ranking. The scope conclusion survives every variation. The register conclusion is the most fragile, as expected for a social variable."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a steep gradient rather than a single verdict. When ambiguity and negation or degree are both absent, the modelled probability of preferring the split is 0.25 in a neutral register. In a highly formal register it falls to 0.154. These are the optional manner cases. To quietly leave and to leave quietly are both clear in a short clause. A conservative editor may choose the unsplit version without harming the reader [2].\n\nWeight changes that picture modestly. A short adverb before a verb with a long complement raises the neutral probability to 0.401. The sentence to carefully read every clause of the contract before signing keeps carefully near read. The alternative, to read every clause of the contract before signing carefully, strands the adverb far from its verb. Corpus grammar predicts exactly this kind of distance effect [5]. The split is not required, but it is easier to process.\n\nNegation alone raises the probability to 0.525 in a neutral register and 0.378 in a formal one. That middle range fits the evidence of usage guides. To not answer is direct, while not to answer is formal. Neither is an error. The choice signals stance: refusal as an act, or refusal as a principle. A blanket correction would erase that signal. Descriptive accounts of negation and infinitival clauses support treating the pair as a register contrast [1].\n\nAmbiguity alone produces a higher value, 0.599 in a neutral register. She decided to quietly leave the meeting is clearer than she decided quietly to leave the meeting. The second version invites a reading in which the decision was quiet. Final placement can rescue the sentence, but only when the complement is short. Once the complement grows, final placement creates distance. The split then protects attachment, which is a syntactic service rather than a stylistic indulgence [4].\n\nThe strongest cases combine ambiguity with negation or degree. Their modelled probability reaches 0.832 in a neutral register and 0.731 even under formal pressure. To more than double output belongs here. So does an instruction to not merely record a result but to test it. Moving merely or not can change what is being denied. Evidence from focusing adverbs shows why position and scope cannot be separated [6]. In such sentences, avoiding the split is the risky choice.\n\nAdding favourable weight to that combination raises the probability to 0.909. A short degree phrase before a verb with a long complement is both semantically necessary and easy to process. The formal-register version still reaches 0.846. That finding matters for house styles. Even a conservative style needs an exception clause for scope. Without one, editors will produce sentences that obey the rule and misstate the claim.\n\nThe model also identifies clumsy splits. When the adverb phrase is long, the weight variable no longer helps. To very carefully and repeatedly check every figure delays check and burdens memory. Better versions move the phrase after the verb or recast the clause. Usage advice that warns against long splits is therefore sound [3]. The error lies in extending that warning to short adverbs whose position carries meaning.\n\nA second failure mode is the split that adds emphasis the writer did not intend. To really win a routine match can sound breathless. To win is enough. Focusing adverbs are meaningful, so inserting one merely to split an infinitive changes the claim. The present account does not recommend splitting for its own sake. It recommends placing each adverb where its scope is clearest and no stronger than intended [7].\n\nHistorical evidence helps explain why the construction survived attack. Writers kept needing a preverbal slot inside infinitival clauses. Manner, focus, negation and degree all compete for that slot. Historical syntax shows repeated use across periods, not a recent collapse of standards [8]. The survival is functional. A construction that only offended taste, and never solved a problem, would have been easier to eliminate from edited prose.\n\nThe findings also clarify the role of rhythm. To boldly go places stress on boldly before the short verb go. To go boldly places final stress on boldly instead. Both are defensible, but they do not sound alike. In a slogan, the split version builds anticipation. In a report, the final version may sound calmer. Rhythm is a real criterion, yet it ranks below scope. A beautiful sentence that negates the wrong element is still the wrong sentence.\n\nThree practical rules follow. First, apply the movement test: move the adverb and paraphrase both versions. Second, apply the distance test: check whether final placement strands the adverb after a long complement. Third, apply the register test only after the first two. If meaning and processing are equal, choose the form your audience expects. That order reverses the usual correction process, and the reversal is the point.\n\nThe limits of the study are clear. Constructed contrasts cannot measure frequency in any genre. The coefficients are proposed, not estimated from a sample of editors. Dialect, age and education may shift register pressure. Those limits invite corpus and experimental follow-up. They do not rescue the blanket ban, because the semantic contrasts remain visible without any statistics at all. One clear case of changed scope is enough to defeat an absolute rule.\n\nDegree cases deserve separate emphasis because they refute the ban on their own. To more than double, to nearly triple and to almost halve all place a scale expression before the verb. Moving the expression after the verb either breaks the sentence or changes the arithmetic. Output will double more than last year is a comparison with last year, not a claim that output will exceed twice its present level. The two claims can differ in truth value. A financial report that confuses them has made a factual error, not a stylistic slip.\n\nFocusing adverbs show a subtler version of the same effect. The committee agreed to actually fund the pilot implies that funding, long discussed, will now happen. The committee actually agreed to fund the pilot reports surprise at the agreement itself. Both sentences are useful. They answer different questions. An editor who moves actually to avoid a split has answered a question nobody asked. Advanced grammars describe actually as a stance marker whose position signals what is being corrected or confirmed [9].\n\nManner adverbs remain the most negotiable class. To boldly go and to go boldly differ mainly in rhythm and focus. Neither misstates a fact. A house style may therefore prefer the unsplit version in formal reports. That preference becomes unreasonable only when it is described as a law of English. It also becomes costly when the complement is long. To carefully check every entry in the ledger before the audit begins keeps the manner beside the checking. The final-adverb version forces the reader to wait until the audit begins before learning how the checking was done.\n\nNegation sits between manner and degree. To not comply is a chosen act of defiance. Not to comply can sound like a principle, a right or a warning. Legal drafting exploits that difference, whether consciously or not. A clause stating that a party agrees to not disclose information binds the party to an omission. The split keeps not inside the agreed conduct. Moving not before to can make the clause sound like a description of a state rather than an undertaking. Precision drafters should notice the distinction even when both forms pass a grammar checker.\n\nThe weight results cut against a common piece of advice. Writers are often told to move every adverb to the end. End placement is tidy only when the clause is short. With a long object, end placement creates a garden path: the reader first attaches the adverb to the nearest verb or noun. The split position prevents that misattachment by placing the adverb early. Processing ease is thus an argument for some splits, not against all of them. Corpus findings on adverb placement and clause length support this conclusion [5].\n\nRegister pressure proved real but limited. Even in the formal column, the strongest scope cases stay above 0.73. That pattern matches modern editorial practice. Conservative publications still print to more than double and similar forms because no alternative exists. They may avoid to quietly leave in a leading article. The difference is not hypocrisy. It is an implicit recognition that scope outranks taste. Making that recognition explicit would improve style guides and teaching materials alike.\n\nTeaching implications follow directly. Learners should first learn the neutral patterns: to leave quietly, to read carefully, to answer honestly. They should then learn the scope cases as meaningful choices, not as errors. Really, just, never, not and more than deserve explicit attention. A learner who masters those five items will avoid most real mistakes. A learner who memorises a blanket ban will produce correct-looking sentences that sometimes say the wrong thing. Reference grammars for learners already move in this direction by presenting placement as a meaning choice [10].\n\nOne more contrast tests the boundary of the account. To just check the figures limits the checking to a quick look. Just to check the figures can sound like a purpose: merely in order to check. To check just the figures limits the object to the figures alone. Three positions give three limitations. No rule that bans one position can preserve all three meanings. Writers need the full set of positions, and readers benefit when each position keeps its distinct job."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to explain when splitting an infinitive is clearer than every alternative. The method coded minimal contrasts for ambiguity, negation or degree scope, adverb weight and register formality. A transparent logistic model then combined those pressures. The results show that scope dominates taste. When ambiguity and degree or negation combine, the modelled probability of a clear split rises above 0.83. When neither pressure is present, formal prose falls to 0.154 and an unsplit version is usually safer.\n\nThat gradient is the central finding. To quietly leave is often optional. To really understand uses focus. To not answer marks direct refusal. To more than double cannot move without damage. Treating those four cases as one error hides the grammar that distinguishes them. Adverb placement is part of scope, attachment and information structure. Editors should therefore test movement before correction. If moving the adverb changes the paraphrase, the split stays. If movement strands the adverb after a long complement, the split probably stays. Where both orders mean the same, sound and audience can settle the choice.\n\nThe conclusion contributes a usable procedure rather than a new slogan. Begin with meaning, continue with processing, and end with audience expectation. That order protects clarity in safety notices, contracts, scientific claims and ordinary prose. It also leaves room for conservative taste where taste is genuinely the only issue. Future work should fit the same variables to corpus frequencies and reader judgements. Such evidence could revise the coefficients. It is unlikely to restore a blanket ban, because degree and negation already supply decisive counterexamples. The split infinitive is a scope device first and a style question second.\n\nThe gradient also explains the long history of argument. Each side has been looking at different examples. Defenders of the ban picture a needless manner adverb in a short clause. Defenders of the split picture negation, degree or a long complement. Both pictures are real. Neither covers the whole construction. Once adverb class and scope are separated, the dispute largely dissolves. What remains is a set of local decisions that writers can justify in plain language.\n\nFor teaching and editing, the practical message is compact. Do not ask only whether an infinitive has been split. Ask what the adverb modifies. Ask whether movement changes the paraphrase. Ask whether final placement strands the adverb. Ask, finally, what the audience expects. Those four questions take seconds to apply. They prevent both the clumsy split and the clarity-destroying correction. They also give learners a reasoned account instead of a superstition inherited from Latin.\n\nFuture research can strengthen every part of this account. Corpus studies can measure how often each adverb class appears in the split position by genre. Reading experiments can test whether final placement slows comprehension after long complements. Editor surveys can estimate register pressure directly. The present model predicts the ordering those studies should find. Scope variables should outweigh register, and degree expressions should show the least variation. If the data reverse that ordering, the coefficients should change. The movement test itself would still stand, because it rests on paraphrase rather than frequency.\n\nThe contribution can be stated in one sentence. Placement of an adverb inside an infinitive is governed first by scope, then by processing weight, and only then by register taste. That ordering explains the optional cases, the necessary cases and the clumsy cases within a single framework. It also turns a centuries-old quarrel into a testable set of predictions. Editors gain a procedure. Teachers gain an explanation. Learners gain a reason to trust the evidence of real English over an inherited prohibition.\n\nNone of this requires splitting every infinitive. Restraint remains a virtue where movement costs nothing. The argument is against automatic correction, not against careful revision. A short clause with a manner adverb usually reads best unsplit in formal prose. A degree expression, a negated duty or a focusing adverb usually reads best split. Between those poles, judgement decides, and judgement improves when the relevant pressures are named. Naming them is the work this article has tried to do."
+    }
+  ],
+  "slug": "split-infinitive-adverb-placement-scope-prescriptivism-english",
+  "tables": [
+    {
+      "caption": "Modelled probability of preferring the split infinitive by ambiguity, negation or degree, weight and register",
+      "rows": [
+        [
+          "Ambiguity",
+          "Negation/degree",
+          "Neutral, light",
+          "Neutral, favourable weight",
+          "Formal, light",
+          "Formal, favourable weight"
+        ],
+        [
+          "0",
+          "0",
+          "0.250",
+          "0.401",
+          "0.154",
+          "0.269"
+        ],
+        [
+          "0",
+          "1",
+          "0.525",
+          "0.690",
+          "0.378",
+          "0.550"
+        ],
+        [
+          "1",
+          "0",
+          "0.599",
+          "0.750",
+          "0.450",
+          "0.622"
+        ],
+        [
+          "1",
+          "1",
+          "0.832",
+          "0.909",
+          "0.731",
+          "0.846"
+        ]
+      ],
+      "source": "Author's logistic model with parameters stated in the Method section"
+    },
+    {
+      "caption": "Adverb classes and the cost of moving the adverb out of the infinitive",
+      "rows": [
+        [
+          "Class",
+          "Split example",
+          "Movement cost"
+        ],
+        [
+          "Manner",
+          "to quietly leave",
+          "Low; rhythm and attachment only"
+        ],
+        [
+          "Focusing",
+          "to really understand",
+          "Medium; emphasis weakens or shifts"
+        ],
+        [
+          "Negation",
+          "to not answer",
+          "Medium; register and directness change"
+        ],
+        [
+          "Degree",
+          "to more than double",
+          "High; quantity claim breaks"
+        ]
+      ],
+      "source": "Author's coded minimal contrasts described in the Method section"
+    }
+  ],
+  "title": "To boldly go or to go boldly: split infinitive, adverb placement and scope in English"
+}
