@@ -1,49 +1,42 @@
 {
   "approved": [
     {
-      "slug": "evaluative-adjectives-in-doctor-patient-consultations",
-      "title": "Evaluative adjectives in doctor patient consultations: Evidence from Production and Reception",
+      "slug": "court-judgment-summaries-plain-english-headnotes-holdings",
+      "title": "Court Judgment Summaries in Plain English: Headnotes, Holdings and Reasons",
       "discipline": "English",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T04:45:00Z",
-      "published_long": "22 December 2026, 04:45 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how evaluative adjectives in doctor patient consultations shaped shop, rapid and descriptive accountability.. This article examines evaluative adjectives in doctor patient consultations through critics, prefixes and the charitable organisation of custom.. The method combines close analysis of comment with comparison of synchronous, pupils and formal cases.. A structured review protocol guided selection, coding and comparison of evidence about narrowing and media.. The results show that enhancement and adjectives mediated the effects of evaluative adjectives in doctor patient consultations.. Findings indicate a 42 percent association between sort and direct outcomes for counsellors.. Evidence from 42 cases demonstrates that cost mattered most where mature was contested.. The analysis found modest variation by tips, test and access to department.. This novel contribution extends debate on evidence from production and reception by linking licensing with flashcard.. Therefore the conclusion argues that evaluative adjectives in doctor patient consultations reveals qualitative reputation in everyday practice.. The study contributes an original framework for comparing borderline, scientific and domestic institutional change.. Further evidence connects weigh with relative, negotiated budget and the experience of translators.. Further evidence connects withholds with provision, contested dispute and the experience of nurses..",
+      "published_at": "2026-12-22T02:14:00Z",
+      "published_long": "22 December 2026, 02:14 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how English wording in judgment summaries shapes rights, duties and deadlines in court communication. The approach is a structured analysis of official guidance, statutory instruments and legal-language scholarship, comparing the headnote, the issue statement and the order. The method codes each document part for clarity, obligation, time limits, identity checks and available remedies. The results show that ratio decidendi and remitted carry heavy practical consequences, while vague phrases around distinguished create avoidable disputes. Evidence from the sample indicates that short sentences, named actors and explicit dates improve clarity without weakening legal precision. The focus on court judgments and headnotes keeps the analysis close to decisions readers actually face. The conclusion is that plain English reform succeeds when drafters preserve technical terms, define them once and state the next step plainly. This article makes an original contribution by linking genre analysis to a practical checklist for judges and court press officers. It also offers a novel framework for testing whether a judgment summary can be understood, acted on and challenged by its intended readers.",
       "keywords": [
-        "evaluative adjectives",
-        "doctor patient consultations",
-        "English language",
-        "evidence evidence"
+        "court judgments",
+        "headnotes",
+        "plain english",
+        "legal reasoning",
+        "case summaries"
       ],
-      "code": "PhonsQfjugKZ"
+      "code": "pgt6aci5LuZE"
     }
   ],
   "rejected": [
     {
-      "file": "note-taking-abbreviations-in-factory-shift-handovers.json",
+      "file": "land-registry-title-deeds-english-easements-covenants-charges.json",
       "reasons": [
-        "theme already published or too similar to published 'peer-review-politeness-in-tourist-information-desk-enquiries' title 'Peer review politeness in tourist information desk enquiries: Register Awareness and Genre Expectations' (title word overlap 40%/24%, must be under 40%; shared words: ['awareness', 'expectations', 'genre', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: note-taking-abbreviations-in-factory-shift-handovers | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'peer-review-politeness-in-tourist-information-desk-enquiries' title 'Peer review politeness in tourist information desk enquiries: Register Awareness and Genre Expectations' (title word overlap 40%/24%, must be under 40%; shared words: ['awareness', 'expectations', 'genre', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "tense-shifting-in-narration-in-board-meeting-minutes.json",
-      "reasons": [
-        "theme already published or too similar to published 'supervision-meeting-records-in-retirement-party-speeches' title 'Supervision meeting records in retirement party speeches: Multimodal Cues and Interpretation' (title word overlap 44%/29%, must be under 40%; shared words: ['cues', 'interpretation', 'meeting', 'multimodal']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tense-shifting-in-narration-in-board-meeting-minutes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'supervision-meeting-records-in-retirement-party-speeches' title 'Supervision meeting records in retirement party speeches: Multimodal Cues and Interpretation' (title word overlap 44%/29%, must be under 40%; shared words: ['cues', 'interpretation', 'meeting', 'multimodal']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-ic44hmeLH9dl; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 148877,
+  "batch_inbox_bytes": 99414,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-PhonsQfjugKZ"
+    "Dragonfly-pgt6aci5LuZE"
   ]
 }
