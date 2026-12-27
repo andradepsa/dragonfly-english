@@ -1,10 +1,23 @@
 {
   "approved": [],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "book-covers-translated-fiction-genre-signals-english-editions.json",
+      "reasons": [
+        "already published as Dragonfly-6tU3n6qxx1Sx; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "translating-cordel-chapbook-verse-english-rhyme-formula.json",
+      "reasons": [
+        "already published as Dragonfly-KDKglDwVyma1; redundant inbox copy removed"
+      ]
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 91748,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
