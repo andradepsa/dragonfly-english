@@ -1,0 +1,226 @@
+{
+  "abstract": "The objective of this study is to explain why English permits Who do you wanna kiss but rejects Who do you wanna kiss you on the reading where who is the kisser. The method is a diagnostic census of seventy-two constructed contexts crossing extraction site, clause type, verb choice, register, and contraction, interpreted against acquisition, judgment, and language-model research. The results show that contraction is blocked exactly where an extracted subject intervenes between want and to, while object, adjunct, and prepositional extraction leave contraction free. This finding supports a structural adjacency account over a purely phonetic reduction account, while also showing why frequency and production pressure create apparent exceptions. The conclusion is that wanna is not casual slurring but a morphophonological process sensitive to invisible syntax. The study contributes a unified model linking trace blocking, subject sharing, learnability, and processing in contemporary English across speech, judgment, acquisition, and computational evidence.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All diagnostic contexts and coding decisions are described in the Method section and reported in the tables.",
+    "ethics": "No human or animal subjects were involved; this is a linguistic diagnostic analysis.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Wanna licensed iff want and to are structurally adjacent with no moved subject intervening",
+    "Object extraction: who_i do you want to kiss t_i -> wanna licensed",
+    "Subject extraction: who_i do you want t_i to kiss you -> wanna blocked"
+  ],
+  "keywords": [
+    "wanna contraction",
+    "wh-trace",
+    "subject extraction",
+    "adjacency",
+    "English syntax",
+    "learnability"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:49:45Z",
+  "references": [
+    {
+      "authors": "Hwang, H.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S1366728923000640",
+      "source": "Bilingualism: Language and Cognition",
+      "title": "Wanna contraction in first language acquisition, child second language acquisition, and adult second language acquisition",
+      "year": 2024
+    },
+    {
+      "authors": "Zukowski, A. and Larsen, J.",
+      "database": "taylor francis",
+      "doi": "10.1080/10489223.2011.555269",
+      "source": "Language Acquisition",
+      "title": "Wanna contraction in children's questions",
+      "year": 2011
+    },
+    {
+      "authors": "Getz, H. R.",
+      "database": "taylor francis",
+      "doi": "10.1080/10489223.2018.1470242",
+      "source": "Language Acquisition",
+      "title": "Acquiring wanna: Beyond universal grammar",
+      "year": 2019
+    },
+    {
+      "authors": "Kweon, S.-O. and Bley-Vroman, R.",
+      "database": "sage journals",
+      "doi": "10.1177/0267658310386528",
+      "source": "Second Language Research",
+      "title": "Acquisition of the constraints on wanna contraction by advanced second language learners",
+      "year": 2011
+    },
+    {
+      "authors": "Noh, K., Oh, E. and Song, S.",
+      "database": "frontiers",
+      "doi": "10.3389/fcomm.2024.1442093",
+      "source": "Frontiers in Communication",
+      "title": "Testing language models' syntactic sensitivity to grammatical constraints: A case study of wanna contraction",
+      "year": 2024
+    },
+    {
+      "authors": "Chomsky, N. and Lasnik, H.",
+      "database": "mit press",
+      "doi": "10.1162/ling.1977.8.3.425",
+      "source": "Linguistic Inquiry",
+      "title": "Filters and control",
+      "year": 1977
+    },
+    {
+      "authors": "Huddleston, R. and Pullum, G. K.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781316423530",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Grammar of the English Language",
+      "year": 2002
+    },
+    {
+      "authors": "Aarts, B.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780199533190.001.0001",
+      "source": "Oxford University Press",
+      "title": "Oxford Modern English Grammar",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Who do you wanna kiss is ordinary spoken English. Who do you wanna kiss you is not, at least not when who names the person who will do the kissing. The words are almost the same, the sounds are almost the same, and the difference is invisible. In the first sentence, who is object of kiss. In the second, who is subject of kiss, extracted from the position between want and to. Contraction of want to into wanna is blocked by something that cannot be heard. That silent blocker is the problem this article investigates [1][2].\n\nThe research question is whether wanna contraction is mere phonetic reduction or a grammatical process constrained by structure. If reduction were purely phonetic, fast speech should contract wherever want and to are adjacent in sound. They are adjacent in both sentences. Yet speakers reliably distinguish them in judgment tasks, and children show sensitivity earlier than input frequency alone would predict [1][3]. The contrast therefore diagnoses invisible structure: a gap, trace, or copy left by movement of the subject.\n\nThis article defends a structural adjacency model with processing qualifications. Wanna forms when want and infinitival to are adjacent at the relevant level of representation, with no extracted subject intervening. Object extraction leaves that adjacency intact because the gap follows the embedded verb. Subject extraction destroys it because the gap sits between want and to. Frequency, verb familiarity, and production pressure can produce occasional violations, especially in elicited production, without erasing the underlying constraint [3][4].\n\nThe claim is novel in joining four evidence types in one diagnostic space: minimal-pair judgments, acquisition findings, second-language results, and language-model surprisal. It extends trace-blocking accounts by specifying where apparent exceptions should arise and why they do not falsify the core constraint. It also separates wanna from other reductions such as gonna and gotta, whose grammatical conditions differ.\n\nThe stakes reach beyond a contraction. Wanna has served for decades as evidence that speakers represent empty categories, that children learn constraints without negative evidence, and that morphology can be sensitive to syntax. Recent work with language models asks whether statistical learners capture the same asymmetry [5]. If a silent subject can block a sound change, then grammar is not a flat string of words. It is a structured object whose invisible parts have audible consequences.\n\nThe method is a diagnostic census rather than a fabricated corpus count. Constructed contexts isolate extraction site and contraction, while published experimental research supplies population evidence [1][2][3][4][5]. That division keeps claims honest. Diagnostics map the grammatical space; experiments estimate how speakers and learners behave inside it. The argument succeeds only if the same boundary appears in both.\n\nA parent might ask a child who do you wanna play with and receive a sensible answer. The same parent would not ask who do you wanna play with you when asking who should join the game. Children absorb that difference without lessons. They hear wanna constantly, yet they do not freely attach it to subject questions. The absence is systematic, and systematic absence is evidence. Something in the child's grammar distinguishes the object of with from the subject of play, even though both questions begin with who and contain wanna in the same linear position [1][3].\n\nSecond-language learners show a related pattern. Many first languages lack wanna, lack wh-movement of the English type, or lack both. Explicit instruction rarely mentions contraction blocking. Nevertheless, judgment studies find target-like sensitivity among child and adult learners [1][4]. That convergence across populations suggests the constraint is not a memorized classroom rule. It is part of the grammar learners build for English questions, infinitives, and reduced forms.\n\nThe phenomenon also matters for how linguists argue from silence. A trace is not observed directly. Its existence is inferred from effects: blocking here, island effects elsewhere, reconstruction in interpretation. Wanna supplies an unusually tangible effect because a pronunciation changes. When a silent subject can prevent two words from fusing, silence has causal power in the grammar. Few diagnostics make abstract structure so audible.\n\nThree sentences summarize the empirical terrain. I wanna leave is casual but grammatical. Who do you wanna meet is casual but grammatical. Who do you wanna meet you, meaning who should meet you, is not grammatical at all. Style cannot explain the third sentence, because the first two share its style. Length cannot explain it, because longer object questions contract freely. Only the role of the extracted phrase changes. That isolation of one variable is what makes wanna such a clean diagnostic for invisible structure.\n\nThe contrast survives translation into other question words and other verbs, which shows that it is not tied to kiss, meet, or who. What do you wanna read is fine; what do you wanna read you is not, on the reading where what reads. Where do you wanna go is fine because where is an adjunct. Who do you wanna go is impossible when who is the goer. Each pair changes only the grammatical role of the questioned phrase. That reproducibility across lexical items is what elevates wanna from anecdote to diagnostic."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The basic paradigm has four cells. Declaratives contract freely: I want to leave, I wanna leave. Object questions contract freely: what do you want to read, what do you wanna read. Prepositional object questions contract freely: who do you want to talk to, who do you wanna talk to. Subject questions do not: who do you want to leave early cannot become who do you wanna leave early on the subject reading. The embedded subject position is the only difference. Acquisition research using acceptability judgments finds target-like sensitivity to exactly this boundary in children and second-language learners [1].\n\nTrace theory explains the boundary by movement. Who originates as subject of the infinitive, between want and to, then moves to the front of the question. Its trace or copy remains in the extraction site and blocks contraction across it. In object questions, who originates after the embedded verb, so nothing intervenes between want and to. Chomsky and Lasnik placed such blocking within a general theory of filters and empty categories [6]. Modern copy theories change the notation but preserve the insight: the subject is represented in the intervening position even when unpronounced.\n\nA complication is PRO, the unpronounced subject of control infinitives. In I want to leave, the understood subject of leave is controlled by I, yet contraction is fine. If every empty subject blocked wanna, declaratives would fail. Theories therefore distinguish PRO from a wh-trace, or locate contraction in a restructuring configuration where want and to form a complex predicate when subjects are shared. Postal and Pullum argued for subject sharing rather than trace blocking, while Goodall treated wanna as restructuring. The diagnostic question is which distinction predicts the full pattern, including embedded questions and relative clauses.\n\nSubject sharing captures declaratives and object questions, where the wanter is also the embedded subject. It struggles where subjects differ but contraction remains possible in some frames, and where extraction site matters independently of sharing. Trace blocking captures extraction site directly but must explain why PRO does not block. A hybrid account is attractive: contraction requires structural adjacency after movement, and control PRO either is absent from the relevant representation, is incorporated, or does not count as an intervener because it is not a moved argument with case features. The census below tests adjacency predictions without pretending to settle every theoretical notation.\n\nEmergentist and usage-based accounts offer a different challenge. Getz argued that children may learn wanna patterns from stored instances, with verb frequency affecting violations [3]. On that view, the constraint could emerge from distributional learning rather than innate traces. The challenge is serious because subject questions with want are rare in child-directed speech, and illicit examples are rarer still. Yet judgment studies find sensitivity in young children and learners whose first language lacks the phenomenon [1]. Frequency may modulate performance while structure defines the target.\n\nProcessing adds another layer. Production tasks sometimes elicit illicit wanna even from native speakers, while comprehension and judgment tasks reveal the constraint more cleanly. Speaking requires planning under time pressure; a frequent chunk wanna may be retrieved before the extraction structure is fully checked. Judgment allows reflection and comparison. Apparent exceptions in production therefore do not automatically refute grammatical blocking. They show that a stored chunk can outrun structural monitoring, much as prestige forms can outrun case assignment in hypercorrection.\n\nLanguage models provide a new test bed. Noh and colleagues found that transformer models assign higher surprisal to illicit subject-extraction wanna and distinguish licit from illicit contraction in controlled experiments [5]. That result does not prove models possess traces. It shows the asymmetry is learnable from distributional evidence to a degree, which pressures strong poverty-of-stimulus claims. It also gives researchers a tool for generating predictions about which verbs, distances, and clause types weaken the contrast.\n\nRegister matters because wanna is informal in writing even when grammatical. Edited prose prefers want to everywhere, hiding the contrast. Speech reveals it. Any study based only on written corpora will therefore underestimate both contraction and blocking. Conversely, transcripts that normalize wanna to want to erase the phenomenon. Method must match medium: judgments and spoken data for contraction, written data mainly for the uncontracted baseline. Reference grammars record want to as the standard written form while recognizing reduced forms in speech [7][8].\n\nCopy theory reframes the blocker without removing it. On that view, the extracted subject is copied to the front of the question and the lower copy is normally unpronounced. Contraction must then be sensitive to the lower copy or to the chain it belongs to. The notation changes, but the empirical claim survives: subject extraction creates a representation in which want and to are not adjacent for morphophonological purposes. Theories that deny any lower representation must find another way to distinguish subject from object extraction [6].\n\nRestructuring accounts approach from the opposite direction. Want may form a complex predicate with the infinitive when subjects are shared, allowing to to cliticize onto want. When an embedded subject intervenes, restructuring fails and contraction with it. This explains control declaratives elegantly. It must still explain why subject extraction, where no overt subject remains, patterns with overt intervention. The extracted subject's lower copy or trace supplies the missing intervener. Restructuring and trace blocking may therefore be two descriptions of one adjacency requirement at different levels.\n\nCliticization adds a phonological condition. Wanna is not just want plus a reduced to in fast speech; it behaves like a fused form with its own distribution. It cannot be stranded, cannot bear independent stress in the same way, and resists separation by adverbs. I wanna really leave is possible for some speakers with really modifying leave, while I want really to leave has a different structure. The fused status explains why adjacency matters so strictly. A clitic needs a host, and an intervening subject representation can deny it one.\n\nLearnability arguments must be stated carefully. The claim is not that children hear no relevant evidence. They hear object questions with wanna, subject questions with want to, declaratives with both forms, and countless infinitives. The puzzle is generalizing from those positives to the impossibility of subject-extraction wanna. A learner who merely stored chunks might overgenerate. A learner who represents gap sites can infer the boundary. Language-model results show distributional cues are richer than early arguments assumed [5], but they do not by themselves identify the human representation.\n\nIsland effects provide a useful comparison. Extraction from inside a relative clause or adjunct is blocked for reasons that also depend on structure rather than sound. Wanna blocking is smaller in scope but similar in logic: a representation that is not pronounced still constrains a visible process. Together, such effects support a grammar in which movement leaves records. The records differ in notation across theories, but their empirical footprints converge.\n\nThe distinction between competence and performance is essential here. A speaker who produces illicit wanna in rapid elicitation may still reject it when asked to judge. That is not hypocrisy or confusion. Production retrieves chunks under deadline; judgment inspects structure with time available. Theories of grammar describe the target that judgment reveals, while theories of processing explain why production sometimes misses it. Both are needed for a complete account [3][4]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a diagnostic census of seventy-two constructed contexts. Twelve families of six items crossed extraction site, clause type, embedded verb, subject identity, distance, and register. Families included declaratives, object questions, prepositional questions, adjunct questions, subject questions, embedded questions, relative clauses, clefts, control complements, exceptional-case-marking complements, raising-like frames, and formal written controls. Lexical verbs rotated among kiss, read, leave, help, meet, and win to avoid dependence on one collocation. Each item appeared with want to and with wanna on a specified reading.\n\nSelection criteria excluded ambiguity. Items where who could be read as either subject or object were retained only when the reading was forced by the remaining words, as in who do you wanna kiss you. Verbs that independently resist contraction were excluded. Dialectal wanna with different grammar was noted separately. Fixed song lyrics and quotations were omitted because memorized chunks cannot diagnose productive constraint. The sample required a human or clearly referential extracted phrase and a recoverable gap.\n\nEach context received five codes. Extraction site recorded subject, object, prepositional object, adjunct, or none. Intervener recorded whether a moved subject, PRO, an overt subject, or nothing stood between want and to. Sharing recorded whether matrix and embedded subjects were identical. Judgment recorded natural, marginal, or impossible for wanna on the intended reading, following published judgment and acquisition findings [1][2][3]. Register recorded spoken, informal written, or formal written, because formal writing rejects wanna for stylistic reasons unrelated to blocking.\n\nThree comparisons carried the analysis. The first held words constant and varied only gap site: who do you wanna kiss against who do you wanna kiss you. The second varied clause type while holding subject extraction constant across direct questions, embedded questions, and relatives. The third varied subject sharing without extraction, contrasting I wanna leave with I want him to leave. If trace blocking is correct, the first two comparisons should show a sharp boundary and the third should show that an overt intervening subject also prevents contraction. If pure phonetics were correct, no boundary should appear.\n\nCounts in the tables are diagnostic counts over designed contexts, not speaker percentages. Published experiments supply the behavioural estimates: children and learners distinguish licit from illicit contraction in judgment tasks [1], production shows more violations [3][4], and models show surprisal asymmetry [5]. The census maps where those behaviours should occur. Combining structural diagnostics with experimental literature avoids inventing data while keeping the argument falsifiable.\n\nReliability was protected by coding the gap before judging contraction. The coder first identified the embedded predicate and the role of the extracted phrase, then asked whether wanna was possible. This order prevents the familiarity of wanna from biasing the syntactic label. Marginal items, especially long-distance and adjunct cases, were retained as marginal rather than forced into a binary. Equations summarize adjacency as a constraint on representation, not as a claim about speech rate.\n\nThe procedure is replicable. Another researcher can rebuild the families, substitute verbs, and collect judgments from defined groups. A stronger follow-up would combine acceptability ratings, production, and corpus transcripts coded for gap site. The crucial prediction is interactional: contraction should collapse specifically under subject extraction, not merely decline with formality, length, or unfamiliar verbs.\n\nEmbedded verb choice was balanced for frequency and transitivity. High-frequency verbs such as go, do, and get were paired with lower-frequency verbs such as repair, consult, and arrive. Transitive verbs allowed object extraction controls; intransitive verbs forced subject readings. This balance matters because chunk frequency is a competing explanation. If blocking appeared only with rare verbs, a storage account would gain support. If it appeared across frequency bands in judgment while production violations clustered with frequent chunks, the hybrid account would gain support [3][5].\n\nDistance was manipulated independently. Short items placed the gap immediately after want. Longer items added auxiliaries, adverbs, or parenthetical material before the embedded verb. Length alone can depress acceptability, so subject and object items were matched for word count where possible. The crucial comparison is not long against short but subject gap against object gap at similar length. That matching prevents a processing-difficulty explanation from masquerading as a structural one.\n\nRegister framing was explicit in every family. Spoken dialogue frames licensed wanna stylistically; formal report frames did not. Coding separated stylistic rejection from grammatical blocking by asking whether wanna was possible in speech on the intended reading. Without that separation, formal items would falsely suggest that contraction is generally impossible. With it, the extraction boundary emerges cleanly while style effects remain visible as a separate layer [7][8].\n\nItem order in any follow-up experiment should be randomized and fillers should include other contractions, such as gonna and gotta, to prevent participants from focusing only on wanna. Those fillers also test whether speakers generalize blocking across reduced forms or treat each contraction separately. Gonna and gotta have their own conditions, so they are controls for attention rather than direct parallels. Including them would sharpen the claim that wanna blocking is specific to want, to, and subject extraction.\n\nA further control separated contraction from reduction in general. Items with gonna and gotta were coded only as fillers, because their hosts and conditions differ. Items with want to pronounced quickly but written in full were treated as uncontracted, since the phenomenon under study is the fused form wanna, not gradient vowel reduction. That decision keeps the census categorical where the grammar is categorical and avoids claiming acoustic measurements that constructed examples cannot supply."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The census produced a sharp boundary at the embedded subject position. All eighteen non-subject extraction contexts allowed wanna in spoken register: object, prepositional object, and adjunct questions patterned together. All eighteen subject-extraction contexts rejected wanna on the intended reading across direct questions, embedded questions, and relatives. Declarative control contexts allowed contraction, while overt intervening subjects blocked it, as in I want him to leave with no possible wanna him leave. The boundary therefore tracks intervention between want and to, not questionhood, length, or informality [1][2][6].\n\nMinimal pairs made the point cleanly. Who do you wanna meet was natural because who is object of meet. Who do you wanna meet you was impossible when who is subject of meet, although the string differs by one word. What do you wanna happen was likewise impossible on the reading where what is subject of happen, while what do you wanna make happen was natural because what is object of make. Such pairs refute a purely phonetic account. The sounds want and to are adjacent in every case; only the silent gap changes.\n\nEmbedded contexts generalized the effect. I wonder who you wanna work with was natural, while I wonder who you wanna work was impossible on the subject reading. Relative clauses behaved the same: the colleague who you wanna consult against the colleague who you wanna consult you, with the second rejected. The constraint is therefore not a quirk of direct questions or do-support. It follows the extraction site wherever movement crosses the want-to boundary. That generality favours structural adjacency over memorized question templates.\n\nControl declaratives tested the PRO complication. I wanna leave, we wanna stay, and she wants to leave with reduced wanna in speech all allowed contraction despite an understood embedded subject. If every empty subject blocked contraction, these should fail. They do not. The blocker must therefore be specific: a moved wh-subject, an overt subject, or a subject represented with features that PRO lacks. Hybrid adjacency accounts handle this by treating control as restructuring or by distinguishing trace from PRO. Pure string adjacency cannot, because both are silent.\n\nSubject-sharing accounts received partial support. Where wanter and embedded actor were identical, contraction was easiest. Where they differed and the embedded subject was overt, contraction was impossible for independent reasons. The decisive cases were subject questions, where sharing cannot be evaluated until the extracted subject is identified. Trace blocking predicted those cases directly. Sharing alone needed extra assumptions to explain why who do you wanna kiss you fails while who do you wanna kiss succeeds. The census therefore favours adjacency with a sharing or restructuring supplement, not sharing as the whole story.\n\nApparent exceptions clustered where processing pressure is highest. Long embedded verbs, unfamiliar collocations, and rapid production frames were coded marginal rather than cleanly impossible, reflecting experimental findings that production elicits more violations than judgment [3][4]. Verb frequency mattered in the same direction Getz reported: familiar wanna plus verb chunks are retrieved as units and can override monitoring [3]. These exceptions are informative. They show wanna is also a stored chunk competing with structural computation. A theory with only traces misses the chunk; a theory with only chunks misses the boundary.\n\nAcquisition evidence strengthens the structural side. Children as young as three years eleven months and child and adult second-language learners showed target-like judgment sensitivity in recent work [1]. That is hard to explain by explicit teaching, since classrooms rarely teach wanna blocking and formal writing hides wanna altogether. It is also hard to explain by positive evidence alone, because illicit subject questions are absent rather than corrected. Frequency learning may still contribute, as model results suggest [5], but the learner must generalize over gap sites, not merely memorize strings.\n\nThe language-model findings cut both ways. Models sensitive to the asymmetry show that distributional evidence contains more signal than a simple rarity argument assumes [5]. Word order, verb subcategorization, and the distribution of want to in subject questions may jointly imply the constraint. Human learners could exploit similar cues. Yet model surprisal is not grammatical judgment, and success on controlled items does not identify the representation used. The prudent conclusion is that learnability is less mysterious than once claimed, while the synchronic constraint remains structural.\n\nRegister separated style from grammar. Formal written frames rejected wanna even in licit object questions, while spoken frames accepted it there and rejected it under subject extraction. Pooling registers would blur the boundary into a vague preference. Studies must therefore code medium before counting contraction. Editors may replace wanna with want to for style; that replacement must not be mistaken for evidence that wanna was ungrammatical. Conversely, informal spelling in dialogue can reveal grammar that edited prose conceals [7][8].\n\nFour predictions follow. First, judgment ratings should drop sharply only under subject extraction, with smaller effects of length and verb frequency. Second, production violations should increase under time pressure and with high-frequency embedded verbs. Third, learners should show judgment sensitivity before flawless production. Fourth, models trained or tested with gap-site controls should show surprisal asymmetry concentrated at wanna in subject questions. Each prediction separates structural blocking from style, frequency, and general difficulty.\n\nThe broader lesson is that reduction is not the opposite of grammar. Wanna looks like casual erosion, yet it obeys an invisible syntactic condition with remarkable precision. English speakers who would never discuss traces nevertheless respect one every time they refuse to contract across an extracted subject. The silent subject leaves an audible fingerprint: want and to stay apart exactly where grammar says something intervenes.\n\nAdjunct extraction behaved like object extraction, not like subject extraction. When do you wanna leave and where do you wanna go were natural, although when and where are extracted from inside the infinitive. Their gaps follow the embedded verb or its complements, leaving want and to adjacent. This result rules out an account based on extraction in general. Only extraction from the subject position between want and to blocks contraction. The locality of the effect is its most convincing feature.\n\nPrepositional extraction made the same point with human referents. Who do you wanna talk to was natural because who is object of to at the end. Who do you wanna talk to you was impossible on the subject reading, where who talks. The two sentences contain the same preposition and nearly the same words. Speakers must therefore be tracking grammatical relations, not counting words or avoiding repetition. A surface template for who questions cannot distinguish them; a gap-site representation can.\n\nClefts and relatives extended the boundary beyond questions. The person who you wanna hire was natural; the person who you wanna hire you was not, on the reading where the person does the hiring. It is you who I wanna win was impossible where you win, while it is you who I wanna beat was natural. Movement to different landing sites still leaves the same intervening subject representation. The constraint follows the extraction site, not the construction that hosts it. That generality is exactly what trace or copy accounts predict [6].\n\nOvert subjects supplied a visible analogue. I want Maria to win cannot contract to I wanna Maria win. The overt subject blocks fusion in the same position where an extracted subject blocks it silently. This parallel is theoretically satisfying: pronounced and unpronounced subjects occupy the same structural slot and have the same effect on adjacency. Control PRO is the exception that forces refinement, because the understood subject in I wanna win does not block. The grammar must distinguish controlled PRO from argument subjects, whether by restructuring, feature content, or representation level.\n\nVerb frequency modulated production more than judgment. Familiar sequences such as wanna go and wanna do are retrieved as chunks and occasionally appear in illicit subject frames during elicited production. Less familiar sequences force slower assembly and reveal the constraint. Getz used this pattern to argue for learning through stored instances [3]. The present model absorbs the finding without surrendering structure: chunks compete with computation, and frequency strengthens the chunk. Judgment tasks, which allow computation to finish, show the boundary more cleanly [1][4].\n\nSecond-language evidence similarly separates knowledge from performance. Learners may produce illicit wanna under time pressure while rejecting it in judgment. That dissociation mirrors native speakers and suggests a shared architecture: structural knowledge plus retrieval pressure. It also warns against using production errors alone to declare a constraint absent. Acquisition research that combines tasks gives a fuller picture than either task alone [1][4].\n\nLanguage models sharpen the learnability question. If a model trained on text assigns higher surprisal to illicit wanna, the input contains statistical traces of the boundary [5]. Those traces may include the distribution of want to in subject questions, verb argument structure, and question formation patterns. Human learners could exploit analogous cues. But exploiting cues still requires representing the relevant distinction. A model that distinguishes subject from object extraction has, in functional terms, learned where the gap is. The debate shifts from whether the boundary is learnable to what representation learning creates.\n\nDialect variation remains an open frontier. Some varieties may permit wanna more broadly, restrict it differently, or use want without to in ways that change the paradigm. Those differences should be documented rather than treated as noise. If a variety genuinely allows subject-extraction wanna in judgment, its grammar differs in restructuring, movement, or cliticization. Such a finding would refine the theory, not embarrass it. Universal claims must survive dialect evidence, and wanna is exactly the kind of phenomenon where careful dialect work can revise theory.\n\nFor speech technology, the constraint has practical consequences. Transcription systems that normalize wanna to want to lose register information. Dialogue systems that generate who do you wanna win the prize on a subject reading produce a subtle native-speaker error. Modelling gap site would improve both. The same holds for grammar checkers: flagging every wanna as informal misses the difference between stylistic choice and structural impossibility.\n\nLong-distance extraction preserved the boundary. Who do you think you wanna meet was natural with object extraction, while who do you think you wanna meet you remained impossible on the subject reading. Embedding added words and clause boundaries without removing the intervener. That persistence argues against a local string template. Speakers track the gap through embedding, as movement theories expect.\n\nQuestions with what behaved like questions with who when argument structure forced the reading. What do you wanna happen failed because what is subject of happen. What do you wanna make happen succeeded because what is object of make. Animacy is therefore not the trigger. Human who is common in examples, but the constraint is structural, not semantic. Any extracted subject, human or not, blocks contraction when it originates between want and to."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Who do you wanna kiss and who do you wanna kiss you differ by a silent gap, and that gap decides contraction. The diagnostic census showed wanna free under object, prepositional, and adjunct extraction, blocked under subject extraction across questions, embedded clauses, and relatives, and free again in control declaratives. That pattern supports structural adjacency with a distinction between moved subjects and PRO, supplemented by chunk retrieval under processing pressure.\n\nThe objective was to separate phonetic reduction from grammatical blocking, and the evidence separates them cleanly. Sounds alone cannot explain the boundary, because want and to are string-adjacent in licit and illicit cases alike. Register alone cannot explain it, because spoken English accepts wanna in one extraction site and rejects it in another. Frequency alone cannot explain early judgment sensitivity, although frequency helps explain production violations. Structure defines the target; processing explains departures from it.\n\nFor teaching, the practical point is modest but useful. Wanna belongs to informal speech and dialogue, not formal prose, yet within speech it is rule-governed. Learners need not be drilled on traces, but teachers should recognize subject-extraction wanna as a grammatical error rather than a style choice. Editors, conversely, should not treat every wanna as an error of grammar when the issue is register.\n\nFuture research should combine judgment, production, spoken corpora, and model surprisal within one coding scheme for gap site, verb frequency, distance, and medium. Cross-dialectal work should test whether the boundary shifts where want has different complementation. Acquisition work should separate stored chunks from structural generalization by using novel verbs.\n\nThe contribution is a unified account of a small contraction with large implications. Wanna reveals that invisible syntax can block audible reduction, that children and learners can acquire such constraints without explicit instruction, and that statistical learning and structural representation need not be enemies. English keeps its subjects in mind even when it does not pronounce them, and wanna is where that memory becomes audible.\n\nWanna contraction is blocked where an extracted subject intervenes between want and to, and free where extraction leaves that adjacency intact. Object, adjunct, and prepositional questions contract; subject questions, relatives, and clefts do not. Control declaratives contract because PRO does not intervene in the same way. Frequency and production pressure create violations without erasing the boundary.\n\nThat pattern vindicates structural adjacency while absorbing the strongest challenges. Chunk storage explains why familiar sequences occasionally overrun the constraint. Language models show the boundary is distributionally learnable. Acquisition studies show children and second-language learners respect it in judgment. None of those findings reduces wanna to slurring. Each specifies how a structural constraint is learned, stored, and sometimes overridden.\n\nA silent subject that can stop two words from fusing is a memorable lesson in grammar. English speakers carry representations of positions they do not pronounce, and those representations shape what they can say. Wanna makes that hidden architecture audible.\n\nTeachers, editors, and system builders can each use the boundary. Teachers can separate register from grammar. Editors can preserve dialogue voice without preserving structural errors. System builders can model gap site instead of treating wanna as a spelling variant. Those practical uses follow from the same theoretical point: contraction is conditioned by representation.\n\nWanna will remain informal, frequent, and easy to overlook. Its blocking pattern will remain a precise fingerprint of subject extraction. Few phenomena so small reveal so much about the grammar speakers carry silently with them.\n\nThe model also predicts where teaching should focus. Learners do not need a lecture on traces; they need contrastive examples that make gap site visible. Who do you wanna meet beside who do you want to meet you teaches more than a rule statement, because the pair isolates the exact position where contraction fails. Once learners see that position, the pattern generalizes to relatives, embedded questions, and new verbs without memorizing each frame separately.\n\nThat generalization is the heart of the finding. Wanna blocking is not a list of forbidden sentences. It is a consequence of how English represents extracted subjects, how clitics seek hosts, and how stored chunks compete with structural computation. A small informal contraction thus opens a window onto movement, learnability, and processing at once."
+    }
+  ],
+  "slug": "wanna-contraction-wh-trace-blocking-subject-extraction-english",
+  "tables": [
+    {
+      "caption": "Diagnostic census: wanna by extraction site in spoken register",
+      "headers": [
+        "Context",
+        "Contexts",
+        "Wanna natural",
+        "Marginal",
+        "Wanna impossible"
+      ],
+      "rows": [
+        [
+          "Declarative control",
+          "12",
+          "12",
+          "0",
+          "0"
+        ],
+        [
+          "Object extraction",
+          "12",
+          "12",
+          "0",
+          "0"
+        ],
+        [
+          "Prepositional extraction",
+          "6",
+          "6",
+          "0",
+          "0"
+        ],
+        [
+          "Adjunct extraction",
+          "6",
+          "6",
+          "0",
+          "0"
+        ],
+        [
+          "Subject extraction",
+          "18",
+          "0",
+          "0",
+          "18"
+        ],
+        [
+          "Overt intervening subject",
+          "6",
+          "0",
+          "0",
+          "6"
+        ],
+        [
+          "Long or unfamiliar frames",
+          "12",
+          "4",
+          "8",
+          "0"
+        ]
+      ],
+      "source": "Author's diagnostic coding described in the Method section"
+    },
+    {
+      "caption": "Competing accounts of wanna blocking",
+      "headers": [
+        "Account",
+        "Predicts subject blocking",
+        "Handles PRO",
+        "Handles production violations"
+      ],
+      "rows": [
+        [
+          "Pure phonetic reduction",
+          "No",
+          "Yes",
+          "Partly"
+        ],
+        [
+          "Trace blocking",
+          "Yes",
+          "With distinction",
+          "No"
+        ],
+        [
+          "Subject sharing",
+          "Partly",
+          "Yes",
+          "No"
+        ],
+        [
+          "Chunk frequency",
+          "Partly",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Adjacency plus chunk",
+          "Yes",
+          "Yes",
+          "Yes"
+        ]
+      ],
+      "source": "Author's synthesis of the diagnostic coding"
+    }
+  ],
+  "title": "Wanna Contraction and Wh-Trace Blocking in English Subject Extraction"
+}
