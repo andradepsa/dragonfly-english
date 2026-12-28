@@ -1,62 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "place-name-pronunciation-guides-in-railway-announcement-scripts-nationwide",
-      "title": "Place Name Pronunciation Guides in Railway Announcement Scripts Nationwide",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "How does place Name Pronunciation Guides in Railway Announcement Scripts Nationwide shape more precise professional language for advanced writers? That question organises this study of place name pronunciation guides in railway announcement scripts nationwide. The objective is to trace connected speech, listener intelligibility and sound contrasts through teacher education workshops and comparable settings. Methodologically, the article synthesises longitudinal case studies and textbook analysis, comparing populations, tasks and outcome measures. Results indicate that listener-oriented adjustment converts repeated encounters with stress patterns into deliberate, audience-sensitive choice. Evidence also shows that assessment formats can narrow teaching unless intonation contours is sampled across genres. The analysis contributes an original framework linking form, meaning, identity and institutional expectations. Therefore, materials should sequence connected speech from recognition to independent production with feedback at each stage. The conclusion argues that this sequencing improves more independent study habits without imposing a single prestige norm. The discussion also addresses equity, since access to listener intelligibility is unevenly distributed across schools, workplaces, regions and communities with different histories of English use.",
-      "keywords": [
-        "connected speech",
-        "listener intelligibility",
-        "sound contrasts",
-        "stress patterns",
-        "intonation contours"
-      ],
-      "code": "CJIbvJ2yJ566"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders.json",
-      "reasons": [
-        "already published as Dragonfly-f4IsHCwXPiKO; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "collocation-strength-in-parenting-forum-threads.json",
-      "reasons": [
-        "theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 44%/27%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: collocation-strength-in-parenting-forum-threads | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 44%/27%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "craft-butchers-english-cut-selection-traceability-questions-safe-storage-advice.json",
-      "reasons": [
-        "already published as Dragonfly-J8yeNEyBeJIx; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "modal-verbs-of-obligation-in-classroom-feedback-episodes.json",
-      "reasons": [
-        "theme already published or too similar to published 'peer-review-politeness-in-tourist-information-desk-enquiries' title 'Peer review politeness in tourist information desk enquiries: Register Awareness and Genre Expectations' (title word overlap 40%/24%, must be under 40%; shared words: ['awareness', 'expectations', 'genre', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: modal-verbs-of-obligation-in-classroom-feedback-episodes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'peer-review-politeness-in-tourist-information-desk-enquiries' title 'Peer review politeness in tourist information desk enquiries: Register Awareness and Genre Expectations' (title word overlap 40%/24%, must be under 40%; shared words: ['awareness', 'expectations', 'genre', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 241826,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-CJIbvJ2yJ566"
-  ]
+  "code_check": []
 }
