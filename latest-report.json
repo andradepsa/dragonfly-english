@@ -1,48 +1,36 @@
 {
-  "approved": [
-    {
-      "slug": "appositive-renaming-and-identity-clarification-in-obituary-writing",
-      "title": "Appositive Renaming and Identity Clarification in Obituary Writing",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "How does appositive Renaming and Identity Clarification in Obituary Writing shape reduced misunderstanding for intermediate students? That question organises this study of appositive renaming and identity clarification in obituary writing. The objective is to trace verb complementation, agreement patterns and word order through professional development webinars and comparable settings. Methodologically, the article synthesises think-aloud protocols and lesson transcripts, comparing populations, tasks and outcome measures. Results indicate that error-driven restructuring converts repeated encounters with sentence focus into deliberate, audience-sensitive choice. Evidence also shows that assessment formats can narrow teaching unless clause structure is sampled across genres. The analysis contributes an original framework linking form, meaning, identity and institutional expectations. Therefore, materials should sequence verb complementation from recognition to independent production with feedback at each stage. The conclusion argues that this sequencing improves better organised writing without imposing a single prestige norm. The discussion also addresses equity, since access to agreement patterns is unevenly distributed across schools, workplaces, regions and communities with different histories of English use.",
-      "keywords": [
-        "verb complementation",
-        "agreement patterns",
-        "word order",
-        "sentence focus",
-        "clause structure"
-      ],
-      "code": "dykhPFDqu1ez"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "diagnostic-listening-assessment-decoding-meaning-building-english.json",
+      "file": "accreditation-evidence-narration-in-staff-room-briefings.json",
       "reasons": [
-        "already published as Dragonfly-BFCGKQNvprqi; redundant inbox copy removed"
-      ]
+        "theme already published or too similar to published 'hashtag-campaign-wording-in-tourist-information-desk-enquiries' title 'Hashtag campaign wording in tourist information desk enquiries: Regional Variation and Standard Forms' (title word overlap 40%/24%, must be under 40%; shared words: ['forms', 'regional', 'standard', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'lexical-bundles-in-staff-room-briefings' title 'Lexical bundles in staff room briefings: Evidence from Production and Reception' (title word overlap 50%/29%, must be under 40%; shared words: ['briefings', 'evidence', 'room', 'staff']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: accreditation-evidence-narration-in-staff-room-briefings | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'hashtag-campaign-wording-in-tourist-information-desk-enquiries' title 'Hashtag campaign wording in tourist information desk enquiries: Regional Variation and Standard Forms' (title word overlap 40%/24%, must be under 40%; shared words: ['forms', 'regional', 'standard', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'lexical-bundles-in-staff-room-briefings' title 'Lexical bundles in staff room briefings: Evidence from Production and Reception' (title word overlap 50%/29%, must be under 40%; shared words: ['briefings', 'evidence', 'room', 'staff']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "teacher-assessment-literacy-classroom-english-assessment.json",
+      "file": "calque-formation-in-residents-committee-minutes.json",
       "reasons": [
-        "already published as Dragonfly-2W1hgbtu22NP; redundant inbox copy removed"
-      ]
+        "theme already published or too similar to published 'paragraph-transition-signals-in-notary-public-certificates' title 'Paragraph transition signals in notary public certificates: Assessment Criteria and Feedback Quality' (title word overlap 44%/27%, must be under 40%; shared words: ['assessment', 'criteria', 'feedback', 'quality']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: calque-formation-in-residents-committee-minutes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'paragraph-transition-signals-in-notary-public-certificates' title 'Paragraph transition signals in notary public certificates: Assessment Criteria and Feedback Quality' (title word overlap 44%/27%, must be under 40%; shared words: ['assessment', 'criteria', 'feedback', 'quality']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "plain-language-rewriting-in-virtual-meeting-recordings.json",
+      "reasons": [
+        "theme already published or too similar to published 'subject-line-brevity-in-risk-workshop-facilitation' title 'Subject line brevity in risk workshop facilitation: Structure Meaning and Interactional Effect' (title word overlap 40%/25%, must be under 40%; shared words: ['effect', 'interactional', 'meaning', 'structure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "repeated series theme: title starts with 'plain language' like 2 already published in this discipline ['english-plain-language-summaries-research-non-specialist-readers', 'plain-language-jury-directions-and-the-burden-of-proof-in-criminal-trials']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: plain-language-rewriting-in-virtual-meeting-recordings | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'subject-line-brevity-in-risk-workshop-facilitation' title 'Subject line brevity in risk workshop facilitation: Structure Meaning and Interactional Effect' (title word overlap 40%/25%, must be under 40%; shared words: ['effect', 'interactional', 'meaning', 'structure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. repeated series theme: title starts with 'plain language' like 2 already published in this discipline ['english-plain-language-summaries-research-non-specialist-readers', 'plain-language-jury-directions-and-the-burden-of-proof-in-criminal-trials']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 145031,
+  "batch_inbox_bytes": 149784,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-dykhPFDqu1ez"
-  ]
+  "code_check": []
 }
