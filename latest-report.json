@@ -1,35 +1,71 @@
 {
   "approved": [
     {
-      "slug": "secondary-stress-in-long-derived-words-in-medical-terminology-lists",
-      "title": "Secondary Stress in Long Derived Words in Medical Terminology Lists",
+      "slug": "sri-lankan-english-tamil-sinhala-contact-in-university-student-talk",
+      "title": "Sri Lankan English Tamil Sinhala Contact in University Student Talk",
       "discipline": "English",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:00:00Z",
       "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "This article examines secondary stress in long derived words in medical terminology lists, asking how secondary Stress in Long Derived Words in Medical Terminology Lists influences better control of register among advanced writers. Its objective is to connect sound contrasts with stress patterns, intonation contours and connected speech in a single account. The approach reviews error analysis alongside eye-tracking studies, giving weight to studies from self-access centres. Findings show that automatisation through repetition matters more than exposure alone when learners must use listener intelligibility under real communicative pressure. The evidence further suggests that feedback, task design and audience expectations redirect attention towards sound contrasts. A novel contribution lies in treating identity and register as part of learning rather than background variables. The conclusion therefore recommends short cycles of noticing, guided practice and reflection for stress patterns. Such cycles support faster recognition in listening while respecting the varieties that advanced writers already command. Examples involving sound contrasts and intonation contours illustrate how small linguistic choices redirect interpretation, social response and subsequent choices by speakers and writers.",
+      "abstract": "How does sri Lankan English Tamil Sinhala Contact in University Student Talk shape reduced misunderstanding for advanced writers? That question organises this study of sri lankan english tamil sinhala contact in university student talk. The objective is to trace language policy, identity marking and multilingual practices through boarding school dormitories and comparable settings. Methodologically, the article synthesises reading logs and reading logs, comparing populations, tasks and outcome measures. Results indicate that accommodation between speakers converts repeated encounters with norm ownership into deliberate, audience-sensitive choice. Evidence also shows that assessment formats can narrow teaching unless language varieties is sampled across genres. The analysis contributes an original framework linking form, meaning, identity and institutional expectations. Therefore, materials should sequence language policy from recognition to independent production with feedback at each stage. The conclusion argues that this sequencing improves improved revision quality without imposing a single prestige norm. The discussion also addresses equity, since access to identity marking is unevenly distributed across schools, workplaces, regions and communities with different histories of English use.",
       "keywords": [
-        "sound contrasts",
-        "stress patterns",
-        "intonation contours",
-        "connected speech",
-        "listener intelligibility"
+        "language policy",
+        "identity marking",
+        "multilingual practices",
+        "norm ownership",
+        "language varieties"
       ],
-      "code": "mgJlV5pEAfHU"
+      "code": "YDNlSisBgyc7"
+    },
+    {
+      "slug": "water-saving-notices-english-hosepipe-restrictions-leak-reports",
+      "title": "Water-Saving Notices in English: Hosepipe Restrictions and Leak Reports",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T14:15:00Z",
+      "published_long": "22 December 2026, 14:15 UTC (GMT)",
+      "abstract": "The objective of this article is to examine water-saving notices in english: hosepipe restrictions and leak reports through the decisions of householders and gardeners. The method codes eight elements of the water-saving restriction notice, including the restriction start date and the leak reporting route, for purpose, visibility, obligation, evidence and remedy. The analysis compares authoritative records, practical guidance and scholarship about hosepipe restriction, drought and reservoir level in drought management and household water use. The main result is that sequencing and naming matter as much as formal rules, because participants search first for actor, action, deadline and remedy. Evidence from scenarios such as a gardener switching to watering cans shows that bans announced without exemptions grows when leak reporting hides inside routine wording. A novel framework links each element to participant questions, checks such as exemption clarity check, and institutional accountability across six contrasting scenarios. The conclusion is that layered design, explicit signposting and anchored numbers protect participants without surrendering precision, authority or historical understanding. This contribution helps teachers, practitioners and researchers read drought management and household water use as a system of action, not merely as formal prose or inherited custom.",
+      "keywords": [
+        "water saving",
+        "hosepipe restrictions",
+        "leak reports",
+        "drought",
+        "english notices"
+      ],
+      "code": "t5379IrQRhAn"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "household-food-waste-english-compost-bins-collection-calendars.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: household-food-waste-english-compost-bins-collection-calendars | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "story-prefaces-and-recipient-design-in-family-reunion-anecdote-telling.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: story-prefaces-and-recipient-design-in-family-reunion-anecdote-telling | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45665,
+  "batch_inbox_bytes": 192497,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mgJlV5pEAfHU"
+    "Dragonfly-YDNlSisBgyc7",
+    "Dragonfly-t5379IrQRhAn"
   ]
 }
