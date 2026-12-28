@@ -1,29 +1,103 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "restaurant-menu-descriptions-appetite-appeal-and-dietary-information-labelling",
+      "title": "Restaurant Menu Descriptions Appetite Appeal and Dietary Information Labelling",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "How does restaurant Menu Descriptions Appetite Appeal and Dietary Information Labelling shape better control of register for beginner learners? That question organises this study of restaurant menu descriptions appetite appeal and dietary information labelling. The objective is to trace genre conventions, audience design and rhetorical moves through boarding school dormitories and comparable settings. Methodologically, the article synthesises learner diaries and classroom observation, comparing populations, tasks and outcome measures. Results indicate that stance marking converts repeated encounters with stance and evaluation into deliberate, audience-sensitive choice. Evidence also shows that assessment formats can narrow teaching unless text organisation is sampled across genres. The analysis contributes an original framework linking form, meaning, identity and institutional expectations. Therefore, materials should sequence genre conventions from recognition to independent production with feedback at each stage. The conclusion argues that this sequencing improves reduced misunderstanding without imposing a single prestige norm. The discussion also addresses equity, since access to audience design is unevenly distributed across schools, workplaces, regions and communities with different histories of English use.",
+      "keywords": [
+        "genre conventions",
+        "audience design",
+        "rhetorical moves",
+        "stance and evaluation",
+        "text organisation"
+      ],
+      "code": "Pz8PSZcGX4br"
+    },
+    {
+      "slug": "rhythm-groups-and-isochrony-claims-in-poetry-performance-practice",
+      "title": "Rhythm Groups and Isochrony Claims in Poetry Performance Practice",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "How does rhythm Groups and Isochrony Claims in Poetry Performance Practice shape better control of register for beginner learners? That question organises this study of rhythm groups and isochrony claims in poetry performance practice. The objective is to trace stress patterns, intonation contours and connected speech through customer service teams and comparable settings. Methodologically, the article synthesises learner corpora and vocabulary size tests, comparing populations, tasks and outcome measures. Results indicate that listener-oriented adjustment converts repeated encounters with listener intelligibility into deliberate, audience-sensitive choice. Evidence also shows that assessment formats can narrow teaching unless sound contrasts is sampled across genres. The analysis contributes an original framework linking form, meaning, identity and institutional expectations. Therefore, materials should sequence stress patterns from recognition to independent production with feedback at each stage. The conclusion argues that this sequencing improves greater listener comfort without imposing a single prestige norm. The discussion also addresses equity, since access to intonation contours is unevenly distributed across schools, workplaces, regions and communities with different histories of English use.",
+      "keywords": [
+        "stress patterns",
+        "intonation contours",
+        "connected speech",
+        "listener intelligibility",
+        "sound contrasts"
+      ],
+      "code": "6dS8njmMDxhV"
+    }
+  ],
   "rejected": [
     {
-      "file": "cloud-photo-backups-english-storage-quotas-sharing-links.json",
+      "file": "flood-alert-messages-english-river-levels-evacuation-routes.json",
       "reasons": [
-        "already published as Dragonfly-uG7P8T2BWqSj; redundant inbox copy removed"
+        "theme already published or too similar to published 'flood-evacuation-route-signs-english-river-streets-high-ground-warnings' title 'Flood Evacuation Route Signs in English: River Streets, High Ground and Turn-Around Warnings' (title word overlap 50%/25%, must be under 40%; shared words: ['english', 'evacuation', 'flood', 'river']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: flood-alert-messages-english-river-levels-evacuation-routes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'flood-evacuation-route-signs-english-river-streets-high-ground-warnings' title 'Flood Evacuation Route Signs in English: River Streets, High Ground and Turn-Around Warnings' (title word overlap 50%/25%, must be under 40%; shared words: ['english', 'evacuation', 'flood', 'river']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "heatwave-warnings-english-cooling-centres-vulnerable-neighbours.json",
+      "reasons": [
+        "already published as Dragonfly-r6DxNBSWWzR4; redundant inbox copy removed"
       ]
     },
     {
-      "file": "messaging-group-chats-english-blocking-reporting-muting.json",
+      "file": "online-marketplace-messages-english-scam-payment-confirmation.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "duplicate slug 'messaging-group-chats-english-blocking-reporting-muting' (already published or in this batch as 'Messaging Group Chats in English: Blocking, Reporting and Muting'); use a different slug/topic or controlled republish with republish=true and the same code",
-        "theme already published or too similar to published 'messaging-group-chats-english-blocking-reporting-muting' title 'Messaging Group Chats in English: Blocking, Reporting and Muting' (title word overlap 100%/100%, must be under 40%; shared words: ['blocking', 'chats', 'english', 'group', 'messaging', 'muting', 'reporting']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'messaging-group-chats-english-blocking-reporting-muting' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "already published as Dragonfly-VMDENuse1xDJ; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "podcast-creation-projects-and-script-editing-in-media-english-courses.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: messaging-group-chats-english-blocking-reporting-muting | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. duplicate slug 'messaging-group-chats-english-blocking-reporting-muting' (already published or in this batch as 'Messaging Group Chats in English: Blocking, Reporting and Muting'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'messaging-group-chats-english-blocking-reporting-muting' title 'Messaging Group Chats in English: Blocking, Reporting and Muting' (title word overlap 100%/100%, must be under 40%; shared words: ['blocking', 'chats', 'english', 'group', 'messaging', 'muting', 'reporting']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'messaging-group-chats-english-blocking-reporting-muting' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: podcast-creation-projects-and-script-editing-in-media-english-courses | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "purpose-clauses-and-safety-rationale-in-laboratory-protocol-introductions.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: purpose-clauses-and-safety-rationale-in-laboratory-protocol-introductions | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "recipe-headnotes-storytelling-and-ingredient-substitutions-in-cookbook-writing.json",
+      "reasons": [
+        "abstract too similar to published 'exhibition-wall-texts-curatorial-argument-and-visitor-reading-paths' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: recipe-headnotes-storytelling-and-ingredient-substitutions-in-cookbook-writing | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'exhibition-wall-texts-curatorial-argument-and-visitor-reading-paths' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "smart-home-setup-english-voice-assistants-household-accounts.json",
+      "reasons": [
+        "already published as Dragonfly-LbXzPHJWQ2Ye; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 100257,
+  "batch_inbox_bytes": 433097,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Pz8PSZcGX4br",
+    "Dragonfly-6dS8njmMDxhV"
+  ]
 }
