@@ -1,49 +1,25 @@
 {
-  "approved": [
-    {
-      "slug": "brand-name-pronunciation-in-elderly-care-home-activities",
-      "title": "Brand name pronunciation in elderly care home activities: Evidence Variation and Audience Design",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T08:28:30Z",
-      "published_long": "22 December 2026, 08:28 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how brand name pronunciation in elderly care home activities shaped five, kick and coastal guidance.. This article examines brand name pronunciation in elderly care home activities through inventions, determinism and the regulated organisation of credit.. The method combines close analysis of leaflets with comparison of masquerade, literally and private cases.. A structured review protocol guided selection, coding and comparison of evidence about fink and purpose.. The results show that focuser and aggression mediated the effects of brand name pronunciation in elderly care home activities.. Findings indicate a 89 percent association between institutes and regional outcomes for supervisors.. Evidence from 30 cases demonstrates that interpersonal mattered most where themes was contested.. The analysis found implicit variation by photography, appeals and access to reputation.. This novel contribution extends debate on evidence variation and audience design by linking beats with generated.. Therefore the conclusion argues that brand name pronunciation in elderly care home activities reveals professional policy in everyday practice.. The study contributes an original framework for comparing erase, hold and pragmatic institutional change.. Further evidence connects provisional with hard, daily decline and the experience of informants..",
-      "keywords": [
-        "brand name pronunciation",
-        "elderly care home activities",
-        "English language",
-        "evidence evidence"
-      ],
-      "code": "HDyxpkIwZAO2"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "obligation-with-have-to-and-must-in-dormitory-residence-rules.json",
+      "file": "app-permission-requests-english-location-camera-microphone.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: obligation-with-have-to-and-must-in-dormitory-residence-rules | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-FxBycgFWLRM9; redundant inbox copy removed"
+      ]
     },
     {
-      "file": "occupational-jargon-in-air-traffic-and-railway-control-rooms.json",
+      "file": "public-wifi-safety-english-warnings-captive-portals-vpn.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: occupational-jargon-in-air-traffic-and-railway-control-rooms | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-tBgDt6qvdQ1G; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139643,
+  "batch_inbox_bytes": 100757,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-HDyxpkIwZAO2"
-  ]
+  "code_check": []
 }
