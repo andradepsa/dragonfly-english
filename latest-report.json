@@ -1,81 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "dystopian-fiction-language-control-euphemism-slogans-dissent",
-      "title": "Dystopian Fiction and the Language of Control: Euphemism, Slogans and Dissent",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T01:47:00Z",
-      "published_long": "22 December 2026, 01:47 UTC (GMT)",
-      "abstract": "The objective of this article is to examine how dystopian fiction uses euphemism, slogans and controlled vocabulary to stage political power. The method is a comparative review and close analysis of language systems in novels by George Orwell, Aldous Huxley, Ray Bradbury and Margaret Atwood. Passages were classified by naming, renaming, slogan repetition, forbidden words, bureaucratic euphemism and dissenting speech. The results show that control works less by silencing language than by flooding, narrowing and ritualising it. Newspeak reduces thought, Huxleyan slogans replace thought with pleasure, Bradbury's censorship burns alternatives and Atwood's theocratic phrases sanctify coercion. The findings also show that dissent begins as linguistic recovery: a diary, a memorised poem, a forbidden name or a joke that breaks ritual. The conclusion is that teaching dystopian language as system, rather than as famous quotations, helps students recognise euphemism and slogan power in contemporary public life. This contribution extends genre criticism by linking invented vocabularies to censorship, propaganda and the ethics of naming in English fiction.",
-      "keywords": [
-        "dystopian fiction",
-        "euphemism",
-        "slogans",
-        "orwell",
-        "atwood",
-        "political language"
-      ],
-      "code": "2UgwMQmnkQft"
-    },
-    {
-      "slug": "haiku-english-translation-image-season-word-syllables-myth",
-      "title": "Haiku in English Translation: Image, Season Word and the Myth of Syllables",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T01:36:00Z",
-      "published_long": "22 December 2026, 01:36 UTC (GMT)",
-      "abstract": "The objective of this article is to examine how haiku in English translation balances image, season word and sound. The method is a comparative review and close analysis of versions of Basho, Buson, Issa and Shiki by translators including Robert Hass, Sam Hamill and David Landis Barnhill. Each version was tested for syllable count, cutting word effect, seasonal reference, lineation and explanatory addition. The results show that counting five, seven and five English syllables often distorts the Japanese poem it claims to honour. Japanese sound units, seasonal codes and grammatical cuts do not map neatly onto English stress and syntax. Successful versions recreate a moment of perception rather than a numerical pattern. The findings also show that notes, titles and anthology framing shape what English readers think haiku is. The conclusion is that teaching haiku translation as decision making, rather than syllable counting, helps students read brevity with cultural respect. This contribution extends translation criticism by linking form, seasonality and Orientalist expectation in English-language poetry and classroom practice today.",
-      "keywords": [
-        "haiku",
-        "translation",
-        "japanese poetry",
-        "season word",
-        "english poetry",
-        "basho"
-      ],
-      "code": "lc1bbGpKlplD"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "aspect-marking-in-personal-statement-drafting.json",
-      "reasons": [
-        "theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/29%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aspect-marking-in-personal-statement-drafting | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/29%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "code-switching-moments-in-playground-peer-talk.json",
-      "reasons": [
-        "theme already published or too similar to published 'map-label-abbreviations-in-passport-office-interviews' title 'Map label abbreviations in passport office interviews: Historical Change and Present Usage' (title word overlap 40%/25%, must be under 40%; shared words: ['change', 'historical', 'present', 'usage']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "repeated series theme: title starts with 'code switching' like 2 already published in this discipline ['bilingualism-code-switching-english-classrooms', 'code-switching-at-bilingual-family-tables-and-the-kinship-work-done-by-a-changed-language']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: code-switching-moments-in-playground-peer-talk | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'map-label-abbreviations-in-passport-office-interviews' title 'Map label abbreviations in passport office interviews: Historical Change and Present Usage' (title word overlap 40%/25%, must be under 40%; shared words: ['change', 'historical', 'present', 'usage']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. repeated series theme: title starts with 'code switching' like 2 already published in this discipline ['bilingualism-code-switching-english-classrooms', 'code-switching-at-bilingual-family-tables-and-the-kinship-work-done-by-a-changed-language']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "supervision-meeting-records-in-cooking-programme-narration.json",
-      "reasons": [
-        "theme already published or too similar to published 'exercise-instruction-verbs-in-election-campaign-leaflets' title 'Exercise instruction verbs in election campaign leaflets: Translation Choices and Cultural Transfer' (title word overlap 40%/25%, must be under 40%; shared words: ['choices', 'cultural', 'transfer', 'translation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: supervision-meeting-records-in-cooking-programme-narration | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'exercise-instruction-verbs-in-election-campaign-leaflets' title 'Exercise instruction verbs in election campaign leaflets: Translation Choices and Cultural Transfer' (title word overlap 40%/25%, must be under 40%; shared words: ['choices', 'cultural', 'transfer', 'translation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 241724,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-2UgwMQmnkQft",
-    "Dragonfly-lc1bbGpKlplD"
-  ]
+  "code_check": []
 }
