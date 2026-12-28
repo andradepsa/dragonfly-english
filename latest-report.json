@@ -1,12 +1,160 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "completive-done-african-american-english-aspect-auxiliary-constraints",
+      "title": "Completive Done in African American English: Aspect, Auxiliary Constraints and Discourse Completion",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:18:20Z",
+      "published_long": "27 December 2026, 02:18 UTC (GMT)",
+      "abstract": "The objective of this study is to explain completive done in African American English, as in She done finished, as a grammatical aspect marker rather than a mistaken past tense. The method combines grammatical analysis of auxiliary position, verb form, negation, stress, and discourse context with diagnostic contrasts against standard English already, perfect have, and lexical done. Results show that completive done is systematically constrained. Evidence indicates that it requires a following past participle or suitable verb form, signals completed action with current relevance or speaker emphasis, interacts with habitual be and remote past been, and resists placement in questions and negatives in patterned ways. Findings also show that outsiders misinterpret the construction when they treat done as a main verb or as redundant decoration. The conclusion is that completive done encodes aspect, stance, and discourse completion within a coherent auxiliary system. This contribution advances English grammar teaching, dialect respect, assessment fairness, and natural language processing by separating aspectual meaning, syntactic licensing, and stigma in one testable account of a living variety.",
+      "keywords": [
+        "completive done",
+        "African American English",
+        "aspect",
+        "auxiliary system",
+        "discourse"
+      ],
+      "code": "cDJlKMZXYd6z"
+    },
+    {
+      "slug": "english-double-is-copula-doubling-thing-is-framing-amalgam-prosody",
+      "title": "The Double-Is Construction: Copula Doubling, Framing and Prosody in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:33:09Z",
+      "published_long": "27 December 2026, 02:33 UTC (GMT)",
+      "abstract": "The objective of this study is to explain the English double-is construction in sentences such as the thing is is that we are late. Speakers produce two forms of the copula where standard grammar expects one. The method combines a literature synthesis with a diagnostic coding framework and transparent scenario calculations. The framework separates subject-predicate structure, prosodic phrasing, information packaging and speech planning pressure. The results show that double is clusters after abstract subject nouns such as thing, point, problem and question. The first is closes a framing clause, while the second is launches the main predication. Scenario values indicate that planning pressure rises sharply with subject length and clause complexity. The evidence also shows that edited writing removes most tokens, which hides a systematic spoken pattern. The conclusion is that double is is a construction shaped by grammar and processing together. It is neither random repetition nor a simple failure to monitor speech. A syntactic amalgam account best explains its distribution and persistence. The contribution is a testable model linking copula doubling, discourse framing and incremental production. Teaching should describe the pattern accurately before correcting it in formal prose.",
+      "keywords": [
+        "double is",
+        "copula doubling",
+        "discourse framing",
+        "syntactic amalgam",
+        "prosody",
+        "spoken English"
+      ],
+      "code": "UDMMbcKlNR5u"
+    },
+    {
+      "slug": "fair-play-clues-golden-age-detective-fiction-evidence-readers-test",
+      "title": "Fair Play Clues in Golden Age Detective Fiction: Evidence Readers Can Test",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T01:25:00Z",
+      "published_long": "22 December 2026, 01:25 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how fair play clues let readers test evidence in Golden Age detective fiction. The method is a comparative review and close analysis of novels by Agatha Christie, Dorothy L. Sayers, Margery Allingham and Ngaio Marsh. Clues were classified as material, verbal, timetable, behavioural or negative, and tested for visibility, relevance and alternative explanations. The results show that fairness is not the same as ease. A clue can be plainly shown yet misread because genre habits, social assumptions or a trusted narrator direct attention elsewhere. Red herrings work when they are true facts with false significance. The findings also show that women writers turned domestic knowledge, manners and timetables into rigorous evidence. The conclusion is that teaching clue testing, rather than solution guessing, helps students read detective fiction as an ethics of attention. This contribution extends genre criticism by linking fair play rules to rereading, gender and the reader's responsibility for inference in classic English crime writing.",
+      "keywords": [
+        "detective fiction",
+        "fair play",
+        "agatha christie",
+        "clues",
+        "genre criticism",
+        "reading"
+      ],
+      "code": "UZOHpr3eZf1T"
+    },
+    {
+      "slug": "free-indirect-discourse-jane-austen-irony-narrator-character",
+      "title": "Free Indirect Discourse in Jane Austen: Irony Between Narrator and Character",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T01:14:00Z",
+      "published_long": "22 December 2026, 01:14 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how free indirect discourse creates irony between narrator and character in Jane Austen's novels. The method is a comparative review and close analysis of passages from Pride and Prejudice, Emma, Persuasion and Sense and Sensibility. Each passage was tested for tense, pronouns, questions, exclamations, evaluative words and knowledge that belongs to character rather than narrator. The results show that Austen's irony lives in undecidable ownership of sentences. A judgement may sound like the narrator's wisdom while carrying a heroine's prejudice, hope or self-deception. Readers must decide who is speaking, and that decision becomes moral training. The findings also show that free indirect discourse distributes sympathy unevenly. Heroines receive interior depth, while fools are often quoted, summarised or exposed through dialogue. The conclusion is that teaching students to ask who owns a sentence transforms Austen reading from plot summary into ethical attention. This contribution extends narrative criticism by linking grammar to judgement, gender and social knowledge in the English novel of manners and marriage.",
+      "keywords": [
+        "jane austen",
+        "free indirect discourse",
+        "irony",
+        "narrator",
+        "character",
+        "english novel"
+      ],
+      "code": "WcxMcKZ48PtY"
+    },
+    {
+      "slug": "soliloquy-aside-shakespeare-private-thought-public-stage",
+      "title": "Soliloquy and Aside in Shakespeare: Private Thought Made Public on Stage",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T01:03:00Z",
+      "published_long": "22 December 2026, 01:03 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how soliloquy and aside make private thought public in Shakespeare's theatre. The method is a comparative review and close analysis of speeches from Hamlet, Macbeth, Othello, Richard III, Henry V and The Tempest. Each speech was classified by who is present, who is meant to hear, and whether the speaker persuades, confesses, plots or performs for the audience. The results show that soliloquy is not a transparent window into a soul. It is a theatrical contract in which a character thinks aloud before witnesses who must judge the thinking. Asides sharpen that contract by splitting the stage into those who hear and those who must not. The findings also show a historical movement from conspiratorial address toward inward debate, without ever abandoning direct contact with the playhouse. Villains recruit the audience, heroes interrogate themselves, and clowns test the boundary between fiction and room. The conclusion is that teaching soliloquy as address, rather than as confession, helps students hear Shakespearean interiority as action. This contribution extends theatre criticism by linking speech type to knowledge, complicity and judgement across tragedy, history and romance in performance.",
+      "keywords": [
+        "shakespeare",
+        "soliloquy",
+        "aside",
+        "theatre",
+        "interiority",
+        "performance"
+      ],
+      "code": "9UcoYNLe8j8r"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "english-caused-motion-construction-verb-class-path-licensing-causal-plausibility.json",
+      "reasons": [
+        "page/JSON missing section 'Introduction' body (expected text starting 'English allows a striking pattern in sentences such as \"She ')"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-caused-motion-construction-verb-class-path-licensing-causal-plausibility | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing section 'Introduction' body (expected text starting 'English allows a striking pattern in sentences such as \"She ')\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-conative-alternation-at-phrase-attempt-affectedness-verb-classes.json",
+      "reasons": [
+        "theme already published or too similar to published 'spray-load-alternation-affectedness-holistic-coverage-english-argument-structure' title 'Spray the Wall or Spray Paint on It: Affectedness and the English Spray Load Alternation' (title word overlap 43%/25%, must be under 40%; shared words: ['affectedness', 'alternation', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "repeated series theme: title starts with 'the english' like 2 already published in this discipline ['subjunctive-mandative-english', 'maths-word-problem-english-language-demands']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-conative-alternation-at-phrase-attempt-affectedness-verb-classes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'spray-load-alternation-affectedness-holistic-coverage-english-argument-structure' title 'Spray the Wall or Spray Paint on It: Affectedness and the English Spray Load Alternation' (title word overlap 43%/25%, must be under 40%; shared words: ['affectedness', 'alternation', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. repeated series theme: title starts with 'the english' like 2 already published in this discipline ['subjunctive-mandative-english', 'maths-word-problem-english-language-demands']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-stressed-bin-remote-past-aspect-african-american-english-prosody.json",
+      "reasons": [
+        "theme already published or too similar to published 'completive-done-african-american-english-aspect-auxiliary-constraints' title 'Completive Done in African American English: Aspect, Auxiliary Constraints and Discourse Completion' (title word overlap 50%/29%, must be under 40%; shared words: ['african', 'american', 'aspect', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-stressed-bin-remote-past-aspect-african-american-english-prosody | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'completive-done-african-american-english-aspect-auxiliary-constraints' title 'Completive Done in African American English: Aspect, Auxiliary Constraints and Discourse Completion' (title word overlap 50%/29%, must be under 40%; shared words: ['african', 'american', 'aspect', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "english-yall-second-person-plural-paradigm-gap-associative-address-inclusion.json",
+      "reasons": [
+        "theme already published or too similar to published 'second-person-address-in-english-user-guides-and-the-reader-built-by-each-command' title 'Second person address in English user guides and the reader built by each command' (title word overlap 44%/27%, must be under 40%; shared words: ['address', 'english', 'person', 'second']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: english-yall-second-person-plural-paradigm-gap-associative-address-inclusion | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'second-person-address-in-english-user-guides-and-the-reader-built-by-each-command' title 'Second person address in English user guides and the reader built by each command' (title word overlap 44%/27%, must be under 40%; shared words: ['address', 'english', 'person', 'second']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "think-pair-share-routines-and-participation-equity-in-lecture-halls.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: think-pair-share-routines-and-participation-equity-in-lecture-halls | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 453869,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-cDJlKMZXYd6z",
+    "Dragonfly-UDMMbcKlNR5u",
+    "Dragonfly-UZOHpr3eZf1T",
+    "Dragonfly-WcxMcKZ48PtY",
+    "Dragonfly-9UcoYNLe8j8r"
+  ]
 }
