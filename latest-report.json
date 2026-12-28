@@ -1,12 +1,43 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "picture-books-english-images-argue-words-young-readers",
+      "title": "Picture Books in English: When Images Argue with Words for Young Readers",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T01:58:00Z",
+      "published_long": "22 December 2026, 01:58 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how picture books in English make images argue with words for young readers. The method is a comparative review and close analysis of books by Maurice Sendak, Anthony Browne, Shaun Tan, Jon Klassen and other contemporary creators. Each spread was classified by word-image relation: agreement, expansion, contradiction, counterpoint or wordless narration. The results show that picture books teach reading as inference across modes. Words may lie, understate or remain silent while images reveal emotion, scale, viewpoint and hidden action. Page turns create suspense, typography performs voice and visual style signals whose perspective governs a scene. The findings also show that children notice contradiction earlier than adults expect when discussion invites evidence from pictures. The conclusion is that teaching picture books as visual argument, rather than as illustrated stories, builds multimodal literacy for later reading. This contribution extends children's literature criticism by linking word-image counterpoint to empathy, irony and critical thinking in English classrooms.",
+      "keywords": [
+        "picture books",
+        "visual literacy",
+        "childrens literature",
+        "word image",
+        "reading",
+        "multimodality"
+      ],
+      "code": "rJlqWBv1QHD6"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "seed-packet-sowing-instructions-english-depth-spacing-germination.json",
+      "reasons": [
+        "already published as Dragonfly-wFrd2fxO4MBG; redundant inbox copy removed"
+      ]
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 86621,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-rJlqWBv1QHD6"
+  ]
 }
