@@ -1,0 +1,232 @@
+{
+  "abstract": "The objective of this study is to explain why some eggcorns remain slips while others become accepted variants. Eggcorn reanalysis replaces an opaque element with a similar-sounding familiar word, as in eggcorn for acorn, baited breath, free reign and tow the line. The method codes 24 English pairs for phonetic similarity, semantic plausibility, source familiarity, spelling support and social evaluation. Contrast sets and scenario calculations model competition between inherited and rebuilt forms. The results show that sound similarity opens the possibility, but semantic plausibility decides whether speakers keep the repair. Weak source words, frequent replacements and tolerant genres favour lexical change. Strong institutions, familiar older words and weak meaning stories hold eggcorns back. The conclusion is that eggcorns are evidence of analysis rather than carelessness. Speakers rebuild idioms when inherited motivation fades. This contribution offers a new framework for idiom renewal across speech, writing, teaching and editing. Dictionaries and classrooms should explain the older image, acknowledge the newer logic and state where each form is expected.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the synthesis, performed the coding and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All examples are derived from the cited published sources and the coding reported in the tables.",
+    "ethics": "No human participants were involved; this is a literature synthesis and diagnostic analysis of published examples.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "P(rebuild) increases with similarity x plausibility x replacement frequency",
+    "Support(older) = clear written encounters + institutional correction",
+    "Conventionalization when P(rebuild) exceeds Support(older) across genres"
+  ],
+  "keywords": [
+    "eggcorns",
+    "reanalysis",
+    "semantic plausibility",
+    "idioms",
+    "lexical change",
+    "folk etymology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T03:02:20Z",
+  "references": [
+    {
+      "authors": "Fay, David; Cutler, Anne",
+      "database": "",
+      "doi": "",
+      "source": "Linguistic Inquiry",
+      "title": "Malapropisms and the Structure of the Mental Lexicon",
+      "url": "https://direct.mit.edu/ling",
+      "year": 1977
+    },
+    {
+      "authors": "Dell, Gary S.",
+      "database": "",
+      "doi": "",
+      "source": "Psychological Review",
+      "title": "A Spreading-Activation Theory of Retrieval in Sentence Production",
+      "url": "https://www.apa.org/pubs/journals/rev",
+      "year": 1986
+    },
+    {
+      "authors": "Levelt, Willem J. M.",
+      "database": "",
+      "doi": "",
+      "source": "MIT Press",
+      "title": "Speaking: From Intention to Articulation",
+      "url": "https://mitpress.mit.edu/",
+      "year": 1989
+    },
+    {
+      "authors": "Aitchison, Jean",
+      "database": "wiley",
+      "doi": "",
+      "source": "Wiley-Blackwell",
+      "title": "Words in the Mind: An Introduction to the Mental Lexicon",
+      "url": "https://www.wiley.com/",
+      "year": 2012
+    },
+    {
+      "authors": "Bybee, Joan",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Language, Usage and Cognition",
+      "url": "https://www.cambridge.org/core",
+      "year": 2010
+    },
+    {
+      "authors": "Traugott, Elizabeth Closs; Dasher, Richard B.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Regularity in Semantic Change",
+      "url": "https://www.cambridge.org/core",
+      "year": 2002
+    },
+    {
+      "authors": "Hopper, Paul J.; Traugott, Elizabeth Closs",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Grammaticalization",
+      "url": "https://www.cambridge.org/core",
+      "year": 2003
+    },
+    {
+      "authors": "Hock, Hans Henrich; Joseph, Brian D.",
+      "database": "",
+      "doi": "",
+      "source": "Mouton de Gruyter",
+      "title": "Language History, Language Change, and Language Relationship",
+      "url": "https://www.degruyter.com/",
+      "year": 2009
+    },
+    {
+      "authors": "Campbell, Lyle",
+      "database": "",
+      "doi": "",
+      "source": "Edinburgh University Press",
+      "title": "Historical Linguistics: An Introduction",
+      "url": "https://edinburghuniversitypress.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Sedivy, Julie",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Language in Mind: An Introduction to Psycholinguistics",
+      "url": "https://academic.oup.com/",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An eggcorn is a mistake that makes sense. When acorn is heard or remembered as eggcorn, the error is not random, because an acorn is a small seed and an egg suggests a beginning from which life grows. When bated breath becomes baited breath, the speaker imagines breath held as if waiting with bait. When a damp squib becomes a damp squid, the unfamiliar squib is replaced by a familiar sea creature that can certainly be damp. These substitutions reveal a mind repairing an opaque expression with nearby sounds and plausible meanings. The central problem is why some repairs remain private slips, while others spread, enter dictionaries as variants, or even challenge the older standard form [1].\n\nThe phenomenon sits between speech error, folk etymology, and lexical change. A malapropism often substitutes a similar-sounding word with comic incongruity, as when a character uses a grand word wrongly. A mondegreen begins in mishearing, especially in songs and poetry, and may stay a personal interpretation. An eggcorn is narrower and more revealing. The substituted form preserves much of the sound shape while supplying a meaning that the speaker can justify. That justification is the key evidence. It shows that speakers do not store idioms as inert blocks. They parse, guess, analogize, and rebuild them under pressure from vocabulary they already know [2].\n\nExamples differ sharply in strength. For all intensive purposes replaces intents and purposes with a phrase that sounds almost identical in rapid speech and seems to mean in every practical respect. Tow the line replaces toe the line with an image of pulling together, which many speakers find more natural than placing a toe on a mark. Free reign replaces free rein with a picture of unrestricted rule, while the older image comes from loosening a horse's reins. Hone in on replaces home in on with sharpening focus, although the older phrase suggests moving toward a target like a homing bird or missile. In each case, the newer form is not merely wrong. It is motivated.\n\nOther examples show the limits of motivation. Doggy-dog world for dog-eat-dog world is vivid, but it changes the ruthless competition of the original into a merely canine scene. Mute point for moot point suggests a point not worth speaking about, yet the legal and debating history of moot remains active in formal prose. Pass mustard for pass muster borrows a kitchen word where military inspection is expected. Old wise tale for old wives' tale removes the gendered dismissal but invents wise elders as the source. These forms may be understood, corrected, laughed at, or defended. Their fate depends on more than cleverness.\n\nThis article asks which properties make an eggcorn likely to conventionalize. The objective is to separate phonetic closeness, semantic plausibility, source-word familiarity, spelling support, and social evaluation. Popular usage columns often treat every eggcorn as ignorance. That response misses the linguistic intelligence inside the error. It also fails to explain why editors accept some variants sooner than others. Chomping at the bit is now common beside champing at the bit, because chomping is the familiar verb for noisy biting. Card shark has largely displaced card sharp for many speakers, because a shark suggests a predatory gambler. The question is not whether change should happen in the abstract. The question is which pressures make it happen here rather than there [3].\n\nThe contribution is a new framework for eggcorn conventionalization. It treats each pair as a competition between an inherited form and a rebuilt form. The inherited form may have history, prestige, and dictionary support. The rebuilt form may have transparency, frequency of parts, and a story speakers can tell themselves. When the rebuilt story is strong and the inherited source is obscure, the eggcorn gains ground. When the inherited form remains familiar in school, law, religion, or edited prose, the eggcorn is held back. This framework predicts gradients rather than a simple correct-versus-wrong boundary. It also explains why the same speaker may defend one eggcorn and mock another.\n\nThe stakes extend beyond pedantry. Eggcorns show how English idioms are learned in a world of partial exposure. Children, second-language users, and native speakers all meet phrases before they know every word inside them. They must decide whether to store the whole chunk, analyse the parts, or repair the parts into sense. Writing adds another pressure, because spelling forces a choice that speech can leave blurred. Should of for should have, peak interest for pique interest, and expresso for espresso are not identical to classic eggcorns, yet they reveal the same drive toward familiar patterns. Studying the boundary cases sharpens the definition and prevents the term from becoming a label for every error.\n\nThe history of the term itself illustrates the process. Eggcorn began as an example and became a category, because speakers needed a name for errors that were too systematic to dismiss. Once named, examples were collected, compared, and debated. Collection changed perception. A form that looked like ignorance in isolation looked like evidence in a series. The series shows repeated pressure toward familiar morphemes, concrete images, and spellings that can be sounded out. It also shows that educated speakers are not immune. Anyone who learns an idiom by ear before seeing it in print can rebuild it. Anyone who reads a rare word without hearing it can assign the wrong sound and then defend the wrong analysis.\n\nAccent makes the problem still more interesting. A pair that is homophonous in one variety may be distinct in another. Hunger pangs and hunger pains are close in many accents, but the semantic difference between a pang and a pain is small enough to blur. Chaise longue and chaise lounge differ in French history, yet lounge describes what the furniture is for. Spitting image and spit and image raise a different issue, because the older form is disputed and the newer form is so entrenched that many speakers never meet an alternative. The category therefore includes clear repairs, disputed histories, and completed changes. A useful framework must grade those cases rather than force them into one box.\n\nThe social life of correction also matters. Some eggcorns are corrected gently because the meaning is clear. Others become shibboleths in job applications, examinations, and editorial tests. The difference often reflects class and schooling more than communicative success. A candidate who writes intensive purposes may be judged careless even though every reader understands the sentence. A novelist who writes card shark may be praised for voice. The framework must therefore ask who is allowed to innovate and who is punished for the same cognitive act. Language change often begins in forms that gatekeepers first call errors.\n\nThat classroom point deserves emphasis. Learners often meet idioms as vocabulary items with one correct spelling and no story. When the story is missing, memory must carry an arbitrary burden. Supplying the older image reduces that burden and explains why the spelling is what it is. Acknowledging the eggcorn logic also reduces shame. A learner who writes free reign has understood freedom and rule, even if the target form is free rein. Correction can build on that understanding instead of treating it as failure. Good teaching turns an error into a map of the phrase."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Speech-error research provides the first theoretical anchor. Fay and Cutler showed that malapropisms preserve sound structure in systematic ways, suggesting that word retrieval is organized by phonological as well as semantic relations [1]. Dell's spreading-activation model explains how related sounds and meanings can compete during production, so a near neighbour may win when the target is weak or unfamiliar [2]. Levelt's account of speaking separates conceptual preparation, grammatical encoding, phonological encoding, and articulation, which helps locate where a substitution enters [3]. An eggcorn is more than a momentary slip, however. It can be stored, repeated, written, defended, and taught to others. Production error becomes lexical representation.\n\nThe mental lexicon is therefore central. Aitchison describes words as connected by sound, meaning, spelling, and association, rather than shelved as isolated dictionary entries [4]. That network view predicts that an unfamiliar element inside an idiom will attract a familiar neighbour. Squib is rare for many speakers, while squid is concrete and frequent. Bated is almost confined to bated breath, while baited is known from fishing and traps. Sleight survives mainly in sleight of hand, while slight is an everyday adjective. Muster belongs to military and formal contexts, while mustard belongs to the kitchen. The eggcorn replaces a weak node with a strong neighbour that fits the sound frame.\n\nUsage-based theory adds frequency and entrenchment. Bybee argues that repeated experience shapes grammar and vocabulary, so chunks heard often become units, while less frequent material remains open to analogy [5]. Idioms occupy both sides of that divide. The whole phrase may be frequent, yet one part may be opaque. Speakers can know that tow the line means conform without knowing why toe was there. They can know that free rein means liberty without picturing reins. When they later write the phrase, they must choose a spelling for the opaque part. The familiar word with a plausible story has an advantage at exactly that moment.\n\nSemantic change theory explains why plausibility matters. Traugott and Dasher show that meanings develop through invited inferences, where hearers interpret a form in context and later treat that interpretation as part of the meaning [6]. Eggcorns compress a similar process into reanalysis. A hearer infers that intensive must be the word, because the phrase concerns practical effect. A hearer infers that reign must be the word, because freedom suggests rule without restraint. Once the inference is stored, the new form can generate its own supporting contexts. Free reign then appears with kings, managers, children, and committees, each use making the royal metaphor feel more natural.\n\nGrammaticalization and lexicalization supply a longer view. Hopper and Traugott describe how expressions can become more fixed, more abstract, and less transparent over time [7]. Eggcorns often move in the opposite direction at the level of the part, making an opaque piece transparent again. Yet the whole phrase may become more fixed as the new spelling spreads. That combination is important. Speakers are not simply preserving or destroying idioms. They are renewing motivation while keeping the social function of the phrase. The idiom still signals conformity, eagerness, failure, or permission. Only the internal picture changes.\n\nHistorical linguistics distinguishes eggcorns from older folk etymology while showing their kinship. Hock and Joseph discuss how unfamiliar words are reshaped by association with familiar morphemes, as in earlier English examples where foreign or obsolete elements were reinterpreted [8]. Campbell likewise treats reanalysis as a recurrent mechanism by which speakers assign new structure to inherited material [9]. Bridegroom was reshaped under the influence of groom, and hangnail was reinterpreted through nail rather than pain. Eggcorns are the modern, observable edge of that old process. They let researchers watch folk etymology before centuries of spelling and dictionary authority hide the repair.\n\nPsycholinguistics also warns against smugness. Sedivy emphasizes that language comprehension is predictive and tolerant, with listeners using context to settle meaning before every detail is verified [10]. That tolerance is efficient in conversation. It becomes visible as error mainly when writing, schooling, or editing demands exact form. A listener who hears intensive purposes understands the speaker perfectly. A reader who sees intensive purposes may judge the writer. The same cognitive success can therefore be a social failure. Theory must include evaluation, not only processing. Prestige, schooling, and professional editing decide which repairs are celebrated as change and which are marked as mistakes.\n\nMorphology gives speakers tools for repair. English compounds and phrases invite parsing into known parts, especially when stress and spelling suggest boundaries. Eggcorn itself looks like egg plus corn, two familiar nouns. Old wise tale looks like a noun phrase with a sensible adjective. Deep-seeded looks like a participial compound parallel to deep-rooted. First-come, first-serve looks like a reduced clause pattern. Each repair increases morphological transparency. The cost is historical accuracy. Speakers usually prefer a form they can parse now over a form whose parts belonged to an older trade, sport, or technology. Transparency is a present-tense virtue, while etymology is a past-tense explanation.\n\nAnalogy also works across whole constructions. Tow the line gains support from pull together, haul in line, and other images of coordinated effort. Hone in gains support from focus, sharpen, and zero in, even though zero in has its own history. Flush out gains support from flush a toilet, flush birds from cover, and bring hidden things into the open. Wet appetite gains support from wetting lips, whetting being rare, and the bodily fact that desire makes mouths water. The replacement does not stand alone. It joins a family of expressions that make it feel inevitable. That family resemblance is a powerful predictor of survival.\n\nFrequency must be measured at the right level. The whole idiom may be common, the replacement word may be common, and the source word may be rare. Those three frequencies can pull in different directions. Bated breath is a known phrase, baited is a known word, and bated is almost unknown alone. The result is a strong repair pressure. Moot point is also known, mute is known, but moot remains active in academic and legal settings. The result is correction pressure. A model that counts only phrase frequency would miss the contrast. Eggcorns live in the gap between phrase familiarity and part familiarity.\n\nThat map also helps distinguish change from confusion in public writing. If both forms communicate and one is spreading, editors need a policy rather than a panic. If the forms have begun to split in meaning, policy should record the split. If the older form protects a technical distinction, policy should defend it. Eggcorn research gives editors reasons for those choices. It replaces taste alone with evidence about image, frequency, genre, and audience expectation."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a diagnostic comparison of 24 English eggcorn pairs. The sample includes acorn and eggcorn, bated and baited breath, damp squib and damp squid, and intents and intensive purposes. It also includes toe and tow the line, free rein and free reign, home and hone in, and champing and chomping at the bit. Further pairs are card sharp and card shark, whet and wet appetite, sleight and slight of hand, and moot and mute point. The remaining pairs cover muster and mustard, wives' and wise tale, deep-seated and deep-seeded, flesh and flush out, wreak and wreck havoc, pique and peak interest, hunger pangs and pains, dog-eat-dog and doggy-dog, first-come first-served variants, nip in the bud and butt, one and the same variants, and chaise longue and lounge. Inclusion required a recognizable older form, a similar-sounding replacement, and a plausible story for the replacement.\n\nEach pair was coded on five dimensions. Phonetic closeness records whether the forms are homophonous in many accents, near-homophonous, or only loosely similar. Semantic bridge records whether the replacement supplies a direct metaphor, a weak association, or a merely comic image. Source familiarity records whether the older element is common, restricted, archaic, technical, or confined to the idiom. Spelling support records whether writing makes the replacement look natural or exposes the difference. Social evaluation records whether the replacement is widely accepted, tolerated in informal prose, corrected by editors, or mainly jocular. Coding used the cited literature for mechanisms and conservative judgement for status, without inventing corpus counts [4][5].\n\nContrast sets were then used to isolate variables. Free reign and tow the line both have strong semantic bridges, but reign brings a royal metaphor while tow brings cooperative pulling. Hone in and home in differ by one consonant and by two target images, sharpening versus approaching. Card shark and damp squid both replace a less familiar element with an animal, yet shark adds predatory meaning while squid adds only dampness and absurdity. Baited breath and wet appetite both recruit bodily or sensory scenes, but appetite can literally be wetted in metaphorical talk of desire, whereas breath cannot be baited without strain. These contrasts prevent a single-factor explanation.\n\nScenario calculations illustrate how exposure changes the competition. They are not field data and do not claim measured frequencies. If a learner meets an idiom 20 times and the source word is opaque in 15 of those meetings, the learner has repeated chances to repair it. If edited reading supplies the older spelling in 10 meetings, the inherited form receives support. The balance can be represented as pressure toward the rebuilt form minus support for the inherited form. Small changes matter because idioms are learned from scattered encounters. A phrase met mainly in speech is vulnerable to homophony. A phrase met mainly in school texts is protected by spelling and correction.\n\nThe procedure also separated eggcorns from neighbouring categories. Spoonerisms exchange sounds across words and usually vanish as slips. Mondegreens mishear a line and may remain personal. Malapropisms substitute a word with less semantic fit and stronger comic effect. Typographical errors lack a spoken story. Hypercorrections arise from trying to sound formal, as in some uses of whom or myself. Keeping those boundaries explicit matters because the proposed mechanism is specific. Eggcorns require sound similarity plus a meaning story that the speaker could sincerely believe. Without the story, the form may be an error, but it is not evidence for reanalysis.\n\nLimits are clear. Status coding changes over time and differs by country, age, and register. Some pairs are disputed, especially where both forms have long histories or where the supposed older form was itself a repair. Phonetic closeness depends on accent, since pin and pen, cot and caught, or horse and hoarse do not behave alike everywhere. The sample favours famous examples, because obscure eggcorns are harder to document. Those limits fit the aim. The study builds a diagnostic framework and states predictions that corpus, dictionary, and experimental work can test with larger samples.\n\nCoding decisions were recorded conservatively for disputed pairs. Spitting image was treated as a completed or near-completed change rather than as a live error, because the supposed source is not secure enough for a simple before-and-after story. Chaise lounge was treated as a spelling and pronunciation adaptation with semantic support from lounge, not as a pure sound substitution. Should of was treated as a boundary case involving grammar and unstressed function words. Expresso was treated as a pronunciation spelling influenced by express, not as an idiom repair. Including boundary cases tests the definition. Excluding them silently would make the category look cleaner than English actually is.\n\nA second coding pass checked whether the semantic story could be stated without charity. For free reign, the story is direct: reign means rule, and free rule means no restraint. For tow the line, the story needs a rope, a boat, or a team pulling in the same direction. For damp squid, the story stops at wetness and does not reach failure. For doggy-dog, the story reaches dogs but not ruthless competition. This test separates speaker-plausible motivation from analyst invention. If the story requires elaborate rescue, the eggcorn is coded as weak even when the sounds are close. The method therefore respects the speaker's likely reasoning without romanticizing every error.\n\nThe sample was also checked for genre sensitivity. Legal and academic phrases such as moot point receive protection from taught contexts. Domestic and bodily phrases such as hunger pains, baited breath, and wet appetite circulate in speech and informal writing, where repair is easier. Gambling and sport supply card shark, chomping at the bit, and toe the line with images from practices many speakers know only indirectly. When direct experience fades, metaphorical replacement becomes more likely. Genre is thus not background decoration. It is part of the mechanism that preserves or releases an older form.\n\nReliability required checking whether the replacement could be a simple spelling variant with no semantic story. Where no story could be stated, the pair was not used as core evidence. Where the story was disputed, the coding marked uncertainty instead of choosing a winner for neatness. That discipline matters because eggcorn hunting can become a sport. Collectors may invent clever explanations for ordinary typos. The framework resists that temptation by requiring sound similarity, sincere plausibility, and a plausible path of transmission."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show that semantic bridge is the strongest single predictor in the coding, but it is not sufficient alone. Free reign, tow the line, hone in, chomping at the bit, and card shark all supply a picture that matches the idiom's function. Their replacements also use familiar words. That combination gives speakers a reason to keep the new form after correction. By contrast, damp squid has a familiar animal and a damp scene, yet the failure meaning of squib is lost. The image is memorable as a joke, but it does not explain why an event fizzled out. Humour preserves the example as an eggcorn, not as a serious rival in edited prose [1][4].\n\nSource-word familiarity is the second major factor. Bated, squib, sleight, muster, moot, whet, and champing are restricted for many speakers. Their weakness invites repair. Where the older word remains alive elsewhere, the eggcorn faces resistance. Home is familiar, so hone in must compete with a clear verb of approach. Deep-seated contains seated, which still suggests being firmly placed, while deep-seeded suggests planting and growth. Both pictures work, so variation persists. Flesh out and flush out also both work, because adding flesh to an outline and flushing out hidden details are different but plausible operations. The evidence indicates that dual plausibility produces stable variation rather than quick replacement.\n\nPhonetic closeness matters most when speech hides the choice. Intensive purposes thrives because intents and purposes is often spoken quickly and because intensive is a common adjective. Should of belongs near the boundary, since of and unstressed have can sound alike, but grammar teaching strongly protects have. Peak interest grows where pique is unfamiliar and where interest can rise to a peak. The spelling then creates a new metaphor of maximum curiosity. In such cases, writing does not simply record speech. Writing selects one analysis and gives it visual authority. Once selected, the spelling can be copied by readers who never heard the older form [6][10].\n\nSocial evaluation explains why similar forms receive different treatment. Card shark sounds like a character type, so fiction, journalism, and casual prose can accept it. Mute point sounds like a debating error to speakers who know moot from law, meetings, or school. Old wise tale may be preferred by speakers avoiding a sexist phrase, yet editors may still mark it as a mistake. Nip in the butt is vivid and bodily, while nip in the bud carries a gardening image that many speakers no longer use. Evaluation is therefore not a simple measure of intelligence. It reflects which institutions still teach the older image and which audiences reward the newer one.\n\nThe scenario model clarifies the tipping point. Suppose 100 encounters with an idiom divide into 70 spoken and 30 written. If the spoken encounters are ambiguous and the written encounters show the older spelling, the inherited form still receives 30 clear supports. If social media, subtitles, and informal writing show the eggcorn in 20 of the written encounters, clear support falls to 10. The rebuilt form then has both sound and spelling on its side. No single speaker needs to decide the outcome. Repeated small choices shift what learners take to be normal. That is how a repair becomes a variant and how a variant can become the form dictionaries must record [5][9].\n\nTable 1 summarizes the diagnostic pattern across representative pairs. Strong bridge, familiar replacement, weak source, and tolerant evaluation cluster at the conventionalizing end. Weak bridge, strong source, and institutional correction cluster at the jocular or corrected end. The middle contains the most interesting cases, because both forms can be defended with a story. Deep-seeded, flush out, hone in, and wet appetite belong there. Their future depends on genre. Technical writing may preserve distinctions that casual writing merges. Fiction may prefer the image that characters would plausibly say. Dictionaries may list variants with usage notes rather than declaring one side victorious.\n\nThe discussion also revises the idea of error. An eggcorn begins as a mismatch with an inherited norm, but the mismatch contains analysis. Speakers notice that idioms should mean something, and they supply the missing motivation. That drive toward transparency is a normal feature of language learning and change. It becomes visible when the inherited motivation has faded. The older form may once have been transparent to horse riders, sailors, soldiers, gardeners, or gamblers. When those worlds recede, the phrase becomes a shell. Eggcorns refill the shell with contemporary material. The refill can be clumsy, but it is rarely meaningless [7][8].\n\nThree predictions follow. First, eggcorns should spread fastest where the source word is confined to the idiom and the replacement is frequent. Second, spelling-driven forms should advance in informal digital writing before they advance in edited prose. Third, institutions should preserve older forms longest where the idiom belongs to a taught domain, such as law, examinations, or formal debate. Those predictions can be tested with dated corpora, dictionary revision histories, and acceptability experiments. They also give teachers a better response than ridicule. The useful correction explains the older image, acknowledges the newer logic, and states where each form is expected.\n\nAge and schooling should modulate the pattern. Younger speakers meet many idioms through captions, memes, games, and short video before they meet them in books. Those channels reward immediate sense and visual spelling. Older speakers may defend forms learned through print, examinations, and professional editing. The conflict can look like decline to one generation and like natural renewal to another. A diagnostic framework avoids choosing sides in advance. It asks which channels carry the phrase, which image those channels make salient, and which institutions still correct the result. Change is then explained by transmission, not by moral failure.\n\nSecond-language English adds another test. Learners often parse idioms literally because literal parsing is a sensible strategy. They may produce or prefer transparent variants that native speakers call eggcorns. At the same time, classroom teaching can preserve older forms more strictly than native conversation does. A learner may write free rein correctly because it was taught as a chunk, while a native speaker writes free reign from sound. That reversal is instructive. Nativeness does not guarantee etymological knowledge, and instruction does not guarantee idiomatic ease. Eggcorns reveal the difference between knowing a phrase and knowing its history.\n\nDigital writing accelerates both spread and correction. Search engines, spellcheckers, grammar tools, and comment threads expose variants to millions of readers. A form can be mocked into retreat or copied into normality within a few years. Autocomplete may favour the frequent spelling even when editors prefer the older one. Subtitles may fix a spoken ambiguity in the eggcorn direction. These technologies do not abolish the older mechanisms. They change encounter counts, which the scenario model already treats as decisive. The next stage of research should therefore include platform data alongside books and newspapers.\n\nThe strongest implication is that dictionaries should describe stages. A usage note can say that a variant is common, disputed, informal, or established in a genre. That is more informative than a bare correction. It tells writers what readers will think and tells learners what they will meet. It also preserves history without pretending that history always wins. Eggcorns are a reminder that the standard language is a moving settlement among speech, writing, schooling, and taste. The settlement changes when enough speakers find the rebuilt form more meaningful than the inherited one.\n\nThat path of transmission is where corpora will be decisive. Dated examples can show whether a variant begins in speech-like genres, spreads through informal writing, and only later enters edited prose. They can also show the reverse path, where a spelling error in print teaches readers a new pronunciation. Either path is linguistically interesting. The key is to stop treating the first dictionary notice as the birth of the form. Dictionaries often arrive after speakers have already settled the matter among themselves.\n\nA further result concerns defence. Speakers often defend an eggcorn by explaining the image, not by citing a dictionary. That defence is evidence that the form has become a representation rather than a slip. Once a speaker can say why reign, tow, hone, shark, or seeded makes sense, correction must compete with a theory. The competing theory may be historically false, but it is psychologically real. Change spreads through such small theories, repeated until they no longer need defending."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that eggcorns conventionalize when a familiar replacement supplies a strong semantic bridge for an opaque inherited form. The objective was to explain why acorn can become eggcorn, why free reign and tow the line spread, and why damp squid remains mainly a joke. The method coded 24 pairs for phonetic closeness, semantic bridge, source familiarity, spelling support, and social evaluation. The results show that sound similarity opens the door, but meaning decides whether speakers walk through it. Institutions, spelling, and genre then determine how far the rebuilt form travels. Therefore, an eggcorn should be read as evidence of analysis, not as proof of carelessness.\n\nThis account contributes a framework for competition between inherited and rebuilt forms. It separates the history of an idiom from the story a present-day speaker tells about it. It also separates comprehension success from social approval. A form can communicate perfectly and still be corrected. Another form can begin as a mistake and end as the normal variant. Those outcomes are not contradictions. They are the expected result when frequency, transparency, prestige, and writing pull in different directions. The framework advances the study of idioms by treating variation as a process with stages rather than as a fall from correctness.\n\nFor teaching and editing, the implication is to correct with the image, not only with the rule. Bated breath makes sense once bated is linked to abated and held back. Free rein makes sense once reins are pictured. Toe the line makes sense once a starting line or parade line is supplied. Where the newer form is already widespread, editors should decide by audience and register rather than by outrage. A legal brief, a novel, a classroom worksheet, and a social post do not need the same choice. Clear guidance respects both the history and the reader.\n\nFuture research should measure the stages directly. Corpora can track spelling ratios by decade and genre. Experiments can test whether speakers who choose an eggcorn also give the predicted semantic story. Dictionary histories can show when a variant moves from error note to accepted alternative. Accent studies can show where homophony makes repair more likely. Such work would turn famous examples into a general model of idiom renewal. It would also show how English keeps old phrases alive by quietly changing their insides.\n\nEggcorns endure because speakers want language to make sense. When an inherited phrase stops making sense, they rebuild it from sound, memory, and plausible meaning. Sometimes the rebuild is rejected, sometimes tolerated, and sometimes adopted so fully that the older form looks strange. That cycle is not a decline from a pure past. It is the ordinary creativity by which English renews its idioms while pretending, for a while, that nothing has changed.\n\nThat settlement view also improves public discussion. Instead of asking whether speakers are getting worse, readers can ask what image an idiom now carries and whether that image helps or harms communication. Sometimes the older image is worth teaching because it adds precision. Sometimes the newer image is clearer for the present audience. Sometimes both forms should be kept apart because they have begun to mean different things. Flesh out and flush out may be moving toward such a split. Deep-seated and deep-seeded may also separate firm placement from planted growth. Recognizing a split is better than forcing a single winner.\n\nThe final claim is modest but consequential. Eggcorns are not noise around the edges of English. They are a window into how phrases are stored, repaired, written, judged, and changed. The window shows intelligence under uncertainty. Speakers hear a partly opaque form, search memory for neighbours, test a meaning story, and proceed. Most of the time the repair is invisible because it matches the norm. When it does not match, the process becomes visible. That visibility is a gift to linguistics, because it reveals ordinary cognition in the act of remaking the language.\n\nThat settlement is the final lesson. English idioms are not preserved by reverence alone. They are preserved when speakers can still use them, understand them, and pass them on. Eggcorns show the repair work that passing on requires. A rebuilt image may be historically wrong and communicatively right. Recognizing both facts is the beginning of a mature account of correctness, one that can defend precision without denying change.\n\nThat psychological reality should guide correction. A correction that only marks the form wrong leaves the speaker's theory intact. A correction that explains the older image gives the theory a rival. Where the newer image is stronger for the audience, the honest answer may be to record variation. Precision and humility can coexist in usage guidance."
+    }
+  ],
+  "slug": "eggcorn-reanalysis-phonetic-similarity-semantic-plausibility-english-lexical-change",
+  "tables": [
+    {
+      "caption": "Diagnostic coding of representative eggcorn pairs",
+      "headers": [
+        "Older form",
+        "Eggcorn",
+        "Semantic bridge",
+        "Source strength",
+        "Likely fate"
+      ],
+      "rows": [
+        [
+          "free rein",
+          "free reign",
+          "rule without restraint",
+          "medium",
+          "spreading"
+        ],
+        [
+          "toe the line",
+          "tow the line",
+          "pulling together",
+          "weak in idiom",
+          "spreading"
+        ],
+        [
+          "damp squib",
+          "damp squid",
+          "damp animal only",
+          "very weak",
+          "jocular"
+        ],
+        [
+          "card sharp",
+          "card shark",
+          "predatory gambler",
+          "medium",
+          "conventionalized"
+        ],
+        [
+          "moot point",
+          "mute point",
+          "not worth speaking",
+          "institutional",
+          "corrected"
+        ]
+      ],
+      "source": "Coding of documented pairs in this study"
+    },
+    {
+      "caption": "Scenario support for inherited and rebuilt forms across 100 encounters",
+      "headers": [
+        "Spoken ambiguous",
+        "Written older",
+        "Written eggcorn",
+        "Clear older support"
+      ],
+      "rows": [
+        [
+          "70",
+          "30",
+          "0",
+          "30"
+        ],
+        [
+          "70",
+          "20",
+          "10",
+          "20"
+        ],
+        [
+          "70",
+          "10",
+          "20",
+          "10"
+        ],
+        [
+          "40",
+          "50",
+          "10",
+          "50"
+        ]
+      ],
+      "source": "Scenario calculation in this study"
+    }
+  ],
+  "title": "Eggcorn Reanalysis in English: Phonetic Similarity, Semantic Plausibility and Lexical Change"
+}
