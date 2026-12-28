@@ -2,22 +2,34 @@
   "approved": [],
   "rejected": [
     {
-      "file": "goldsmiths-english-alloy-choices-soldering-safety-hallmarking.json",
+      "file": "community-managers-welcoming-newcomers-english-onboarding-rituals-belonging.json",
       "reasons": [
-        "already published as Dragonfly-rHXSIysLVEat; redundant inbox copy removed"
+        "already published as Dragonfly-JClr2szOA6cF; redundant inbox copy removed"
       ]
     },
     {
-      "file": "hand-bookbinders-english-binding-structures-repairs-edition-orders.json",
+      "file": "discord-moderators-handling-raids-english-warnings-slowmode-member-safety.json",
       "reasons": [
-        "already published as Dragonfly-lnJWHP0MdUty; redundant inbox copy removed"
+        "already published as Dragonfly-Z2nSYfvbfgkz; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "live-streamers-reading-chat-aloud-english-address-repair-loyalty.json",
+      "reasons": [
+        "already published as Dragonfly-3JsyAxZ8RM6p; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "podcast-editors-cutting-silence-english-pacing-breath-narrative-clarity.json",
+      "reasons": [
+        "already published as Dragonfly-h7erCewrLtNR; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 97085,
+  "batch_inbox_bytes": 178012,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
