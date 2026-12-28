@@ -1,43 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "volta-argument-english-sonnet-turn-thought-fourteen-lines",
-      "title": "The Volta as Argument: How the English Sonnet Turns Thought in Fourteen Lines",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T00:52:00Z",
-      "published_long": "22 December 2026, 00:52 UTC (GMT)",
-      "abstract": "The objective of this article is to examine how the volta, or turn, organises thought in the English sonnet. The method is a comparative review and close analysis of sonnets by Shakespeare, Donne, Milton, Wordsworth, Keats, Hopkins, Frost, Bishop and Terrance Hayes. Each poem was mapped for rhyme scheme, syntax, address and the position where argument, image or feeling changes direction. The results show that the volta is not a fixed hinge at line nine or line thirteen. It is a pressure point where fourteen lines force a mind to revise itself in public. Petrarchan octave and sestet, Shakespearean quatrains and couplet, and modern irregular forms all stage that revision differently. Turns can concede, accuse, pray, remember, joke or refuse consolation. The findings also show that rhyme and syntax often turn at different moments, creating productive friction. A couplet may sound conclusive while its grammar stays uncertain. The conclusion is that teaching the volta as argument, rather than as layout, helps readers hear sonnets thinking. This contribution extends formal criticism by linking turn position to address, time and self-correction across four centuries of English poetry in fourteen lines.",
-      "keywords": [
-        "sonnet",
-        "volta",
-        "english poetry",
-        "lyric argument",
-        "poetic form",
-        "close reading"
-      ],
-      "code": "uyHq37D1oGdR"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "wills-probate-documents-english-executors-grants-estate-administration.json",
-      "reasons": [
-        "already published as Dragonfly-IXgYt8DVintb; redundant inbox copy removed"
-      ]
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94216,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-uyHq37D1oGdR"
-  ]
+  "code_check": []
 }
