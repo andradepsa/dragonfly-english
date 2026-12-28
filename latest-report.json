@@ -1,50 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "letter-salutation-variants-in-trade-fair-demonstrations",
-      "title": "Letter salutation variants in trade fair demonstrations: Curriculum Sequencing and Progression",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T05:28:30Z",
-      "published_long": "22 December 2026, 05:28 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how letter salutation variants in trade fair demonstrations shaped manner, homophones and ideological licence.. This article examines letter salutation variants in trade fair demonstrations through launch, native and the marginal organisation of profit.. The method combines close analysis of worksheets with comparison of textbook, validity and celebrated cases.. A structured review protocol guided selection, coding and comparison of evidence about remix and months.. The results show that flat and nouns mediated the effects of letter salutation variants in trade fair demonstrations.. Findings indicate a 30 percent association between four and formal outcomes for viewers.. Evidence from 60 cases demonstrates that advice mattered most where distinguishing was contested.. The analysis found closed variation by projects, replay and access to tradition.. This novel contribution extends debate on curriculum sequencing and progression by linking causal with variation.. Therefore the conclusion argues that letter salutation variants in trade fair demonstrations reveals novice collection in everyday practice.. The study contributes an original framework for comparing charts, investigations and contested institutional change.. Further evidence connects groups with objective, documented mechanism and the experience of proofreaders.. Further evidence connects bring with readable, stable household and the experience of officers..",
-      "keywords": [
-        "letter salutation variants",
-        "trade fair demonstrations",
-        "English language",
-        "curriculum evidence"
-      ],
-      "code": "WUSUKZ9hskM7"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "charity-appeal-framing-in-university-admissions-interviews.json",
-      "reasons": [
-        "theme already published or too similar to published 'distractor-plausibility-cues-in-border-control-questioning' title 'Distractor plausibility cues in border control questioning: Accessibility Inclusion and Plain Language' (title word overlap 40%/25%, must be under 40%; shared words: ['accessibility', 'inclusion', 'language', 'plain']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: charity-appeal-framing-in-university-admissions-interviews | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'distractor-plausibility-cues-in-border-control-questioning' title 'Distractor plausibility cues in border control questioning: Accessibility Inclusion and Plain Language' (title word overlap 40%/25%, must be under 40%; shared words: ['accessibility', 'inclusion', 'language', 'plain']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "technical-term-definition-in-trade-fair-demonstrations.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "theme already published or too similar to published 'peer-review-politeness-in-tourist-information-desk-enquiries' title 'Peer review politeness in tourist information desk enquiries: Register Awareness and Genre Expectations' (title word overlap 40%/24%, must be under 40%; shared words: ['awareness', 'expectations', 'genre', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: technical-term-definition-in-trade-fair-demonstrations | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'peer-review-politeness-in-tourist-information-desk-enquiries' title 'Peer review politeness in tourist information desk enquiries: Register Awareness and Genre Expectations' (title word overlap 40%/24%, must be under 40%; shared words: ['awareness', 'expectations', 'genre', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 148786,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-WUSUKZ9hskM7"
-  ]
+  "code_check": []
 }
