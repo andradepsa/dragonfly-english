@@ -1,16 +1,16 @@
 {
   "approved": [
     {
-      "slug": "argentinian-english-private-institutes-and-british-examination-traditions-persisting",
-      "title": "Argentinian English Private Institutes and British Examination Traditions Persisting",
+      "slug": "bangladeshi-english-medium-schools-and-parental-aspiration-narratives-examined",
+      "title": "Bangladeshi English Medium Schools and Parental Aspiration Narratives Examined",
       "discipline": "English",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:00:00Z",
       "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "How does argentinian English Private Institutes and British Examination Traditions Persisting shape richer vocabulary use for office staff? That question organises this study of argentinian english private institutes and british examination traditions persisting. The objective is to trace identity marking, multilingual practices and norm ownership through university seminars and comparable settings. Methodologically, the article synthesises learner diaries and assessment scripts, comparing populations, tasks and outcome measures. Results indicate that contact between varieties converts repeated encounters with language varieties into deliberate, audience-sensitive choice. Evidence also shows that assessment formats can narrow teaching unless language policy is sampled across genres. The analysis contributes an original framework linking form, meaning, identity and institutional expectations. Therefore, materials should sequence identity marking from recognition to independent production with feedback at each stage. The conclusion argues that this sequencing improves faster recognition in listening without imposing a single prestige norm. The discussion also addresses equity, since access to multilingual practices is unevenly distributed across schools, workplaces, regions and communities with different histories of English use.",
+      "abstract": "For advanced writers, bangladeshi English Medium Schools and Parental Aspiration Narratives Examined is both a linguistic problem and a social one, as this article on bangladeshi english medium schools and parental aspiration narratives examined demonstrates. The aim is to explain how identity marking interacts with multilingual practices, norm ownership and language varieties during ordinary communication. The review method compares error analysis with writing drafts, prioritising transparent designs and authentic language data. Findings reveal that educational policy underpins progress in adult evening courses, particularly when learners compare alternatives and explain their choices. A related result is that language policy develops unevenly across genres, audiences and levels of formality. This synthesis contributes a novel, practice-facing model for teachers, assessors and materials writers. The conclusion recommends assessing identity marking through purposeful tasks rather than isolated items alone. Therefore, sustained attention to bangladeshi English Medium Schools and Parental Aspiration Narratives Examined can widen participation and support more durable memory for forms in English education. Attention to language varieties, language policy and listener response keeps the argument grounded in observable communication rather than in prescription or intuition alone.",
       "keywords": [
         "identity marking",
         "multilingual practices",
@@ -18,57 +18,74 @@
         "language varieties",
         "language policy"
       ],
-      "code": "VV60OPfMIwwF"
+      "code": "3aKKIqs8NUgP"
+    },
+    {
+      "slug": "birthday-card-messages-humour-affection-and-age-milestone-rituals",
+      "title": "Birthday Card Messages Humour Affection and Age Milestone Rituals",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "This article examines birthday card messages humour affection and age milestone rituals, asking how birthday Card Messages Humour Affection and Age Milestone Rituals influences more natural interaction among postgraduate researchers. Its objective is to connect stance and evaluation with text organisation, genre conventions and audience design in a single account. The approach reviews teacher interviews alongside writing drafts, giving weight to studies from primary school story time. Findings show that compression of information matters more than exposure alone when learners must use rhetorical moves under real communicative pressure. The evidence further suggests that feedback, task design and audience expectations redirect attention towards stance and evaluation. A novel contribution lies in treating identity and register as part of learning rather than background variables. The conclusion therefore recommends short cycles of noticing, guided practice and reflection for text organisation. Such cycles support better organised writing while respecting the varieties that postgraduate researchers already command. Examples involving stance and evaluation and genre conventions illustrate how small linguistic choices redirect interpretation, social response and subsequent choices by speakers and writers.",
+      "keywords": [
+        "stance and evaluation",
+        "text organisation",
+        "genre conventions",
+        "audience design",
+        "rhetorical moves"
+      ],
+      "code": "eebi5aqQEy34"
     }
   ],
   "rejected": [
     {
-      "file": "assessments-and-upgraded-agreements-in-art-gallery-visitor-talk.json",
+      "file": "editorial-illustrators-english-briefs-roughs-licensing-conversations.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: assessments-and-upgraded-agreements-in-art-gallery-visitor-talk | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "jewellers-english-bespoke-commissions-gemstone-advice-aftercare.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'art-conservators-english-condition-reports-treatment-proposals-consent' (abstract similarity 0.50, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "abstract too similar to published 'goldsmiths-english-alloy-choices-soldering-safety-hallmarking' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "abstract too similar to published 'hand-bookbinders-english-binding-structures-repairs-edition-orders' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'blood-donation-sessions-english-welcome-desks-rest-areas-aftercare-advice' title 'Blood Donation Sessions in English: Welcome Desks, Rest Areas and Aftercare Advice' (title word overlap 43%/21%, must be under 40%; shared words: ['advice', 'aftercare', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "repeated series theme: title starts with 'english for' like 74 already published in this discipline ['english-for-medical-communication', 'english-for-a-cooking-class-where-knives-and-timing-matter', 'english-for-a-neighbourhood-litter-pick-and-reporting-fly-tipping']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: jewellers-english-bespoke-commissions-gemstone-advice-aftercare | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'art-conservators-english-condition-reports-treatment-proposals-consent' (abstract similarity 0.50, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. abstract too similar to published 'goldsmiths-english-alloy-choices-soldering-safety-hallmarking' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n4. abstract too similar to published 'hand-bookbinders-english-binding-structures-repairs-edition-orders' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n5. theme already published or too similar to published 'blood-donation-sessions-english-welcome-desks-rest-areas-aftercare-advice' title 'Blood Donation Sessions in English: Welcome Desks, Rest Areas and Aftercare Advice' (title word overlap 43%/21%, must be under 40%; shared words: ['advice', 'aftercare', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n6. repeated series theme: title starts with 'english for' like 74 already published in this discipline ['english-for-medical-communication', 'english-for-a-cooking-class-where-knives-and-timing-matter', 'english-for-a-neighbourhood-litter-pick-and-reporting-fly-tipping']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "luthiers-english-violin-setup-sound-adjustment-repair-estimates.json",
-      "reasons": [
-        "already published as Dragonfly-4CSfCrsfXf6P; redundant inbox copy removed"
+        "already published as Dragonfly-PMwGIKGrH1nM; redundant inbox copy removed"
       ]
     },
     {
-      "file": "school-occupational-therapists-english-advice-handwriting-sensory.json",
+      "file": "pausing-patterns-in-hair-salon-consultations.json",
       "reasons": [
-        "PDF missing title: expected text \"School Occupational Therapists' English Advice on Handwriting and Sensory Access\" not found in extracted PDF text"
+        "theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 44%/27%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: school-occupational-therapists-english-advice-handwriting-sensory | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"School Occupational Therapists' English Advice on Handwriting and Sensory Access\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pausing-patterns-in-hair-salon-consultations | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 44%/27%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "studio-potters-english-glaze-choices-kiln-schedules-commissions.json",
+      "file": "professional-calligraphers-english-commissions-proofs-paper-choices.json",
       "reasons": [
-        "already published as Dragonfly-RS3G3JPe9NRV; redundant inbox copy removed"
+        "abstract too similar to published 'goldsmiths-english-alloy-choices-soldering-safety-hallmarking' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "abstract too similar to published 'hand-bookbinders-english-binding-structures-repairs-edition-orders' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'english for' like 74 already published in this discipline ['english-for-medical-communication', 'english-for-a-cooking-class-where-knives-and-timing-matter', 'english-for-a-neighbourhood-litter-pick-and-reporting-fly-tipping']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: professional-calligraphers-english-commissions-proofs-paper-choices | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'goldsmiths-english-alloy-choices-soldering-safety-hallmarking' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. abstract too similar to published 'hand-bookbinders-english-binding-structures-repairs-edition-orders' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. repeated series theme: title starts with 'english for' like 74 already published in this discipline ['english-for-medical-communication', 'english-for-a-cooking-class-where-knives-and-timing-matter', 'english-for-a-neighbourhood-litter-pick-and-reporting-fly-tipping']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "theatre-set-designers-english-models-budgets-technical-rehearsals.json",
+      "reasons": [
+        "already published as Dragonfly-GCiFdqx0IPV1; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "wedding-photographers-english-timelines-family-groups-album-delivery.json",
+      "reasons": [
+        "already published as Dragonfly-3UQCd0A8zplD; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 284926,
+  "batch_inbox_bytes": 333160,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-VV60OPfMIwwF"
+    "Dragonfly-3aKKIqs8NUgP",
+    "Dragonfly-eebi5aqQEy34"
   ]
 }
