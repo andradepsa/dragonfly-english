@@ -1,66 +1,36 @@
 {
-  "approved": [
-    {
-      "slug": "hotel-website-copy-room-descriptions-and-guest-expectation-management",
-      "title": "Hotel Website Copy Room Descriptions and Guest Expectation Management",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "For heritage speakers, hotel Website Copy Room Descriptions and Guest Expectation Management is both a linguistic problem and a social one, as this article on hotel website copy room descriptions and guest expectation management demonstrates. The aim is to explain how audience design interacts with rhetorical moves, stance and evaluation and text organisation during ordinary communication. The review method compares corpus frequency counts with think-aloud protocols, prioritising transparent designs and authentic language data. Findings reveal that evidence selection underpins progress in self-access centres, particularly when learners compare alternatives and explain their choices. A related result is that genre conventions develops unevenly across genres, audiences and levels of formality. This synthesis contributes a novel, practice-facing model for teachers, assessors and materials writers. The conclusion recommends assessing audience design through purposeful tasks rather than isolated items alone. Therefore, sustained attention to hotel Website Copy Room Descriptions and Guest Expectation Management can widen participation and support more durable memory for forms in English education. Attention to text organisation, genre conventions and listener response keeps the argument grounded in observable communication rather than in prescription or intuition alone.",
-      "keywords": [
-        "audience design",
-        "rhetorical moves",
-        "stance and evaluation",
-        "text organisation",
-        "genre conventions"
-      ],
-      "code": "EiPV2G9gUFi2"
-    },
-    {
-      "slug": "incident-reports-factual-sequencing-and-blame-avoidance-in-workplaces",
-      "title": "Incident Reports Factual Sequencing and Blame Avoidance in Workplaces",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "This article examines incident reports factual sequencing and blame avoidance in workplaces, asking how incident Reports Factual Sequencing and Blame Avoidance in Workplaces influences fairer assessment decisions among engineering students. Its objective is to connect rhetorical moves with stance and evaluation, text organisation and genre conventions in a single account. The approach reviews writing drafts alongside teacher interviews, giving weight to studies from primary school story time. Findings show that move structure matters more than exposure alone when learners must use audience design under real communicative pressure. The evidence further suggests that feedback, task design and audience expectations redirect attention towards rhetorical moves. A novel contribution lies in treating identity and register as part of learning rather than background variables. The conclusion therefore recommends short cycles of noticing, guided practice and reflection for stance and evaluation. Such cycles support stronger reading stamina while respecting the varieties that engineering students already command. Examples involving rhetorical moves and text organisation illustrate how small linguistic choices redirect interpretation, social response and subsequent choices by speakers and writers.",
-      "keywords": [
-        "rhetorical moves",
-        "stance and evaluation",
-        "text organisation",
-        "genre conventions",
-        "audience design"
-      ],
-      "code": "UKwRIbS2v8x7"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "collocation-strength-in-christening-service-readings.json",
+      "file": "authenticator-apps-english-backup-codes-setup-instructions.json",
       "reasons": [
-        "theme already published or too similar to published 'article-selection-before-abstract-nouns-in-job-interview-answers' title 'Article selection before abstract nouns in job interview answers: Processing Load and Comprehension Outcomes' (title word overlap 44%/24%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'autocomplete-suggestion-influence-in-social-worker-home-visits' title 'Autocomplete suggestion influence in social worker home visits: Processing Load and Comprehension Outcomes' (title word overlap 44%/25%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'api-reference-descriptions-in-box-office-telephone-calls' title 'Api reference descriptions in box office telephone calls: Processing Load and Comprehension Outcomes' (title word overlap 44%/25%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "already published as Dragonfly-agXETnFBV0y7; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "evaluative-adjectives-in-book-jacket-blurbs.json",
+      "reasons": [
+        "theme already published or too similar to published 'book-reviews-plot-summary-and-evaluative-adjectives' title 'Book Reviews, Plot Summary and Evaluative Adjectives' (title word overlap 50%/27%, must be under 40%; shared words: ['adjectives', 'book', 'evaluative']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: collocation-strength-in-christening-service-readings | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'article-selection-before-abstract-nouns-in-job-interview-answers' title 'Article selection before abstract nouns in job interview answers: Processing Load and Comprehension Outcomes' (title word overlap 44%/24%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'autocomplete-suggestion-influence-in-social-worker-home-visits' title 'Autocomplete suggestion influence in social worker home visits: Processing Load and Comprehension Outcomes' (title word overlap 44%/25%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'api-reference-descriptions-in-box-office-telephone-calls' title 'Api reference descriptions in box office telephone calls: Processing Load and Comprehension Outcomes' (title word overlap 44%/25%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: evaluative-adjectives-in-book-jacket-blurbs | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'book-reviews-plot-summary-and-evaluative-adjectives' title 'Book Reviews, Plot Summary and Evaluative Adjectives' (title word overlap 50%/27%, must be under 40%; shared words: ['adjectives', 'book', 'evaluative']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "passkey-sign-in-english-prompts-recovery-trusted-devices.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "duplicate slug 'passkey-sign-in-english-prompts-recovery-trusted-devices' (already published or in this batch as 'Passkey Sign-In in English: Prompts, Recovery and Trusted Devices'); use a different slug/topic or controlled republish with republish=true and the same code",
+        "theme already published or too similar to published 'passkey-sign-in-english-prompts-recovery-trusted-devices' title 'Passkey Sign-In in English: Prompts, Recovery and Trusted Devices' (title word overlap 100%/100%, must be under 40%; shared words: ['devices', 'english', 'passkey', 'prompts', 'recovery', 'sign', 'trusted']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'passkey-sign-in-english-prompts-recovery-trusted-devices' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: passkey-sign-in-english-prompts-recovery-trusted-devices | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. duplicate slug 'passkey-sign-in-english-prompts-recovery-trusted-devices' (already published or in this batch as 'Passkey Sign-In in English: Prompts, Recovery and Trusted Devices'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'passkey-sign-in-english-prompts-recovery-trusted-devices' title 'Passkey Sign-In in English: Prompts, Recovery and Trusted Devices' (title word overlap 100%/100%, must be under 40%; shared words: ['devices', 'english', 'passkey', 'prompts', 'recovery', 'sign', 'trusted']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'passkey-sign-in-english-prompts-recovery-trusted-devices' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 141962,
+  "batch_inbox_bytes": 149840,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-EiPV2G9gUFi2",
-    "Dragonfly-UKwRIbS2v8x7"
-  ]
+  "code_check": []
 }
