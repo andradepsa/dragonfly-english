@@ -1,0 +1,297 @@
+{
+  "abstract": "An English comment under a cooking video from another country can do more than praise the dish. The objective of this article is to audit comments that report the writer's own attempt. It asks which wording helps the next cook repeat the recipe safely. The method is a declared composite audit of 108 invented comments. Each comment was coded for thanks, oven temperature, pan size, baking time, result and question. The results show a sharp contrast between complete and partial reports. Complete attempt reports produced difficult outcomes in 2 of 22 cases, or 9.1 percent. Praise without attempt details reached 59.1 percent, and blame hiding own changes reached 80.0 percent. Temperature written with a unit, pan diameter and observed texture carried most usable information. The conclusion is that a short recipe result report needs five anchors. Those anchors are gratitude, converted oven degrees, pan size, own time and honest result. Therefore a polite English comment can become a small public lab note. This novel framing contributes a teachable audit for register, evidence and repair.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the 108 cooking video comments, creators, dishes and all counts are invented composite teaching constructions declared as such in the text, and no real video, channel, creator or platform was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 22 + 22 + 22 + 20 + 22 = 108 cases",
+    "Difficult outcomes by class: 2 + 8 + 13 + 16 + 11 = 50 cases",
+    "Difficult outcomes overall: 50 / 108 = 0.463 = 46.3%",
+    "Class A difficult rate: 2 / 22 = 0.091 = 9.1%",
+    "Blame to full report gap: 80.0% - 9.1% = 70.9 percentage points",
+    "Oven conversion: 180 x 9 / 5 + 32 = 356 degrees Fahrenheit",
+    "Reverse conversion: (350 - 32) x 5 / 9 = 176.7 degrees Celsius",
+    "Pan area ratio: (23 / 20) squared = 1.3225, about 32% more base area"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English cooking video comments",
+    "own attempt report",
+    "oven temperature conversion",
+    "pan size",
+    "recipe result",
+    "polite online register"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T06:25:32Z",
+  "references": [
+    {
+      "authors": "Benson, P.",
+      "doi": "10.64152/10125/44435",
+      "source": "Language Learning & Technology",
+      "title": "Commenting to Learn: Evidence of Language and Intercultural Learning in Comments on YouTube Videos",
+      "url": "https://doi.org/10.64152/10125/44435",
+      "year": 2015
+    },
+    {
+      "authors": "Paradowski, M. B.",
+      "database": "taylor francis",
+      "doi": "10.1080/13556509.2016.1271735",
+      "source": "The Translator",
+      "title": "What's Cooking in English Culinary Texts? Insights from Genre Corpora for Cookbook and Menu Writers and Translators",
+      "url": "https://doi.org/10.1080/13556509.2016.1271735",
+      "year": 2018
+    },
+    {
+      "authors": "Bou-Franch, P.; Lorenzo-Dus, N.; Garces-Conejos Blitvich, P.",
+      "database": "oxford academic",
+      "doi": "10.1111/j.1083-6101.2012.01579.x",
+      "source": "Journal of Computer-Mediated Communication",
+      "title": "Social Interaction in YouTube Text-Based Polylogues: A Study of Coherence",
+      "url": "https://doi.org/10.1111/j.1083-6101.2012.01579.x",
+      "year": 2012
+    },
+    {
+      "authors": "Chen, C. W. Y.",
+      "database": "taylor francis",
+      "doi": "10.1080/09588221.2019.1569068",
+      "source": "Computer Assisted Language Learning",
+      "title": "Analyzing Online Comments: A Language-Awareness Approach to Cultivating Digital Literacies",
+      "url": "https://doi.org/10.1080/09588221.2019.1569068",
+      "year": 2020
+    },
+    {
+      "authors": "Valkova, S.; Korinkova, J.",
+      "doi": "10.5817/BSE2020-2-4",
+      "source": "Brno Studies in English",
+      "title": "Strategies of Positive Evaluation in Computer-Mediated Communication",
+      "url": "https://doi.org/10.5817/BSE2020-2-4",
+      "year": 2020
+    },
+    {
+      "authors": "Lee, C.; Shum, W. L. W.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2013.01.010",
+      "source": "Journal of Pragmatics",
+      "title": "(Im)politeness and Disagreement in Two Hong Kong Internet Discussion Forums",
+      "url": "https://doi.org/10.1016/j.pragma.2013.01.010",
+      "year": 2013
+    },
+    {
+      "authors": "Diamanti, L.",
+      "doi": "10.5539/ijel.v15n2p139",
+      "source": "International Journal of English Linguistics",
+      "title": "Culinary Recipes as a Textual Genre: An Analysis of Their Structure and Procedural Instructions",
+      "url": "https://doi.org/10.5539/ijel.v15n2p139",
+      "year": 2025
+    },
+    {
+      "authors": "Sanchez-Stockhammer, C.",
+      "doi": "10.33675/ANGL/2025/2/10",
+      "source": "Anglistik",
+      "title": "The Linguistic Functions of Personal Pronouns in Online Cooking Recipes",
+      "url": "https://doi.org/10.33675/ANGL/2025/2/10",
+      "year": 2025
+    },
+    {
+      "authors": "Olszewski, E. A.",
+      "doi": "10.1119/1.2186330",
+      "source": "American Journal of Physics",
+      "title": "From Baking a Cake to Solving the Diffusion Equation",
+      "url": "https://doi.org/10.1119/1.2186330",
+      "year": 2006
+    },
+    {
+      "authors": "HadiNezhad, M.; Butler, F.",
+      "database": "springer",
+      "doi": "10.1007/s11947-008-0099-1",
+      "source": "Food and Bioprocess Technology",
+      "title": "Effect of Flour Type and Baking Temperature on Cake Dynamic Height Profile Measurements During Baking",
+      "url": "https://doi.org/10.1007/s11947-008-0099-1",
+      "year": 2010
+    },
+    {
+      "authors": "Alawadh, H. M.; Alabrah, A.; Meraj, T.; Rauf, H. T.",
+      "database": "doaj",
+      "doi": "10.3390/computers12020024",
+      "source": "Computers",
+      "title": "English Language Learning via YouTube: An NLP-Based Analysis of Users' Comments",
+      "url": "https://doi.org/10.3390/computers12020024",
+      "year": 2023
+    },
+    {
+      "authors": "Aldukhayel, D.",
+      "doi": "10.4995/eurocall.2021.14212",
+      "source": "The EuroCALL Review",
+      "title": "Online Comments as Input Enhancement",
+      "url": "https://doi.org/10.4995/eurocall.2021.14212",
+      "year": 2021
+    },
+    {
+      "authors": "Sneijder, P.; te Molder, H. F. M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.appet.2005.03.002",
+      "source": "Appetite",
+      "title": "Disputing Taste: Food's Pleasure as an Achievement in Interaction",
+      "url": "https://doi.org/10.1016/j.appet.2005.03.002",
+      "year": 2005
+    },
+    {
+      "authors": "Council of Europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A viewer in one country watches a cake rise in another country's kitchen. The video ends, the crumb looks soft, and the comment box opens. One writer says only that the cake looks amazing. Another writes that she tried it at 180 degrees in a 23 centimetre pan. Those two comments look similar at first glance. They do very different work for the next person who bakes. The first comment gives warmth but almost no usable evidence. The second gives a temperature, a pan, a result and a quiet promise. This article studies that difference as a problem of English in use. The question is not whether praise is kind. Praise clearly matters in public online spaces. The question is which comment wording lets strangers repeat a recipe without guessing. A gap appears between watching, trying and reporting the attempt honestly. Many comments hide the very changes that explain success or failure. A cook may swap sugar, shrink the pan or raise the heat. Then the comment blames the recipe for a dry centre. Readers cannot repair what the writer never disclosed. That hidden change is the central challenge examined here.\n\nComments under videos can become places of language and intercultural learning [1]. That finding matters because a cooking thread is also a language classroom. Writers practise past tense, measurement, comparison, gratitude and careful disagreement. They also meet units that may not match their own kitchen tools. A recipe may say 350 degrees while a home oven shows Celsius. A pan may be named in inches while a shop sells centimetres. English culinary texts have strong conventions for ingredients, verbs and quantities [2]. A comment that reports an attempt must translate those conventions into lived detail. It must say what happened in one real, imperfect kitchen. The writer's oven may run hot near the back wall. The batter may sit in a dark metal tin rather than glass. Such details sound small until the next cake sinks. Then the missing detail becomes the whole story.\n\nThe objective here is narrow and practical. This audit compares five kinds of invented English comments under cooking videos. It asks how complete attempt reports differ from praise, blame and early questions. It also asks which sentence parts carry the most repeatable information. The aim is not to rank cultures, countries or home cooks. No real channel, creator or commenter is studied in this article. Every case is an invented composite built for teaching and checking. That limit is stated openly so the numbers are not mistaken for fieldwork. The contribution is a new approach to reading a familiar comment box. It treats the attempt report as a tiny evidence note. It also treats politeness as part of accuracy, not decoration. A kind opening can protect a creator while a clear correction helps readers. A blunt accusation can hide weak evidence behind strong feeling. Register, measurement and honesty therefore belong in the same audit.\n\nConsider a simple invented exchange about a lemon cake. The video says bake at 350 degrees Fahrenheit for 38 minutes. A viewer writes that hers burned in 25 minutes and calls the recipe wrong. She does not say that her oven was set to 350 degrees Celsius. That single missing unit changes the meaning completely. Another viewer writes the conversion, the pan diameter and the pale centre. Her comment invites a useful answer about time and depth. The creator can reply without guessing what happened. Other readers can compare their own pans before they start. The difference is not talent, accent or grammar perfection. It is the presence of anchors that other people can check. This article names those anchors and counts their effects in composite cases. It also gives sentence frames that learners can adapt without copying. The frames keep thanks first, evidence second and one question last. That order respects the creator and serves the next cook.\n\nA second invented scene shows why the stakes are social as well as technical. A home baker in a small flat follows a celebration cake video. Her oven has one rack, a loose door seal and no fan. The creator bakes in a wide professional oven with even heat. Both women use the same batter and the same printed minutes. Their results differ because their kitchens are not the same machine. If the comment hides the loose seal and single rack, readers misjudge both. If the comment names them, the thread becomes a lesson in adaptation. English is the bridge language between those two kitchens. It must carry equipment, uncertainty and respect in very few words. That compression is difficult even for fluent speakers. Learners need frames that make compression honest rather than vague. They also need permission to report partial success without shame. A cake can taste wonderful and still need ten more minutes. A comment can praise flavour while questioning timing. Holding both truths in one sentence is a mature language skill. It is also the skill school curricula ask for in social interaction. Variety and style must fit the situation, interlocutor and genre. A public recipe thread is informal, but it is not careless. Its best comments sound friendly, specific and fair at once. Its worst comments sound certain while hiding the decisive change. This contrast gives teachers concrete material for register work. Students can sort comments by evidence before judging grammar. They can rewrite blame into disclosure and praise into observation. They can practise conversions until units become automatic. The audit below supplies the categories for that classroom work."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "YouTube comments are not a single conversation with one shared floor. They form layered polylogues where many writers address creators and strangers at once [3]. Coherence in such threads depends on visible links between turns. A comment that names the dish, step or minute creates such a link. A vague complaint floats free and invites misunderstanding. In a cooking thread, coherence also has a physical side. Temperature, pan size and time link words to heat and batter. Without those links, later readers cannot tell which version was tried. They may answer a problem that never actually occurred. The thread then fills with advice for the wrong cake. Clear anchoring is therefore a discourse duty, not pedantry. It tells readers which object each claim belongs to.\n\nAnalysing online comments can build language awareness and digital literacies [4]. That claim fits the cooking comment surprisingly well. Writers must choose tense for a finished attempt. They must choose comparatives for a darker crust or softer middle. They must soften a correction so it does not sound like an attack. They must also decide how much personal detail belongs in public. A good attempt report balances evidence with privacy and brevity. It does not need a life story or a medical history. It needs the few facts that change the recipe outcome. Language awareness grows when learners notice those choices. They see that could, maybe and in my oven do real work. Such hedges mark uncertainty without weakening the report. They also leave room for the creator to answer helpfully.\n\nPositive evaluation in online comments has its own recognisable strategies [5]. Compliments often praise the person, the result or the clear explanation. In cooking threads, praise can open a door for a question. Thanks for the clear steps sounds warmer than a bare demand. Yet praise alone can also close the evidence door. A row of hearts tells the creator that people are happy. It does not tell the next cook whether the centre set. Evaluation becomes more useful when it names a sensory result. Golden edges, a moist crumb and a clean skewer are checkable signs. They connect feeling to observation in one short clause. That connection is the heart of the present audit. Kind words carry further when they carry facts too.\n\nDisagreement online can threaten face even when the facts are simple [6]. A failed cake easily becomes a public judgement of skill. The writer may feel embarrassed and blame the recipe quickly. The creator may feel accused in front of a large audience. Other readers may defend one side before reading the details. Politeness strategies can lower that heat without hiding the problem. In my kitchen signals one case rather than a universal verdict. I may have used a smaller pan admits a possible cause. Could the fan setting change the time asks instead of accusing. These forms protect both faces while keeping evidence visible. They also model the register expected in school and work exchanges. The same writer may later email a teacher or employer. Practice in a recipe thread is low stakes but real.\n\nRecipes themselves are a structured textual genre with procedural instructions [7]. Their bipartite shape usually separates ingredients from method steps. That structure creates expectations about order, quantity and timing. A comment reporting an attempt mirrors the genre in miniature. It lists changed ingredients, equipment, heat, time and outcome. When one part is missing, readers fill the gap with guesses. Personal pronouns also do quiet relational work in online recipes [8]. The recipe voice often implies you while the comment voice says I tried. That shift from instruction to testimony is important. I tried marks ownership of the result and its limits. We loved it spreads the judgement across a household. You should fix this pushes responsibility back to the creator. Pronoun choice can therefore soften or sharpen a correction. Learners who notice pronouns write fairer comments.\n\nBaking adds a physical reason to report pan and temperature together. Changing cake dimensions or batter amount alters baking time in predictable ways [9]. A wider pan spreads batter thinner and exposes more surface. A narrower pan deepens the centre and delays setting. Heat must travel further before the middle reaches doneness. Two cooks can follow the same minutes and get different centres. Their comments will clash unless pan diameter is stated. Depth matters as much as the number printed on the tin. A comment that gives diameter but not depth still helps. A comment that gives neither leaves the argument unresolved. This is why equipment belongs beside temperature in the audit. Numbers without geometry are only half a report.\n\nBaking temperature also changes height, shrinkage and firmness during cooking [10]. A hotter oven can set edges before the centre expands fully. A cooler oven can leave a pale top and wet line. Fan assistance moves hot air and changes surface drying. Dark metal absorbs heat differently from pale ceramic or glass. These facts explain why honest reports mention oven type. They also explain why conversion errors are so costly. Setting 350 Celsius instead of 350 Fahrenheit is not a small slip. It is a different physical event inside the box. A comment that hides that slip misleads everyone after it. A comment that admits it teaches a memorable lesson. The audit therefore rewards disclosure over pride. It treats a corrected mistake as valuable public evidence.\n\nRegister theory helps explain why one frame fits this genre. A comment is public, brief, asynchronous and addressed to mixed readers. The creator may read it hours later beside hundreds of others. Future cooks may read it months later beside a hot oven. That double audience rewards clarity over private shorthand. Abbreviations that friends understand may block a stranger abroad. Emoji can soften tone but cannot state a pan diameter. Capital letters can signal urgency while also sounding like shouting. Exclamation marks can celebrate, yet five of them add no evidence. Skilled writers spend their limited words on anchors first. They let one warm sentence do the social work. They let numbers and texture do the technical work. They end with a question that a busy creator can answer. This division of labour is a register choice, not a personality trait. It can be taught, practised and assessed fairly. It also respects readers who use English as an additional language. Short clauses and explicit units lower the reading burden. Named objects reduce pronoun confusion across long threads. Repeated dish names may look redundant, yet they prevent mix-ups. In a thread with three cakes, that cake is ambiguous. The lemon loaf in the 23 centimetre tin is not. Precision therefore serves inclusion as well as accuracy. The most polite comment is often the easiest one to understand. Politeness without clarity still leaves work for everyone else. Clarity without politeness can start a fight about tone. The audit rewards comments that achieve both together."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork on real platforms. One hundred and eight invented English comments were constructed for this article. Each comment responds to an invented cooking video from another country. The dishes are cakes, breads and baked puddings with oven steps. That choice keeps temperature, pan size and time relevant in every case. Selection followed a fixed skeleton so classes could be compared fairly. Every case includes a creator, a dish and a comment writer. Every case also includes one outcome for the next reader. Inclusion required an English comment of forty words or fewer. Exclusion removed comments about delivery, price or unrelated celebrity news. The sample is balanced by design rather than gathered from a feed. Its purpose is to test wording categories, not estimate platform rates.\n\nFive comment classes organise the composite sample. Class A gives a full attempt report with thanks and anchors. It states converted temperature, pan size, own time and observed result. Class B reports an attempt with temperature only. It omits pan size, depth or the writer's actual minutes. Class C offers praise without attempt detail. It may mention beauty, hunger or a plan to try later. Class D blames the recipe while hiding own changes. Those changes include swaps, unit errors or a much smaller pan. Class E asks a question before trying the dish. It usually omits the writer's own equipment or available ingredients. The classes are mutually exclusive for counting simplicity. Real comments can mix classes, and that limit is acknowledged later.\n\nCoding criteria were written before outcomes were assigned. A comment counted as anchored when it named a checkable fact. Anchors included temperature with unit, pan diameter, minutes and texture. Thanks counted only when gratitude or praise was explicit. A question counted as answerable when its object was clear. Difficult outcome meant the next reader could not repeat safely. It also included disputes that required repair before advice could help. Smooth outcome meant a reader could repeat or answer directly. Hesitation meant repair was possible after one clarification. The protocol compared classes first and features second. Analysis then checked whether feature counts matched class totals. Every percentage in the tables can be recomputed from raw counts.\n\nReference selection also followed a deliberate source procedure. Studies of YouTube comments show how large comment sets reveal topics and sentiment [11]. That work warns against reading praise as proof of learning. Comments can also enhance input by making video language more salient [12]. That idea supports coding comments as learning material, not noise. The present audit is smaller and frankly invented, unlike those studies. Its data source is the declared composite construction itself. Search terms for theory covered comments, recipes, politeness and baking. Inclusion favoured peer reviewed work with a stable identifier. Exclusion removed shopping pages and anonymous recipe advice columns. Review of each source checked title, authors, year and identifier. The procedure is replicable because categories and counts are fully stated.\n\nThree worked examples show how coding was applied. A full report says thanks, gives 180 Celsius and a 23 centimetre pan. It adds 42 minutes, a moist centre and one question about storage. That case enters class A even if grammar is imperfect. A partial report says the cake was dry at 200 degrees. It never states the unit, pan or minutes actually used. That case enters class B because an attempt is claimed. A blame comment calls the timing false and demands a correction. Its hidden change is a fan oven set far hotter. That case enters class D because disclosure is absent. The step order matters during coding. Disclosure is checked before tone, and anchors before praise. This prevents a friendly but empty comment from scoring as evidence.\n\nOutcome assignment used a reader simulation step for every case. The coder imagined a next cook reading only the video and comment. That reader had a standard home oven and one round pan. If she could choose temperature, pan and minutes without guessing, outcome was smooth. If one clarification could repair the gap, outcome was hesitation. If she would likely repeat an error or join a dispute, outcome was difficult. This simulation kept the focus on public usefulness. It avoided rewarding comments merely for sounding confident. It also avoided punishing spelling when meaning stayed clear. Grammar errors counted only when they blocked a unit or object. Accent was never coded because comments are written text. Nationality was never coded because kitchens vary within countries. Income was never coded because equipment detail matters more than price. The same simulation was applied to praise and blame alike. A loving comment could still leave the next cook helpless. A critical comment could still help if it disclosed changes. That neutrality is essential for a fair register audit. It separates evidence quality from emotional valence. It also mirrors how future readers actually use old threads. They search for pan size, temperature and timing first. They rarely search for the happiest adjective in the thread. Coding therefore privileged searchable, checkable detail over mood. Mood was recorded, but it never overrode missing anchors."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show that completeness, not warmth alone, protects the next cook. Class A produced difficult outcomes in only 2 of 22 cases. That rate is 9.1 percent in the composite sample. Class B rose to 8 difficult outcomes in 22 cases. Its rate is 36.4 percent, four times the full report rate. Class C reached 13 difficult outcomes in 22 cases. Praise without attempt detail therefore left most readers guessing. Class D was the weakest pattern in the whole audit. Blame hiding own changes produced 16 difficult outcomes in 20 cases. That rate is 80.0 percent, the highest class value. Class E sat in the middle with 11 difficult outcomes. Early questions helped sometimes but often lacked equipment detail. The ordering is clear and easy to teach. Full report first, partial report second, early question third. Praise alone fourth, hidden-change blame last.\n\nFeature counts explain why the classes separate so sharply. Thanks appeared in 71 of 108 invented comments. Gratitude was common even in weak and difficult cases. Warmth alone therefore cannot predict a usable thread. Own attempt was stated in 64 cases across the sample. That feature helped only when anchors travelled with it. Oven temperature with a unit appeared in 48 cases. Both temperature scales appeared together in 31 cases. Pan size appeared in only 29 cases, the scarcest anchor. Own baking time appeared in 41 cases. Observed texture was described in 58 cases. Answerable questions appeared in 37 cases. The scarcest anchors are precisely the ones physics demands. Pan geometry and converted heat decide whether minutes transfer. A thread can sound friendly while missing both.\n\nTemperature wording deserves separate attention in English teaching. The bare phrase 180 degrees is incomplete across borders. It may mean Celsius in one kitchen and Fahrenheit in another. A complete report writes 180 degrees Celsius, about 356 Fahrenheit. That conversion lets readers in both systems check the setting. It also exposes the classic error of copying the number only. Copying 350 into a Celsius oven creates a fierce heat. The resulting comment may accuse the creator unfairly. Disclosure turns that embarrassment into a useful warning. Learners should practise conversion as a language act. They should say the unit aloud before they touch the dial. They should write both scales when the audience is international. This small habit prevents the loudest disputes in the sample.\n\nPan size is the second anchor that learners often omit. A 20 centimetre round pan and a 23 centimetre pan differ greatly. The wider pan has about 32 percent more base area. The same batter therefore sits shallower and bakes faster. Edges may brown while the centre sets earlier. A deeper batter needs more time for heat to reach the middle. Comments that omit diameter invite false comparisons of minutes. One writer reports 30 minutes and another reports 45. Both may be honest, yet readers see a contradiction. Diameter and depth dissolve that apparent conflict. Material helps too, especially dark metal versus glass. A short phrase such as dark 23 centimetre tin carries much information. It costs four words and saves a long argument.\n\nTexture language turns opinion into evidence that others can use. Delicious is pleasant but almost impossible to verify. A moist crumb, crisp edge or wet centre can be compared. A skewer with crumbs tells a different story from wet batter. Such phrases also teach adjectives with a real referent. Learners remember soggy, golden, springy and dense through use. Taste disputes in online food talk often become identity contests [13]. Naming observable texture lowers that contest temperature. It separates the cake in one oven from the worth of a cuisine. It also respects the creator's dish while reporting a local result. A writer can say the flavour was lovely but centre stayed wet. That sentence praises and corrects in one breath. It is the register this audit recommends.\n\nQuestion form matters most in class E comments. Can I use a smaller pan sounds simple and polite. Without the writer's pan size, the creator must guess. A better question names the available tin and batter depth. It asks whether time should rise by five or ten minutes. That question can be answered in one reply. It also teaches conditional thinking in English. If my pan is deeper, should I lower the heat. Such frames connect grammar to a physical decision. They are more useful than memorised complaint phrases. They also show respect for the creator's time. A precise question is a gift to a busy channel. A vague question creates unpaid detective work.\n\nThe audit also reveals a fairness pattern in blame comments. Hidden changes were not always deliberate deception. Writers often forgot a swap or thought it irrelevant. A cup of yogurt replaced milk and changed moisture. Brown sugar replaced white sugar and darkened the crust. A fan setting shortened time and dried the edges. Each change seemed small inside one kitchen. Together they produced a different cake from the video. The comment then judged the original recipe by an altered result. Disclosure would have changed the moral of the story. It would have turned blame into a substitution report. Other readers could then learn from the swap itself. Honesty about changes is therefore a community service. It protects creators from false verdicts and readers from false rules.\n\nA teachable five-anchor frame emerges from these findings. First, thank the creator for one specific clear step. Second, state that you tried the dish in your kitchen. Third, give converted oven temperature and pan size together. Fourth, give your minutes and one texture observation. Fifth, ask one answerable question or offer one disclosed change. The frame fits inside forty English words. It can be spoken before writing to check completeness. It also aligns with broader communicative competence goals for language users [14]. Learners act as social agents, not only sentence producers. They mediate between measurement systems and kitchen cultures. That mediation is exactly what a global comment box needs. The frame is simple enough for intermediate learners. It is precise enough for experienced bakers too.\n\nLimits must be stated plainly before any classroom use. The 108 cases are invented, so rates are illustrative only. They must not be quoted as platform statistics. Real threads include moderation, ranking and creator replies. Those forces can repair weak comments or bury good ones. The audit also favours baked dishes with measurable anchors. Soups and salads need different anchors, such as salt and resting time. Cultural norms for directness vary across English speaking communities. A frame that sounds polite in one place may sound stiff elsewhere. Teachers should adapt examples to local varieties and dishes. They should also invite learners to rewrite blame comments. Rewriting practises grammar, empathy and evidence at once. The composite numbers start that conversation; they do not end it.\n\nClassroom rewriting shows how quickly weak comments can improve. Take a praise comment that only calls the cake perfect. Add one attempt sentence with temperature, pan and minutes. Add one texture clause about crumb or crust. The comment remains warm, yet it becomes evidence for strangers. Take a blame comment that calls the recipe a lie. Replace accusation with disclosure of the fan setting and swap. Replace lie with a question about lowering heat. The writer keeps dignity and the creator keeps a fair record. Take an early question that asks about a smaller pan. Name the pan already owned and the batter depth expected. Ask about minutes rather than permission in the abstract. Each rewrite adds fewer than twenty English words. Each rewrite also practises a different grammar point. Past tense reports the attempt that already happened. Comparatives describe crust, centre and sweetness against expectation. Conditionals explore what might change with deeper batter. Modals soften requests without making them vague. Measurement phrases attach numbers to units and objects. The comment box becomes a compact writing workshop. Learners see immediate purpose for forms they might otherwise drill. They also learn that correction is a social act. A fair correction gives the other person a way to reply. An unfair one forces defence before discussion can begin.\n\nCreator behaviour can raise the quality of the whole thread. A pinned model comment teaches the five anchors by example. A description box with both temperature scales prevents unit errors. Pan diameter and depth belong beside the ingredient list. Fan and conventional settings deserve separate minutes when they differ. A short note on dark tins can prevent burnt edges. Replies that ask for missing anchors reward disclosure publicly. Replies that mock failed cakes teach writers to hide changes. Moderation that removes abuse protects honest partial reports. Ranking systems may still push jokes above evidence. Teachers cannot control ranking, but learners can control wording. They can search old comments for anchors before baking. They can ignore praise that contains no attempt detail. They can treat blame without disclosure as a warning sign. They can write the comment they wished they had found. Reading old comments critically can itself build language awareness [4]. That final habit turns consumption into contribution. It is the ethical centre of this audit. Every anchored comment is a small gift to an unknown cook. Every hidden change is a small tax on that cook. English teaching can make the gift easier to give. It can supply frames, units, adjectives and softening forms. It can also praise disclosure more than perfection. A class that celebrates honest failure reports will write better threads. A class that only celebrates perfect cakes will hide the useful parts.\n\nThe numbers also caution against overvaluing question marks. Class E questions were polite in form but often empty in content. A question mark does not guarantee an answerable question. What went wrong asks the creator to perform magic. Why was my centre wet at 180 Celsius in a deep tin invites diagnosis. The second version supplies the scene of the problem. It also limits the answer to plausible causes. Good questions contain most of their own context. They name the step, equipment and observed result. They ask about one variable at a time. That discipline helps in science, work and everyday services. It is transferable far beyond cooking videos. A student emailing a teacher needs the same anchors. A patient messaging a clinic needs dates, doses and symptoms. A customer writing to support needs model, error and steps tried. The recipe thread is a friendly place to learn that pattern. Failure costs a cake, not a job or a grade. Practice there can build a habit for higher stakes writing. The five anchors change names across contexts, but logic stays. Thanks, attempt, conditions, result and one clear question travel well."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit began with a simple English comment under a cooking video. Its objective was to test which attempt report wording helps the next cook. The method used 108 invented composite comments in five classes. The results show complete reports producing far fewer difficult outcomes. Full reports reached 9.1 percent difficult outcomes in the sample. Praise without attempt detail reached 59.1 percent. Blame hiding own changes reached 80.0 percent. Temperature with a unit, pan size, own minutes and texture carried the evidence. Thanks mattered, but thanks alone did not make a comment repeatable. The conclusion is therefore practical rather than decorative. A polite recipe result report needs five anchors every time. Those anchors are gratitude, converted oven degrees, pan size, time and honest result. One answerable question can then invite useful repair. Comments can support language and intercultural learning when they anchor claims [1]. Communicative competence also includes mediating between systems and audiences [14]. Therefore learners should practise the five-anchor frame before posting. Teachers can adapt it to soups, salads and local dishes. Creators can pin one model comment under baked recipes. Readers can ask for missing anchors instead of joining blame. A short comment then becomes a small public lab note. It respects the creator, the dish and the next stranger. That is good English in the fullest sense.\n\nThe practical recommendation can fit on a classroom wall. Thank the creator for something specific before reporting your attempt. Write the oven temperature with its unit and conversion. Name the pan size, depth or material when it differs. State your own minutes rather than repeating the video minutes. Describe one texture that another cook can check. Disclose every swap, shortcut and equipment change honestly. Ask one question that contains its own context. Avoid blame that hides the changes behind a verdict. Avoid praise that leaves the next cook with nothing to repeat. These habits respect variety, style and interlocutor in public English. They also turn a comment into evidence rather than noise. Future work could code real threads with permission and moderation data. It could compare baked dishes with soups, salads and fermented foods. It could test whether pinned model comments change later wording. It could follow learners who rewrite blame into disclosure. Such studies would need consent, privacy care and platform rules. The present composite audit only supplies categories and a frame. Its rates are teaching illustrations, not measurements of any platform. That boundary should remain visible whenever the frame is used. Within that boundary, the message is firm and hopeful. Intermediate English is enough to write a useful attempt report. Perfect grammar is less important than complete anchors. Kindness and accuracy strengthen each other in a public thread. A learner who masters both can join global conversations with confidence. The next cake, and the next stranger, will benefit. \n\nA final check before posting takes less than one calm minute at home. Read the comment as a stranger with a hot oven waiting. Can that stranger see your temperature, pan, minutes and result. Can the creator answer without asking three follow-up questions. Does the opening thank a person rather than demand a fix. Does the ending leave room for a different kitchen to differ. If every answer is yes, the comment is ready to publish. If one answer is no, add the missing anchor before sending. That pause is not bureaucracy; it is hospitality in written form. It treats unknown readers as guests at a shared table. English then does its best global work, quietly, fairly and with welcome warmth for every reader."
+    }
+  ],
+  "slug": "english-cooking-video-comment-own-attempt-oven-temperature-pan-size-audit",
+  "tables": [
+    {
+      "caption": "Comment class and difficult outcomes in 108 invented composite English cooking video comments",
+      "rows": [
+        [
+          "Comment class",
+          "Cases",
+          "Share",
+          "Difficult",
+          "Difficult rate"
+        ],
+        [
+          "A Full attempt report with thanks, converted oven, pan, time and result",
+          "22",
+          "20.4%",
+          "2",
+          "9.1%"
+        ],
+        [
+          "B Attempt report with temperature only, pan or time missing",
+          "22",
+          "20.4%",
+          "8",
+          "36.4%"
+        ],
+        [
+          "C Praise without attempt detail",
+          "22",
+          "20.4%",
+          "13",
+          "59.1%"
+        ],
+        [
+          "D Blame hiding own changes",
+          "20",
+          "18.5%",
+          "16",
+          "80.0%"
+        ],
+        [
+          "E Question before trying, own equipment missing",
+          "22",
+          "20.4%",
+          "11",
+          "50.0%"
+        ],
+        [
+          "All cases",
+          "108",
+          "100.0%",
+          "50",
+          "46.3%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Anchors and features in 108 invented composite English cooking video comments",
+      "rows": [
+        [
+          "Feature",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Thanks or praise explicit",
+          "71",
+          "65.7%"
+        ],
+        [
+          "Own attempt stated",
+          "64",
+          "59.3%"
+        ],
+        [
+          "Oven temperature with unit",
+          "48",
+          "44.4%"
+        ],
+        [
+          "Both temperature scales given",
+          "31",
+          "28.7%"
+        ],
+        [
+          "Pan size stated",
+          "29",
+          "26.9%"
+        ],
+        [
+          "Own baking time stated",
+          "41",
+          "38.0%"
+        ],
+        [
+          "Observed texture described",
+          "58",
+          "53.7%"
+        ],
+        [
+          "Answerable question asked",
+          "37",
+          "34.3%"
+        ],
+        [
+          "Difficult outcome overall",
+          "50",
+          "46.3%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "I Tried It at 180 Degrees: English Cooking Video Comments Reporting Oven, Pan and Result"
+}
