@@ -1,0 +1,282 @@
+{
+  "abstract": "Before takeoff, English safety instructions ask passengers to perform actions that can feel morally backwards. The objective of this article is to audit how wording orders three such actions. It examines putting on one's own oxygen mask before helping a child. It also examines adopting the brace position and accepting exit-row duties. The method coded one hundred invented composite flight safety briefings with declared criteria. Each briefing was classed by verb order, reason giving, gesture timing, card matching and story load. The results show that short verb-first orders with a plain reason produced the fewest difficult outcomes. Polite conditional sentences, picture-only labels and humorous stories buried the required sequence more often. Passengers in the composite cases reversed the mask order when care for a child was mentioned first. The conclusion is that kindness in safety English must not hide sequence. Therefore briefings should state the action, the order and the reason before any reassurance. This contribution offers a new approach for reading global English when obedience must be immediate.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred flight safety briefings, passengers, children, crew members and all counts are invented composite teaching constructions declared as such in the text, and no real airline or flight was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 20 + 20 + 20 = 100 cases",
+    "Outcome total: 53 + 29 + 18 = 100 cases",
+    "Difficult outcomes by class: 2 + 6 + 11 + 13 + 15 = 47 cases",
+    "Difficult outcomes overall: 47 / 100 = 0.470 = 47.0%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 15 / 20 = 0.750 = 75.0%",
+    "Best to worst gap: 75.0% - 10.0% = 65.0 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English flight safety briefing",
+    "oxygen mask order",
+    "brace position",
+    "exit-row duty",
+    "safety instructions",
+    "English as lingua franca"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:13:45Z",
+  "references": [
+    {
+      "authors": "Molesworth, B. R. C.; Pagan, J.; Wilcock, C.",
+      "database": "taylor francis",
+      "doi": "10.1080/24721840.2018.1479639",
+      "source": "International Journal of Aerospace Psychology",
+      "title": "Preflight Safety Briefings: Understanding the Relationship Between Mode of Delivery, Recall of Key Safety Messages, and Mood",
+      "url": "https://doi.org/10.1080/24721840.2018.1479639",
+      "year": 2018
+    },
+    {
+      "authors": "Molesworth, B. R. C.",
+      "database": "taylor francis",
+      "doi": "10.1080/10508414.2014.949511",
+      "source": "The International Journal of Aviation Psychology",
+      "title": "Examining the Effectiveness of Pre-Flight Cabin Safety Announcements in Commercial Aviation",
+      "url": "https://doi.org/10.1080/10508414.2014.949511",
+      "year": 2014
+    },
+    {
+      "authors": "Chittaro, L.",
+      "database": "elsevier",
+      "doi": "10.1016/j.trc.2017.10.007",
+      "source": "Transportation Research Part C: Emerging Technologies",
+      "title": "A Comparative Study of Aviation Safety Briefing Media: Card, Video, and Video with Interactive Controls",
+      "url": "https://doi.org/10.1016/j.trc.2017.10.007",
+      "year": 2017
+    },
+    {
+      "authors": "Lee, C.-C.; Wang, S. W.; Hsu, M. K.; Jan, S.-M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jairtraman.2018.07.004",
+      "source": "Journal of Air Transport Management",
+      "title": "Air Passenger's Perception toward Pre-Flight Safety Briefing Videos: Does It Matter?",
+      "url": "https://doi.org/10.1016/j.jairtraman.2018.07.004",
+      "year": 2018
+    },
+    {
+      "authors": "Kim, H.; Billington, R.",
+      "database": "oxford academic",
+      "doi": "10.1093/applin/amv075",
+      "source": "Applied Linguistics",
+      "title": "Pronunciation and Comprehension in English as a Lingua Franca Communication: Effect of L1 Influence in International Aviation Communication",
+      "url": "https://doi.org/10.1093/applin/amv075",
+      "year": 2018
+    },
+    {
+      "authors": "Kim, H.; Elder, C.",
+      "database": "crossref",
+      "doi": "10.2104/aral0923",
+      "source": "Australian Review of Applied Linguistics",
+      "title": "Understanding Aviation English as a Lingua Franca: Perceptions of Korean Aviation Personnel",
+      "url": "https://doi.org/10.2104/aral0923",
+      "year": 2009
+    },
+    {
+      "authors": "Hsu, Y.-L.; Li, W.-C.; Tang, C.-H.",
+      "database": "springer",
+      "doi": "10.1007/978-3-642-39354-9_15",
+      "source": "Engineering Psychology and Cognitive Ergonomics",
+      "title": "The Use of Eye Tracking in the Study of Airline Cabin Safety Communication",
+      "url": "https://doi.org/10.1007/978-3-642-39354-9_15",
+      "year": 2013
+    },
+    {
+      "authors": "Vigoroso, L.; Caffaro, F.; Micheletti Cremasco, M.; Bagagiolo, G.; Cavallo, E.",
+      "database": "pubmed",
+      "doi": "10.1080/1059924X.2019.1673269",
+      "source": "Journal of Agromedicine",
+      "title": "Comprehension of Safety Pictograms Affixed to Agricultural Machinery among Pakistani Migrant Farmworkers in Italy",
+      "url": "https://doi.org/10.1080/1059924X.2019.1673269",
+      "year": 2020
+    },
+    {
+      "authors": "Mayer, R. E.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511811678",
+      "source": "Cambridge University Press",
+      "title": "Multimedia Learning",
+      "url": "https://doi.org/10.1017/CBO9780511811678",
+      "year": 2009
+    },
+    {
+      "authors": "Sweller, J.; van Merrienboer, J. J. G.; Paas, F. G. W. C.",
+      "database": "springer",
+      "doi": "10.1023/A:1022193728205",
+      "source": "Educational Psychology Review",
+      "title": "Cognitive Architecture and Instructional Design",
+      "url": "https://doi.org/10.1023/A:1022193728205",
+      "year": 1998
+    },
+    {
+      "authors": "Molesworth, B. R. C.; Seneviratne, D.; Wilcock, C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.apergo.2019.102899",
+      "source": "Applied Ergonomics",
+      "title": "Communicating Safety Information: Investigating How Distractors Affect the Recall of Key Safety Information in Pre-Flight Safety Briefings",
+      "url": "https://doi.org/10.1016/j.apergo.2019.102899",
+      "year": 2019
+    },
+    {
+      "authors": "Alderson, J. C.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0267190509090048",
+      "source": "Annual Review of Applied Linguistics",
+      "title": "Air Safety, Language Assessment Policy, and Policy Implementation: The Case of Aviation English",
+      "url": "https://doi.org/10.1017/S0267190509090048",
+      "year": 2009
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An aircraft cabin before takeoff is a classroom that nobody chose to enter. Passengers are settling bags, silencing phones, finding seat belts and watching strangers. Into that divided attention, a crew member speaks English safety instructions. The words must cross accents, tiredness, fear, noise and unequal schooling. They must also prepare bodies for events that most passengers will never face [1].\n\nSome instructions are easy because they match everyday habits. Fasten a belt, stow a bag and switch off a device all feel familiar. Other instructions ask for a sequence that ordinary care seems to forbid. A parent is told to secure an oxygen mask before helping a child. That order can sound selfish until the reason becomes clear [2].\n\nThe brace position creates a different kind of difficulty. It asks a seated body to fold toward danger rather than away from it. Passengers must place feet, head and arms in an unfamiliar arrangement. A vague command to brace does not teach that arrangement. Pictures help only when words name each body part in order [3].\n\nExit-row duties create a third difficulty, because they turn a passenger into a helper. The person beside an exit may need to check outside conditions. That person may need to open a heavy door under crew direction. Accepting a comfortable seat with extra legroom is not the same as accepting work. English wording must make that consent explicit before departure [4].\n\nEnglish functions here as a global language, not as a school subject. Many listeners use it as an additional language under time pressure. Others know travel phrases but not emergency vocabulary. A familiar word such as brace, vest, strap or exit can carry a technical meaning. The briefing succeeds when that meaning becomes an action without translation delay [5].\n\nThis article treats sequence as the central linguistic problem. Safety English often contains correct information in an order that memory cannot use. A reason may arrive after the action it should justify. A child may be named before the adult mask that protects both people. A joke may arrive before the door duty that requires consent [6].\n\nThe objective is to audit invented composite briefings for these ordering risks. The audit asks which wording keeps action, order and reason together. It also asks which wording separates them across sentences, pictures or gestures. The contribution is a practical reading protocol for teachers, crews and materials writers. It is a novel contribution because it joins moral intuition to grammar and timing.\n\nThree questions guide the analysis that follows. First, does the sentence begin with the verb that the body must perform? Second, does it state who acts first, second and only then next? Third, does it give a short reason before reassurance, humour or legal caution? These questions turn a familiar announcement into inspectable evidence [1].\n\nA safety briefing is also a promise about who will act. Crew members will lead, but passengers must still perform personal actions. Nobody can fasten every belt or place every mask from the aisle. The script therefore distributes work across a crowded cabin. Each listener must recognise a personal duty inside a general announcement [1].\n\nThat recognition can fail when pronouns stay vague. Words such as passengers, everyone and those travelling spread responsibility thinly. A parent may wait for another adult to begin. An exit-row passenger may wait for crew to appear. Direct second-person verbs assign the duty to the listening body.\n\nTime pressure begins before any emergency exists. Boarding is late, overhead bins are full and connections feel fragile. Passengers want departure, not a lesson in survival. A briefing competes with relief that the journey is finally starting. Its first sentences must earn attention without sounding like entertainment [4].\n\nInternational routes multiply the language problem in a useful way. English may be the only shared language among neighbouring passengers. A clear English order can let strangers remind one another. A vague order leaves each person alone with private interpretation. Shared sequence becomes a small form of cabin cooperation [5].\n\nThe three duties chosen here expose different kinds of resistance. Mask order resists parental instinct. Brace posture resists bodily habit and embarrassment. Exit-row duty resists the wish to remain a passive customer. One audit can compare those resistances through the same wording features.\n\nEmbarrassment deserves more attention than safety scripts usually give it. Adults may avoid practising a brace posture beside strangers. They may laugh to hide uncertainty about a mask strap. Humour from crew can license that avoidance. Serious demonstration gives passengers permission to copy without shame [2].\n\nA child beside an adult changes listening in both directions. The adult monitors the child while trying to hear instructions. The child asks questions, drops objects or seeks reassurance. Attention is already divided before the mask sentence arrives. That is precisely why the sentence must be short and ordered.\n\nThe article therefore asks a design question, not a blame question. Which English sentence survives divided attention with its order intact? Which picture, gesture or caption supports that sentence at the right second? Which reassurance should wait until after the action? Those questions guide every section below [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Research on preflight briefings shows that attention cannot be assumed. Passengers may look at crew, screens or cards without retaining key messages. Delivery mode matters because voice, demonstration and image compete for the same seconds. Recall improves when the medium supports the message rather than decorating it [1]. A safety sentence therefore needs a visible partner in gesture or picture.\n\nHumour and celebrity presentation can attract attention to a briefing video. Attention, however, is not identical to correct sequence memory. A memorable character may be recalled while the mask order is forgotten. Molesworth found that presentation style affected memory for key safety messages [2]. The present audit extends that concern from attention to moral reversal.\n\nCards, videos and interactive controls offer different kinds of support. Chittaro compared safety briefing media and found advantages for video over card alone. Interactive control improved several effectiveness measures beyond traditional video [3]. Yet a passenger cannot rewind a live announcement during an emergency. Design must therefore place the decisive order where first hearing can capture it.\n\nPassenger perception also shapes whether a briefing is watched at all. Lee and colleagues linked perceptions of preflight videos with attitudes and intentions. Regulation, equipment instruction and general information formed distinct perceived dimensions [4]. A briefing that sounds like routine legal noise invites private conversation. A briefing that names a concrete duty gives attention a reason to stay.\n\nEnglish as a lingua franca adds pronunciation and listening variation. Kim and Billington showed that first-language influence can affect aviation comprehension. Unfamiliar pronunciation can burden the listener even when words are technically correct [5]. Cabin briefings face a wider audience than pilot and controller communication. Their English should therefore favour short verbs, common nouns and explicit order markers.\n\nResponsibility for misunderstanding is shared across speakers and listeners. Kim and Elder argued against placing aviation English problems only on additional-language users [6]. That argument matters in the cabin, where the airline controls script and timing. A passenger who reverses an order may have received a reversible sentence. Blaming inattention alone hides design choices that can be repaired.\n\nEye-tracking work on safety cards shows that pictures do not speak by themselves. Hsu, Li and Tang related fixation patterns to comprehension of briefing card pictorials [7]. A drawing of an adult and child can be read in either direction. Without an arrow, number or verb, care may be interpreted as child first. The image needs language that fixes its sequence.\n\nPictogram research outside aviation gives a similar warning. Vigoroso and colleagues found variable comprehension of standardised safety pictograms among migrant farmworkers [8]. No participant interpreted every pictogram according to its standard definition. That result does not make pictures useless. It shows that a picture is a claim that still requires testing and verbal anchoring.\n\nMultimedia learning theory explains why anchoring must be timed well. Mayer argues that words and pictures should support one another without overload [9]. A spoken verb heard while hands perform it creates a matched trace. The same verb heard ten seconds earlier must survive intervening information. Gesture is therefore part of syntax in a live briefing, not mere theatre.\n\nCognitive load theory adds a limit to helpful detail. Sweller, van Merrienboer and Paas distinguish the difficulty of material from avoidable presentation load [10]. Emergency sequence is already intrinsically demanding for a frightened listener. Long subordinate clauses add load that does not improve the action. Short ordered clauses protect working memory for the body.\n\nDistractors further reduce what passengers retain from safety briefings. Molesworth, Seneviratne and Wilcock investigated how distractors affect recall of key information [11]. In a cabin, distractors include phones, children, luggage and conversation. A script cannot remove those rivals, but it can repeat the decisive order. Repetition is wasteful only when it repeats decoration instead of sequence.\n\nLanguage assessment policy in aviation has long joined safety to proficiency. Alderson examined how policy and implementation shape aviation English expectations [12]. Passengers are not tested before boarding, so the briefing cannot presume a level. It must work for the listener with partial English and full responsibility. That listener may sit beside a child or an exit.\n\nThe Common European Framework describes mediation and instructions across language levels. Its companion volume supports attention to what users can do with language [13]. For safety English, doing means ordering actions under stress, not discussing travel. A2 and B1 listeners may know mask and child but miss conditional logic. Plain sequence markers such as first, then and only after carry the load.\n\nThese sources converge on a testable expectation. Briefings should perform best when verb, actor, order and reason arrive together. They should perform worst when story, politeness or pictures delay that bundle. The audit below codes that expectation in declared composite cases. It does not claim to measure real passengers or real airlines.\n\nPlain language research in other safety settings supports the same priority. Instructions should name the actor, action and condition in a usable order. Technical accuracy alone does not guarantee that a reader can act. A correct sentence can still arrive too late in its own syntax. Sequence is part of accuracy when bodies must move [8].\n\nWorking memory is especially vulnerable to interrupted lists. A passenger may hear mask, child and oxygen as separate items. Without order markers, the mind rebuilds a familiar care script. Familiar scripts are strong because they have been practised for years. New emergency order must interrupt that script explicitly [10].\n\nDemonstration can interrupt the script when timing is exact. Hands placing an adult mask before touching a child model teach visually. Hands moving to a child first teach the opposite, whatever words say. Gesture and speech must therefore be rehearsed as one message. A mismatch creates two competing lessons in the same seconds [9].\n\nVideo briefings add editing choices to that rehearsal problem. A cutaway to smiling travellers can separate verb from object. Music can cover unstressed order markers. Subtitles can summarise away the reason clause. Production polish should be audited against sequence, not treated as clarity itself [3].\n\nAttention research also warns against measuring only gaze. Looking at a screen does not prove that an order was encoded. Smiling at a joke does not prove that a duty was accepted. Recall questions must ask for sequence and condition. Otherwise a briefing can pass every popularity test and fail its purpose [11].\n\nThe lingua franca perspective changes what counts as good English. Native-like idiom is less valuable than internationally recoverable action words. Phrasal verbs, slang and cultural jokes raise listening cost. Short common verbs travel better across accents and schooling. Good safety English is judged by action across difference [5].\n\nProficiency frameworks help teachers see that distinction. A learner may handle travel conversation yet miss emergency conditionals. Another may read a card slowly but fail under spoken speed. Instruction should therefore practise listening for order under mild pressure. That practice belongs in global English education [13]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of invented composite briefings. No real airline, crew member, passenger, child or flight was studied. All one hundred cases, counts and outcomes were constructed for this article. They are teaching data with checkable arithmetic, not field evidence. This declaration limits every conclusion that follows [1].\n\nSelection began from one catalogue theme: English safety instructions before an international flight. The sample deliberately narrowed that theme to three counterintuitive duties. Those duties were own mask before child, brace position and exit-row responsibility. Each composite briefing contained all three duties in some form. Cases lacking one duty were excluded by the selection criteria.\n\nStep one wrote a plain inventory of wording features for every case. Features included first verb, actor naming, order marker, reason clause and reassurance. Gesture timing, card picture, caption and repetition were also recorded. A feature counted only when it appeared beside the relevant duty. Distant repetition later in the script did not repair an early omission [3].\n\nStep two assigned each briefing to one dominant class. Class A used verb-first order, a plain reason, matched gesture and matching card. Class B stated the correct order but gave no reason. Class C used polite conditional sentences with delayed main verbs. Class D relied mainly on picture labels and noun phrases. Class E placed the duties inside a humorous travel story.\n\nStep three coded a composite outcome for a representative listener. Smooth action meant the listener repeated all three duties in correct order. Hesitation then repair meant one order was questioned and then corrected. Wrong order or abandonment meant a duty was reversed, refused or dropped. Difficult outcomes combine hesitation and wrong order for comparison.\n\nThe coding criteria were intentionally strict about sequence. Saying help your child with masks did not count as own mask first. Saying brace for impact did not count as teaching the brace position. Saying you are seated at an exit did not count as consent. Each duty needed an actor, an action and an order or condition [7].\n\nAnalysis used counts, shares and gaps rather than statistical inference. Percentages use one hundred as the denominator unless a class is named. Class shares use twenty cases because classes were balanced by design. This balance makes arithmetic transparent for classroom checking. It also prevents any claim about how common a class is in real aviation.\n\nThe protocol included a negative check for attractive but empty wording. Words such as relax, enjoy, lovely and simply were marked as reassurance. They were not treated as errors by themselves. They became a risk only when they preceded the decisive verb. That rule separates warmth from concealment in safety English [2].\n\nA second check examined negation and conditionals. Phrases such as do not inflate inside, unless instructed and if able can reverse action. Each such phrase was read for the action a hurried listener might take. The audit counted a risk when the forbidden action was named before its condition. This follows the shared-responsibility view of aviation English [6].\n\nData availability is complete within the article itself. Tables report class counts, difficult outcomes, outcomes and feature frequencies. Equations repeat the additions and divisions behind the percentages. Readers can rebuild every total from the stated composite counts. No hidden dataset supports a stronger claim than the text makes.\n\nClass assignment used the dominant pattern across all three duties. A briefing could contain one strong sentence and still enter a weak class. That rule prevented a single good mask line from hiding weak exit wording. It also mirrored passenger experience, where duties arrive as one announcement. Consistency across duties was itself a quality signal.\n\nFeature coding separated presence from placement. A reason counted as protective only when it followed the relevant verb closely. A gesture counted only when it overlapped the spoken action. A card counted only when its picture order matched the voice. Placement rules kept attractive materials from receiving unearned credit [7].\n\nOutcome coding used the hardest duty in each composite case. If mask order was smooth but exit consent was refused, the case was difficult. That choice reflects the chain character of cabin safety. One reversed duty can endanger people beyond the individual listener. Averaging duties would hide the weakest link.\n\nThe invented listener varied across cases in a declared rotation. Some listeners were parents, some older travellers and some additional-language users. Others were frequent flyers who believed they already knew the script. Rotation prevented one imagined passenger from explaining every result. It also kept the audit focused on wording rather than stereotypes.\n\nFrequent-flyer familiarity was coded as a risk, not a safeguard. A listener who has heard many briefings may stop listening early. Small differences in aircraft, exit type or mask procedure can be missed. Scripts that sound identical to every previous flight invite autopilot. A direct consent question can break that autopilot [4].\n\nArithmetic was checked in two directions. Class difficult outcomes sum to forty-seven, matching hesitation plus wrong order. Outcome counts sum to one hundred, matching the five balanced classes. Feature shares use the same denominator and can be recalculated directly. No rounding hides a missing case in either table.\n\nThe audit did not code accent quality or crew personality. Those factors matter in real cabins but cannot be judged from composite scripts. It also did not code legal compliance with any regulator. A wording pattern can be clear and still require regulatory approval. The article offers language analysis, not operational authorisation [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table 1 shows a clear ordering gradient across the five classes. Class A produced two difficult outcomes in twenty cases, or ten percent. Class B produced six difficult outcomes, or thirty percent. Class C reached eleven, class D thirteen and class E fifteen. The best-to-worst gap was therefore sixty-five percentage points.\n\nThe gradient supports the central expectation without proving a real-world effect. As verb, reason, gesture and card separated, difficult outcomes rose. Class B is especially instructive because its order was correct. Missing reason still left the mask sequence morally fragile. A parent could hear the order and still plan to disobey it [1].\n\nOwn mask before child was the most reversible instruction. In composite listening, the word child attracted care before logic. When a sentence began with children, many listeners prepared to help first. When it began with put on your mask, the adult action anchored attention. The child could then enter as the second protected person.\n\nA short reason repaired that reversal better than reassurance did. Because you need oxygen to help worked as a compact causal bridge. It did not accuse parents of selfishness or demand coldness. It reframed self-protection as the condition for care. That reframing is linguistic work with ethical consequences [6].\n\nLong conditional politeness weakened the same message. A sentence beginning if masks drop and you are travelling with children delays the verb. By the time secure your own mask arrives, the child scene is already active. Additional-language listeners may retain nouns more easily than clause structure. Nouns alone suggest child and mask, but not who comes first [5].\n\nThe brace position failed in a different way. Listeners often remembered the word brace but not the body arrangement. Some imagined holding the seat in front with straight arms. Others bent forward while keeping feet tucked under the seat. A label had been stored without a usable posture [3].\n\nEffective composite wording named feet, head and arms in one chain. Feet flat, head down, arms over head gave three checkable positions. The chain was short enough to repeat silently. It also matched the card picture from bottom to top. Gesture by crew made the chain visible while it was spoken [9].\n\nSeat pitch complicated that chain in several invented cases. A tall passenger could not place a head where the picture suggested. Wording that allowed the nearest safe fold reduced abandonment. The audit therefore favoured function over photographic imitation. Protect head and neck explained why approximate posture still counted.\n\nExit-row duty produced refusal when consent came too late. Some composite passengers accepted the seat, stowed bags and settled in. Only then did they hear that they might operate the door. The late duty felt like a trap rather than a choice. Early plain consent allowed a seat change without embarrassment [4].\n\nThe strongest exit-row wording asked a direct question. Can you open this exit if crew instruct you required yes or no. It also named checking for fire, smoke or water outside. That detail prevented the fantasy of opening a door automatically. Duty became conditional judgement, not heroic impulse.\n\nWeak exit-row wording hid agency in passive constructions. Passengers were told that the exit might need to be operated. Nobody was named as the operator in that sentence. A listener could assume crew would arrive and perform every step. Passive voice is dangerous when the hidden actor is the listener.\n\nLife-vest instructions, although outside the three coded duties, showed the same pattern. Do not inflate inside named the forbidden action before its place condition. Inflate at the door gave a positive action with a location. The comparison supports verb-first wording beyond the mask case. It also warns against teaching negation without a replacement action [8].\n\nTable 2 shows that smooth action occurred in fifty-three cases. Hesitation then repair occurred in twenty-nine cases. Wrong order or abandonment occurred in eighteen cases. Difficult outcomes therefore totalled forty-seven cases. The near split is a constructed teaching result, not a passenger estimate.\n\nFeature frequencies explain why class A separated from the rest. Verb-first wording appeared in sixty-one briefings overall. A plain reason appeared in only thirty-eight briefings. Matched gesture appeared in forty-four, and matching card order in forty-one. No single feature was universal, so bundles mattered more than slogans [10].\n\nRepetition helped only when it repeated sequence. Repeating enjoy your flight added warmth without protection. Repeating your mask first, then your child repaired hesitation. The difference is content, not volume or cheerfulness. Crew should spend scarce seconds on the order most likely to reverse [11].\n\nCaptions on a safety video created another ordering risk. A caption could show child before the spoken sentence reached own mask. Reading passengers then received the reversal earlier than listening passengers. Synchronised captions should preserve actor order, not merely summarise content. Accessibility fails when text and voice teach different sequences.\n\nSecond-language repetition after English could either repair or entrench error. A faithful translation of a weak English order repeated the weakness. A clearer translation exposed inconsistency between the two versions. Airlines should audit both scripts against the same sequence criteria. Global English is not automatically the clearest version in the cabin [13].\n\nNoise changed which words survived in the composite cases. Short stressed verbs such as put, pull, brace and open survived best. Unstressed auxiliaries and conditional markers disappeared first. That pattern argues for placing meaning in stressed content words. It also argues against hiding order inside if and unless clauses [5].\n\nFear produced a narrower but not always worse listener. Frightened composite passengers repeated concrete verbs more willingly. They resisted abstract nouns such as procedure, assistance and responsibility. A briefing can respect fear by becoming more concrete, not more soothing. Calm tone should carry exact action rather than replace it.\n\nChildren in the cabin were not only recipients of help. Older children could repeat the order back to an adult. A simple chant, my mask, your mask, gave them a role. That role reduced grabbing and panic in several composite scenes. Safety English can distribute memory across the travelling group.\n\nTeachers can use this audit without pretending to train cabin crew. Students can underline first verbs, circle actors and number the actions. They can rewrite a polite conditional into two short commands. They can then add one reason clause that protects the sequence. Such work teaches global English as consequential reading [13].\n\nMaterials writers should test briefings with reversal questions. Ask who receives a mask first, not whether the briefing sounded clear. Ask where feet and head go, not whether brace was mentioned. Ask what an exit-row passenger must check before opening. Correct answers reveal sequence; satisfaction ratings may hide reversal [12].\n\nThe new approach proposed here is an order-first audit. It begins with the action most likely to be reversed by care, fear or habit. It then checks verb position, actor naming, reason, gesture, card and caption. Only after those checks does it judge tone, humour or brand style. That priority is the article's practical contribution.\n\nLimitations remain substantial and must not be softened. Composite cases cannot estimate real comprehension, injury or survival. Balanced classes cannot show how often airlines use each wording type. A single coder's criteria, even when declared, need independent testing. Real research would require ethics approval, representative listeners and validated tasks [1].\n\nThose limitations do not make the audit empty. They define it as a theoretical instrument for finding reversible sentences. A sentence that can be read backwards should be rewritten before flight. That standard is modest, checkable and humane. It protects parents, exit-row passengers and listeners using additional English.\n\nPhysical ability questions needed concrete verbs as well. Can you lift, pull and place this door described real effort. Are you willing and able sounded legal and abstract. Concrete wording helped listeners judge their own strength. It also revealed duties that a seat sale page may have hidden [4].\n\nSmoke and water checks prevented another dangerous simplification. Open the exit immediately is clear but incomplete. Check outside first adds a condition that protects the cabin. Here sequence includes a pause for judgement. Order-first design does not mean speed at any cost.\n\nBrace wording benefited from a reason as much as mask wording did. Protect your head explained why folding forward was required. Without that reason, the posture felt like submission or panic. With it, passengers could adapt when seat space differed. Function guided form when exact imitation was impossible.\n\nOlder passengers raised a related adaptation problem. Stiff joints, hearing aids and spectacles changed what copying meant. Scripts that allowed the nearest protective position reduced abandonment. They also avoided singling out age in front of strangers. Inclusive wording can be exact about purpose and flexible about form.\n\nAdditional-language listeners often used neighbouring passengers as interpreters. A clear English sequence made that peer translation easier. Short clauses could be repeated by a neighbour without distortion. Long conditional sentences broke during informal translation. Design for the first listener also designs for the second [5].\n\nCrew commands during an actual emergency would be shorter still. The preflight briefing must prepare recognition of those commands. Brace, brace and leave bags behind should sound familiar before crisis. Teaching the full reason early allows the short command later. Preparation and command are two stages of one language system.\n\nLeaving bags behind follows the same moral pattern as mask order. Property feels personal, urgent and hard to abandon. A reason about blocked exits reframes the sacrifice. Passengers protect strangers by travelling light through the door. Sequence and reason again turn loss into care.\n\nShoes, spectacles and loose objects create smaller versions of the problem. Each item competes with evacuation speed or slide safety. Briefings cannot explain every object at equal length. They should prioritise items that block movement or injure others. Triage in wording mirrors triage in action.\n\nTable 2 feature counts suggest where revision effort should begin. Plain reason appeared in only thirty-eight of one hundred briefings. Adding a short reason is cheaper than reshooting a video. Matching card order appeared in forty-one briefings. Reordering pictures may be simpler than rewriting every announcement.\n\nVerb-first wording was more common, at sixty-one briefings. Yet verb-first alone did not guarantee smooth action. A verb without actor, reason or gesture could still reverse. Bundles explain the gradient better than any single slogan. Revision should therefore audit combinations, not hunt for magic words [9].\n\nClass B, with thirty percent difficult outcomes, is the warning case. Its scripts were not careless, comic or picture-only. They simply trusted correct order to defeat instinct. That trust failed in six of twenty composite cases. Reason giving is the difference between information and persuasion.\n\nA practical rewrite can be tested on one sentence at a time. Begin with the verb and name the actor. Add first, then or only after where sequence matters. Attach one causal reason in plain words. Move reassurance, humour and legal caution after the action bundle."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion follows from the ordering gradient in the composite data. Verb-first instructions with a plain reason produced the fewest difficult outcomes. Picture-only labels and humorous stories produced the most. Correct order without reason occupied the fragile middle. Sequence needs both command and justification [1].\n\nOwn mask before child should be spoken as care, not selfishness. Your mask first, because you need oxygen to help, preserves love and logic. The child remains present in the sentence, but second in action. That small grammatical position can protect two people. It is the clearest example in the audit.\n\nBrace should be taught as a body chain, not a mysterious label. Feet, head and arms need names, order and a visible model. Exit-row duty should be requested as consent before comfort settles. Checking outside conditions must precede any thought of opening. Each duty becomes safer when its actor is named [3].\n\nFor English teaching, the lesson is broader than aviation. Global English often asks listeners to act across unequal proficiency. Politeness, humour and reassurance have value after the action is secure. Before that point, they can conceal the very order that matters. Clarity is a form of respect for the listener [6].\n\nFuture work should test order-first rewriting with real listeners. Studies should compare reversal rates, not only recall or enjoyment. They should include parents, older passengers and additional-language users. They should synchronise voice, gesture, card and caption before testing. Such evidence would move this theoretical audit toward practice [11].\n\nThis article has shown how a familiar announcement can be inspected. Its contribution is a new approach to safety English as sequence design. The approach is simple enough for a classroom and strict enough for a script review. Put the verb first, name the actor, state the order and give the reason. Then let kindness speak.\n\nThe audit also clarifies what clarity means in a cabin. Clarity is not the absence of warmth, culture or style. It is the presence of an order that survives distraction. A briefing can be humane and still begin with a command. Indeed, command can be the humane choice when seconds matter [1].\n\nFor parents, the key sentence should protect identity as well as breath. It should say that breathing first is how help becomes possible. For exit-row passengers, consent should be early, concrete and revocable before departure. For every passenger, brace should name a protective body chain. These are small edits with large moral content.\n\nTeachers of English can turn the briefing into a critical reading lesson. Students can compare a polite conditional with a verb-first sequence. They can ask who acts, in what order and for what reason. They can rewrite captions so text and voice agree. Such lessons join language proficiency to public safety [13].\n\nAirlines and materials writers should audit bundles rather than isolated lines. Voice, gesture, card, caption and translation must teach the same order. A mismatch in any channel can reverse the lesson. Testing should ask reversal questions under realistic distraction. Satisfaction with tone should never substitute for sequence evidence [3].\n\nThe composite nature of the data limits the claim appropriately. This article does not rank airlines or estimate passenger behaviour. It offers a theoretical instrument and a set of checkable examples. Real validation remains necessary before operational change. That boundary strengthens, rather than weakens, the contribution.\n\nEnglish before takeoff is global language at its most consequential. It asks strangers to care for children, bodies and exits in the right order. The right order must be audible before it can be obeyed. Put your mask on first, then help your child. Safety begins when grammar protects care."
+    }
+  ],
+  "slug": "english-flight-safety-own-mask-before-child-brace-exit-audit",
+  "tables": [
+    {
+      "caption": "Briefing class and difficult outcomes in one hundred invented composite English flight safety briefings",
+      "rows": [
+        [
+          "Briefing class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Verb-first order, plain reason, matched gesture and card",
+          "20",
+          "20.0%",
+          "2"
+        ],
+        [
+          "B Correct order stated, no reason given",
+          "20",
+          "20.0%",
+          "6"
+        ],
+        [
+          "C Polite conditional sentences, delayed main verb",
+          "20",
+          "20.0%",
+          "11"
+        ],
+        [
+          "D Picture labels and noun phrases mainly",
+          "20",
+          "20.0%",
+          "13"
+        ],
+        [
+          "E Duties inside a humorous travel story",
+          "20",
+          "20.0%",
+          "15"
+        ],
+        [
+          "All cases",
+          "100",
+          "100.0%",
+          "47"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and wording features in one hundred invented composite English flight safety briefings",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth action",
+          "53",
+          "53.0%"
+        ],
+        [
+          "Hesitation then repair",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Wrong order or abandonment",
+          "18",
+          "18.0%"
+        ],
+        [
+          "Verb-first wording",
+          "61",
+          "61.0%"
+        ],
+        [
+          "Plain reason stated",
+          "38",
+          "38.0%"
+        ],
+        [
+          "Matched gesture",
+          "44",
+          "44.0%"
+        ],
+        [
+          "Matching card order",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Order repeated",
+          "36",
+          "36.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Your Mask First: English Flight Safety Briefings, Brace Position and Exit-Row Order"
+}
