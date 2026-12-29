@@ -1,51 +1,87 @@
 {
   "approved": [
     {
-      "slug": "denominal-conversion-verbing-semantic-pattern-context-competition-english",
-      "title": "Verbing nouns: semantic pattern, context and competition in English denominal conversion",
+      "slug": "escape-room-puzzles-and-clue-reading-in-english-enrichment-clubs",
+      "title": "Escape Room Puzzles and Clue Reading in English Enrichment Clubs",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine escape room puzzles and clue reading in english enrichment clubs and to explain how escape Room Puzzles and Clue Reading in English Enrichment Clubs affects stronger reading stamina for heritage speakers. The method is a corpus-informed review drawing on eye-tracking studies, vocabulary size tests and established work on feedback routines, scaffolding support and classroom interaction. Key terms including task design and learner participation are treated as connected choices rather than isolated forms. The results show that strategy training links exposure to durable control, especially in primary school story time. Evidence also indicates that assessment and materials shape what learners notice about feedback routines. A further finding is that context, audience and identity alter the value of apparently similar forms. The article contributes a novel framework joining linguistic description, learning mechanisms and classroom practice. Therefore, teachers and assessors should design tasks in which scaffolding support is noticed, practised and reviewed. The conclusion argues that escape Room Puzzles and Clue Reading in English Enrichment Clubs expands the choices available to speakers and writers of English. Implications are drawn for curriculum design, materials development and fair assessment in primary school story time, in related professional settings and beyond the immediate classroom context.",
+      "keywords": [
+        "feedback routines",
+        "scaffolding support",
+        "classroom interaction",
+        "task design",
+        "learner participation"
+      ],
+      "code": "LN1U4QiYqZtT"
+    },
+    {
+      "slug": "final-period-text-message-abruptness-length-norms-english-pragmatics",
+      "title": "The cold full stop: final periods, message length and norm mismatch in English texting",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T22:40:00Z",
-      "published_long": "28 December 2026, 22:40 UTC (GMT)",
-      "abstract": "Objective: This study examines when novel denominal verbs formed by conversion in English are understood, preferred, or rejected. Method: A parameterised simulation crossed semantic pattern, contextual support, noun familiarity, competition from existing verbs, metaphorical distance, and register across 151,200 simulated interpretation trials. Parameters followed research on denominal taxonomy, morphological productivity, construction grammar, corpus semantics, and typology. Results: Instrumental and performative patterns were easiest to interpret, while privative and similative patterns needed strong context. Blocking reduced preference more than comprehension, novel technology nouns invited conversion most strongly, and academic register resisted fresh coinages. Conclusion: Verbing is constrained creativity rather than random wordplay, because pattern familiarity, shared context, competition, and register jointly govern success. Therefore, writers and teachers should judge new denominal verbs by recoverability, existing rivals, and genre fit instead of dictionary presence alone. The model also predicts which coinages should survive from first playful use to stable convention, and which should disappear when context, community adoption, or register support is missing.",
+      "published_at": "2026-12-28T22:30:00Z",
+      "published_long": "28 December 2026, 22:30 UTC (GMT)",
+      "abstract": "Objective: This study examines when a final period in a short text message makes an English reply sound cold, abrupt, or insincere. Method: A parameterised simulation crossed message length, valence, medium, relationship closeness, and cohort punctuation norms across 162 cells with 64,800 simulated ratings. Parameters followed published experiments on period perception, textual paralanguage, and message length. Results: One-word text replies lost the most warmth when a period was added, medium replies lost less, and long replies barely changed. Handwritten notes showed no penalty, close friends buffered the effect, and mismatched punctuation norms produced the largest penalty. Positive replies suffered through doubt about warmth, while negative replies suffered through intensified finality. Conclusion: The period is not rude by itself; redundancy drives the inference, because sending already ends a short message and an added period looks deliberate. Therefore, writers should carry warmth in words during brief casual replies, while keeping ordinary punctuation in longer and formal messages.",
       "keywords": [
-        "denominal verbs",
-        "conversion",
-        "verbing",
-        "word formation",
-        "semantic patterns",
-        "English morphology"
+        "final period",
+        "text messaging",
+        "digital punctuation",
+        "pragmatics",
+        "textual paralanguage",
+        "English"
       ],
-      "code": "rd4p8KLTQID4"
+      "code": "pob4KrtuHHcD"
+    },
+    {
+      "slug": "th-fronting-labiodental-diffusion-position-lexicon-identity-english",
+      "title": "From think to fink: TH-fronting diffusion across position, lexicon and identity in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T22:35:00Z",
+      "published_long": "28 December 2026, 22:35 UTC (GMT)",
+      "abstract": "Objective: This study examines how TH-fronting, the replacement of English dental fricatives by labiodental fricatives, diffuses through words, speakers, and communities. Method: An agent-based simulation separated phonological, lexical, and social layers across new, established, and stylised communities over forty simulated years. Parameters followed published research on London, Edinburgh, Glasgow, Philadelphia, lifespan change, and performed dialect. Results: New communities showed strongly conditioned fronting led by final position, frequent words, and morphological complexity. Established communities generalised the feature while keeping wide style gaps. Media exposure raised availability, but local identity decided adoption, and performed stylisation overshot vernacular rates. Listener judgement penalised professionalism more than intelligibility. Conclusion: TH-fronting is structured variation rather than careless pronunciation. Therefore, teaching and assessment should build repertoire across registers, rewarding intelligibility and style control instead of demanding elimination of a local variant. The model also predicts which contexts fieldwork should sample first when a community begins adopting the feature, and which style gaps reveal repertoire control rather than loss of the dental variant.",
+      "keywords": [
+        "TH-fronting",
+        "labiodental fricatives",
+        "sociophonetics",
+        "dialect diffusion",
+        "English pronunciation",
+        "lexical diffusion"
+      ],
+      "code": "2rig0Y6TvxkZ"
     }
   ],
   "rejected": [
     {
-      "file": "photojournalism-caption-verification-english-wire-desks-date-place.json",
+      "file": "final-devoicing-of-consonants-in-german-learners-english-production.json",
       "reasons": [
-        "already published as Dragonfly-Q6IQ1Io0K73J; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "street-photography-english-consent-captions-strangers-public-space.json",
-      "reasons": [
-        "theme already published or too similar to published 'cosplay-convention-english-costume-rules-photography-consent' title 'Cosplay Conventions in English: Costume Rules and Photography Consent' (title word overlap 43%/25%, must be under 40%; shared words: ['consent', 'english', 'photography']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'street-photographer-english-consent-request-portrait-market-square' title 'English consent requests by a street photographer in a market square' (title word overlap 43%/25%, must be under 40%; shared words: ['consent', 'english', 'street']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "PDF missing title: expected text \"Final Devoicing of Consonants in German Learners' English Production\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: street-photography-english-consent-captions-strangers-public-space | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'cosplay-convention-english-costume-rules-photography-consent' title 'Cosplay Conventions in English: Costume Rules and Photography Consent' (title word overlap 43%/25%, must be under 40%; shared words: ['consent', 'english', 'photography']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'street-photographer-english-consent-request-portrait-market-square' title 'English consent requests by a street photographer in a market square' (title word overlap 43%/25%, must be under 40%; shared words: ['consent', 'english', 'street']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: final-devoicing-of-consonants-in-german-learners-english-production | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Final Devoicing of Consonants in German Learners' English Production\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 145744,
+  "batch_inbox_bytes": 182478,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-rd4p8KLTQID4"
+    "Dragonfly-LN1U4QiYqZtT",
+    "Dragonfly-pob4KrtuHHcD",
+    "Dragonfly-2rig0Y6TvxkZ"
   ]
 }
