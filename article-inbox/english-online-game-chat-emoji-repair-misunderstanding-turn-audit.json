@@ -1,0 +1,279 @@
+{
+  "abstract": "Online game chat in English mixes abbreviations, emoji and very short commands. The objective of this article is to audit repair after misunderstanding in that chat. It asks which repair wording restores a shared plan within one turn. The method coded ninety-six invented composite chat episodes with declared criteria. Each episode began with a trouble source, such as left, rush, mid or gg. The result shows that asterisk correction with a full replacement worked best. Candidate repeat-back questions, such as left gate or right gate, also worked well. Emoji helped when a short verbal gloss named sorry, joke or wait. Emoji alone and abbreviation pile-ups produced most extra turns and wrong moves. The conclusion is that speed alone does not make game chat clear. Therefore players should repair with replacement, anchor and tone, in that order. Teachers can use this audit to teach multimodal English reading and response. This contribution extends emoji research from feeling display to turn repair.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six online game chat episodes, players, teams, messages and all counts are invented composite teaching constructions declared as such in the text, and no real game, player, team or platform was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 54 + 27 + 15 = 96 cases",
+    "Difficult outcomes by class: 3 + 4 + 7 + 13 + 15 = 42 cases",
+    "Difficult outcomes overall: 42 / 96 = 0.438 = 43.8%",
+    "Class A difficult share: 3 / 20 = 0.150 = 15.0%",
+    "Class E difficult share: 15 / 20 = 0.750 = 75.0%",
+    "Best to worst gap: 75.0% - 15.0% = 60.0 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "online game chat",
+    "emoji repair",
+    "English abbreviations",
+    "asterisk correction",
+    "misunderstanding",
+    "multimodal English"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:18:01Z",
+  "references": [
+    {
+      "authors": "Crystal, D.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511487002",
+      "source": "Cambridge University Press",
+      "title": "Language and the Internet",
+      "url": "https://doi.org/10.1017/CBO9780511487002",
+      "year": 2006
+    },
+    {
+      "authors": "Collister, L. B.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2010.09.025",
+      "source": "Journal of Pragmatics",
+      "title": "*-Repair in Online Discourse",
+      "url": "https://doi.org/10.1016/j.pragma.2010.09.025",
+      "year": 2011
+    },
+    {
+      "authors": "Dresner, E.; Herring, S. C.",
+      "database": "wiley",
+      "doi": "10.1111/j.1468-2885.2010.01362.x",
+      "source": "Communication Theory",
+      "title": "Functions of the Nonverbal in CMC: Emoticons and Illocutionary Force",
+      "url": "https://doi.org/10.1111/j.1468-2885.2010.01362.x",
+      "year": 2010
+    },
+    {
+      "authors": "Schegloff, E. A.; Jefferson, G.; Sacks, H.",
+      "database": "project muse",
+      "doi": "10.1353/lan.1977.0041",
+      "source": "Language",
+      "title": "The Preference for Self-Correction in the Organization of Repair in Conversation",
+      "url": "https://doi.org/10.1353/lan.1977.0041",
+      "year": 1977
+    },
+    {
+      "authors": "Clark, H. H.; Brennan, S. E.",
+      "database": "american psychological association",
+      "doi": "10.1037/10096-006",
+      "source": "Perspectives on Socially Shared Cognition",
+      "title": "Grounding in Communication",
+      "url": "https://doi.org/10.1037/10096-006",
+      "year": 1991
+    },
+    {
+      "authors": "Derks, D.; Bos, A. E. R.; von Grumbkow, J.",
+      "database": "sage journals",
+      "doi": "10.1177/0894439307311611",
+      "source": "Social Science Computer Review",
+      "title": "Emoticons and Online Message Interpretation",
+      "url": "https://doi.org/10.1177/0894439307311611",
+      "year": 2008
+    },
+    {
+      "authors": "Miller, H.; Thebault-Spieker, J.; Chang, S.; Johnson, I.; Terveen, L.; Hecht, B.",
+      "database": "aaai",
+      "doi": "10.1609/icwsm.v10i1.14757",
+      "source": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "title": "Blissfully Happy or Ready to Fight: Varying Interpretations of Emoji",
+      "url": "https://doi.org/10.1609/icwsm.v10i1.14757",
+      "year": 2016
+    },
+    {
+      "authors": "Herring, S. C.; Dainas, A. R.",
+      "database": "ieee",
+      "doi": "10.24251/HICSS.2017.264",
+      "source": "Proceedings of the 50th Hawaii International Conference on System Sciences",
+      "title": "Nice Picture Comment! Graphicons in Facebook Comment Threads",
+      "url": "https://doi.org/10.24251/HICSS.2017.264",
+      "year": 2017
+    },
+    {
+      "authors": "Li, L.; Yang, Y.",
+      "database": "springer",
+      "doi": "10.1186/s40862-018-0057-z",
+      "source": "Asian-Pacific Journal of Second and Foreign Language Education",
+      "title": "Pragmatic Functions of Emoji in Internet-Based Communication: A Corpus-Based Study",
+      "url": "https://doi.org/10.1186/s40862-018-0057-z",
+      "year": 2018
+    },
+    {
+      "authors": "Sampietro, A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2019.02.009",
+      "source": "Journal of Pragmatics",
+      "title": "Emoji and Rapport Management in Spanish WhatsApp Chats",
+      "url": "https://doi.org/10.1016/j.pragma.2019.02.009",
+      "year": 2019
+    },
+    {
+      "authors": "Holtgraves, T.; Robinson, C.",
+      "database": "plos one",
+      "doi": "10.1371/journal.pone.0232361",
+      "source": "PLOS ONE",
+      "title": "Emoji Can Facilitate Recognition of Conveyed Indirect Meaning",
+      "url": "https://doi.org/10.1371/journal.pone.0232361",
+      "year": 2020
+    },
+    {
+      "authors": "Yus, F.",
+      "database": "springer",
+      "doi": "10.1007/978-3-031-73723-7",
+      "source": "Palgrave Macmillan",
+      "title": "Emoji Pragmatics",
+      "url": "https://doi.org/10.1007/978-3-031-73723-7",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A team fight starts in eight seconds. One player types rush left, then adds a laughing emoji. Another player runs right, because left meant the other gate. A third player types lol, gg, brb, and nobody knows the plan. The words are short, fast and apparently friendly. Yet the shared plan has already broken. This article studies that small break. It asks how English game chat repairs misunderstanding before the next move.\n\nThe problem is not simply bad English. Online language has long mixed writing, speech-like timing and graphic signs [1]. Abbreviations save keystrokes when hands also control a character. Emoji add tone when voice and face are absent. Short commands fit a screen that scrolls during action. Each device solves one pressure and creates another risk. A reader must infer place, time, intention and feeling at once. When one inference fails, the team needs repair.\n\nRepair means fixing trouble in speaking, hearing or understanding. In game chat, trouble may be a typo or a wrong direction. It may be an abbreviation with two possible expansions. It may be a joke read as blame. It may be an emoji whose smile looks mocking. The next message can correct, ask, soften or ignore. That choice decides whether play continues together. It also decides whether a newcomer feels included or excluded.\n\nA known online repair device is the asterisk. Collister found asterisk repair in online written English among game players [2]. A player writes left gate, then writes *right gate. The asterisk points backward to the troubled word. The replacement gives the team a new instruction. This tiny mark does serious interactional work. It admits error without a long apology. It also keeps the correction beside the original trouble.\n\nEmoji do different work from asterisks. Dresner and Herring argue that emoticons can mark illocutionary force [3]. They show how a message should be taken. A smile may soften a command or mark a joke. A crying face may show frustration or playful exaggeration. The sign does not name the correct gate. It does not expand an abbreviation. Tone guidance is valuable, but it is not content repair.\n\nThis distinction motivates the present audit. Many discussions praise emoji for adding feeling to text. Fewer ask whether feeling solves a practical misunderstanding. A warm emoji after a wrong direction still leaves direction wrong. A laughing emoji after blame may deepen the blame. Conversely, a plain correction may sound cold. The best repair may need content first and tone second. Order may matter as much as device choice.\n\nAbbreviations create a similar split. Forms such as gg, wp, brb and afk signal membership. Experienced players read them with little effort. New players may know each letter and miss the force. Gg can mean good game, well played or surrender. Rush can mean attack now or hurry without a target. Mid can name a lane, a meeting point or a timing. Shared membership cannot be assumed in mixed teams.\n\nThe research question is therefore precise. Which repair move restores a shared plan fastest? The audit compares asterisk correction, candidate repeat-back and emoji glossing. It also compares emoji-only replies and abbreviation pile-ups. Each episode contains one clear trouble source. Each outcome is coded as smooth, delayed or unresolved. The comparison is theoretical and composite, not a field recording. Its value lies in making criteria explicit and checkable.\n\nThe contribution is a repair-first reading of game chat. It extends emoji pragmatics toward sequence and consequence. It also gives English teachers a concrete classroom object. Students can inspect how left, now, sorry and emoji interact. They can rewrite a failed repair in two short lines. They can learn that clarity is a social act. Politeness without correction is incomplete, and correction without tone can wound.\n\nThree cautions frame the whole article. First, all ninety-six episodes are invented composites. They are declared teaching constructions, not observed player data. Second, counts show patterns inside that construction only. They do not estimate frequencies in any real game. Third, no real player, team, platform or match was studied. These limits protect readers from false empirical claims. They also let the audit test its own logic openly.\n\nThe article proceeds in four moves. Theoretical Background links repair, grounding and emoji pragmatics. Approach states selection, coding criteria and outcome rules. Development and Discussion reads the counts through concrete chat scenes. Conclusion restates the objective, method, result and teaching use. Tables and equations keep every total open to checking. Citations connect each claim to published research. The aim is a usable audit, not a celebration of brevity.\n\nConsider three messages sent within five seconds. The first says push mid, trust me, with a fire emoji. The second asks mid gate or mid lane. The third answers *mid gate, after healer, sorry. Only the third message settles place, order and responsibility. The fire emoji adds energy, but energy is not direction. The checking question exposes the exact uncertainty. The correction then closes that uncertainty publicly. This miniature sequence contains the whole argument. Repair succeeds when uncertainty becomes visible and then removable. It fails when signs multiply while uncertainty stays hidden.\n\nEnglish classes often teach abbreviations as vocabulary lists. Students memorise lol, brb, gg and afk as translations. Translation alone misses sequence, tone and consequence. A learner may know gg means good game. That learner may still misuse it after a teammate error. Timing can turn praise into apparent surrender. Likewise, sorry can apologise, soften or signal sarcasm. The surrounding turn decides much of that force. Teaching repair therefore teaches reading in motion. It joins vocabulary, pragmatics and multimodal signs together."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Conversation analysis treats repair as organized, not accidental. Schegloff, Jefferson and Sacks described a preference for self-correction [4]. Speakers usually get early chances to fix their own trouble. Other people often prompt repair rather than impose correction. This preference protects face and local ownership. In game chat, self-repair appears as *right, sorry, my call. Other-repair appears as left or right, confirm please. Both can work, but they distribute responsibility differently.\n\nGrounding theory adds a second lens. Clark and Brennan explain understanding as enough for current purposes [5]. Players need not share every belief about the match. They need enough shared ground for the next coordinated move. A repair succeeds when the team can act together. It fails when each player acts on a private reading. This standard is practical rather than perfect. One turn can be enough if the anchor is clear.\n\nCrystal placed chat among new written varieties shaped by the medium [1]. Chat writing is immediate, brief and often informal. It borrows turn-taking from speech and persistence from writing. A message remains visible after the moment passes. Yet scrolling can bury it within seconds. Players therefore repeat names, places and times. Repetition is not always poor style. In fast chat, repetition can be grounding work.\n\nCollister showed that asterisk repair follows discernible rules [2]. The asterisk marks a replacement for earlier text. It is native to online writing, not borrowed punctuation noise. In a match, *right gate is faster than a full sentence. It is also clearer than sorry alone. The reader sees what changed and what stayed. That visible contrast supports rapid reorientation. It also displays accountability without stopping play.\n\nEmoticon research warns against a purely emotional reading. Dresner and Herring treat emoticons as illocutionary force indicators [3]. A wink can mark teasing, while a smile can downgrade complaint. The same graphic form can do different acts. Context decides whether it jokes, softens or mocks. Game chat intensifies that ambiguity. A laughing face after a death may celebrate or ridicule. Timing and relationship carry much of the meaning.\n\nExperimental work shows that emoticons alter message interpretation. Derks, Bos and von Grumbkow found effects on perceived intensity and meaning [6]. A neutral sentence can feel warmer or sharper with a sign. That effect matters after a mistake. Sorry with a soft face may invite forgiveness. Sorry with a laughing face may sound sarcastic. The verbal word and graphic sign must align. Misalignment becomes a second trouble source.\n\nEmoji interpretation also varies across people and renderings. Miller and colleagues found substantial disagreement about emoji sentiment [7]. The same rendering could receive different emotional readings. Platform differences increased the risk further. A sender cannot assume a shared emoji dictionary. This finding matters for international English teams. Players bring different devices, ages and chat habits. A repair that depends only on emoji is fragile.\n\nGraphicon research broadens the functional picture. Herring and Dainas identified reaction, tone modification and action among graphicon functions [8]. Emoji can mention, riff, narrate or perform a virtual act. In game chat, a thumbs-up may accept a plan. A skull may joke about danger or mark defeat. A clock may ask for waiting or warn about time. Function depends on sequence position. After trouble, position becomes especially important.\n\nCorpus research supports that multifunctional view. Li and Yang classified emoji functions in internet-based communication [9]. Their categories included emotion signal, intensity, humour and turn management. Backchannel and illocutionary modification also appeared. Those functions help explain smooth chat flow. They do not guarantee repair of wrong content. A backchannel can show attention while confusion remains. Teachers should separate acknowledgement from understanding.\n\nRapport research adds the relational cost of correction. Sampietro showed emoji supporting rapport management in WhatsApp chats [10]. Emoji can strengthen or mitigate speech acts. They can open, close and soften interaction. In a team, a blunt correction may win the point and lose trust. A softened correction may preserve both. Rapport is therefore part of repair quality. It is not decoration added after meaning.\n\nIndirect meaning research gives a narrower support. Holtgraves and Robinson found emoji could facilitate recognition of indirect replies [11]. The effect appeared for some face-threatening meanings. It did not appear for every request type. That boundary is instructive for game chat. Emoji may help a reader notice teasing or disappointment. They are weaker for naming a gate, lane or second. Content anchors remain necessary.\n\nRecent emoji pragmatics stresses inference in context. Yus argues that emoji meanings are inferred with textual and situational cues [12]. Words and images differ, but interpretation still uses context. A repair sequence supplies unusually rich context. The trouble source, correction and next action form a chain. Readers judge each sign by its place in that chain. An emoji before correction may look evasive. The same emoji after correction may look friendly.\n\nAbbreviations belong to the same inferential system. A short form compresses a phrase and signals group knowledge. Compression helps insiders and taxes outsiders. Expansion costs time but buys shared ground. The trade-off changes with urgency and team familiarity. During a countdown, gg needs no expansion. After confusion, rush mid needs place and timing. Repair is the moment to spend words deliberately.\n\nThe theoretical expectation follows from these sources. Content repair should outperform tone-only response after practical trouble. Candidate repeat-back should also perform well. It offers a checkable reading without accusing the sender. Emoji with a verbal gloss should sit in between. Emoji alone should struggle when content remains wrong. Abbreviation pile-ups should struggle most with mixed teams. The audit tests that ordering inside declared composites.\n\nFace is central to that motion. Correction can imply that a teammate was careless. A question can imply that a call was unclear. Emoji can soften those implications or sharpen them. Research on emoticons shows force marking beyond emotion [3]. Research on rapport shows mitigation as relational work [10]. Repair quality must therefore include social cost. A technically correct message can still damage cooperation. A warm message can still leave the plan broken. The audit keeps both dimensions in view.\n\nMultimodality also changes what counts as a word. A clock emoji can stand for waiting, deadline or lateness. A skull can stand for danger, defeat or joking despair. A thumbs-up can accept, dismiss or end discussion. Herring and Dainas showed graphicons performing varied functions [8]. Li and Yang found turn management among emoji functions [9]. Those functions depend on neighbouring text. A clock beside wait ten seconds is fairly clear. A clock alone after rush now is not. Neighbouring words anchor graphic meaning.\n\nAbbreviation theory needs the same contextual care. Short forms are efficient inside a stable community. They become opaque at community boundaries. International teams cross those boundaries constantly. Age, region and game genre also shift conventions. Crystal treated online forms as creative adaptation [1]. Creativity does not remove the need for grounding. When trouble appears, expansion is a grounding move. It trades a few keystrokes for shared reference. That trade is often worth making."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit with invented composite data. No chat logs were collected from any platform. No player was observed, interviewed or identified. The ninety-six episodes were constructed for teaching and analysis. Each episode contains a trouble source and a repair attempt. Each also contains a next team action. That structure lets outcomes be coded consistently.\n\nSelection criteria were fixed before coding. An episode needed English game chat wording. It needed one main misunderstanding, not several stacked problems. It needed a visible repair move in the next turn. It needed an outcome readable from the following action. Episodes without a next action were excluded. Episodes depending on voice chat were also excluded. These inclusion and exclusion rules keep the sample coherent.\n\nThe sample was balanced across five repair classes. Class A used asterisk correction with full replacement and anchor. Class B used candidate repeat-back with a checking question. Class C used emoji plus a short verbal gloss. Class D used emoji only or lol only after trouble. Class E used abbreviation pile-ups without expansion. Class sizes were twenty, twenty, eighteen, eighteen and twenty. The total is ninety-six composite episodes.\n\nCoding followed a written protocol with ordered steps. Step one identified the trouble source in the first message. Step two classified the dominant repair move. Step three checked for place, time or target anchors. Step four checked whether abbreviations were expanded. Step five coded the outcome from the next action. Step six recorded tone alignment or misalignment. This procedure separates device, content and consequence.\n\nOutcome criteria were deliberately plain. Smooth resolution meant correct joint action within one turn. Delayed resolution meant extra turns before correct action. Unresolved meant wrong action, abandonment or open conflict. Difficult outcomes combined delayed and unresolved cases. That combined measure highlights repair cost. It does not treat every delay as total failure. Tables report both the combined and separate views.\n\nFeature coding complemented the class coding. Asterisk presence was recorded wherever it appeared. Candidate repeat-back was recorded as a checking form. Emoji with verbal gloss required a word such as sorry or wait. Emoji only meant no content word accompanied the sign. Abbreviation expansion required a fuller phrase nearby. Place or time anchor required a named location or moment. Features could overlap across classes.\n\nSeveral safeguards limited circular reasoning. Class definitions were written before outcome counts. Outcome rules referred to next action, not device prestige. Ambiguous episodes were assigned by dominant repair move. A correction with emoji still counted as Class A. A question with emoji still counted as Class B. Emoji needed a gloss to enter Class C. These rules prevent double counting in Table 1.\n\nThe analysis compares shares rather than claiming significance. Percentages use ninety-six as the overall denominator. Class difficult shares use each class size as denominator. Equations show every addition and division. Readers can recompute each value from the tables. No inferential test is reported for invented data. That restraint is part of the method. Composite counts can clarify logic without pretending to sample a population.\n\nSource selection also followed declared criteria. Repair theory came from conversation analysis and grounding research [4] [5]. Online repair evidence came from Collister on asterisk use [2]. Emoji claims came from pragmatics, corpus and experimental studies [3] [6] [9]. Variation and rapport claims came from dedicated studies [7] [10]. Recent synthesis came from Yus on emoji pragmatics [12]. The reference set therefore matches the audit questions.\n\nLimitations are stated as part of the design. Invented episodes cannot prove real player behaviour. Balanced classes cannot show natural frequency. English wording cannot represent every gaming community. Emoji rendering differences were described, not simulated visually. Skill level, friendship and match stakes were held simple. These limits narrow the conclusion appropriately. The audit offers criteria and a teaching model, not prevalence estimates.\n\nTwo coding examples clarify the boundary rules. Suppose a sender writes *right gate with a laughing face. The dominant move remains asterisk correction, so Class A applies. Tone misalignment is recorded separately as a feature. Suppose a teammate asks right gate, yes, with a thumbs-up. The dominant move remains candidate repeat-back, so Class B applies. The emoji is treated as acceptance seeking, not content. Suppose a reply contains only sorry and a heart. That is Class C, because sorry glosses the emoji. It still lacks place, so outcome may remain delayed.\n\nDenominators were checked in two directions. Class cases sum to ninety-six in Table 1. Outcome cases also sum to ninety-six in Table 2. Difficult cases sum across classes to forty-two. Delayed plus unresolved cases also equal forty-two. That cross-check guards against arithmetic drift. Percentages were rounded to one decimal place. Small rounding differences are therefore expected in shares. Counts, not rounded shares, govern the conclusions. Readers should recompute from counts whenever precision matters."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is clear inside the composite set. Asterisk correction with replacement and anchor failed least often. Candidate repeat-back followed closely behind it. Emoji with a verbal gloss occupied the middle. Emoji-only replies and abbreviation pile-ups struggled most. Table 1 reports the class counts and difficult outcomes. Table 2 separates outcomes and overlapping features. The equations make each total checkable.\n\nClass A contained twenty episodes and three difficult outcomes. Its difficult share was fifteen percent. A typical sequence began with rush left gate now. The sender then wrote *right gate, now, sorry. A soft emoji could follow the correction. Teammates moved right without another question. The repair named the error, replacement, place and time. It also accepted responsibility in one short word. Speed and clarity reinforced each other.\n\nThat pattern fits asterisk repair research [2]. The asterisk points to the troubled item directly. The replacement prevents readers from guessing the change. The anchor tells bodies where to go. Sorry repairs the relationship at low cost. Emoji then softens rather than substitutes. Sequence order is the quiet mechanism. Content first gives tone something safe to soften.\n\nClass B contained twenty episodes and four difficult outcomes. Its difficult share was twenty percent. A teammate asked left gate or right gate. Another asked rush now or wait for healer. The question offered candidate meanings for confirmation. It avoided accusing the first sender. It also made uncertainty public and solvable. One short answer could restore the plan.\n\nRepeat-back works through grounding [5]. It displays a reading and invites correction. The team sees exactly which inference is uncertain. That display is more useful than a bare question mark. It is also kinder than repeating the command louder. Candidate forms respect the preference for self-correction [4]. The original sender keeps authority over the plan. Teammates contribute a check, not a takeover.\n\nClass C contained eighteen episodes and seven difficult outcomes. Its difficult share was about thirty-nine percent. A player added a pleading face and wrote sorry, joke. Another added a clock and wrote wait, ten seconds. The gloss named feeling or timing in words. That naming helped readers choose an interpretation. Yet place or target sometimes remained missing. Tone improved faster than coordination.\n\nThis middle result matches emoji pragmatics [9] [12]. Emoji can signal attitude and modify force. A gloss narrows the likely function. Sorry points toward apology rather than mockery. Wait points toward delay rather than refusal. Still, neither word names the correct gate. When the trouble is practical, feeling words are insufficient. Repair needs the missing content category.\n\nClass D contained eighteen episodes and thirteen difficult outcomes. Its difficult share was about seventy-two percent. Replies were a laughing face, a skull or lol alone. Some senders meant friendly reassurance. Readers often saw dismissal, blame or surrender. The original wrong direction stayed uncorrected. Extra turns were needed to ask what happened. Several teams split between two gates.\n\nEmoji-only failure is predictable from interpretation research [7]. Readers disagree about sentiment even for one rendering. After a mistake, disagreement carries higher stakes. A laugh can bond friends and wound strangers. Without words, the sender gives no disambiguating cue. Holtgraves and Robinson also found boundary conditions for emoji help [11]. Indirect feeling may be recognised while action stays unclear. Game repair needs action clarity first.\n\nClass E contained twenty episodes and fifteen difficult outcomes. Its difficult share was seventy-five percent. Replies stacked forms such as gg wp rush mid brb. Insiders sometimes decoded the stack quickly. Mixed teams paused, guessed or copied the wrong part. Gg could sound like surrender after an error. Brb could remove a player without a return time. Rush mid lacked gate, target and countdown.\n\nAbbreviation pile-ups confuse compression with communication. Crystal showed online brevity as adaptation to the medium [1]. Adaptation still depends on shared conventions. When conventions are uneven, expansion becomes repair. Writing good game, wait, middle gate costs seconds. Those seconds can save a failed team move. The audit therefore rejects brevity as an absolute virtue. Brevity is good only when grounding survives.\n\nOverall, fifty-four episodes resolved within one turn. Twenty-seven needed extra turns before correct action. Fifteen remained unresolved or produced wrong action. Difficult outcomes therefore totalled forty-two episodes. That is forty-three point eight percent of ninety-six. The best-to-worst class gap was sixty percentage points. Class A stood at fifteen percent difficult. Class E stood at seventy-five percent difficult.\n\nFeature counts explain the class pattern further. Asterisk repair appeared in thirty-one episodes. Candidate repeat-back appeared in thirty-six episodes. Emoji with verbal gloss appeared in forty-four episodes. Emoji only appeared in twenty-two episodes. Abbreviation expansion appeared in thirty-nine episodes. Place or time anchors appeared in forty-seven episodes. Anchors were present in about half the set. Their absence tracked many delayed outcomes.\n\nA worked contrast shows why anchors matter. One composite sender wrote sorry, my bad, with a heart. Teammates forgave the error but stayed split. Another wrote *right gate, ten seconds, sorry. Teammates forgave and moved together. Both messages were polite. Only the second repaired the plan. Politeness and coordination are separate achievements. Strong repair accomplishes both in sequence.\n\nTone alignment also mattered in the coding. Sorry with a soft face usually calmed the exchange. Sorry with a laughing face often reopened conflict. Nice try with a thumbs-up could encourage or mock. Derks and colleagues showed emoticons changing interpretation [6]. Sampietro showed emoji managing rapport in chat [10]. Together, those findings warn against automatic emoji addition. A sign must match the verbal act it accompanies.\n\nTiming changed the value of each device. Before movement, repeat-back prevented wrong action. During movement, asterisk correction redirected quickly. After failure, apology and gloss mattered more. The same words did different work by position. Herring and Dainas likewise tied graphicon function to context [8]. Teachers should therefore ask where a sign sits. Position is part of meaning, not layout trivia.\n\nNewcomer inclusion is a further implication. Experienced players may treat gg as harmless routine. A newcomer may hear final judgement after one mistake. Expansion and candidate questions lower that barrier. They also teach vocabulary inside real coordination. English learning then includes repair, not only commands. Students practise checking, correcting and softening. Those are transferable multimodal literacy skills.\n\nA practical repair formula emerges from the audit. First, mark the change with an asterisk or repeat-back. Second, give the full replacement in plain words. Third, anchor place, target or time. Fourth, add sorry, thanks or a matched emoji. The formula is short enough for fast chat. It also respects face and shared ground. Replacement, anchor and tone should stay in that order.\n\nCounterexamples keep the formula honest. In a close team, one emoji may repair a joke. Shared history can supply the missing gloss. In a silent team, repeat-back may receive no answer. Then a clear default plan may be safer. In a toxic team, correction may invite abuse. Muting and reporting can matter more than wording. The audit addresses misunderstanding, not harassment control.\n\nThe evidence therefore supports a bounded claim. Inside declared composites, content-bearing repair outperformed tone-only repair. Candidate checking nearly matched direct self-correction. Emoji helped most when words narrowed their function. Abbreviations helped insiders and hindered mixed understanding. These findings align with repair and emoji research [2] [3] [7]. They should be tested with consented real logs before generalisation. Until then, the audit stands as a transparent teaching model.\n\nClass A also handled blame more gracefully than expected. The asterisk displayed ownership before teammates could accuse. Sorry then closed the relational wound quickly. That order reduced defensive replies in the composites. It also modelled accountability for newer players. Self-correction preference helps explain the effect [4]. The sender repaired before others needed to intervene. Public ownership can be faster than public defence. It also prevents a second argument about intention. The team returns to the map instead of the mistake.\n\nClass B had a different strength. It helped when the original sender had vanished or lagged. A teammate could still propose a candidate reading. Others could accept that reading and move. Repeat-back therefore distributed repair across the team. Grounding became a shared task, not a leader privilege [5]. The risk was delay when nobody answered. Another risk was two competing candidate questions. Still, a named candidate beat silent guessing. It gave the team something concrete to confirm.\n\nClass C revealed a teaching opportunity. Students often add emoji to sound friendly. Friendliness is valuable, but the gloss must match the trouble. Sorry repairs feeling, wait repairs timing, joke repairs interpretation. None of those words repairs direction by itself. A complete Class C message needs a content anchor too. Sorry, *right gate, with a soft face would change class. That hybrid shows why dominant-move coding matters. It also shows the practical formula in action.\n\nClass D was not always hostile in intention. Some emoji-only replies meant relax, we are fine. Readers under pressure rarely granted that generous reading. Ambiguity grows when time is short and stakes feel high. Miller and colleagues documented disagreement in calmer survey conditions [7]. Match pressure can only narrow charitable interpretation. A sender who means reassurance should say so. Words such as fine, stay right, remove doubt. Emoji can then add warmth without carrying the plan.\n\nClass E showed how insider fluency can exclude. Fast abbreviation stacks display skill and belonging. They can also silence players who need expansion. A newcomer may avoid asking and simply follow wrongly. That silence looks like agreement in the chat log. In action, it becomes separation on the map. Inclusion therefore has a coordination payoff. Expansion is not remedial English for beginners only. It is team maintenance under mixed knowledge.\n\nThe feature counts support a layered explanation. Anchors appeared in forty-seven episodes, near half. Expansion appeared in thirty-nine episodes. Repeat-back appeared in thirty-six episodes. No single feature explains every success. Successful repair usually combined two or three supports. Replacement named the change. Anchor located the action. Gloss or emoji managed tone. Failure usually removed at least two supports. That layering is the audit's central mechanism.\n\nA classroom exercise can make layering visible. Give students a troubled message and three replies. Ask which reply repairs content, tone and timing. Then ask students to write a fourth reply. Limit that reply to eight words plus one emoji. The limit forces choice rather than essay writing. Students must decide what the team needs first. Discussion can compare replacement, anchor and tone order. Assessment can reward grounding, not native-like slang.\n\nPlatform design could also learn from the audit. A correction button could quote the troubled word. A confirm button could repeat candidate meanings. A ping could attach place and countdown automatically. Such tools would support repair without slowing play. They would also help players with less English. Design should not replace language learning, however. Students still need to read signs critically. Tools and teaching can reinforce each other."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit repair after misunderstanding in English game chat. The method coded ninety-six invented composite episodes with declared criteria. The result shows replacement and anchor outperforming tone alone. Asterisk correction and candidate repeat-back resolved trouble fastest. Emoji helped when a verbal gloss named sorry, joke or wait. Emoji alone and abbreviation pile-ups produced most difficult outcomes. The conclusion is that speed alone does not make chat clear.\n\nTherefore players should repair in a deliberate order. Mark the change, give the replacement and anchor the action. Then add sorry, thanks or a matched emoji. That order protects both coordination and rapport. It respects self-correction while inviting team grounding. It also welcomes newcomers who lack insider abbreviations. Short messages can remain short without becoming private code.\n\nTeachers can use the audit in English classes. Students can label trouble source, repair move and outcome. They can rewrite emoji-only replies with replacement and anchor. They can compare left gate or right gate with bare confusion. They can discuss why a laughing face may wound. Such work teaches multimodal reading across words, signs and timing. It also teaches responsibility for shared understanding.\n\nThis contribution extends emoji research toward turn repair. It connects asterisk correction, grounding and emoji pragmatics. It offers criteria that other teachers can reuse and challenge. Its limits remain explicit and important. Composite counts do not estimate real gaming frequencies. Real logs, consent and community context would be needed next. Within those bounds, the audit gives a clear practical rule. Repair the content first, then let tone heal the team.\n\nThe practical rule can be remembered as three beats. Replace the troubled item in full words. Anchor the replacement in place, target or time. Soften the correction with sorry, thanks or matched emoji. Those beats fit inside one short chat turn. They also fit inside one English lesson activity. Learners can practise them with maps, timers and roles. The activity rewards clarity under pressure. It also rewards kindness after error. Both rewards matter for real participation.\n\nFuture work should test the rule beyond composites. Consented chat logs could show natural repair sequences. Interviews could reveal how players read ambiguous emoji. Classroom trials could measure rewriting quality before and after teaching. Cross-language teams could test abbreviation expansion effects. Such studies would need ethics approval and privacy protection. They would also need community-specific coding care. Until then, claims must stay bounded and transparent. The present audit supplies criteria, not population estimates.\n\nThe final point returns to the opening gate. Left and right are tiny words with large consequences. Emoji and abbreviations can help or hinder their repair. Meaning lives in sequence, timing and shared action. English in game chat is therefore serious multimodal language. Teaching it well means teaching recovery from misunderstanding. That recovery is where fluency becomes cooperation.\n\nIn short, the objective, method and result point one way. Ninety-six composite episodes showed content repair beating tone-only response. Asterisk correction, candidate repeat-back and anchored replacement restored shared plans. Emoji supported repair when sorry, joke or wait glossed them. Abbreviation pile-ups and emoji alone left misunderstanding alive. Therefore the conclusion stands for players and teachers alike. Repair with replacement, anchor and tone, in that order. That contribution turns fast game chat into teachable multimodal English.\n\nA final classroom check is simple to run. Show the troubled message, hide the outcome, and ask for repair. Compare answers against replacement, anchor and tone criteria. Discuss which answer a mixed team could act on immediately. That discussion makes misunderstanding visible without shaming any learner. It also proves that short English can be precise, kind and brave.\n\nClarity protects everyone."
+    }
+  ],
+  "slug": "english-online-game-chat-emoji-repair-misunderstanding-turn-audit",
+  "tables": [
+    {
+      "caption": "Repair class and difficult outcomes in ninety-six invented composite online game chat episodes",
+      "rows": [
+        [
+          "Repair class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Asterisk correction, full replacement and anchor",
+          "20",
+          "20.8%",
+          "3"
+        ],
+        [
+          "B Candidate repeat-back checking question",
+          "20",
+          "20.8%",
+          "4"
+        ],
+        [
+          "C Emoji plus short verbal gloss",
+          "18",
+          "18.8%",
+          "7"
+        ],
+        [
+          "D Emoji only or lol only after trouble",
+          "18",
+          "18.8%",
+          "13"
+        ],
+        [
+          "E Abbreviation pile-up without expansion",
+          "20",
+          "20.8%",
+          "15"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "42"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and repair features in ninety-six invented composite online game chat episodes",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Resolved within one turn",
+          "54",
+          "56.3%"
+        ],
+        [
+          "Resolved after extra turns",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Unresolved or wrong action",
+          "15",
+          "15.6%"
+        ],
+        [
+          "Asterisk repair present",
+          "31",
+          "32.3%"
+        ],
+        [
+          "Candidate repeat-back present",
+          "36",
+          "37.5%"
+        ],
+        [
+          "Emoji with verbal gloss",
+          "44",
+          "45.8%"
+        ],
+        [
+          "Emoji only after trouble",
+          "22",
+          "22.9%"
+        ],
+        [
+          "Abbreviation expanded",
+          "39",
+          "40.6%"
+        ],
+        [
+          "Place or time anchor present",
+          "47",
+          "49.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Wait, Left or Right? Emoji, Abbreviations and Repair in Online Game Chat"
+}
