@@ -1,0 +1,276 @@
+{
+  "abstract": "A hotel reception interview often becomes a noisy-room complaint role-play. The objective of this article is to audit English answers to that complaint. It asks which answer pattern protects the guest when no quieter room is guaranteed. The method coded ninety-six invented composite interview role-plays with declared criteria. Five patterns were compared by apology, checking, waitlist, callback time and follow-up. The result shows that checked answers with a named callback time failed least often. Blame and policy refusal produced the most difficult outcomes. Warm apology without action and unchecked room promises also failed often. Earplugs helped only when they supported checking and follow-up. The conclusion is that sequence beats fluency in hotel reception English. Therefore candidates should apologise, check availability, state limits and name a time. Teachers and interviewers can use this audit to score promise discipline fairly. This contribution extends hospitality English assessment from polite phrases to safe commitments.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six hotel reception interview role-plays, candidates, guests, hotels and all counts are invented composite teaching constructions declared as such in the text, and no real candidate, guest, hotel or interview was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 48 + 30 + 18 = 96 cases",
+    "Difficult outcomes by pattern: 2 + 12 + 11 + 14 + 9 = 48 cases",
+    "Difficult outcomes overall: 48 / 96 = 0.500 = 50.0%",
+    "Pattern A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Pattern D difficult share: 14 / 18 = 0.778 = 77.8%",
+    "Best to worst gap: 77.8% - 10.0% = 67.8 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "hotel reception interview",
+    "noisy room complaint",
+    "English service recovery",
+    "room move waitlist",
+    "complaint handling English",
+    "hospitality English assessment"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:20:51Z",
+  "references": [
+    {
+      "authors": "Blue, G. M.; Harun, M.",
+      "database": "elsevier",
+      "doi": "10.1016/S0889-4906(01)00031-X",
+      "source": "English for Specific Purposes",
+      "title": "Hospitality Language as a Professional Skill",
+      "url": "https://doi.org/10.1016/S0889-4906(01)00031-X",
+      "year": 2003
+    },
+    {
+      "authors": "Pešić, D.",
+      "database": "hotel and tourism management",
+      "doi": "10.5937/menhottur2201125P",
+      "source": "Hotel and Tourism Management",
+      "title": "English Language Knowledge as a Determinant of Employability in Hotel Industry: The Case of Vrnjačka Banja, Serbia",
+      "url": "https://doi.org/10.5937/menhottur2201125P",
+      "year": 2022
+    },
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511813085",
+      "source": "Cambridge University Press",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/CBO9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Tax, S. S.; Brown, S. W.; Chandrashekaran, M.",
+      "database": "sage",
+      "doi": "10.1177/002224299806200205",
+      "source": "Journal of Marketing",
+      "title": "Customer Evaluations of Service Complaint Experiences: Implications for Relationship Marketing",
+      "url": "https://doi.org/10.1177/002224299806200205",
+      "year": 1998
+    },
+    {
+      "authors": "Smith, A. K.; Bolton, R. N.; Wagner, J.",
+      "database": "sage",
+      "doi": "10.1177/002224379903600305",
+      "source": "Journal of Marketing Research",
+      "title": "A Model of Customer Satisfaction with Service Encounters Involving Failure and Recovery",
+      "url": "https://doi.org/10.1177/002224379903600305",
+      "year": 1999
+    },
+    {
+      "authors": "Maxham, J. G.",
+      "database": "elsevier",
+      "doi": "10.1016/S0148-2963(00)00114-4",
+      "source": "Journal of Business Research",
+      "title": "Service Recovery's Influence on Consumer Satisfaction, Positive Word-of-Mouth, and Purchase Intentions",
+      "url": "https://doi.org/10.1016/S0148-2963(00)00114-4",
+      "year": 2001
+    },
+    {
+      "authors": "Basturkmen, H.",
+      "database": "springer",
+      "doi": "10.1057/9780230290518",
+      "source": "Palgrave Macmillan",
+      "title": "Developing Courses in English for Specific Purposes",
+      "url": "https://doi.org/10.1057/9780230290518",
+      "year": 2010
+    },
+    {
+      "authors": "Douglas, D.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511732911",
+      "source": "Cambridge University Press",
+      "title": "Assessing Languages for Specific Purposes",
+      "url": "https://doi.org/10.1017/CBO9780511732911",
+      "year": 2000
+    },
+    {
+      "authors": "Knoch, U.; Macqueen, S.",
+      "database": "taylor francis",
+      "doi": "10.4324/9780429340383",
+      "source": "Routledge",
+      "title": "Assessing English for Professional Purposes",
+      "url": "https://doi.org/10.4324/9780429340383",
+      "year": 2020
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Learning, Teaching, Assessment: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "title": "Understanding English as a Lingua Franca",
+      "url": "https://linguistlist.org/issues/22/3316/",
+      "year": 2011
+    },
+    {
+      "authors": "Sermsook, K.; Nakplad, R.; Jantawong, L.",
+      "database": "eric",
+      "source": "Education Quarterly Reviews",
+      "title": "Problems and Needs Analysis of English for Tourism Industry: A Case of Hotel Staff in Phang Nga Province, Thailand",
+      "url": "https://eric.ed.gov/?id=EJ1319357",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A hotel reception interview often turns on one difficult minute. The interviewer stops asking about experience and becomes an unhappy guest. The room is noisy, the night is late, and sleep has already been lost. The candidate must answer in English, at once, without a script. That small role-play carries a large professional problem. It tests courtesy, listening, judgement and the limits of a promise. Hospitality language is not decoration added after the real work [1]. In a hotel, the words spoken at the desk are part of the service itself.\n\nThe noisy-room complaint is a fair test because it has no single easy reply. Sometimes a quieter room is free and the guest can move. Sometimes the hotel is full and no move is possible that night. Sometimes the noise comes from a corridor, a lift, a party or a faulty fan. Each cause asks for a different action and a different sentence. A candidate who promises a move before checking availability may sound kind. The same candidate may create a second failure ten minutes later. A candidate who only apologises may sound polite and still leave the guest awake.\n\nEnglish matters in this scene for a practical reason. Hotel work brings staff into contact with guests who share no first language. Studies of hotel employment keep finding speaking and listening near the centre of the job [2]. The desk worker must understand a tired guest speaking quickly. The worker must also answer clearly enough for that guest to act. Accent alone does not settle whether the answer worked. What matters is whether the guest knows what will happen next. A clear time, a checked option and a named follow-up carry real information.\n\nThis article asks a narrow question about that interview moment. Which English answer pattern best handles a noisy-room complaint when a move cannot be guaranteed? The question joins language choice to operational honesty. It asks what the candidate should say first, check second and promise last. It also asks what should never be promised at all. The gap addressed here is the space between polite phrases and safe action. Phrase lists teach apologies, offers and polite refusals. They rarely teach the order in which those moves become trustworthy.\n\nThe objective is therefore to audit answer patterns, not accents. Five patterns are compared in ninety-six invented composite interview role-plays. The cases are declared teaching constructions, not recordings of real candidates. Each case places a candidate at a reception desk during high season. A guest reports noise and asks to move to a quieter room. The hotel may be full, nearly full or holding one uncertain room. The candidate answers in English and the exchange reaches an outcome. Difficult outcomes include repeated complaint, escalation and a broken expectation.\n\nThe central claim can be stated before the detail. The safest answer checks before it promises and gives a time when it cannot move the guest. Apology opens the exchange, but apology alone does not repair the night. Earplugs may help, yet they do not answer a corridor party. Blaming other guests protects nobody and usually raises the temperature. A waitlist helps only when the guest knows the callback time. Without that time, a waitlist is a polite way of disappearing.\n\nThis contribution is a new audit frame for a familiar classroom scene. It extends hospitality English from phrase accuracy toward promise discipline. It also gives interviewers a fairer way to judge candidates. A candidate with modest grammar may still sequence the answer safely. A fluent candidate may still promise a room that does not exist. Separating those two judgements protects both guests and applicants. The audit therefore treats fluency as one signal among several. It refuses to let smooth speech hide an unsafe commitment.\n\nThree ideas organise the discussion that follows. First, a complaint answer is a sequence, not a single polite sentence. Second, every offer creates an expectation that the hotel must meet. Third, uncertainty can be spoken honestly without sounding helpless. Those ideas sound simple, but they change how answers are scored. They also change how learners should practise before an interview. Practice should include the full-hotel case, not only the easy move. The hard case is where English, judgement and honesty meet.\n\nThe article proceeds in a deliberate order. The theoretical background joins politeness, service recovery and professional English assessment. The approach then declares the composite cases and coding criteria. Development and discussion compare the five answer patterns with counts. Worked exchanges show how small wording changes alter the outcome. The conclusion returns to teaching, interviewing and the limits of invented data. Throughout, the guest is tired, the desk is busy and the room supply is uncertain. That pressure is the point of the exercise, not an accident of it.\n\nHigh season makes the scene harder in a specific way. Rooms turn over quickly, corridors stay busy and staff feel watched. A candidate may believe that speed proves competence. The guest, however, experiences speed as either care or dismissal. Fast checking feels like care because something is happening. Fast promising feels like dismissal once the promise collapses. Fast refusal feels like dismissal at once. The interview therefore tests tempo as well as wording. Good English at the desk has a rhythm of acknowledgement, action and time. That rhythm can be taught, observed and scored without cruelty. It also respects the candidate, who may be nervous and tired. A fair role-play gives the candidate a system to check. It does not demand magic from a person with no information."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Hospitality language has its own professional shape. Blue and Harun describe it as a skill used across arrival, stay and departure [1]. The desk worker greets, informs, reassures, apologises and closes encounters. Each stage has expected moves, yet each guest changes the encounter. A noisy-room complaint breaks the expected calm of the stay stage. The worker must repair the stay while the guest is still inside it. That repair is spoken before it becomes a room move or a refund. Words therefore carry the first part of the recovery.\n\nRecent hotel studies support the weight placed on spoken English. Pešić found English knowledge tied to employability in the hotel industry [2]. Speaking and listening were reported as especially necessary skills. Problems included understanding the interlocutor and lacking suitable words. A complaint at midnight joins both problems at once. The guest may speak fast, quietly or through a telephone. The candidate must catch the room number, the noise source and the request. Missing one detail can send help to the wrong floor.\n\nPoliteness theory explains why the first sentence matters so much. Brown and Levinson treat many requests as threats to face [3]. A guest who complains risks sounding difficult or unreasonable. A worker who refuses a move risks sounding cold or powerless. Apology and acknowledgement lower that social cost for both sides. They tell the guest that the complaint has been heard as legitimate. They also give the worker a moment to think and check. Politeness here is not softness; it is room to act.\n\nYet politeness can also hide an empty answer. A warm apology with no action leaves the noise exactly where it was. Guests judge complaint handling by outcome, process and treatment together. Tax, Brown and Chandrashekaran showed that fairness shapes those judgements [4]. Distributive fairness concerns what the guest finally receives. Procedural fairness concerns speed, access and clear steps. Interactional fairness concerns respect, honesty and explanation. A noisy-room answer can fail on any one of those three tests.\n\nService recovery research sharpens the same point. Smith, Bolton and Wagner modelled satisfaction after failure and recovery [5]. Their work links the recovery offer to the type of loss suffered. A guest who lost sleep needs sleep, quiet or a credible path to quiet. A drink voucher alone does not match that loss very well. Earplugs match part of the loss when noise is mild and brief. They match poorly when a party continues outside the door. Matching the remedy to the loss is therefore a language task too.\n\nMaxham adds a warning about weak recovery efforts. Moderate to high recovery efforts raised satisfaction and positive word of mouth [6]. Very weak efforts did not repair the original failure. Translated to the desk, effort must be visible and proportionate. Checking availability is visible effort. Calling security or a colleague is visible effort. Naming a callback time is also visible effort. Saying sorry three times is repetition, not effort. The guest can tell the difference even through a language barrier.\n\nEnglish for specific purposes gives this scene a teaching frame. Basturkmen treats course design as analysis of needs, discourse and curriculum [7]. The target discourse here is short, spoken and consequential. Learners need verbs for checking, offering, waiting and following up. They need numbers for times, floors and room types. They also need softeners that do not erase the facts. A phrase such as I will check now is short and strong. A phrase such as maybe later is soft and almost useless.\n\nAssessment must respect that target discourse. Douglas argued that specific-purpose tests should reflect target language use [8]. A hotel interview role-play is close to the target situation. It can still be judged unfairly if only grammar is scored. The candidate may use simple English and still protect the guest. Another candidate may use elegant English and invent a free room. Specific-purpose assessment should notice that difference. Otherwise the test rewards performance style over workplace judgement.\n\nKnoch and Macqueen develop that argument for professional purposes [9]. Workplace language assessment must ask what the language does at work. At a hotel desk, language allocates rooms, time and responsibility. It also allocates blame, hope and disappointment. A promise is therefore an operational act, not a stylistic flourish. Interviewers should score whether the promise could be kept. They should also score whether uncertainty was explained plainly. Those criteria are observable in a short role-play.\n\nThe Common European Framework supports a functional view of proficiency. Its companion volume describes mediation, interaction and pragmatic competence [10]. A reception candidate mediates between guest, system and colleagues. The candidate relays what the booking system shows. The candidate also explains constraints without hiding behind them. Pragmatic competence appears in timing, tone and turn order. A correct sentence spoken too late may still fail. A simple sentence spoken in the right order may succeed.\n\nEnglish as a lingua franca adds another necessary caution. Seidlhofer shows that international English use cannot be judged only by native norms [11]. Hotel guests and staff often meet as users of additional languages. Intelligibility, repair and explicit checking matter more than idiom. A candidate who asks the guest to repeat the room number is working well. That repair move should not be scored as weakness. In a noisy lobby, checking is part of competence. The audit therefore values explicit numbers and repeated key facts.\n\nNeeds analyses in tourism settings point in the same direction. Sermsook and colleagues studied hotel staff problems and English needs in Thailand [12]. Speaking was a leading need, and listening support was strongly wanted. Staff must greet, explain services and respond to problems. Complaint handling sits inside that everyday demand. The interview role-play is thus a sample of real work. It should be practised with realistic constraints and interruptions. A quiet classroom dialogue with unlimited rooms teaches the wrong lesson.\n\nTogether these sources define the audit criteria used later. The answer should acknowledge the guest and protect face [3]. It should treat the guest fairly in outcome, process and treatment [4]. It should match the remedy to lost sleep and lost quiet [5]. It should show effort strong enough to count as recovery [6]. It should use English fitted to the specific workplace task [7]. Finally, it should be judged as professional language in use [9]. Those criteria turn a familiar role-play into an auditable sequence.\n\nA further distinction separates information from reassurance. Information tells the guest what is known and what remains unknown. Reassurance tells the guest that the problem is being held by someone. Weak answers often offer reassurance without information. They say do not worry while withholding every useful fact. Strong answers pair the two in the same breath. I have checked the corridor, and I will call at eleven thirty. The first clause reports action already taken. The second clause creates a future point of contact. Between them, the guest can rest, wait or prepare to move. That pairing also helps guests with limited English. Concrete nouns, numbers and clock times survive imperfect listening. Abstract comfort often does not survive a bad telephone line. Professional English should therefore prefer checkable statements over warm fog."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not field research. Ninety-six invented interview role-plays were constructed for this article. No real candidate, guest, hotel or interviewer was studied. Every name, room number and count is a teaching construction. The value of the method lies in transparent comparison. Readers can inspect the criteria and repeat the coding logic. They should not treat the counts as labour-market evidence. The counts show how the declared rules sort the declared cases.\n\nEach composite case shares the same opening situation. It is high season and the candidate seeks reception work. The interviewer plays a guest whose room is too noisy. The guest asks to move to a quieter room tonight. The candidate must answer in English without preparation time. Behind the desk, room availability is limited or uncertain. Some cases hold one possible room after a late departure. Other cases have no room until morning. The candidate does not know which situation applies until checking.\n\nFive answer patterns were coded across the ninety-six cases. Pattern A apologises, checks the noise source and checks availability. It offers a move only when a room is confirmed. Otherwise it names a waitlist, a callback time and a follow-up. Pattern B apologises and promises a move tonight at once. It does not check availability before making that promise. Pattern C apologises warmly but offers no action or time. Pattern D blames neighbours, policy or the guest. Pattern E offers earplugs only, with no source check or follow-up.\n\nThe coding criteria were fixed before outcomes were assigned. Six features were recorded for every composite case. The features were apology first, availability checked and source checked. They also included waitlist named, callback time given and follow-up promised. A feature counted only when the candidate said it clearly. Implied goodwill did not count as a checked room. A vague later did not count as a callback time. Those strict rules follow the assessment logic of Douglas [8]. They also follow Knoch and Macqueen on workplace language [9].\n\nOutcomes were coded in three plain categories. Smooth replication means the guest accepts the plan and stops escalating. Hesitation then repair means the guest doubts, asks again or waits. Wrong order or abandonment means the exchange breaks down. In this scene, breakdown includes a repeated complaint or manager demand. It also includes a promise the hotel cannot keep. Difficult outcomes combine hesitation and breakdown. That definition keeps the arithmetic easy to verify. It also matches the fairness concerns in complaint research [4].\n\nCase construction varied three background conditions. Noise came from neighbours, corridor movement, street sound or equipment. Guest tiredness ranged from annoyed to close to tears. Availability ranged from one confirmed room to a full house. Those variations were spread across the five patterns. No pattern received only easy guests or only free rooms. Pattern sizes were twenty, twenty, eighteen, eighteen and twenty cases. The total is therefore ninety-six cases. Shares in the tables use that total as denominator.\n\nThe audit also recorded exact wording at key decision points. Short model sentences were compared for clarity and honesty. Examples include I will check availability now. They also include I cannot promise a move tonight. A callback sentence had to name a clock time. A waitlist sentence had to say who would call whom. Those details matter because guests act on them. They decide whether to dress, pack, wait or sleep. Vague comfort leaves those decisions unsupported.\n\nSeveral exclusions protect the audit from unfair scoring. Accent was not coded as success or failure. Grammatical slips were ignored when meaning stayed clear. That choice follows lingua franca research on intelligibility [11]. It also fits the functional descriptors of the companion volume [10]. A candidate could score well with simple, careful English. A candidate could score poorly with fluent, reckless English. The audit judges the answer pattern, not the person's worth. Interviewers should still assess other skills separately.\n\nThe method has clear limits that should stay visible. Invented cases cannot prove how real guests behave. They can only expose the logic of competing answer patterns. Real hotels differ in policy, staffing and authority at the desk. Some receptionists may offer refunds; others must call a manager. The audit therefore avoids prescribing compensation amounts. It prescribes sequence, checking and honest timing. Those elements travel across properties more safely than prices. Local policy must still govern any real offer.\n\nReplication is possible with the rules stated here. A teacher can build new composite cases with the same five patterns. A class can code features before discussing outcomes. Disagreement then becomes useful rather than embarrassing. Students must point to the sentence that checked availability. They must point to the sentence that named the time. That discipline is the heart of the method. It turns opinion about politeness into evidence about sequence.\n\nTwo worked boundary cases guided the coding rules. In the first, a candidate said sorry and promised to try. No source check, room check or callback time followed. That case was coded as apology only, despite friendly intent. In the second, a candidate used broken grammar throughout. The candidate still checked availability and named a callback time. That case could enter Pattern A when the sequence was complete. The contrast was deliberate and declared in advance. It prevents fluent vagueness from outranking careful simplicity. It also prevents accent from deciding the result. Coders were instructed to quote the decisive sentence for each feature. If no sentence could be quoted, the feature was absent. That rule kept sympathy from being counted as action."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a wide gap between checked and unchecked answers. Pattern A produced difficult outcomes in 2 of 20 cases. That is a difficult share of 10.0 percent. Pattern D produced difficult outcomes in 14 of 18 cases. That is a difficult share of 77.8 percent. The best-to-worst gap is therefore 67.8 percentage points. Across all patterns, 48 of 96 cases were difficult. The overall difficult share is exactly 50.0 percent. Those figures are composite counts, but their ordering is instructive.\n\nPattern A worked because it joined courtesy to verification. The candidate apologised and repeated the room number. The candidate then checked the noise source and availability. Only after checking did the candidate offer a move. When no room was free, the candidate named a waitlist. The guest also received a callback time and a follow-up promise. That sequence respects face while protecting the guest from false hope [3]. It also shows recovery effort that the guest can see [6].\n\nA model Pattern A answer is short enough to learn. I am sorry the room is noisy. Let me check what is happening and what rooms are free. I cannot promise a move until I check. If a quieter room opens, I will call you by eleven thirty. Meanwhile, I will ask security to check the corridor now. Each sentence does one job. The apology acknowledges, the check verifies and the time anchors waiting. Nothing in the answer invents a room.\n\nPattern B sounded generous and failed in a different way. It produced difficult outcomes in 12 of 20 cases. The difficult share was 60.0 percent. Candidates promised a quieter room before checking the system. Guests packed bags, dressed children or waited by the lift. Then the desk discovered that no suitable room existed. The second disappointment was worse than the first noise. A broken promise converts a service failure into a trust failure. Tax and colleagues would call that an interactional fairness problem [4].\n\nThe language of Pattern B is often fluent and warm. Of course, we will move you to a quiet room tonight. That sentence feels helpful in an interview room. It may even impress an interviewer who values confidence. At a real desk, it spends a room the hotel may not have. Confidence should attach to the checking process, not the outcome. I will check now and call you by eleven thirty is confident. We will definitely move you is confident only until the system answers. Interview scoring should separate those two kinds of confidence.\n\nPattern C was polite, gentle and largely ineffective. It produced difficult outcomes in 11 of 18 cases. The difficult share was 61.1 percent. Candidates apologised, expressed sympathy and asked for patience. They did not check the source, the rooms or the time. Guests heard kindness without a plan. Several composite guests repeated the complaint more loudly. Others asked for a manager because nothing had been set in motion. Sympathy without procedure leaves procedural fairness unmet [4].\n\nPattern C exposes a common teaching weakness. Learners are often drilled to say sorry in many ways. They may learn I do apologise and I completely understand. Those phrases have value at the opening of an encounter. They cannot carry the whole encounter by themselves. After the apology, the guest needs verbs with objects and times. Check, call, visit, wait and follow up are such verbs. Hospitality English teaching should drill those verbs under pressure [1]. Needs analysis should start from the tasks guests actually bring [7].\n\nPattern D was the weakest answer by a clear margin. Blame and policy refusal produced 14 difficult outcomes in 18 cases. Candidates blamed the neighbours, the festival or the booking type. Some said the hotel was full and nothing could be done. Others implied that the guest should have chosen a quieter floor. Each version defended the hotel by diminishing the guest. Face threat rose instead of falling [3]. Even a correct fact about full occupancy sounded like dismissal.\n\nThe full-hotel fact still needs to be spoken sometimes. Pattern A also tells some guests that no room is free. The difference lies in what surrounds that fact. Checking comes before the refusal, so the refusal is earned. A source visit and callback time come after it. The guest hears limits inside a continuing effort. Pattern D gives the limit as the whole answer. That is why identical facts can produce opposite outcomes. Sequence and accompaniment change the meaning of no.\n\nPattern E sat between the strong and weak patterns. Earplugs only produced difficult outcomes in 9 of 20 cases. The difficult share was 45.0 percent. Earplugs helped when street noise was mild and steady. They helped far less with corridor parties or slamming doors. Guests also read earplugs as a substitute for action. The remedy matched only part of the loss [5]. Without a source check, the hotel never learned what was wrong. Without follow-up, the guest had to complain again to be remembered.\n\nEarplugs are not the villain of this audit. In Pattern A they can appear as a temporary comfort. The difference is that they accompany checking and timing. Offered alone, they ask the guest to absorb the failure. Offered with a corridor visit, they bridge a short wait. Teachers should therefore avoid banning useful objects from answers. They should ask what work the object is doing. Is it supporting a plan or replacing one? That question is easy for learners to apply.\n\nFeature counts explain the pattern gap more directly. Apology came first in 71 of 96 cases, or 74.0 percent. Availability was checked in only 34 cases, or 35.4 percent. The noise source was checked in 41 cases, or 42.7 percent. A waitlist was named in 26 cases, or 27.1 percent. A callback time was given in 29 cases, or 30.2 percent. Follow-up was promised in 38 cases, or 39.6 percent. Courtesy was common; verification and timing were scarce.\n\nThat scarcity is the practical finding for interview preparation. Candidates already know that sorry matters. They less often know that a clock time matters. A callback time converts waiting from abandonment into a plan. It also creates a testable commitment for the desk. If eleven thirty passes without a call, the failure is visible. Visibility disciplines the hotel as well as reassuring the guest. Service recovery needs that visible effort to register [6]. A vague promise to call later creates no such discipline.\n\nOutcome counts complete the picture. Smooth acceptance occurred in 48 of 96 cases, or 50.0 percent. Hesitation then repair occurred in 30 cases, or 31.3 percent. Escalation or breakdown occurred in 18 cases, or 18.8 percent. Hesitation and breakdown together make the 48 difficult cases. The symmetry is arithmetic, not a law of hotel life. It simply shows that half the composite answers left work undone. Most of that undone work was checking, timing or follow-up. Very little of it was vocabulary difficulty.\n\nInterviewers can use these findings without turning interviews into traps. The role-play should state that availability is uncertain. Candidates should be allowed to ask what the system shows. The interviewer can then reveal a full house or one room. Scoring should reward checking before promising. It should also reward a named callback time. That design reflects target language use more faithfully [8]. It judges professional English by workplace consequence [9]. It also avoids rewarding bluffing as confidence.\n\nTeachers can use the same audit in class. Learners first sort answer cards into the five patterns. They then underline checking verbs and clock times. Next they rewrite Pattern B and Pattern C answers. The rewrite must keep the apology and add verification. It must also remove any unconfirmed room promise. Finally, learners perform the full-hotel version aloud. That last step matters because easy moves hide weak sequencing. The hard case teaches the transferable skill.\n\nThe audit also protects candidates from accent prejudice. A learner may say I check now, call you eleven thirty. The grammar is imperfect, but the sequence is safe. Another learner may produce a polished paragraph of sympathy. If no check or time appears, the guest still waits blindly. Lingua franca research supports judging intelligible action first [11]. The companion volume likewise values interaction and mediation [10]. Interviewers should correct language after scoring the sequence. Mixing the two scores hides both judgements.\n\nSeveral limits qualify every number reported here. The cases are invented and the outcomes follow declared rules. Real guests bring histories, status, fatigue and prior failures. Real desks bring managers, refunds, security and housekeeping constraints. A different hotel policy could change the best offer. It would not change the danger of promising unchecked rooms. Nor would it remove the value of a callback time. Those sequence findings are the portable part of the audit. The exact percentages should not travel beyond the composite set.\n\nA final discussion point concerns honesty under pressure. Candidates fear that I cannot promise sounds weak. In this audit, that sentence strengthened the answer. It worked when paired with immediate checking and a time. Honesty without action is Pattern C in plain clothes. Action without honesty is Pattern B with good manners. The strong answer joins both virtues in order. Apologise, check, state the limit, name the time, follow up. That five-move sequence is the article's practical result.\n\nOne more comparison deserves attention before the conclusion. Pattern B and Pattern C look opposite in tone. One promises too much and the other promises almost nothing. Yet their difficult shares were close, at 60.0 and 61.1 percent. Both leave the guest without a verified next step. Pattern B hides uncertainty behind generosity. Pattern C hides uncertainty behind sympathy. The guest discovers the uncertainty later in both cases. That discovery is what damages trust at the desk. Pattern A succeeds by making uncertainty visible early. It then surrounds that uncertainty with checking and time. Honesty is therefore not the opposite of hospitality here. Honesty, properly sequenced, is the form hospitality takes."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit English answers to a noisy-room complaint. The setting was a hotel reception interview during high season. The method coded ninety-six invented composite role-plays with declared criteria. Five answer patterns were compared by difficult outcomes. The result is clear within those declared limits. Checked answers with a waitlist and callback time failed least often. Blame, empty apology and unchecked promises failed far more often. Earplugs helped only when they supported a wider plan.\n\nThe conclusion is that sequence beats fluency in this scene. Apology should open the answer, not complete it. Checking should come before any promise of a move. Uncertainty should be named with a callback time. Follow-up should close the loop for the guest. Those moves protect face, fairness and sleep at once. They also give interviewers observable evidence to score. A candidate who sequences safely can be taught polish later.\n\nThis contribution extends hospitality English toward promise discipline. It treats a room offer as an operational commitment. It also treats a clock time as part of the language task. Teachers can drill the five moves with full-hotel cases. Interviewers can reveal availability only after candidates check. Learners can practise simple English that still protects guests. That practice respects how international English actually works. Clarity, repair and explicit timing carry the encounter.\n\nThe limits remain part of the conclusion, not a footnote to it. Invented composite cases cannot measure real guest behaviour. Percentages describe the declared set, not the hotel industry. Local policy must govern refunds, moves and manager authority. Future work could code recorded simulations with consent. It could also compare desk, telephone and message complaints. Until then, the safe sequence stands as a teaching result. Apologise, check, state the limit, name the time, follow up [1][9].\n\nFor the candidate, the practical lesson fits on one card. Sorry first, then the room number repeated back. Check the noise source and check availability before offering anything. If a quieter room is confirmed, offer the move plainly. If no room is confirmed, say so without surrendering. Name the waitlist, the callback time and the follow-up visit. Offer earplugs as a bridge, never as the whole answer. Close by asking whether the plan is clear. That final check invites repair while repair is still cheap. It also shows respect for a guest listening in another language. None of these moves requires advanced vocabulary. All of them require discipline when the lobby is busy.\n\nFor the interviewer, the lesson is equally concrete. Do not reward the fastest promise in the room. Ask what the candidate checked before promising. Ask what time the guest was told to expect a call. Ask what happens if no room opens by that time. Those questions reveal judgement that fluency can conceal. They also make the interview fairer to careful speakers. A candidate who protects the guest from false hope is employable. Polish can be coached during induction and shadowing. Promise discipline is harder to install after bad habits form. The noisy room at midnight is therefore a good test. It is small, human and impossible to answer with decoration alone.\n\nThe guest does not need a perfect performance at midnight. The guest needs quiet, truth and a time to hold on to. English that delivers those three things has done professional work. That is the standard this audit recommends for teaching and hiring."
+    }
+  ],
+  "slug": "english-hotel-reception-interview-noisy-room-move-waitlist-audit",
+  "tables": [
+    {
+      "caption": "Answer pattern and difficult outcomes in ninety-six invented composite hotel reception interview role-plays",
+      "rows": [
+        [
+          "Answer pattern",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Apologise, check source and availability, waitlist with callback time",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Apologise and promise a move tonight without checking",
+          "20",
+          "20.8%",
+          "12"
+        ],
+        [
+          "C Warm apology only, no action or time",
+          "18",
+          "18.8%",
+          "11"
+        ],
+        [
+          "D Blame neighbours, policy or guest",
+          "18",
+          "18.8%",
+          "14"
+        ],
+        [
+          "E Earplugs only, no source check or follow-up",
+          "20",
+          "20.8%",
+          "9"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "48"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and answer features in ninety-six invented composite hotel reception interview role-plays",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth acceptance",
+          "48",
+          "50.0%"
+        ],
+        [
+          "Hesitation then repair",
+          "30",
+          "31.3%"
+        ],
+        [
+          "Escalation or breakdown",
+          "18",
+          "18.8%"
+        ],
+        [
+          "Apology first",
+          "71",
+          "74.0%"
+        ],
+        [
+          "Availability checked",
+          "34",
+          "35.4%"
+        ],
+        [
+          "Noise source checked",
+          "41",
+          "42.7%"
+        ],
+        [
+          "Waitlist named",
+          "26",
+          "27.1%"
+        ],
+        [
+          "Callback time given",
+          "29",
+          "30.2%"
+        ],
+        [
+          "Follow-up promised",
+          "38",
+          "39.6%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "No Quiet Room Tonight: English Answers to a Noisy-Room Complaint in Hotel Reception Interviews"
+}

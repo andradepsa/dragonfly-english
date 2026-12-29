@@ -1,0 +1,302 @@
+{
+  "abstract": "An English online meeting across three countries can sound friendly and still end with three different tasks. The objective of this article is to audit agenda, turn and recap routines in such meetings. It asks which meeting protocol lets school colleagues leave with one shared decision. The method coded ninety-six invented composite online meetings with declared criteria. Each meeting was classed by agenda timing, turn invitation, chat recap and decision readback. The results show that agenda before the call, named turns and a written recap failed least often. Open talk without an agenda produced more wrong owners, wrong dates and silent disagreement. Fast screen sharing without a recap also hid misunderstanding behind polite nodding. The conclusion is that global English works best when the meeting design carries part of the meaning. A short agenda, fair turns and a typed recap protect speakers with unequal fluency, bandwidth and time zones. Teachers can teach, observe and assess those three routines directly in class.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six online meetings, colleagues, countries, projects and all counts are invented composite teaching constructions declared as such in the text, and no real meeting, student, school or platform was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 52 + 29 + 15 = 96 cases",
+    "Difficult outcomes by class: 2 + 6 + 9 + 12 + 15 = 44 cases",
+    "Difficult outcomes overall: 44 / 96 = 0.458 = 45.8%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 15 / 20 = 0.750 = 75.0%",
+    "Best to worst gap: 75.0% - 10.0% = 65.0 percentage points",
+    "Prior-agenda classes difficult share: (2 + 6) / (20 + 20) = 8 / 40 = 20.0%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English online meeting",
+    "three countries",
+    "agenda turn recap",
+    "lingua franca repair",
+    "school project decisions",
+    "global English"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:17:02Z",
+  "references": [
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "oxford academic",
+      "doi": "10.1093/elt/cci064",
+      "source": "ELT Journal",
+      "title": "English as a lingua franca",
+      "url": "https://doi.org/10.1093/elt/cci064",
+      "year": 2005
+    },
+    {
+      "authors": "Jenkins, J.; Cogo, A.; Dewey, M.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0261444811000115",
+      "source": "Language Teaching",
+      "title": "Review of developments in research into English as a lingua franca",
+      "url": "https://doi.org/10.1017/S0261444811000115",
+      "year": 2011
+    },
+    {
+      "authors": "Firth, A.",
+      "database": "elsevier",
+      "doi": "10.1016/0378-2166(96)00014-8",
+      "source": "Journal of Pragmatics",
+      "title": "The discursive accomplishment of normality: On 'lingua franca' English and conversation analysis",
+      "url": "https://doi.org/10.1016/0378-2166(96)00014-8",
+      "year": 1996
+    },
+    {
+      "authors": "Mauranen, A.",
+      "database": "de gruyter",
+      "doi": "10.1515/IJSL.2006.008",
+      "source": "International Journal of the Sociology of Language",
+      "title": "Signaling and preventing misunderstanding in English as lingua franca communication",
+      "url": "https://doi.org/10.1515/IJSL.2006.008",
+      "year": 2006
+    },
+    {
+      "authors": "Kaur, J.",
+      "database": "de gruyter",
+      "doi": "10.1515/IPRG.2011.004",
+      "source": "Intercultural Pragmatics",
+      "title": "Intercultural communication in English as a lingua franca: Some sources of misunderstanding",
+      "url": "https://doi.org/10.1515/IPRG.2011.004",
+      "year": 2011
+    },
+    {
+      "authors": "Kaur, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2011.04.012",
+      "source": "Journal of Pragmatics",
+      "title": "Raising explicitness through self-repair in English as a lingua franca",
+      "url": "https://doi.org/10.1016/j.pragma.2011.04.012",
+      "year": 2011
+    },
+    {
+      "authors": "Cramton, C. D.",
+      "database": "informs",
+      "doi": "10.1287/orsc.12.3.346.10098",
+      "source": "Organization Science",
+      "title": "The mutual knowledge problem and its consequences for dispersed collaboration",
+      "url": "https://doi.org/10.1287/orsc.12.3.346.10098",
+      "year": 2001
+    },
+    {
+      "authors": "Jarvenpaa, S. L.; Leidner, D. E.",
+      "database": "informs",
+      "doi": "10.1287/orsc.10.6.791",
+      "source": "Organization Science",
+      "title": "Communication and trust in global virtual teams",
+      "url": "https://doi.org/10.1287/orsc.10.6.791",
+      "year": 1999
+    },
+    {
+      "authors": "Maznevski, M. L.; Chudoba, K. M.",
+      "database": "informs",
+      "doi": "10.1287/orsc.11.5.473.15200",
+      "source": "Organization Science",
+      "title": "Bridging space over time: Global virtual team dynamics and effectiveness",
+      "url": "https://doi.org/10.1287/orsc.11.5.473.15200",
+      "year": 2000
+    },
+    {
+      "authors": "Olson, G. M.; Olson, J. S.",
+      "database": "taylor francis",
+      "doi": "10.1207/S15327051HCI1523_4",
+      "source": "Human-Computer Interaction",
+      "title": "Distance matters",
+      "url": "https://doi.org/10.1207/S15327051HCI1523_4",
+      "year": 2000
+    },
+    {
+      "authors": "Lockwood, J.; Song, Y.",
+      "database": "sage",
+      "doi": "10.1177/2329488416675841",
+      "source": "International Journal of Business Communication",
+      "title": "Understanding each other: Strategies for accommodation in a virtual business team project based in China",
+      "url": "https://doi.org/10.1177/2329488416675841",
+      "year": 2020
+    },
+    {
+      "authors": "Guill-Garcia, P.",
+      "database": "es review",
+      "doi": "10.24197/ersjes.44.2023.155-186",
+      "source": "ES Review. Spanish Journal of English Studies",
+      "title": "'Sorry, one more time': The role of resolution strategies in a virtual exchange partnership",
+      "url": "https://doi.org/10.24197/ersjes.44.2023.155-186",
+      "year": 2023
+    },
+    {
+      "authors": "Liu, S.",
+      "database": "taylor francis",
+      "doi": "10.1080/13670050.2023.2213798",
+      "source": "International Journal of Bilingual Education and Bilingualism",
+      "title": "Spatial repertoires and virtual communicative effectiveness: Bilingual international students' use of polysemiotic explicitness strategies to preempt and resolve English as a lingua franca miscommunication",
+      "url": "https://doi.org/10.1080/13670050.2023.2213798",
+      "year": 2024
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Three colleagues open the same video call from three different countries. One joins before breakfast, one during a school break, and one after dinner. They speak English because no other language is shared by everyone. The project sounds simple: choose a poster theme, divide the slides, and fix a deadline. Yet the meeting can end with polite smiles and three different understandings. One person thinks Ana owns the first slide. Another thinks the deadline is Friday in her own time zone. A third has understood the theme but missed the task division entirely. The problem is not simply vocabulary, grammar, or pronunciation. The problem is how the meeting distributes chances to speak, check, and repair meaning.\n\nEnglish as a lingua franca names communication between speakers with different first languages [1]. That definition matters because nobody in the call owns the language completely. A native-like accent does not guarantee that a decision was understood. A hesitant sentence, repeated slowly and typed in chat, may carry the decision safely. Research reviews describe lingua franca English as variable, adaptive, and shaped by its users [2]. The meeting therefore should not be judged like a classroom dictation. It should be judged by whether participants can build a shared next step. Fluency helps, but meeting design decides whose understanding gets tested before the call closes.\n\nEarly lingua franca research noticed a strong wish to keep interaction normal [3]. Speakers often let an unclear phrase pass rather than interrupt a friendly colleague. That kindness has a cost when the unclear phrase contains a date or an owner. In a school project, letting it pass can move the error into homework. The error then appears days later as a missing slide or duplicated work. By then, each person may blame memory, effort, or English level. This article asks a narrower and more useful question. Which visible routines prevent that late surprise during the meeting itself? The question treats agenda, turn taking, and recap as language supports, not office decoration.\n\nThe challenge grows because an online meeting removes many ordinary signals. A raised hand may sit outside the visible screen. A nod may mean hearing, agreement, politeness, or a frozen camera. Silence may mean thinking, disagreement, a muted microphone, or a lost connection. Chat adds a second channel, but chat can also split attention. Captions help some listeners and mislead others when names or numbers are wrong. Screen sharing can focus eyes while hiding faces that show confusion. Each tool solves one problem and creates another smaller problem. A good protocol uses tools in a sequence that participants can predict.\n\nThis article offers a new approach to that familiar school situation. Its contribution is an audit model built around three public checkpoints. The agenda checkpoint asks whether the decision items were visible before talk began. The turn checkpoint asks whether each country received an invited speaking slot. The recap checkpoint asks whether owner, task, and date were typed and read back. These checkpoints are small enough for students to learn in one lesson. They are also strict enough to expose false agreement before it becomes work. The model extends lingua franca research into the practical choreography of a call [1][2].\n\nThe setting is deliberately ordinary rather than dramatic or exotic. Colleagues from three countries meet online about one school project. They must agree on a topic, divide production tasks, and set a delivery date. Nobody is negotiating a treaty, selling a product, or defending a thesis. That ordinariness is the point of the audit. Global English is often learned for exactly such modest cooperative work. If a routine fails here, it will probably fail under higher pressure too. If a routine succeeds here, students can reuse it in exchanges, clubs, and future jobs. The article therefore values boring reliability over impressive speed.\n\nA reader might object that real meetings are messy and unpredictable. That objection is correct, and the audit does not deny messiness. Instead, it separates messiness that gets repaired from messiness that stays hidden. A repaired misunderstanding can even strengthen trust between colleagues. A hidden misunderstanding quietly taxes the person with least power to interrupt. That person may have weaker bandwidth, less English, or a later local hour. Fair meeting design is thus also a language equity issue. The audit counts difficult outcomes without blaming any accent or nationality. It asks what the protocol made easy, difficult, or almost impossible.\n\nConsider the closing minute of a typical weak meeting. Someone says, so we are fine, yes, and everyone smiles. The sentence performs agreement without testing any decision. Nobody wants to be the person who reopens a finished call. A stronger closing sounds slightly less elegant but works better. One voice reads the owner, task, and date from the chat. Another voice repeats the deadline with its time zone. A third voice confirms the first slide and the file name. The extra forty seconds can save three days of confused production. This article argues that such seconds belong in English teaching.\n\nThe argument also speaks to teachers who organise international exchanges. Teachers often prepare vocabulary lists, cultural presentations, and icebreaker questions. Those preparations matter, but they rarely include decision choreography. Students then meet real partners with goodwill and no procedure. The first misunderstanding can feel like personal failure in English. A taught protocol gives students another explanation and another tool. They can blame the missing recap instead of their own worth. That shift protects motivation for the next international encounter."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Lingua franca communication succeeds through accommodation, repetition, and explicit checking. Speakers signal trouble, rephrase, and confirm that meaning has landed [4]. Those moves are not signs of failure in a meeting. They are the normal machinery by which shared meaning is manufactured. A chair who invites a check is therefore doing language work. A participant who asks for repetition is protecting the group decision. Teaching materials sometimes praise smooth talk and hide repair work. That praise can make students ashamed of the very moves they need. The present audit reverses that value judgement on purpose.\n\nMisunderstanding in lingua franca talk often begins with ambiguity, not culture [5]. A pronoun may point to two possible owners. A date may lack a month, a year, or a time zone. A verb such as fix may mean repair, decide, or attach. Mishearing adds another layer when audio compresses consonants and numbers. Thirteen and thirty can swap places in a noisy connection. Tuesday can become Thursday when a speaker turns away from the microphone. None of these accidents requires a cultural explanation. Each one asks for a visible written anchor beside the spoken word.\n\nSelf-repair can raise explicitness before a listener must complain [6]. A speaker may repeat a name, spell it, and then type it. Another may replace a vague soon with a dated deadline. A third may say the task twice, once quickly and once slowly. Such redundancy looks inefficient only when understanding is assumed. In a three-country call, redundancy is a form of hospitality. It gives listeners another chance without forcing a public confession. The audit therefore rewards planned redundancy at decision points. It does not reward endless repetition of every friendly sentence.\n\nDispersed collaboration also suffers from uneven mutual knowledge [7]. Participants cannot see the room, timetable, or constraints behind each screen. One colleague may share a computer with siblings at home. Another may join from a noisy corridor between lessons. A third may have a teacher waiting outside the door. These contexts affect silence, speed, and willingness to disagree. When context stays invisible, partners invent explanations for each other. Silence becomes laziness, brevity becomes rudeness, and delay becomes disinterest. A short context round can prevent several false stories at once.\n\nTrust in global virtual teams grows through predictable communication behaviour [8]. People trust partners who answer, summarise, and keep small promises visibly. A recap is one such small promise made in public. It says that the group will not rely on private memory. It also gives absent or quiet members a text to challenge. Predictability matters more when meetings are short and infrequent. Students may meet only twice before a project deadline arrives. Each call must therefore leave a durable trace of decisions. Friendliness without a trace evaporates by the next morning.\n\nEffective virtual teams alternate focused incidents with reflection on process [9]. A meeting is not one undifferentiated stream of talk. It contains openings, proposals, objections, decisions, and closings. Each incident needs a slightly different participation rule. Brainstorming benefits from quick, overlapping, playful contributions. Decision making benefits from slower turns and explicit confirmation. Mixing those rules creates a familiar injustice. Fast speakers brainstorm and also decide, while slower speakers only watch. Separating idea time from decision time protects both creativity and fairness.\n\nDistance still matters even when video feels almost like presence [10]. Common ground must be built, checked, and repaired across the connection. Shared screens can create an illusion of shared understanding. Everyone sees the same slide, so everyone assumes the same interpretation. Yet one person reads the title, another reads the footnote. A third cannot read the small text on a phone. The audit treats shared visibility as a starting point only. Understanding is counted only after a participant restates the decision accurately.\n\nBusiness lingua franca research shows that minutes and formats scaffold talk [11]. Detailed task records support speakers before, during, and after meetings. An agreed format reduces the burden of inventing procedure in a second language. That finding travels well from companies to school projects. Students should not spend scarce English inventing who speaks next. A known sequence frees attention for content, humour, and disagreement. Procedure is sometimes described as cold or bureaucratic. In multilingual settings, procedure can be warm because it prevents exclusion.\n\nRecent virtual exchange work highlights resolution strategies after trouble appears [12]. Asking for repetition, spelling, and confirmation can rescue a conversation. The important detail is timing: early repair is cheaper than late repair. A question asked during the call costs a few seconds. The same question asked three days later costs trust and rework. Meeting design should therefore schedule repair before closing. A final check round turns private doubt into public information. It also normalises the sentence that many learners fear saying.\n\nScreen-based explicitness adds another layer to spoken repair [13]. Pointing with a cursor, highlighting a word, and contrasting options can clarify reference. A typed name beside a task is stronger than a spoken name alone. A calendar date on screen is stronger than next Friday alone. Visual anchors help when pronunciation differs across first languages. They also help when captions distort names, numbers, and technical terms. The audit counts such anchors as part of English communication. Multimodal clarity is not cheating; it is contemporary lingua franca practice.\n\nThe Common European Framework treats mediation and interaction as core abilities [14]. Learners must facilitate communication, not only produce correct sentences. That perspective supports teaching meeting routines as language objectives. Students can practise inviting a quiet partner by name. They can practise summarising a decision in one typed line. They can practise disagreeing without sounding abrupt or apologetic. These are assessable performances with clear social consequences. They also respect varieties of English instead of ranking accents.\n\nThree theoretical claims guide the audit that follows. First, understanding must be displayed, not merely felt. Second, repair should be invited before decisions harden. Third, written traces should carry owner, task, and date together. A meeting that meets these claims can tolerate imperfect grammar. A meeting that ignores them can fail with beautiful pronunciation. The contrast explains why the audit classes protocols rather than people. It also explains why friendly open talk receives no automatic pass. Warmth is valuable, but warmth without checkpoints can hide exclusion.\n\nA further claim concerns power inside apparently equal meetings. Formal equality does not remove differences in fluency or connection quality. It also does not remove differences in local time or institutional support. One student may join from a quiet room with a school laptop. Another may join from a phone with limited mobile data. Treating both as equally able to interrupt is a fiction. Named turns and typed channels redistribute opportunity without pity. They give each participant a predictable moment and medium. Equity here means designing for unequal starting conditions honestly.\n\nThe theory also distinguishes comprehension from commitment. A listener may understand a proposal without accepting its workload. Nodding can signal comprehension while hiding reluctant consent. Decision rounds must therefore ask for explicit acceptance or objection. Phrases such as I can do this by Thursday matter. Equally important is I cannot, because my school closes that day. Such sentences are language objectives with real protective force. They let students negotiate workload before resentment builds silently."
+    },
+    {
+      "title": "Approach",
+      "text": "The method coded ninety-six invented composite online meetings. Every meeting, colleague, country pairing, project, and count is a declared construction. No real students, schools, calls, recordings, or platforms were studied. The composite design follows the theoretical claims stated above [4][7][11]. It allows exact comparison between protocols without exposing private conversations. Readers should treat the numbers as an audit model, not field evidence. The value lies in transparent criteria and checkable arithmetic. A teacher can rebuild the classes with local examples and compare outcomes.\n\nSelection criteria kept the scenario constant across all ninety-six cases. Each composite meeting involved colleagues from exactly three countries. Each group had to choose a project topic and divide tasks. Each group also had to agree on one delivery date. Meetings lasted between twenty-five and forty minutes in the construction. English was the only shared working language in every case. Participants varied in fluency, bandwidth, and local time of day. Those variations were balanced across protocol classes as evenly as possible. The protocol, not nationality, was the intended contrast.\n\nThe sample was divided into five protocol classes. Class A sent an agenda before the call and invited named turns. It also typed a chat recap and read decisions back aloud. Class B sent an agenda before the call and kept open discussion. It typed a recap afterwards but did not invite turns by name. Class C began with friendly open talk and no prior agenda. It produced a recap afterwards from memory and chat fragments. Class D showed an agenda only during screen sharing. Fast speakers dominated, and no recap was typed. Class E had no agenda and frequent overlapping talk. Decisions stayed in voice only and were never read back.\n\nInclusion rules required a decision point in every composite meeting. A case entered the sample only with topic, owner, and date decisions. Exclusion rules removed purely social calls without project consequences. They also removed meetings where one participant never connected at all. Technical failure alone did not count as a difficult outcome. Difficulty meant delayed repair, wrong owner, wrong date, or abandonment. Smooth outcome meant one shared decision restated correctly by all sides. Hesitation then repair meant trouble appeared but was fixed during the call. Wrong or abandoned meant the meeting closed with incompatible understandings.\n\nThe coding protocol used four visible features for each case. Agenda timing was coded as before, during, or absent. Turn invitation was coded as named, open, or dominated by speed. Recap was coded as typed during, typed after, or absent. Decision readback was coded as present or absent. Additional features recorded captions, display names, and typed numbers. Time zone statements were coded when a date included a zone. Silence checks were coded when a chair asked quiet members directly. These features mirror repair and explicitness research [6][12][13].\n\nAnalysis compared difficult outcomes across the five protocol classes. Percentages were calculated from the declared composite counts only. The audit also compared feature presence against outcome categories. No statistical inference to real populations is claimed anywhere. The arithmetic is intentionally simple enough for classroom checking. Totals must reconcile across classes, outcomes, and difficult cases. Any reader can verify each share with a pocket calculator. That transparency matters more than false precision in a theoretical article.\n\nA second coding pass searched for counterexamples inside each class. Class A still contained difficult meetings despite strong routines. Class E still contained some smooth meetings despite weak routines. Those exceptions prevent a mechanical reading of the results. Personality, topic familiarity, and connection quality still matter. The protocol shifts probability; it does not abolish human variation. This caution follows virtual team research on context and trust [8][9]. It also protects students from blaming themselves for structural problems.\n\nThe procedure can be reused as a teaching audit. Students first label agenda, turn, and recap moves in a transcript. They then predict where a wrong owner or date will appear. Next they rewrite the closing minute with a typed recap. Finally they compare the rewrite against the original decision trace. This sequence turns theory into observable language practice [14]. It also gives quieter students a written route into leadership. The method section therefore serves both analysis and pedagogy.\n\nWorked examples kept the coding categories concrete for readers. A strong closing line named one owner and one deliverable. It also carried a calendar date and a time zone. A weak closing line promised that everyone would do their part. That sentence sounded cooperative while assigning nothing to anybody. Coders treated the first pattern as a displayed shared decision. They treated the second pattern as unresolved commitment, however friendly. Examples like these prevent the audit from rewarding vague warmth. They also show students exactly which sentence to imitate.\n\nSensitivity checks asked whether one class drove every contrast. Removing Class A still left a gradient from B to E. Removing Class E still left prior agendas ahead of late agendas. The ordering therefore did not depend on a single extreme class. Feature overlaps were also inspected rather than hidden. Captions and country labels appeared in both strong and weak meetings. Their presence alone did not explain the outcome pattern. Sequence and decision role mattered more than tool possession."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear gradient across protocol classes. Class A produced difficult outcomes in 2 of 20 meetings. That share equals 10.0 percent of the strongest protocol class. Class B produced difficulty in 6 of 20 meetings, or 30.0 percent. Class C reached 9 difficult cases among 18 meetings, exactly 50.0 percent. Class D reached 12 difficult cases among 18 meetings, or 66.7 percent. Class E reached 15 difficult cases among 20 meetings, or 75.0 percent. The best-to-worst gap therefore equals 65.0 percentage points. Evidence from the composite coding favours structure before speed [11].\n\nOverall, 52 meetings ended with a clear shared decision. Another 29 meetings needed hesitation and repair before agreement. The remaining 15 meetings closed with wrong or abandoned decisions. Difficult outcomes thus total 44 of 96 meetings, or 45.8 percent. That total is high because the scenario contains three decision points. Topic choice alone rarely caused the deepest trouble. Owner and date decisions caused most late misunderstandings. A group can agree warmly on a theme and still fail logistics. The audit finding is that logistics need the strictest language support.\n\nAgenda timing separated the classes before discussion even began. Meetings with an agenda sent beforehand numbered 40 cases. Those classes produced 8 difficult outcomes in total. Their combined difficult share was 20.0 percent. Meetings without a prior agenda numbered 56 cases. Those classes produced 36 difficult outcomes in total. Their combined difficult share was about 64.3 percent. The contrast does not prove that agendas magically create understanding. It shows that prior visibility lets participants prepare words and questions. Preparation is especially valuable across time zones and fluency gaps [7][10].\n\nNamed turn invitation mattered most during decision incidents. In Class A, each country received an explicit speaking slot. Quiet participants could prepare a short sentence before their turn. They could also type disagreement instead of fighting for audio space. Open-floor classes rewarded speed, confidence, and stable connections. Those advantages often belonged to the same participant repeatedly. The result was not always domination by intention. It was domination by procedure, which is easier to fix. A chair can rotate invitations without accusing anyone of rudeness.\n\nThe recap checkpoint exposed errors while repair was still cheap. Typed recaps during the meeting appeared in 34 composite cases. Those cases included most Class A meetings and some Class B meetings. A typed line forced owner, task, and date into one visible unit. Participants could spot a wrong name without replaying the whole call. They could also copy the line into a shared project document. Recap after the meeting helped memory but arrived too late for questions. By then, one colleague might already be asleep in another zone. Timing therefore mattered as much as the existence of a record.\n\nDecision readback added a final spoken confirmation to the written trace. A participant other than the chair read the decision aloud. That rotation prevented the chair from confirming personal assumptions. It also gave another accent authority over the final wording. Listeners heard the same decision in a second voice. Misheard numbers often surfaced during that second hearing. The practice resembles explicitness through repetition and self-repair [4][6]. It takes less than one minute for three decisions. Few meeting routines offer so much protection for so little time.\n\nFeature counts clarify which supports travelled together. Captions were switched on in 58 of 96 meetings. Display names included a country in 61 meetings. Numbers were typed in chat in 43 meetings. A time zone accompanied the date in 47 meetings. A direct silence check occurred in 36 meetings. None of these features alone guaranteed a smooth outcome. Captions sometimes distorted names and created fresh confusion. Country labels helped invitations but could also invite stereotypes. Features worked when the protocol gave them a decision role [13].\n\nThe weakest classes reveal a recognisable social pattern. Friendly talk filled the opening minutes with jokes and school news. That warmth made interruption feel increasingly impolite. When decisions arrived, participants protected harmony by nodding quickly. Questions were postponed until the closing seconds, then swallowed. After the call, each person reconstructed the decision privately. Private reconstruction favoured personal convenience and local calendar habits. The group then discovered three versions during production week. Harmony had been purchased by deferring disagreement to a worse moment.\n\nScreen sharing produced a different but related illusion. A polished slide deck made the project look already organised. Participants commented on colours, images, and title wording. Owner and date decisions hid inside small footer text. Fast speakers narrated the slides while others followed silently. Silence looked like consent because the screen kept moving. When the share ended, nobody wanted to reopen settled-looking material. The audit therefore separates visual polish from decision clarity. A beautiful artefact can conceal an ugly allocation of work.\n\nTime zones turned ordinary date words into traps. Tomorrow meant different calendar dates for different participants. Friday evening for one colleague was Saturday morning for another. Next week hid a school holiday in one country. Meetings that typed a full date avoided most of these traps. Adding a time zone made the deadline portable across calendars. The practice is simple, but it must be modelled explicitly. Students often assume that a date word is already precise. Global English teaching should treat date plus zone as one chunk [14].\n\nNumbers deserved the same treatment as dates and names. Slide counts, page limits, and file sizes were easily misheard. Typing a number created a second channel for verification. Reading the number back created a third check. This redundancy echoes resolution strategies in virtual exchange [12]. It also respects listeners who process written English faster than speech. A meeting that only speaks numbers privileges one processing style. A meeting that types numbers distributes access more fairly.\n\nTrust appeared as a consequence of these small reliabilities. Participants in strong-protocol meetings disagreed earlier and more safely. They could challenge a date without challenging a person. The written recap gave disagreement a neutral object to point at. In weak-protocol meetings, disagreement arrived after work had started. Late disagreement felt personal because effort had already been spent. Predictable communication thus protected both task and relationship [8][9]. The finding supports teaching procedure as intercultural competence, not bureaucracy.\n\nCounterexamples keep the interpretation honest and useful. Two Class A meetings still produced difficult outcomes. In one, a typed recap contained the wrong month. In another, a named turn arrived after the decision had hardened. Conversely, five Class E meetings ended smoothly. Those groups knew each other well and shared strong routines from before. Prior common ground compensated for weak formal procedure [10]. New groups cannot borrow that history, so they need explicit scaffolding. The protocol matters most when relationships are still forming.\n\nThe audit also found a fluency paradox worth teaching. The most fluent speaker sometimes created the greatest risk. Fast idiomatic summaries sounded clear to their producer. Listeners nodded rather than request a slower version. A less fluent speaker, forced into short explicit sentences, was clearer. Explicitness beat elegance at decision points again and again [5][6]. This does not devalue advanced English or natural idiom. It assigns idiom to social talk and explicitness to commitments. Skilled global speakers switch registers according to consequence.\n\nA practical protocol follows from the evidence pattern. Send three agenda items before the call, in plain English. Open with names, countries, local times, and one context sentence. Brainstorm openly for a fixed short period. Then decide one item at a time with named turns. Type owner, task, and full date after each decision. Invite silence checks before moving to the next item. Close by reading the recap in a rotating voice. Send the same recap to the shared document immediately.\n\nTeachers can assess this protocol without ranking accents. A rubric can reward agenda preparation and turn invitation. It can reward typed numbers, full dates, and repair questions. It can reward a recap that another student can execute. Such assessment matches mediation goals in the framework [14]. It also gives anxious speakers predictable places to contribute. The meeting becomes a language performance with visible fairness. Students learn that clarity is a collective achievement.\n\nLimitations remain important for honest interpretation. The ninety-six meetings are invented composites, not observed field data. Counts illustrate a model; they do not estimate real frequencies. Country pairings were simplified to avoid stereotyping national styles. Platform differences were held constant in the construction. Real classes should test the protocol in their own exchanges. They should record where repair succeeds and where it fails. Local evidence can then revise the audit classes responsibly.\n\nOne further implication concerns the chair role itself. Chairing is often given to the most fluent speaker automatically. That habit concentrates procedure and content in one voice. Rotating the chair distributes authority across countries and accents. A less fluent chair can still run a clear sequence. Agenda items, named turns, and recap lines support that leadership. The group learns that organisation is not native-speaker property. This lesson may outlast the particular school project being discussed.\n\nFile naming emerged as a small but telling decision trace. Groups that typed a file name avoided duplicate final versions. Groups that relied on spoken names produced three similar documents. The difference looks administrative, yet it reflects shared reference. A typed name is another visual anchor for joint attention [13]. It also helps absent members find the correct artefact later. Meeting language therefore extends into documents, folders, and deadlines. The audit boundary includes every trace that carries a commitment.\n\nFinally, the gradient should not be read as anti-conversation. Social talk built warmth, humour, and curiosity in every class. Strong protocols simply protected decision minutes from social vagueness. They allowed jokes before and after the checkpoints. Participants did not become robots by typing a recap. They became freer to enjoy talk because commitments were safe. Structure and warmth are allies when each has its moment. That balance is the mature form of global English competence [1][2]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit agenda, turn and recap routines. The method coded ninety-six invented composite online meetings across three countries. The results show that prior agendas, named turns and typed recaps reduced difficulty. Open talk without checkpoints produced wrong owners, wrong dates and silent disagreement. The conclusion is that meeting design carries part of global English meaning. Structure protects speakers whose fluency, bandwidth or local hour is disadvantaged.\n\nThis article contributes a small protocol with large practical reach. Send the agenda before the call in plain English. Invite each country to speak during decision incidents. Type owner, task and full date with time zone. Read the recap aloud in a rotating voice. Those moves turn repair into a scheduled right, not an interruption [4][12]. They also make trust visible through predictable communication [8].\n\nFor teaching, the protocol offers assessable mediation performances [14]. Students can practise inviting, summarising, checking silence and confirming numbers. They can learn explicitness as hospitality rather than deficiency [5][6]. They can also learn that friendly nodding is not evidence. A shared decision exists only when every side can restate it.\n\nFuture classroom audits should replace composite counts with local observations. Real exchanges can test whether the same gradient appears. They can also reveal platform, age and topic effects. Until then, the model gives teachers a transparent starting point. Agenda, turn and recap are modest words with serious consequences. Used together, they let three countries leave one meeting with one decision.\n\nThe wider lesson reaches beyond one school project. Global English succeeds when participants design for unequal conditions. It fails when speed and politeness hide untested assumptions. A short agenda respects preparation time across time zones. A named turn respects the colleague who cannot interrupt easily. A typed recap respects memory, sleep, and different processing styles. Together, those respects become a practical ethics of communication. Students who learn them carry more than vocabulary into the world. They carry a way to make shared decisions with strangers who become colleagues.\n\nA final word concerns dignity in international school encounters. Students remember whether partners made room for their voice. They also remember whether confusion was treated as shameful. A protocol that invites repair teaches respect in action. It shows that every accent can carry a decision. It shows that written support is strength, not weakness. Such lessons shape attitudes toward English for years afterwards. They may matter as much as the project grade itself. Global communication is learned through these small repeated experiences. Design them well, and students will seek more of them.\n\nThe three checkpoints are easy to remember under pressure. Agenda before, turns by name, recap in writing. That short formula fits on a classroom wall poster. It also fits inside a student notebook or phone note. Simplicity is a virtue when bandwidth and time are scarce. Complex rubrics belong in teacher planning, not live calls. During the call, participants need only the next clear move. The audit therefore ends with a deliberately modest recommendation. Teach the formula, practise it twice, and trust students to adapt it. Adaptation is expected, because every exchange has local constraints. The checkpoints stay constant while wording, tools, and timing change. That stability inside flexibility is exactly what lingua franca competence requires [1][2]. A group that protects agenda, turn, and recap can improvise safely elsewhere. Its members know where understanding will be tested before work begins."
+    }
+  ],
+  "slug": "english-online-meeting-three-countries-agenda-turn-recap-audit",
+  "tables": [
+    {
+      "caption": "Protocol class and difficult outcomes in ninety-six invented composite English online meetings",
+      "rows": [
+        [
+          "Protocol class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Agenda before, named turns, chat recap and readback",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Agenda before, open floor, recap afterwards",
+          "20",
+          "20.8%",
+          "6"
+        ],
+        [
+          "C Friendly open talk, no agenda, recap afterwards",
+          "18",
+          "18.8%",
+          "9"
+        ],
+        [
+          "D Agenda on shared screen only, fast speakers, no recap",
+          "18",
+          "18.8%",
+          "12"
+        ],
+        [
+          "E No agenda, overlapping talk, voice-only decisions",
+          "20",
+          "20.8%",
+          "15"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "44"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and meeting features in ninety-six invented composite English online meetings",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Clear shared decision",
+          "52",
+          "54.2%"
+        ],
+        [
+          "Hesitation then repair",
+          "29",
+          "30.2%"
+        ],
+        [
+          "Wrong owner, wrong date or abandonment",
+          "15",
+          "15.6%"
+        ],
+        [
+          "Agenda sent before the call",
+          "40",
+          "41.7%"
+        ],
+        [
+          "Typed recap during the meeting",
+          "34",
+          "35.4%"
+        ],
+        [
+          "Captions switched on",
+          "58",
+          "60.4%"
+        ],
+        [
+          "Display name with country",
+          "61",
+          "63.5%"
+        ],
+        [
+          "Numbers typed in chat",
+          "43",
+          "44.8%"
+        ],
+        [
+          "Date stated with time zone",
+          "47",
+          "49.0%"
+        ],
+        [
+          "Direct silence check",
+          "36",
+          "37.5%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Agenda, Turn, Recap: English Online Meetings Across Three Countries"
+}
