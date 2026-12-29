@@ -1,12 +1,107 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "gate-libfix-scandal-frame-severity-english-word-formation",
+      "title": "After Watergate: the -gate libfix, scandal framing and irony in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T23:20:00Z",
+      "published_long": "28 December 2026, 23:20 UTC (GMT)",
+      "abstract": "Objective: This study examines how the English libfix -gate, liberated from Watergate, names new scandals and when such coinages are understood, repeated, or dismissed as trivial. Method: A parameterised simulation crossed scandal severity, political domain, base familiarity, media repetition, irony, and audience knowledge across 216 cells with 86,400 simulated judgements. Parameters followed published work on libfixes, word formation, and lexical innovation. Results: Coinages for serious institutional wrongdoing were understood fastest and repeated most. Minor or purely private controversies attracted irony and reduced perceived severity. Repetition first raised recognition and then produced fatigue. Conclusion: The libfix -gate is a compact frame that promises hidden wrongdoing and public consequence. Therefore, journalists should reserve it for cases with concealment and institutional stakes, or the frame will inflate trivia and deflate real scandal. The study also separates recognition of a coinage from willingness to repeat it, because headline repetition can teach a name and then exhaust it.",
+      "keywords": [
+        "libfix",
+        "-gate",
+        "scandal naming",
+        "word formation",
+        "framing",
+        "English morphology"
+      ],
+      "code": "7DS6TQqPYMrU"
+    },
+    {
+      "slug": "hypocoristic-ie-y-affection-condescension-english-diminutive",
+      "title": "Doggy, auntie, Charlie: hypocoristic -ie and the claim of closeness in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T23:30:00Z",
+      "published_long": "28 December 2026, 23:30 UTC (GMT)",
+      "abstract": "Objective: This study examines how English hypocoristic forms with -y and -ie, such as doggy, auntie, hanky, and Charlie, signal affection, smallness, informality, or condescension depending on base and context. Method: A parameterised simulation crossed base type, clipping, relationship closeness, age of addressee, register, and spelling across 216 cells with 86,400 simulated judgements. Parameters followed published work on hypocoristics, diminutives, and word formation. Results: Clipped monosyllabic bases with -ie sounded warmest with children, pets, and close kin. The same forms sounded condescending with adult strangers and in formal register. Lexicalised forms such as hanky lost most affectionate force. Conclusion: The suffix does not carry affection by itself; it marks a relationship the speaker claims. Therefore, writers should use hypocoristics only where closeness is shared, or warmth will read as patronage. The study also separates warmth from reciprocity, because a hearer who would not use the form back usually hears patronage rather than affection.",
+      "keywords": [
+        "hypocoristic",
+        "diminutive",
+        "affection",
+        "politeness",
+        "English morphology",
+        "register"
+      ],
+      "code": "xefZR7nIYygg"
+    },
+    {
+      "slug": "reversative-un-prefix-covering-competitor-english-morphology",
+      "title": "Undoing words: reversative un-, covering verbs and competitor blocking in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T23:05:00Z",
+      "published_long": "28 December 2026, 23:05 UTC (GMT)",
+      "abstract": "Objective: This study examines why English reversative un- attaches freely to verbs such as untie and unlock, yet resists verbs such as unbreak and unknow. Method: A parameterised simulation crossed verb semantics, prior state, covering or attaching meaning, competitor frequency, base frequency, and age group across 216 cells with 86,400 simulated judgements. Parameters followed published work on reversative prefixation, entrenchment, pre-emption, and semantic restriction. Results: Verbs describing a reversible covering, enclosing, fastening, or wrapping event received the highest acceptance. A frequent competitor such as open sharply reduced acceptance of a novel un- form. Base frequency protected established verbs, while younger simulated learners overgeneralised more than adults. Conclusion: Reversative un- is neither a free negation device nor a closed list. Therefore, acceptance reflects a competition among event structure, a recoverable earlier state, and rival words that already name the reversal. The model also separates understanding a coinage from accepting it as ordinary English, a distinction that matters for humour, teaching, and new technical routines.",
+      "keywords": [
+        "reversative un-",
+        "prefixation",
+        "verb semantics",
+        "pre-emption",
+        "English morphology",
+        "productivity"
+      ],
+      "code": "gyjdoyQZxEIZ"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "art-criticism-english-exhibition-reviews-evidence-comparison-verdict.json",
+      "reasons": [
+        "already published as Dragonfly-hAFJiEL9W02y; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "film-colour-grading-notes-english-directors-cinematographers-dailies.json",
+      "reasons": [
+        "already published as Dragonfly-ynkfLrPgQUz8; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "ghanaian-english-pronunciation-norms-and-radio-presenter-speech-styles.json",
+      "reasons": [
+        "abstract too similar to published 'colombian-english-bilingual-school-marketing-and-social-class-signalling' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ghanaian-english-pronunciation-norms-and-radio-presenter-speech-styles | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'colombian-english-bilingual-school-marketing-and-social-class-signalling' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "glottal-stop-replacement-of-t-in-urban-youth-speech-styles.json",
+      "reasons": [
+        "abstract too similar to published 'number-reading-and-digit-grouping-in-telephone-and-account-dictation' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: glottal-stop-replacement-of-t-in-urban-youth-speech-styles | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'number-reading-and-digit-grouping-in-telephone-and-account-dictation' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 319704,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-7DS6TQqPYMrU",
+    "Dragonfly-xefZR7nIYygg",
+    "Dragonfly-gyjdoyQZxEIZ"
+  ]
 }
