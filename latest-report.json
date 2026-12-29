@@ -1,109 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "acronym-initialism-pronunciation-vowel-pattern-english-abbreviation",
-      "title": "Say it or spell it: acronym and initialism pronunciation in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T23:10:00Z",
-      "published_long": "28 December 2026, 23:10 UTC (GMT)",
-      "abstract": "Objective: This study examines when an English abbreviation is pronounced as a word, as in NASA and laser, and when it is spelled out letter by letter, as in FBI and GDP. Method: A parameterised simulation crossed vowel pattern, consonant clusters, length, familiarity, domain, and spelling across 192 cells with 76,800 simulated pronunciations. Parameters followed published work on word formation, lexicalisation, and visual word recognition. Results: Abbreviations with alternating consonants and vowels were read as words far more often than cluster-heavy forms. Familiarity rescued some awkward forms, while a technical domain encouraged letter naming. Lowercase spelling signalled a fully lexicalised word and almost removed hesitation. Conclusion: Pronunciation is predicted by pronounceability first and convention second. Therefore, new abbreviations should be designed as speakable words when public use is intended, and spelled out when precision matters more than fluency. The study also separates final pronunciation choice from hesitation, because a form can be said correctly after a pause and still fail as a public name.",
-      "keywords": [
-        "acronym",
-        "initialism",
-        "abbreviation",
-        "pronounceability",
-        "lexicalisation",
-        "English phonology"
-      ],
-      "code": "AGsP3Ac9NEzq"
-    },
-    {
-      "slug": "attributive-measure-singular-unit-six-foot-english-compound",
-      "title": "A six-foot ladder: singular units in English attributive measure phrases",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T23:25:00Z",
-      "published_long": "28 December 2026, 23:25 UTC (GMT)",
-      "abstract": "Objective: This study examines why English uses a singular unit noun inside attributive measure phrases, as in a six-foot ladder and a two-hour meeting, while predicative phrases take plurals, as in the ladder is six feet long. Method: A parameterised simulation crossed syntactic position, unit type, number size, hyphenation, familiarity, and register across 216 cells with 86,400 simulated judgements. Parameters followed published work on compounding, plural marking, and word recognition. Results: Attributive position strongly favoured the singular unit, especially with hyphenation. Predicative position favoured the plural except in informal height expressions. Large numbers and unfamiliar units increased hesitation but rarely changed the choice. Conclusion: The singular unit marks a compound modifier, not a counting error. Therefore, teaching should contrast position first, because the same measurement changes form when it moves around the noun. The study also separates grammatical choice from hesitation, because unfamiliar units slow speakers without usually reversing the singular attributive pattern.",
-      "keywords": [
-        "measure phrases",
-        "compound modifier",
-        "singular unit",
-        "attributive",
-        "English grammar",
-        "hyphenation"
-      ],
-      "code": "fYXPO4sCuwUh"
-    },
-    {
-      "slug": "compound-plural-head-position-lexicalisation-english-morphology",
-      "title": "Where the s goes: compound plurals, head position and lexicalisation in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T23:15:00Z",
-      "published_long": "28 December 2026, 23:15 UTC (GMT)",
-      "abstract": "Objective: This study examines where English places the plural ending inside compound nouns, contrasting mothers-in-law and passers-by with toothbrushes and follow-ups. Method: A parameterised simulation crossed head position, transparency, lexicalisation, frequency, spelling, and register across 216 cells with 86,400 simulated plural choices. Parameters followed published work on compound processing, plural marking, and word formation. Results: Transparent compounds with an early head strongly favoured internal plural marking. Lexicalised compounds favoured a final ending even when an early head could be identified. Formal register protected internal plurals, while casual speech regularised toward the end. Conclusion: Plural placement records how speakers analyse a compound, not merely where a rule tells them to write s. Therefore, teaching should begin with the head noun and then show how lexicalisation can bury that head. The study also distinguishes plural marking from possessive marking, because English places those two categories at different sites inside the same compound expression.",
-      "keywords": [
-        "compound nouns",
-        "plural marking",
-        "headedness",
-        "lexicalisation",
-        "English morphology",
-        "register"
-      ],
-      "code": "990lKD3g5q45"
-    },
-    {
-      "slug": "four-corners-debate-formats-for-opinion-speaking-in-large-classes",
-      "title": "Four Corners Debate Formats for Opinion Speaking in Large Classes",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine four corners debate formats for opinion speaking in large classes and to explain how four Corners Debate Formats for Opinion Speaking in Large Classes affects more durable memory for forms for doctoral candidates. The method is a longitudinal perspective drawing on recorded interaction, eye-tracking studies and established work on scaffolding support, classroom interaction and task design. Key terms including learner participation and feedback routines are treated as connected choices rather than isolated forms. The results show that motivational design links exposure to durable control, especially in library reading groups. Evidence also indicates that assessment and materials shape what learners notice about scaffolding support. A further finding is that context, audience and identity alter the value of apparently similar forms. The article contributes a novel framework joining linguistic description, learning mechanisms and classroom practice. Therefore, teachers and assessors should design tasks in which classroom interaction is noticed, practised and reviewed. The conclusion argues that four Corners Debate Formats for Opinion Speaking in Large Classes expands the choices available to speakers and writers of English. Implications are drawn for curriculum design, materials development and fair assessment in library reading groups, in related professional settings and beyond the immediate classroom context.",
-      "keywords": [
-        "scaffolding support",
-        "classroom interaction",
-        "task design",
-        "learner participation",
-        "feedback routines"
-      ],
-      "code": "YT8NOgoZRV0B"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "funeral-eulogy-structure-anecdote-praise-and-consolation-in-mourning.json",
-      "reasons": [
-        "abstract too similar to published 'airline-safety-cards-pictograms-and-multilingual-instruction-design-principles' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: funeral-eulogy-structure-anecdote-praise-and-consolation-in-mourning | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'airline-safety-cards-pictograms-and-multilingual-instruction-design-principles' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 217786,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-AGsP3Ac9NEzq",
-    "Dragonfly-fYXPO4sCuwUh",
-    "Dragonfly-990lKD3g5q45",
-    "Dragonfly-YT8NOgoZRV0B"
-  ]
+  "code_check": []
 }
