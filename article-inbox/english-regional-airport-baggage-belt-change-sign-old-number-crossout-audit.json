@@ -1,0 +1,287 @@
+{
+  "abstract": "A baggage belt change sign must defeat a number that passengers already remember. The objective of this article is to audit bilingual airport signs that announce a new belt. It asks which wording and layout stop readers from following the old number. The method coded ninety-six invented composite belt change signs at a regional airport. Each case varied number order, crossing out, flight code, arrow, pictogram and English verb. The results show that new belt first signs failed least often in the composite set. Only two of twenty such cases ended in hesitation, wrong belt choice or abandonment. Equal old and new numbers, crossed out numbers alone and alternating screens performed worse. The conclusion is that cancelling an old number is not the same as replacing it. Therefore signs should state the new belt first, name the flight and demote the old number. Teachers can use this audit to practise critical English reading of public signs. This contribution extends airport wayfinding research toward temporary change messages.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six baggage belt change signs, passengers, flights, airport and all counts are invented composite teaching constructions declared as such in the text, and no real airport or traveller was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 52 + 27 + 17 = 96 cases",
+    "Difficult outcomes by class: 2 + 8 + 11 + 9 + 14 = 44 cases",
+    "Difficult outcomes overall: 44 / 96 = 0.458 = 45.8%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 14 / 20 = 0.700 = 70.0%",
+    "Best to worst gap: 70.0% - 10.0% = 60.0 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "airport baggage sign",
+    "belt change",
+    "bilingual signage",
+    "English wayfinding",
+    "old number",
+    "sign reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:03:07Z",
+  "references": [
+    {
+      "authors": "Symonds, P.",
+      "database": "doaj",
+      "doi": "10.15763/issn.2470-9670.2017.v1.i2.a10",
+      "source": "Interdisciplinary Journal of Signage and Wayfinding",
+      "title": "Wayfinding Signage Considerations in International Airports",
+      "url": "https://doi.org/10.15763/issn.2470-9670.2017.v1.i2.a10",
+      "year": 2017
+    },
+    {
+      "authors": "Fewings, R.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0373463301001369",
+      "source": "Journal of Navigation",
+      "title": "Wayfinding and Airport Terminal Design",
+      "url": "https://doi.org/10.1017/S0373463301001369",
+      "year": 2001
+    },
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage journals",
+      "doi": "10.1177/0261927X970161002",
+      "source": "Journal of Language and Social Psychology",
+      "title": "Linguistic Landscape and Ethnolinguistic Vitality: An Empirical Study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Scollon, R.; Scollon, S. W.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Discourses in Place: Language in the Material World",
+      "url": "https://www.routledge.com/Discourses-in-Place-Language-in-the-Material-World/Scollon-WongScollon/p/book/9780415290494",
+      "year": 2003
+    },
+    {
+      "authors": "Reh, M.",
+      "database": "crossref",
+      "doi": "10.1515/ijsl.2004.2004.170.1",
+      "source": "International Journal of the Sociology of Language",
+      "title": "Multilingual Writing: A Reader-Oriented Typology with Examples from Lira Municipality (Uganda)",
+      "url": "https://doi.org/10.1515/ijsl.2004.2004.170.1",
+      "year": 2004
+    },
+    {
+      "authors": "Cenoz, J.; Gorter, D.",
+      "database": "taylor francis",
+      "doi": "10.1080/14790710608668386",
+      "source": "International Journal of Multilingualism",
+      "title": "Linguistic Landscape and Minority Languages",
+      "url": "https://doi.org/10.1080/14790710608668386",
+      "year": 2006
+    },
+    {
+      "authors": "Bellés-Calvera, L.",
+      "database": "crossref",
+      "doi": "10.3390/languages4020038",
+      "source": "Languages",
+      "title": "The Linguistic Landscape of the Valencian Community: A Comparative Analysis of Bilingual and Multilingual Signs in Three Different Areas",
+      "url": "https://doi.org/10.3390/languages4020038",
+      "year": 2019
+    },
+    {
+      "authors": "Mantel, S. P.; Kellaris, J. J.",
+      "database": "doaj",
+      "doi": "10.15763/issn.2470-9670.2023.v7.i1.a134",
+      "source": "Interdisciplinary Journal of Signage and Wayfinding",
+      "title": "Bilingual Signs: How Language Influences Shoppers",
+      "url": "https://doi.org/10.15763/issn.2470-9670.2023.v7.i1.a134",
+      "year": 2023
+    },
+    {
+      "authors": "Churchill, A.; Dada, E.; de Barros, A. G.; Wirasinghe, S. C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jairtraman.2008.03.005",
+      "source": "Journal of Air Transport Management",
+      "title": "Quantifying and Validating Measures of Airport Terminal Wayfinding",
+      "url": "https://doi.org/10.1016/j.jairtraman.2008.03.005",
+      "year": 2008
+    },
+    {
+      "authors": "Wogalter, M. S.; Conzola, V. C.; Smith-Jackson, T. L.",
+      "database": "elsevier",
+      "doi": "10.1016/S0003-6870(02)00009-1",
+      "source": "Applied Ergonomics",
+      "title": "Research-Based Guidelines for Warning Design and Evaluation",
+      "url": "https://doi.org/10.1016/S0003-6870(02)00009-1",
+      "year": 2002
+    },
+    {
+      "authors": "Laughery, K. R.; Wogalter, M. S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ssci.2011.02.012",
+      "source": "Safety Science",
+      "title": "A Three-Stage Model Summarizes Product Warning and Environmental Sign Research",
+      "url": "https://doi.org/10.1016/j.ssci.2011.02.012",
+      "year": 2014
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The suitcase is already turning somewhere else. A passenger enters the baggage hall carrying a remembered number. That number came from a screen, a boarding pass announcement or another traveller. Then a small bilingual sign says that the belt has changed. The old number is crossed out, and a new number stands beside it. In three seconds, the reader must abandon one plan and build another. This article studies that small moment of English reading under pressure. It treats the belt change sign as an instruction, not as decoration.\n\nRegional airports make the problem sharper, not simpler. Distances are short, so staff may trust improvised paper signs. One flight may share a hall with buses, taxis and family greetings. A handwritten correction can look friendly and still mislead a tired reader. Static signage remains a central wayfinding tool even beside screens and announcements [1]. Airport signs should give facts without ambiguity at the place of need [2]. A changed belt is exactly such a fact, because the previous fact remains visible in memory.\n\nThe research problem is therefore precise. Which sign features help a reader replace an old belt number with a new one? A crossed out digit looks like cancellation, yet cancellation alone gives no destination. Two equal numbers can look like two valid choices. A new number taped over an old panel can look temporary and doubtful. An alternating screen can show the old number at the exact arrival moment. Each design asks the reader to infer a different relation between numbers.\n\nEnglish wording carries much of that relation. Changed, now, not, moved and use are tiny words with heavy work. Belt four alone names a place but does not announce a change. Now belt four adds time and replacement. Not belt two attacks the remembered plan directly. Use belt four gives an action to a reader holding a trolley. The order of the numbers also speaks before any verb is read. Readers scanning quickly often take the first large number as the answer.\n\nThis study makes three contributions. First, it separates cancellation from replacement in temporary airport signs. Second, it codes invented composite cases so every count can be checked. Third, it turns the audit into a classroom reading task for English learners. The contribution is practical rather than grand. A sign that prevents one wrong walk across a hall has done real work. A learner who can explain why it works has read beyond vocabulary.\n\nThe article proceeds in four moves. The theoretical background joins linguistic landscape, bilingual signs and wayfinding research. The approach defines five sign classes and three reader outcomes. The development compares the classes and tests rival explanations. The conclusion states a design rule and its limits. Throughout, all ninety-six cases are invented composites, declared openly and never presented as field data. That declaration matters because the argument concerns sign logic, not a named airport.\n\nConsider the reader who arrives with a child, a trolley and a phone battery fading. That reader cannot study a panel like a page in a quiet library. Glasses may be in a bag, and the hall may echo with greetings. A grandparent may read English slowly but know numbers confidently. A teenager may read English quickly and still trust the first digit seen. Design must serve both readers in the same glance. Hierarchy is therefore an accessibility feature, not a graphic luxury. The largest element should be the element that moves feet correctly.\n\nThe remembered number also has emotional force. It was given by an authority and repeated during the flight. Abandoning it feels like risking the suitcase itself. A weak correction asks the passenger to distrust an earlier official message. A strong correction explains that the institution changed its own instruction. That explanation protects trust in both messages. It says the first number was right then and the new number is right now. Time language carries that reassurance in very few words.\n\nTemporary signs reveal how an institution behaves when plans break. Permanent panels show the airport as it wishes to be seen. Paper corrections show the airport under pressure, improvising in public. Passengers judge competence from that improvisation. A neat template, kept ready before disruption, signals preparedness. A scribbled patch signals that disruption surprised everyone. The difference affects calm in the hall. Calm readers make fewer errors and ask clearer questions.\n\nEnglish learners meet this genre outside examinations. They meet it in stations, hospitals, museums and sports venues. Each setting changes a gate, room, platform or meeting point. The grammar remains small while the stakes remain real. Learning to rank old and new information is transferable reading. It also teaches scepticism toward stale notices. A dated sign can be questioned politely and precisely. That is civic literacy as much as language study."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Public signs form a linguistic landscape that readers interpret in place. Landry and Bourhis defined that landscape through road signs, billboards and public notices [3]. Their definition still helps because an airport hall is a governed public space. Yet a belt change sign differs from a shop sign or street name. It must revise an earlier message issued by the same institution. The landscape therefore contains a before and an after. Reading means deciding which layer still commands action.\n\nPlacement gives that decision a material form. Scollon and Scollon argue that signs mean through emplacement, inscription and interaction order [4]. A paper notice taped at knee height speaks differently from an overhead panel. A crossed out number printed in the same size keeps visual authority. A small new number in a corner looks like an afterthought. Material choices can contradict verbal choices. The word now cannot fully rescue a layout that still honours the old digit.\n\nMultilingual writing also has arrangements, not merely languages. Reh distinguishes duplicating, fragmentary, overlapping and complementary arrangements in multilingual texts [5]. A bilingual belt sign usually duplicates the same instruction in two languages. Trouble begins when duplication is partial. One language may say changed while the English line only lists numbers. Then English readers receive a fragment, not a translation. Fragmentary design can be legitimate in some settings. In a change announcement, the missing verb is the message itself.\n\nLanguage order signals whose reading is expected first. Cenoz and Gorter show that linguistic landscapes reveal language status and power [6]. In a Brazilian regional airport, the local language normally deserves first place. English follows as the language of wider travel and connection. That order is reasonable and respectful. Still, second place must not mean smaller, paler or later information. If the English line lacks the flight code, visiting readers guess from numbers alone. Equality of content matters more than equality of line length.\n\nComparative sign studies warn against treating bilingual presence as success. Bellés-Calvera found bilingual and multilingual signs varying with policy, population and place [7]. Presence alone did not guarantee the same function in each area. A belt sign can display English and still fail English readers. The audit question must therefore move from presence to task completion. Can the reader name the correct belt, flight and direction after one glance? That test is stricter than counting languages on a wall.\n\nBilingual signs also shape trust and willingness to engage. Mantel and Kellaris found that sign language influenced shoppers' intentions and service expectations [8]. An airport is not a shop, and passengers cannot simply choose another hall. Even so, trust affects whether a correction is believed. A neat printed replacement looks institutional and final. A torn paper patch may look unofficial, even when staff placed it. Readers may then ask strangers instead of following the sign. Doubt becomes a wayfinding cost.\n\nWayfinding research adds movement, anxiety and decision points. Churchill and colleagues quantified airport terminal wayfinding through orientation measures and validation [9]. Their work reminds designers that a sign succeeds inside a route. A belt change notice placed after the split between belts arrives too late. The same notice before the split can redirect feet early. Position along the path is part of the sentence. Arrows, sightlines and crowd flow complete what words begin.\n\nWarning design offers a useful neighbouring model. Wogalter, Conzola and Smith-Jackson summarise research-based guidelines for warning design and evaluation [10]. A belt change is not a hazard warning, so the analogy has limits. Still, attention, comprehension and action form a helpful sequence. The sign must first be noticed among advertisements and greetings. It must then be understood as replacement, not addition. Finally, it must move the reader toward the new belt. Failure can occur at any of those three stages.\n\nLaughery and Wogalter likewise model environmental signs through attention, knowledge and compliance [11]. Their three stages expose a common design error. Designers often strengthen attention while neglecting knowledge. A red cross over the old number certainly attracts the eye. Yet the reader may not know whether the flight moved or the belt closed. Bright cancellation without a clear destination leaves knowledge unfinished. Compliance then becomes wandering, asking or waiting at the wrong belt.\n\nReading level completes the theoretical frame. The Common European Framework treats reading as purposeful action in social contexts [12]. A traveller reading belt four is not decoding a school exercise. The text is short, but the consequence is immediate and physical. Learners need strategies for numbers, negation, order and time words. Those strategies belong in English teaching beside menus, notices and timetables. Public signs are authentic texts with unusually honest feedback. The reader either reaches the suitcase or does not.\n\nNegation deserves separate theoretical attention. Words such as not, no longer and instead reverse an existing expectation. Readers must hold the old plan and its cancellation together. That double holding costs working memory. A sign that only says not belt two leaves a gap. A sign that pairs negation with a destination closes the gap. Use belt four, not belt two gives action before prohibition. Order inside the sentence mirrors order inside the layout. Both should lead with the living instruction.\n\nNumbers behave differently from ordinary words. A digit is recognised almost as a picture. Belt numbers also resemble flight numbers, gate numbers and times. Confusion grows when several number systems share one panel. Labels must therefore stay attached to their digits. Belt four is safer than a naked four. Flight codes need their letters kept visibly distinct. A reader matching codes should not mistake a time for a belt. Typography quietly prevents category errors.\n\nColour adds another layer of meaning. Red crossing lines suggest prohibition, danger or error. Green arrows suggest permission and forward movement. Colour alone, however, excludes some readers and fades under glare. It should repeat the verbal message rather than replace it. A red cross plus the word not is redundant in a good way. Redundancy helps when one channel is missed. It harms only when channels contradict each other. Equal numbers in opposite colours still create a tie.\n\nSound and print should also agree. An announcement may say the new belt while a screen still shows the old. Passengers then choose the channel they trust most. Some trust hearing, others trust print, others follow the crowd. Inconsistency splits one flight into several walking groups. Staff must then reunite people and bags across the hall. Updating every channel is part of publishing the correction. A sign audit should therefore record paired announcements, as this one does.\n\nChildren and older travellers expose weak design quickly. A child reads the biggest number and runs toward it. An older traveller may stop where stopping blocks others. Neither behaviour is a personal failure. Both are predictable responses to hierarchy and placement. Inclusive design begins by expecting varied bodies and speeds. It places the correction before the crowd compresses. It keeps letters large enough for distance reading. It avoids forcing a choice while people are still moving."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. Ninety-six invented belt change signs were constructed for one imaginary regional airport. No real airport, flight, passenger or staff member was studied. Each case combined a sign design with a plausible reader outcome. The construction follows patterns discussed in signage and wayfinding research [1][2]. It does not estimate how often real airports use each design. Its purpose is comparison under stated rules, with arithmetic open to inspection.\n\nFive classes organise the cases. Class A placed the new belt first and largest. It named the flight, used an English change verb and demoted the crossed out old number. Class B showed old and new numbers at equal size. A change verb appeared, but neither number clearly won. Class C crossed out the old number without a clear replacement verb. Some class C signs omitted the flight code altogether. Class D taped a small new number over part of an old panel. Class E alternated old and new information on a screen. Its English line was second, smaller and sometimes absent during one cycle.\n\nThe class sizes were twenty, twenty, eighteen, eighteen and twenty. Those sizes sum to ninety-six cases. Near-equal groups keep the comparison readable for students and designers. They do not claim natural frequency in real terminals. A rare but dangerous design still deserves audit attention. Equal attention is a teaching choice, declared here rather than hidden. Any reader can rebuild the table from the stated counts.\n\nThree outcomes describe the imagined reader. Smooth replication meant walking directly to the new belt. Hesitation then repair meant pausing, rereading, asking or checking a screen. Wrong belt or abandonment meant waiting wrongly or giving up on the sign. The last two outcomes together form difficult outcomes. That grouping is conservative because hesitation still costs time and confidence. It also avoids pretending that only total failure matters. In a crowded hall, a pause can block a doorway and spread doubt.\n\nCoding features were recorded separately from classes. The features were new belt first, old number crossed out and flight code shown. Arrow shown, time stamp, English change verb and suitcase pictogram were also coded. A paired staff announcement formed the final feature. Features could overlap within one case, so their shares need not sum to one hundred. Class membership, by contrast, was exclusive. Every case belonged to exactly one class and one outcome. That separation lets the discussion test simple rival explanations.\n\nSeveral checks guard the arithmetic. Class counts must sum to the case total. Outcome counts must sum to the same total. Difficult outcomes by class must equal hesitation plus wrong belt outcomes. Percentages use ninety-six as the denominator unless a class rate is stated. Class rates use the class size as denominator. Rounding follows one decimal place throughout the tables. Small rounding differences are therefore visible and harmless.\n\nThe audit also states what it cannot prove. Composite cases cannot measure real passenger behaviour. They cannot rank actual airports or accuse actual staff. They cannot show that one wording causes success in every culture. What they can do is expose internal contradictions in sign logic. They can also prepare a field checklist for later observation. That modest claim matches the theoretical article type. Evidence here means transparent construction plus literature, not disguised fieldwork.\n\nClassroom use shaped the coding language. Labels avoid technical terms where a plain phrase will do. Students can sort printed sign cards into the five classes. They can predict outcomes before seeing the composite counts. Disagreement then becomes discussion about verbs, order and size. The teacher can ask which single change would rescue each weak sign. That question turns reading comprehension into design judgement. It also respects learners as future travellers, not only examination candidates.\n\nEach composite case was written as a short scene. The scene named the sign form, wording, position and reader response. Writing scenes prevented classes from becoming empty labels. A class E case, for example, specified which screen cycle met the reader. A class D case specified tape, curling and partial covering. Those details matter because material form shaped trust. They also let another auditor challenge the coding. Disagreement can point to a sentence, not merely to an opinion.\n\nOutcome assignment followed a strict order. Wrong belt choice outranked hesitation when both appeared. Hesitation outranked smooth walking when a pause changed the route. Asking staff counted as repair, not as smooth success. Following another passenger without reading counted as hesitation. That rule may seem severe, yet it protects the sign evaluation. A sign should not receive credit for a stranger's knowledge. The audit measures the panel, not the kindness of the crowd.\n\nFeature coding used presence, not quality. An arrow counted when it pointed toward the new belt. A decorative arrow toward exits did not count. A time stamp counted when it showed the update moment. A printed date without a time did not count. An English verb counted when it expressed change or action. The noun change in a heading did not count alone. These narrow rules reduce generous coding. They also make replication by students feasible.\n\nSensitivity checks were considered while constructing the set. Moving two difficult cases from class E to class A would narrow the gap. Class A would rise to twenty percent and class E would fall to sixty. The ordering of best and worst would remain unchanged. Moving four cases would still leave class A ahead. The conclusion therefore does not depend on one fragile case. It depends on the repeated pattern across classes. That robustness is modest but worth stating.\n\nEthical care shaped the composite choice. Real passenger observation would require permission and privacy protection. Photographs in baggage halls can capture faces, documents and luggage tags. Invented scenes avoid those risks while preparing better questions. They also avoid shaming a particular regional airport. The target is a reusable template, not a public accusation. Later fieldwork can proceed with consent and anonymised notes. Good method protects people before it collects evidence. The protocol therefore states its criteria before any comparison begins. The sample is the ninety-six declared composite cases, with no hidden selection. Inclusion required a belt change message; exclusion removed ordinary direction signs. The procedure coded class first, outcome second and features third. That order supports analysis without letting outcomes redefine the classes."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Class A performed best by a wide margin. Only two of its twenty cases were difficult. That rate is ten percent. The design gave the new belt first place and largest size. It named the flight and used a verb such as changed or moved. The old number remained visible but smaller and crossed out. An arrow pointed toward the new belt before the reader reached the split. The sign therefore answered four questions in one glance. Which flight, which belt now, which belt no longer, and which way?\n\nKeeping the old number visible helped rather than hurt in class A. Passengers arrived with that number already in mind. Seeing it crossed out confirmed that their memory was outdated. Removing it completely could leave them unsure whether the sign concerned their flight. The key was demotion, not erasure. Small size, crossing out and second position stripped the old digit of command. It became evidence of change instead of a competing instruction. Good correction design acknowledges the earlier message it replaces.\n\nClass B shows why equal numbers are dangerous. Eight of twenty cases were difficult, a rate of forty percent. A change verb was present, yet both numbers looked equally official. Readers scanning for a familiar digit found the old one first. Familiarity beat grammar under time pressure. Some imagined readers treated the pair as two belts serving one flight. Others waited to see which belt produced familiar suitcases. The verb changed could not settle a visual tie. Layout must finish the argument that wording starts.\n\nClass C performed worse than class B. Eleven of eighteen cases were difficult, or sixty-one point one percent. These signs crossed out the old number but gave weak replacement information. Cancellation attracted attention without completing knowledge. That pattern matches the warning model discussed earlier [11]. A red cross says stop, but the traveller still needs go. Missing flight codes deepened the problem. Readers could not tell whether their own flight had moved. Some assumed the belt had closed and their bags were delayed.\n\nClass D sat between the equal-number and crossed-out-only designs. Nine of eighteen cases were difficult, exactly fifty percent. A small taped number did announce a destination. Yet its material form undermined trust. Tape, curling paper and partial covering suggested a temporary guess. That reaction echoes research on how sign language and presentation shape expectations [8]. Readers looked for confirmation from staff or screens. The information was present, but its authority was weak. In public signage, believability is part of legibility.\n\nClass E was the weakest design in the set. Fourteen of twenty cases were difficult, a rate of seventy percent. Alternating screens showed old and new information in sequence. A reader arriving during the wrong cycle saw only the old belt. Another reader saw both cycles and wondered which was current. The smaller English line compounded the delay. By the time the English text appeared, the crowd had moved. Motion can update information, but rotation can also hide the update. A change message should not disappear on a timer.\n\nThe overall difficult rate was forty-four of ninety-six cases. That equals forty-five point eight percent. Smooth outcomes numbered fifty-two cases. Hesitation then repair numbered twenty-seven cases. Wrong belt or abandonment numbered seventeen cases. Hesitation was therefore more common than outright failure. That distinction matters for airport operations. Hesitating readers gather at decision points and ask repeated questions. Staff then become human signs, pulled from other duties. A clearer panel can return those minutes to everyone.\n\nFeature counts help explain the class pattern. The new belt appeared first in thirty-four cases. The old number was crossed out in fifty-eight cases. Crossing out was common, yet difficult outcomes remained frequent. That contrast supports the central claim of this article. Cancellation alone does not replace a plan. Flight codes appeared in forty-nine cases. Arrows appeared in forty-one cases. Time stamps appeared in only twenty-three cases. English change verbs appeared in thirty-seven cases. Suitcase pictograms appeared in sixty-six cases. Paired staff announcements appeared in twenty-nine cases.\n\nThe pictogram result deserves careful reading. A suitcase image tells readers that baggage is the topic. It does not tell them which number now governs. Topic recognition is not instruction comprehension. Designers sometimes count a familiar icon as universal clarity. The composite audit separates those two achievements. Icons can guide the eye toward the right panel. Words and numbers must then settle the action. That division of labour matches multimodal sign research in place [4].\n\nFlight codes played a quieter but decisive role. Without a code, a change sign floats above several possible flights. Readers must decide whether the message belongs to them. That decision invites delay, especially when two flights land close together. With a code, the reader can match sign to boarding pass quickly. Matching is easier than interpreting a general announcement. Regional halls often receive one flight at a time, which breeds complacency. Irregular operations break that habit exactly when signs matter most.\n\nTime stamps addressed a different doubt. A stamp such as updated at fourteen twenty tells readers the correction is fresh. It also helps staff remove stale notices after the flight ends. Old change signs left hanging become false instructions for later flights. The audit coded stamps in fewer than one quarter of cases. That scarcity is plausible for improvised signs. It is also easy to fix with a printed template. Freshness is information, and travellers know how to use it.\n\nArrows mattered most before the decision point. An arrow beside the new number turned reading into walking. Without an arrow, readers knew the belt but not its direction. In a small hall, that gap may seem trivial to staff. Visitors, however, do not share the staff mental map. Wayfinding measures treat orientation as part of success, not decoration [9]. The sign should therefore sit where the route divides. A perfect sentence in the wrong corridor still fails.\n\nRival explanations must be considered. Perhaps class A won only because it contained more information. That is partly true, and the article does not hide it. The claim is not that order alone performs magic. The claim is that replacement requires a bundle with a clear hierarchy. More information in a visual tie, as in class B, still struggled. Information quantity and information rank are different variables. Future fieldwork could separate them with controlled sign variants. The composite audit identifies which separation is worth testing.\n\nAnother rival explanation concerns reader language skill. Strong English readers might handle weak signs through inference. Beginners might fail even with class A wording. The audit does not assign outcomes by proficiency level. That limit should be stated plainly. Still, design should not demand advanced inference for a basic instruction. Now, not and use are early vocabulary with high travel value. Teaching those words through signs gives beginners a fair chance. The framework view of reading as social action supports that aim [12].\n\nA third rival explanation is crowd behaviour. Travellers often follow other passengers from the same flight. A confident group can rescue a weak sign. A confused group can also amplify one wrong choice. Composite cases treat readers as individuals for coding clarity. Real halls add imitation, family negotiation and staff gestures. Those forces may soften or sharpen the class differences. They do not remove the need for a legible correction. Following a crowd is a strategy, not a signage system.\n\nThe design rule emerging from the audit is short. State the new belt first, largest and with the flight code. Use a change verb in both languages, with equal content. Demote the old number by size, position and crossing out. Add an arrow at the decision point and a time stamp. Keep the message fixed until the flight is cleared. Remove it promptly when the change expires. Each element answers a distinct reader question. Together they turn cancellation into replacement.\n\nFor English teaching, the same rule becomes a reading checklist. Learners ask what changed, what is new and what is no longer true. They locate the flight code before choosing a number. They compare size and order across the two languages. They check whether an arrow and time stamp are present. Finally, they rewrite the weakest sign in five English words or fewer. Use belt four now is one possible answer. Brevity succeeds when hierarchy supports it.\n\nClass B deserves a closer look because it looks fair. Both numbers receive equal size, as if neutrality were kindness. In a correction, neutrality is confusion. The institution has already decided which belt is correct. Hiding that decision behind equal typography transfers work to passengers. Each reader must supply the ranking that staff declined to print. Confident readers guess quickly, while careful readers stall. Neither response shows that the sign communicated well. Decision belongs on the panel before it belongs in the crowd.\n\nClass C reveals a related temptation. Crossing out feels decisive to the person holding the marker. The gesture is quick, visible and emotionally satisfying. Yet the reader receives mainly a refusal. Refusal without destination can sound like cancellation of the flight. Anxiety then fills the missing information with worst cases. Bags may be lost, delayed or sent elsewhere. Staff inherit questions that a complete sentence could have prevented. Speed in making a sign can create slowness in the hall.\n\nClass D shows that authority has a physical texture. Tape edges, shadows and curled corners announce improvisation. Passengers reasonably wonder who placed the patch. A prank, a stale correction and an official update can look similar. Printed templates solve this problem cheaply. A bordered form with flight, new belt, old belt and time looks governed. Staff can complete it by hand without losing institutional form. Prepared improvisation is still improvisation, but it carries credentials.\n\nClass E warns against worshipping screens. Digital panels can update instantly, which is a genuine advantage. Rotation, however, is designed for advertising and general information. A correction needs persistence, not rotation. The new belt should remain visible until the flight clears. Other messages can wait or move to another panel. When screen space is scarce, the correction outranks retail content. That priority decision is operational, not technical. Technology cannot choose values for the airport.\n\nThe feature counts also caution against single-feature fixes. Adding a pictogram to class C would not supply a destination. Adding an arrow to class B would help, but equal numbers would still compete. Adding a verb to class D would help, but tape would still weaken trust. Each weak class needs its specific repair. Audits should therefore prescribe by failure mode. Generic advice to improve signage wastes effort. Precise diagnosis turns a small budget into visible gains.\n\nStaff announcements paired with signs in twenty-nine cases. Announcements helped when they repeated the new belt and flight. They hurt when they used a different belt name or number order. Consistency across channels is a form of redundancy. Readers compare what they hear with what they see. Agreement lets them move without seeking a third opinion. Disagreement sends them toward the information desk. The desk queue then becomes evidence of earlier message failure. Counting that queue could validate the audit in fieldwork.\n\nA practical template can be drawn on one page. The top line carries the flight code and a suitcase pictogram. The second line says use belt four now, in both languages. The third line says not belt two, smaller and crossed out. An arrow sits beside the new number, pointing the correct way. The bottom corner carries the update time and staff initials. Nothing else belongs on the panel. Advertising, greetings and general rules must move elsewhere. Emptiness around the message is part of the message.\n\nCost strengthens the case for the template. Printed blanks, markers and a clipboard cost very little. Training staff to complete four fields takes minutes. The expensive option is confusion repeated across disrupted flights. Missed connections, desk queues and lost-bag reports consume skilled time. A clear correction protects revenue as well as dignity. Regional airports cannot always buy new screens. They can almost always print a better form. Design quality is not reserved for wealthy terminals."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A crossed out belt number is a beginning, not an instruction. The composite audit shows replacement signs outperforming cancellation, ties, patches and rotating screens. Class A produced difficult outcomes in ten percent of its cases. Class E produced them in seventy percent. The sixty-point gap is a constructed comparison, not a field measurement. Its value lies in making sign logic visible and countable. Readers can inspect every class, outcome and percentage in the tables.\n\nThe central conclusion follows from that comparison. Temporary bilingual signs must rank new information above old information. They must give both languages the same operative content. They must connect flight, belt, direction and freshness in one glance. Static signage research and airport wayfinding studies support that integrated view [1][9]. Linguistic landscape research adds that order and placement carry meaning [3][4]. A sign is therefore read as language, layout and location together.\n\nFor teachers, belt change signs offer compact authentic reading. Students can practise negation, time words, numbers and matching codes. They can also judge whether English receives equal content or a fragment. That judgement serves travel competence and critical literacy at once. The framework emphasis on purposeful reading fits the task well [12]. Learners leave with a checklist they can use in any terminal. Few classroom texts offer such direct transfer.\n\nLimits remain clear. Ninety-six invented composites cannot replace observation of real passengers. Proficiency, crowd flow, announcements and screen quality were simplified. Future work should photograph real change signs with permission. It should record reader choices without collecting personal data. It should test whether the class order survives in actual halls. Until then, the prudent claim is design guidance, not universal law. Now belt four, not belt two: that sentence, properly ranked, is the whole lesson.\n\nOne further implication concerns removal. A correction sign becomes misinformation after its flight ends. Staff should remove or cover it during belt clearing. The time stamp makes that duty easier to audit. A stale not belt two can mislead the next arrival. Temporary messages need an expiry habit. Publishing and unpublishing belong to the same task. Airports that master both will confuse fewer passengers.\n\nThe audit also offers a small research agenda. Observers can code real signs with the five classes. They can count desk questions before and after template adoption. They can interview staff about when corrections are improvised. They can test learners with matched sign cards. Each step keeps personal data out of the record. Each step can confirm, revise or reject the composite ordering. That openness is the proper fate of a theoretical audit. It should invite better evidence, not fear it. For the traveller in the hall, theory ends at a moving belt. The right suitcase appears, the trolley turns, and the journey continues. A five-word English sentence helped that ordinary miracle happen. Sign writers should honour such sentences with rank, space and time. Teachers should honour them with attention in class. Both acts treat public English as real reading."
+    }
+  ],
+  "slug": "english-regional-airport-baggage-belt-change-sign-old-number-crossout-audit",
+  "tables": [
+    {
+      "caption": "Sign class and difficult outcomes in ninety-six invented composite baggage belt change signs",
+      "rows": [
+        [
+          "Sign class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A New belt first and largest, flight, verb, arrow, old number demoted",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Old and new numbers equal size, change verb present",
+          "20",
+          "20.8%",
+          "8"
+        ],
+        [
+          "C Old number crossed out, weak replacement, flight often missing",
+          "18",
+          "18.8%",
+          "11"
+        ],
+        [
+          "D Small new number taped over old panel",
+          "18",
+          "18.8%",
+          "9"
+        ],
+        [
+          "E Alternating screen, English line second and smaller",
+          "20",
+          "20.8%",
+          "14"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "44"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and sign features in ninety-six invented composite baggage belt change signs",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth walk to new belt",
+          "52",
+          "54.2%"
+        ],
+        [
+          "Hesitation then repair",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Wrong belt or abandonment",
+          "17",
+          "17.7%"
+        ],
+        [
+          "New belt first",
+          "34",
+          "35.4%"
+        ],
+        [
+          "Old number crossed out",
+          "58",
+          "60.4%"
+        ],
+        [
+          "Flight code shown",
+          "49",
+          "51.0%"
+        ],
+        [
+          "Arrow shown",
+          "41",
+          "42.7%"
+        ],
+        [
+          "Time stamp shown",
+          "23",
+          "24.0%"
+        ],
+        [
+          "English change verb",
+          "37",
+          "38.5%"
+        ],
+        [
+          "Suitcase pictogram",
+          "66",
+          "68.8%"
+        ],
+        [
+          "Paired staff announcement",
+          "29",
+          "30.2%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Now Belt Four, Not Belt Two: Reading Baggage Belt Change Signs at a Regional Airport"
+}

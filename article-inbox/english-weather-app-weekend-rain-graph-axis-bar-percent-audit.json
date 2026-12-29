@@ -1,0 +1,285 @@
+{
+  "abstract": "Tall bars and small percents can tell different stories on one phone screen. The objective of this article is to audit weekend rain graphs in an English weather app. It asks which display features help a reader use a rain percent correctly. The method coded ninety-six invented composite weekend screens with declared criteria. Each screen was checked for axis baseline, percent label, rain amount, hour label, and plain sentence. The results show that complete displays with a zero baseline failed least often. Cropped axes and colour-only bars produced most hesitation and wrong planning. A percent without millimetres left readers unable to judge how wet rain would feel. Amount bars without percent labels were read as chance instead of quantity. The conclusion is that bar height, percent label, and sentence must agree. Designers should restore the zero baseline and label every bar. Teachers can use the audit checklist to read weather graphs critically in English classes. This contribution joins forecast communication research to multimodal English reading.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six weekend rain graph screens, readers, families and all counts are invented composite teaching constructions declared as such in the text, and no real app, forecast or user was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 20 + 18 + 18 = 96 cases",
+    "Outcome total: 49 + 27 + 20 = 96 cases",
+    "Difficult outcomes by class: 2 + 6 + 13 + 12 + 14 = 47 cases",
+    "Difficult outcomes overall: 47 / 96 = 0.490 = 49.0%",
+    "Class E difficult share: 14 / 18 = 0.778 = 77.8%",
+    "Best to worst gap: 77.8% - 10.0% = 67.8 percentage points",
+    "Cropped axis visible ratio: (40 - 20) / (30 - 20) = 2.00, against true ratio 40 / 30 = 1.33",
+    "Expected amount contrast: 0.80 x 0.2 = 0.16 mm and 0.40 x 6 = 2.4 mm, ratio 2.4 / 0.16 = 15"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English weather app",
+    "weekend rain graph",
+    "precipitation probability",
+    "bar axis scale",
+    "forecast uncertainty",
+    "graph literacy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:07:25Z",
+  "references": [
+    {
+      "authors": "Gigerenzer, G.; Hertwig, R.; van den Broek, E.; Fasolo, B.; Katsikopoulos, K. V.",
+      "database": "wiley",
+      "doi": "10.1111/j.1539-6924.2005.00608.x",
+      "source": "Risk Analysis",
+      "title": "A 30% Chance of Rain Tomorrow: How Does the Public Understand Probabilistic Weather Forecasts?",
+      "url": "https://doi.org/10.1111/j.1539-6924.2005.00608.x",
+      "year": 2005
+    },
+    {
+      "authors": "Abraham, S.; Bartlett, R.; Standage, M.; Black, A.; Charlton-Perez, A.; McCloy, R.",
+      "database": "wiley",
+      "doi": "10.1002/met.1487",
+      "source": "Meteorological Applications",
+      "title": "Do Location-Specific Forecasts Pose a New Challenge for Communicating Uncertainty?",
+      "url": "https://doi.org/10.1002/met.1487",
+      "year": 2015
+    },
+    {
+      "authors": "Vaughn, C.; Sherman-Morris, K.; Brown, M.; Gutter, B.",
+      "database": "wiley",
+      "doi": "10.1002/met.2205",
+      "source": "Meteorological Applications",
+      "title": "That's Not What My App Says: Perceptions of Accuracy, Consistency, and Trust in Weather Apps",
+      "url": "https://doi.org/10.1002/met.2205",
+      "year": 2024
+    },
+    {
+      "authors": "Juanchich, M.; Sirota, M.",
+      "database": "taylor francis",
+      "doi": "10.1080/13669877.2014.983945",
+      "source": "Journal of Risk Research",
+      "title": "How to Improve People's Interpretation of Probabilities of Precipitation",
+      "url": "https://doi.org/10.1080/13669877.2014.983945",
+      "year": 2016
+    },
+    {
+      "authors": "Nadav-Greenberg, L.; Joslyn, S. L.; Taing, M. U.",
+      "database": "sage",
+      "doi": "10.1518/155534308X284354",
+      "source": "Journal of Cognitive Engineering and Decision Making",
+      "title": "The Effect of Uncertainty Visualizations on Decision Making in Weather Forecasting",
+      "url": "https://doi.org/10.1518/155534308X284354",
+      "year": 2008
+    },
+    {
+      "authors": "Tak, S.; Toet, A.; van Erp, J.",
+      "database": "sage",
+      "doi": "10.1177/1555343415591275",
+      "source": "Journal of Cognitive Engineering and Decision Making",
+      "title": "Public Understanding of Visual Representations of Uncertainty in Temperature Forecasts",
+      "url": "https://doi.org/10.1177/1555343415591275",
+      "year": 2015
+    },
+    {
+      "authors": "Grounds, M. A.; Joslyn, S. L.",
+      "database": "apa psycnet",
+      "doi": "10.1037/xap0000165",
+      "source": "Journal of Experimental Psychology: Applied",
+      "title": "Communicating Weather Forecast Uncertainty: Do Individual Differences Matter?",
+      "url": "https://doi.org/10.1037/xap0000165",
+      "year": 2018
+    },
+    {
+      "authors": "Gerst, M. D.; Kenney, M. A.; Baer, A. E.; Speciale, A.; Wolfinger, J. F.; Gottschalck, J.; Handel, S.; Rosencrans, M.; Dewitt, D.",
+      "database": "weather climate and society",
+      "doi": "10.1175/WCAS-D-18-0094.1",
+      "source": "Weather, Climate, and Society",
+      "title": "Using Visualization Science to Improve Expert and Public Understanding of Probabilistic Temperature and Precipitation Outlooks",
+      "url": "https://doi.org/10.1175/WCAS-D-18-0094.1",
+      "year": 2020
+    },
+    {
+      "authors": "Joslyn, S.; Savelli, S.",
+      "database": "frontiers",
+      "doi": "10.3389/fcomp.2020.590232",
+      "source": "Frontiers in Computer Science",
+      "title": "Visualizing Uncertainty for Non-Expert End Users: The Challenge of the Deterministic Construal Error",
+      "url": "https://doi.org/10.3389/fcomp.2020.590232",
+      "year": 2021
+    },
+    {
+      "authors": "Yang, B. W.; Vargas Restrepo, C.; Stanley, M. L.; Marsh, E. J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jarmac.2020.10.002",
+      "source": "Journal of Applied Research in Memory and Cognition",
+      "title": "Truncating Bar Graphs Persistently Misleads Viewers",
+      "url": "https://doi.org/10.1016/j.jarmac.2020.10.002",
+      "year": 2021
+    },
+    {
+      "authors": "Correll, M.; Bertini, E.; Franconeri, S.",
+      "database": "acm",
+      "doi": "10.1145/3313831.3376222",
+      "source": "CHI Conference on Human Factors in Computing Systems",
+      "title": "Truncating the Y-Axis: Threat or Menace?",
+      "url": "https://doi.org/10.1145/3313831.3376222",
+      "year": 2020
+    },
+    {
+      "authors": "Long, S.; Kay, M.",
+      "database": "acm",
+      "doi": "10.1145/3613904.3642102",
+      "source": "CHI Conference on Human Factors in Computing Systems",
+      "title": "To Cut or Not to Cut? A Systematic Exploration of Y-Axis Truncation",
+      "url": "https://doi.org/10.1145/3613904.3642102",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On Friday evening, a family opens an English weather app to plan Saturday. The screen shows blue bars for each hour of the weekend. One bar reaches near the top of its small chart. Beside it, a modest label reads thirty percent. A second bar looks half as tall, yet its label reads forty percent. Nobody in the family has misread a single digit. The picture and the number simply tell different stories. That quiet conflict is the subject of this article.\n\nA weekend rain graph looks like a friendly summary. It promises a quick answer about picnics, football, laundry, and bus trips. Yet the graph compresses at least four different messages into one shape. Bar height may encode the chance of rain. It may instead encode the expected amount of rain. Colour may signal intensity, confidence, or mere decoration. English words such as showers, likely, and scattered add a fifth message. A reader must separate those messages before making any plan.\n\nThe problem is sharper for a learner reading English as an additional language. Such a reader may know the word rain but not the word scattered. The percent sign is familiar, while its reference class is not. Research on probabilistic forecasts shows that a single percentage invites several incompatible readings [1]. People may hear thirty percent of the time, thirty percent of the area, or a thirty percent chance on similar days [1]. A bar chart does not remove that ambiguity by itself. It can even hide the ambiguity behind a confident blue shape.\n\nWeather information has also moved from presenters to personal screens. Location-specific forecasts on phones changed how the public meets uncertainty [2]. In one street survey, many people still preferred tables over graphical forecast displays [2]. That preference deserves respect rather than ridicule. A table forces each value to sit beside its own label. A graph asks the eye to judge height, area, colour, and position at once. When the axis is cropped, the eye receives an exaggerated difference.\n\nTrust complicates the reading further. Users of weather apps link perceived accuracy and consistency with trust in the app [3]. Some users also read a precipitation percentage as intensity, total, or duration [3]. A tall bar therefore does more than inform a decision. It can make a small chance feel like a settled event. When no rain falls, the user may blame the forecast rather than the display. The display, however, may have promised more than the number ever said.\n\nThis article asks a precise question about that display. Which features of a weekend rain graph help a reader use the percent correctly? Which features push the reader toward a wrong plan? The question matters in Brazilian English classrooms as well. Skill EM13LGG103 of the BNCC concerns how languages work across different semioses. A weather app graph is exactly such a mixed text. Words, numbers, icons, colour, and scale all carry meaning together. Reading only the English words leaves half the text unread.\n\nThe gap addressed here is practical rather than meteorological. Forecast science already studies probability, uncertainty, and public understanding in depth. Graph research already warns that truncated bar axes exaggerate differences. App research already documents trust, consistency, and misread percentages. What is missing is a compact audit joining those findings on one screen. A teacher or designer needs a short checklist, not three separate literatures. This article builds that checklist from declared composite cases.\n\nThe contribution is a new audit framework for English weather app graphs. It separates axis baseline, percent label, rain amount, hour label, and plain sentence. Each feature is coded as present, absent, or misleading. The framework then links feature patterns to three reading outcomes. Those outcomes are smooth planning, hesitation followed by repair, and wrong planning. The article extends forecast communication research into multimodal English reading. It also gives classroom readers a way to question a beautiful screen.\n\nThree claims organise the argument that follows. First, a bar without a zero baseline cannot be trusted by height alone. Second, a percent without an amount cannot tell anyone how wet the day may feel. Third, one plain English sentence can anchor the whole display. A sentence such as rain likely after three in the afternoon does quiet work. It names the event, the timing, and the uncertainty in ordinary words. Numbers then refine that sentence instead of replacing it.\n\nThe rest of the article proceeds in four moves. The theoretical background reviews probability, uncertainty graphics, and axis truncation. The approach defines ninety-six invented composite weekend screens and their coding rules. The development section reports outcomes and works through the arithmetic of exaggeration. The conclusion turns the findings into design and teaching recommendations. Throughout, invented cases are declared as invented, never disguised as field data.\n\nA concrete Saturday makes the stakes easier to see. Grandparents plan lunch under a mango tree at noon. Teenagers plan football on a grass field at four. A parent hangs school uniforms on the line in the morning. Each plan tolerates a different kind of rain. Drizzle ruins laundry slowly but barely touches lunch. A short downpour floods the field and ends the match. One percent value cannot serve all three decisions equally. The graph must show chance, amount, and timing together.\n\nEnglish adds one more layer to that practical problem. Forecast vocabulary is full of softeners and hedges. Words such as likely, possible, isolated, and scattered grade uncertainty. A learner may know each word from a dictionary list. Reading them under time pressure is another skill entirely. The bar chart either supports that reading or rushes it. A cropped axis rushes the eye toward alarm. A plain sentence slows the eye toward meaning."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A percentage looks precise even when its meaning is unsettled. Gigerenzer and colleagues showed this with the phrase thirty percent chance of rain [1]. Their respondents in five cities interpreted the same statement in contradictory ways [1]. Only in New York did a majority choose the standard meteorological reading [1]. European respondents often preferred thirty percent of the time. Others chose thirty percent of the area instead. The missing piece was the reference class behind the number. Without that class, precision is only typography.\n\nJuanchich and Sirota tested whether wording could repair that misunderstanding [4]. Explicitly naming the reference class helped under some conditions [4]. The benefit depended on whether the target area was also explicit [4]. Verbal probability alone did not solve the interpretation problem [4]. Their result matters for app design in a direct way. Replacing forty percent with the word likely is not enough. The screen must say likely where, likely when, and likely in what sense.\n\nLocation-specific forecasts intensified both the promise and the difficulty. Abraham and colleagues surveyed 274 members of the public about such forecasts [2]. Correct interpretation of a thirty percent rain statement remained uncommon [2]. Age and educational attainment influenced who interpreted it correctly [2]. Rainfall words such as light, moderate, and heavy also varied widely in meaning [2]. Participants nevertheless made broadly sensible decisions from the forecasts [2]. They also preferred tabular presentation over graphical presentation [2]. A graph must therefore earn its place against a humble table.\n\nWeather apps changed the social setting of that decision. Vaughn and colleagues found that perceived accuracy and consistency support app trust [3]. Their respondents considered uncertainty and spatial variability to some degree [3]. Many did not call a forecast inaccurate when rain fell nearby instead [3]. Yet some read probability of precipitation as intensity, total, or duration [3]. That last finding is central to the present audit. A bar whose height means chance can be read as amount. A bar whose height means amount can be read as chance. The same blue rectangle supports both errors.\n\nUncertainty visualisation research explains why format choices matter. Nadav-Greenberg, Joslyn, and Taing compared displays of wind forecast uncertainty [5]. An uncertainty chart raised awareness of how uncertain the forecast was [5]. Box plots improved the accuracy with which values were read [5]. A worst-case display biased judgement of the main forecast [5]. No single graphic served every task equally well [5]. The lesson transfers to rain bars with little strain. A display good for spotting the wettest hour may be poor for judging chance.\n\nTak, Toet, and van Erp studied visual uncertainty in temperature forecasts [6]. Readers applied an internal model resembling a normal distribution [6]. The visual form influenced probability estimates beyond the shown range [6]. Numeracy was related to how that internal model worked [6]. Their work warns against treating graphics as transparent windows. Every graphic teaches the reader a hidden model of the data. A cropped axis teaches that small differences are large. A missing axis title teaches that height needs no unit.\n\nNumeric probability can still improve decisions when it is usable. Grounds and Joslyn found that probabilistic forecasts improved weather decisions for most participants [7]. Only those with extremely low numeracy failed to benefit [7]. No group made worse decisions when probabilities were included [7]. Numeracy predicted decision quality across the tested formats [7]. The implication is encouraging but conditional. Numbers help when readers can connect them to a decision. A percent floating beside a cropped bar may break that connection.\n\nOutlook graphics add a further caution about colour. Gerst and colleagues redesigned probabilistic temperature and precipitation outlooks with visualisation diagnostics [8]. Some colour mappings were misunderstood by experts and public alike [8]. Tested modifications produced significant gains in understanding [8]. Colour is therefore a code that must be checked, not a decoration. In a rain graph, darker blue often suggests heavier rain. It may instead mark higher probability or later hours. Unless words or numbers confirm the code, colour argues without evidence.\n\nJoslyn and Savelli named a related failure the deterministic construal error [9]. Users sometimes fail to realise that a graphic depicts uncertainty at all [9]. They read the image as one definite quantity instead [9]. A single tall bar invites exactly that reading. It looks like rain arriving, not like a chance among similar days. Labels, ranges, and sentences can interrupt the deterministic reading. They remind the reader that the future on screen is still plural.\n\nAxis truncation is the most mechanical danger in the display. Yang and colleagues found that truncating bar graphs persistently misleads viewers [10]. Across five studies, 83.5 percent of participants showed a truncation effect [10]. Teaching viewers about truncation did not remove the effect [10]. Graph literacy did not predict the size of the effect [10]. Knowledge alone is therefore a weak defence. The baseline itself must be honest, or the label must dominate the height.\n\nCorrell, Bertini, and Franconeri asked whether truncation is threat or menace [11]. They found that subjective exaggeration persisted across visualisation designs [11]. Even explicit cues indicating truncation did not fully protect viewers [11]. Their advice was to consider the meaningful scale of the effect [11]. For rain chance, the meaningful scale runs from zero to one hundred percent. Cropping that scale to the day's maximum invents drama. A forty percent bar should not fill the chart like certainty.\n\nLong and Kay added a useful nuance to the truncation debate [12]. For comparing differences between bars, truncation had little effect on task performance [12]. For judging relative growth, non-monotonic truncation impaired performance badly [12]. Weekend planning is closer to the second kind of task. A family compares Saturday against Sunday and morning against afternoon. Relative judgement is exactly what the cropped axis distorts. The nuance therefore strengthens rather than weakens the audit rule. Bars that invite comparison need a shared, visible zero.\n\nEnglish wording completes the theoretical picture. Words such as showers, drizzle, downpour, and scattered carry amount and pattern information. A learner may translate rain correctly and still miss those distinctions. Percent labels cannot carry that vocabulary burden alone. A short sentence can pair the number with a familiar verb. Rain is likely after three teaches grammar and forecast together. The sentence also gives the reader a claim to accept or reject. That claim can be checked against the bars, hour by hour.\n\nGraph reading itself is a learned practice, not a reflex. Readers must coordinate axis, label, legend, and title in sequence. Skipping the axis title is a common shortcut under time pressure. Phone screens reward that shortcut with large coloured shapes. Small grey axis numbers lose the competition for attention. Designers who shrink the scale also shrink the reader's caution. The audit therefore treats typography as part of the message. A percent label printed on its bar cannot be skipped as easily.\n\nThe weekend setting also changes the decision structure. Weekday rain often meets fixed routines and umbrellas by the door. Weekend rain meets chosen pleasures that can move or cancel. Families compare Saturday morning with Sunday afternoon directly. They ask which slot is safer, not merely whether rain exists. Relative comparison is the heart of the task. That is precisely where cropped baselines do their damage [11][12]. A fair comparison needs one shared scale for both days."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a field study. Ninety-six weekend rain graph screens were invented for this article. No real app, user, forecast, or weekend was observed. Each invented screen shows hourly bars for Saturday and Sunday. Each screen uses English labels, as a Brazilian learner might meet abroad or online. The cases are teaching constructions built to expose design contrasts. Their counts are exact inside the construction and claim nothing about market frequency.\n\nThe sample was assembled by class rather than by random selection. Five classes cover the feature patterns that the literature flags as risky [1][10]. Class A is the complete display used as the audit benchmark. It has a zero baseline, a percent on every bar, and amounts in millimetres. It also carries one plain English sentence about timing. Class B keeps the zero baseline and percent labels. It removes the amount and the sentence, leaving number and height.\n\nClass C keeps percent labels but crops the axis. Its baseline starts above zero, and its top equals the highest value. A forty percent bar can therefore fill the whole chart height. Class D encodes rain amount in bar height instead of chance. Its percent appears once in a header or beside an icon. The axis title is missing, so height has no declared unit. Class E removes percent labels altogether. It relies on colour intensity and words such as showers or light rain.\n\nClass sizes were fixed before outcomes were assigned. Classes A, B, and C contain twenty cases each. Classes D and E contain eighteen cases each. The total is ninety-six invented screens. Fixing sizes first prevents quiet adjustment toward a desired result. Every percentage reported later can be checked against these denominators. Readers who dislike the construction can rebuild it with other sizes.\n\nCoding criteria were written as yes-or-no questions for each screen. Does the axis begin at zero percent or zero millimetres? Does every bar carry its own percent label? Is an expected amount shown in millimetres? Are hour labels printed under the bars? Does an axis title name the unit being plotted? Is colour backed by words or numbers? Does one plain sentence state the timing in English? Each criterion comes from a documented reading risk [3][2][9][11].\n\nOutcomes were coded in three mutually exclusive categories. Smooth planning means the invented reader states chance, timing, and amount correctly. Hesitation then repair means the reader first errs, then corrects using labels. Wrong planning means the reader keeps a false belief into the decision. A difficult outcome combines the last two categories. The distinction matters because repair is still a cost. A screen that needs rereading has already taxed attention and trust [3].\n\nThe procedure followed six steps in a fixed order. First, each screen was assigned to one class by its features. Second, the seven coding questions were answered for that screen. Third, an outcome was assigned from the class pattern and criteria. Fourth, class totals and outcome totals were summed independently. Fifth, rates were computed and rounded to one decimal place. Sixth, two arithmetic examples were worked by hand for checking. The protocol is deliberately simple enough for a classroom to repeat.\n\nInclusion rules kept the composite screens comparable. Every screen covers a weekend rather than a single storm hour. Every screen uses bars rather than lines, maps, or radar images. Every percent lies between ten and eighty, avoiding trivial certainty. Every amount lies between zero and eight millimetres per hour. Screens with severe weather warnings were excluded by design. Warnings raise safety duties that this reading audit does not judge. Screens in Portuguese were also excluded, since English wording is part of the object.\n\nAnalysis compares rates across classes and features. It does not estimate population effects or statistical significance. No confidence interval can rescue invented data, so none is offered. The analysis instead asks which feature removals coincide with difficulty. It also checks internal arithmetic in public view. Totals must match across tables, equations, and prose. Any mismatch would be an error in this article, not a finding.\n\nTwo worked examples support the class comparison. The first computes visible bar ratios under a cropped axis. The second contrasts a high chance of little rain with a lower chance of heavy rain. Expected amount is chance multiplied by amount if rain falls. That product is a planning aid, not a promise of water. It shows why percent alone cannot rank two weekend hours. Both examples use round numbers chosen for transparent checking.\n\nLimitations follow from the construction itself. Invented readers cannot surprise the author as real readers do. Real apps also update forecasts, animate radar, and personalise locations. None of that behaviour appears in the ninety-six still screens. The audit therefore ranks display patterns, not companies or products. Its value lies in the checklist and the arithmetic. Field testing with real learners remains a separate, necessary step.\n\nOutcome assignment followed written rules for each class pattern. A screen missing its amount could still allow smooth ranking by chance. It could not allow a correct statement about expected wetness. Such a case counted as hesitation when labels prompted repair. It counted as wrong planning when the reader equated chance with heaviness. A cropped axis counted as difficult whenever height overrode the label. Colour-only screens counted as difficult unless words fixed both chance and amount. These rules were applied uniformly across all ninety-six cases.\n\nA second pass checked every count against the tables. Class sizes were summed again from the class definitions. Difficult cases were summed again from the outcome categories. Feature counts were checked for impossible overlaps. Percent labels on every bar cannot exceed the classes that carry them. Zero baselines cannot exceed Classes A and B combined. Plain sentences appear only in Class A by construction. Each check passed before the results were written into prose.\n\nThe composite construction also fixed the English wording patterns. Sentences used likely, possible, and expected in ordinary positions. Labels used showers, light rain, and heavy rain as amount words. No screen used technical terms such as precipitation probability in its header. That phrase appears in this article, not on the invented screens. The distinction keeps the audit close to learner experience. Real apps speak in short words, and short words must carry the meaning."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is simple to state and easy to check. Forty-nine of the ninety-six invented screens allowed smooth planning. Twenty-seven produced hesitation followed by repair. Twenty produced wrong planning that survived into the decision. Difficult outcomes therefore total forty-seven cases. That is 49.0 percent of the composite set. Nearly half the screens taxed or misled their invented readers. The burden was not spread evenly across the five classes.\n\nClass A, the complete display, failed least often. Only two of its twenty cases were difficult, a rate of 10.0 percent. Its zero baseline kept bar height proportional to percent. Its amount in millimetres separated chance from wetness. Its plain sentence gave timing before the eye judged height. The two difficult cases involved the word scattered without explanation. Even a complete display can stumble on one unfamiliar English word. Vocabulary support remains part of honest design.\n\nClass B removed amount and sentence but kept honest scale. Six of twenty cases were difficult, a rate of 30.0 percent. Readers could rank hours by chance without axis distortion. They could not tell whether rain meant drizzle or a soaking. Several treated a sixty percent bar as a promise of heavy rain. That error matches the intensity reading documented in app users [3]. A correct percent still left the practical question unanswered. How wet will the afternoon feel if the rain arrives?\n\nClass C cropped the axis while keeping percent labels. Thirteen of twenty cases were difficult, a rate of 65.0 percent. The labels were correct, yet height argued louder than digits. Readers described the tallest bar as almost certain rain. Its label often read only forty or fifty percent. This pattern echoes the persistent truncation effect in experiments [10]. It also matches the finding that warning cues do not fully protect viewers [11]. Small print cannot defeat a tall blue rectangle.\n\nThe arithmetic behind Class C deserves slow attention. Suppose Saturday shows thirty percent and Sunday shows forty percent. The true ratio of chances is forty divided by thirty, about 1.33. Now crop the axis so it begins at twenty percent. Visible heights become ten units and twenty units. Their ratio is exactly 2.00, so Sunday looks twice as rainy. Nothing in the forecast changed during that transformation. Only the baseline moved, and the weekend plan moved with it.\n\nClass D encoded amount in height and hid percent in a header. Twelve of eighteen cases were difficult, a rate of 66.7 percent. Readers repeatedly read tall amount bars as high chance. A brief downpour bar looked like rain all afternoon. A low drizzle bar looked like safety, despite a high percent. The missing axis title removed the one clue that could help. This is the deterministic construal error in miniature [9]. Height was read as the event itself, not as one quantity among others.\n\nClass E relied on colour and words such as showers. Fourteen of eighteen cases were difficult, a rate of 77.8 percent. Darker blue was read as heavier, longer, and more certain at once. The word showers suggested brief rain to some readers. Others heard it as rain that starts and stops all day. Colour mappings are known to mislead without tested legends [8]. Here there was no legend, no percent, and no amount. The screen looked calm while saying almost nothing checkable.\n\nThe gap between best and worst classes is 67.8 percentage points. That gap comes from feature removal, not from forecast quality. Every class used similar percent and amount ranges. Only the display grammar changed across the composite screens. This is why the audit treats design as a reading issue. A learner cannot practise careful English on a careless scale. The screen must first deserve the attention it demands.\n\nChance and amount must be read together before ranking hours. Consider an eighty percent chance of 0.2 millimetres of rain. Its expected amount is 0.16 millimetres, barely wetting the ground. Consider instead a forty percent chance of six millimetres. Its expected amount is 2.4 millimetres, fifteen times larger. The second hour is less likely and far more consequential. A percent-only graph ranks the first hour as worse. A family with a picnic blanket may reasonably rank them oppositely.\n\nFeature counts across all ninety-six screens sharpen the prescription. Sixty screens label every bar with its percent. Only forty begin their axis at zero. Thirty-eight show an amount in millimetres. Twenty carry a plain English sentence about timing. Seventy-four print hour labels under the bars. Fifty-eight give the axis a title naming its unit. Forty-four back colour with words or numbers. The rarest helpful feature is the sentence, not the technology.\n\nThat ordering suggests a cheap repair sequence for designers. Restore the zero baseline before adding any animation. Put the percent on the bar it describes. Add millimetres beside the percent, in smaller type if needed. Write one sentence that a learner can read aloud. Keep colour, but make it repeat information rather than invent it. Each step answers a documented failure mode [1][3][10]. None requires a better forecast model or a larger screen.\n\nTeachers can run the same audit without any special software. Students photograph or sketch a weekend graph from an English app. They answer the seven coding questions in pairs. They then state a plan in one English sentence with a reason. A second pair checks whether percent, amount, and timing agree. Disagreement becomes vocabulary work, not embarrassment. Words such as likely, scattered, drizzle, and downpour enter through use. The BNCC aim of reading across semioses becomes visible on one screen.\n\nTwo counterarguments deserve a fair hearing. First, auto-scaling helps users see small differences between similar hours. Long and Kay show that truncation can leave difference tasks unharmed [12]. Weekend planning, however, is a relative judgement across days [12]. The cropped axis distorts exactly that comparison. Second, expert users may prefer dense displays without sentences. Grounds and Joslyn show that numeracy changes who benefits from probability [7]. A sentence costs experts one line and rescues many learners. Density is not the same as clarity.\n\nTrust is the final stake in these small design choices. Users judge apps by perceived accuracy and consistency over time [3]. A cropped bar manufactures a promise the forecast never made. When the dry afternoon arrives, the app looks wrong. Honest scale protects both the reader and the forecaster. It lets a forty percent chance remain forty percent. The weekend can then be planned with open eyes.\n\nThe class pattern also clarifies what a sentence actually does. It does not add new meteorological information to the screen. It selects the hour that matters and names it in words. It gives uncertainty a verb, usually likely or possible. It lets the reader rehearse the decision before touching the bars. In Class A, that rehearsal prevented most height-based errors. In Classes B and C, readers met height before meaning. Order of reading is a design variable, not a reader flaw.\n\nHour labels played a quieter supporting role in the composite set. Seventy-four screens printed the hour under each bar. Missing hour labels forced readers to count bars from the left. Counting errors shifted rain from afternoon to evening. A correct percent attached to the wrong hour still ruins a plan. Timing is part of the forecast, not metadata around it. The plain sentence protects timing by naming the critical hour. Hour labels protect it by anchoring every bar in place.\n\nAxis titles mattered most in Class D, where height meant amount. A title reading millimetres per hour would have changed the reading. Without it, readers imported the more familiar percent meaning. Familiarity is a strong prior on a small screen. Most users meet rain bars as chance displays first. An unlabelled amount bar therefore borrows the wrong interpretation. Naming the unit is a one-line defence against that borrowing. The audit counts it as a core feature for that reason.\n\nThe results also separate two kinds of repair cost. Hesitation followed by repair still ends in a sound plan. Its cost is time, attention, and a little lost confidence. Wrong planning ends in a cancelled picnic or a soaked field. Its cost is the weekend itself, plus trust in the app [3]. Designers often count only the second cost as failure. Teachers should count the first cost as well. A screen that exhausts learners will simply stop being read.\n\nA minimal honest screen can now be sketched in words. Saturday and Sunday share one axis from zero to one hundred percent. Each bar carries its percent inside or directly above it. Millimetres appear in smaller type beneath the percent. Hour labels sit under the bars in readable size. One sentence at the top names the riskiest period. Colour deepens only where percent and amount both rise. Nothing in that sketch needs animation, accounts, or payment. It needs restraint and respect for the reader.\n\nOne further pattern concerns the order of Saturday and Sunday bars. Readers compared the two days as rival options for the same plan. A taller Sunday bar pushed the picnic into Saturday automatically. That push was justified only when scale and labels agreed. Under cropping, a ten-point difference looked like a doubling. Families then surrendered the better day for no real reason. Fair scales protect not only accuracy but also choice. The weekend belongs to the family, not to the axis."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Tall bars and small percents should never tell different stories. This article audited weekend rain graphs in an English weather app. Its objective was to find which display features protect the reader. The method coded ninety-six invented composite screens with declared criteria. Axis baseline, percent label, amount, hour label, and sentence were checked. Outcomes separated smooth planning, hesitation with repair, and wrong planning.\n\nThe results give designers a clear order of repairs. Complete displays with zero baseline and plain sentence failed least often. Cropped axes and colour-only displays produced most difficult outcomes. Percent without amount left readers unable to judge wetness. Amount without percent invited readers to mistake height for chance. A forty percent bar must look like forty percent, not certainty. That single rule would repair the worst screens in the audit.\n\nFor English teaching, the weekend rain graph is a compact multimodal text. Students can read words, numbers, colour, and scale in one lesson. They can also write one honest sentence about Saturday afternoon. Such work joins language learning to everyday decision making. It respects the evidence that probability needs a reference class [1]. It also respects the evidence that truncation misleads persistently [10].\n\nThe contribution is a portable checklist rather than a verdict on any app. Zero baseline, labelled percent, stated amount, named unit, and plain sentence form its core. Colour may support those features but must not replace them. Future field work should test the checklist with real learners. Until then, the arithmetic already justifies the repair. Honest bars let small percents stay small, and weekends stay plannable.\n\nThe audit also leaves a warning for readers, not only designers. Before cancelling a plan, read the percent label aloud. Then ask what amount of rain that percent actually threatens. Then check whether the axis begins at zero. Those three questions take less than a minute. They convert a blue shape back into a forecast. They also practise English numbers, units, and hedging words together. A learner who asks them reads the app instead of obeying it.\n\nWeekend rain will remain uncertain no matter how honest the graph becomes. Forty percent chances will sometimes rain and sometimes stay dry. That is the nature of the quantity being shown [1][7]. Honesty does not remove uncertainty from the sky. It removes manufactured certainty from the screen. Families can then choose their risks with open eyes. That modest achievement is worth the small design discipline it requires.\n\nDesigners, teachers, and learners therefore share one small task. Keep the bar, the percent, and the sentence in agreement. When they agree, a weather app teaches reading while it forecasts. When they disagree, the tallest shape wins and the number loses. The checklist in this article exists to prevent that quiet defeat.\n\nA final word belongs to the learner holding the phone. The graph is not an order, and the percent is not a promise. Both are invitations to judge a weekend under uncertainty. Reading them well is a language skill and a life skill. It can be taught, practised, and checked in one lesson. That is reason enough to keep the bars honest."
+    }
+  ],
+  "slug": "english-weather-app-weekend-rain-graph-axis-bar-percent-audit",
+  "tables": [
+    {
+      "caption": "Graph class and difficult outcomes in ninety-six invented composite weekend rain screens",
+      "rows": [
+        [
+          "Graph class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Zero baseline, percent on each bar, amount and plain sentence",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Zero baseline and percent labels, amount and sentence missing",
+          "20",
+          "20.8%",
+          "6"
+        ],
+        [
+          "C Cropped axis above zero, percent labels present",
+          "20",
+          "20.8%",
+          "13"
+        ],
+        [
+          "D Amount bars, percent only in header, axis title missing",
+          "18",
+          "18.8%",
+          "12"
+        ],
+        [
+          "E Colour intensity and rain words only, no percent",
+          "18",
+          "18.8%",
+          "14"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "47"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and graph features in ninety-six invented composite weekend rain screens",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth planning",
+          "49",
+          "51.0%"
+        ],
+        [
+          "Hesitation then repair",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Wrong planning",
+          "20",
+          "20.8%"
+        ],
+        [
+          "Zero baseline axis",
+          "40",
+          "41.7%"
+        ],
+        [
+          "Percent label on each bar",
+          "60",
+          "62.5%"
+        ],
+        [
+          "Amount shown in millimetres",
+          "38",
+          "39.6%"
+        ],
+        [
+          "Plain English sentence about timing",
+          "20",
+          "20.8%"
+        ],
+        [
+          "Axis title naming the unit",
+          "58",
+          "60.4%"
+        ],
+        [
+          "Hour labels under bars",
+          "74",
+          "77.1%"
+        ],
+        [
+          "Colour backed by words or numbers",
+          "44",
+          "45.8%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Tall Bars, Small Percents: Reading Weekend Rain Graphs in an English Weather App"
+}
