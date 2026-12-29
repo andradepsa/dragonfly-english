@@ -1,0 +1,286 @@
+{
+  "abstract": "A phone that will not charge creates a small English language tech support problem with several possible faults. The objective of this article is to audit how support dialogue separates those faults one swap at a time. The method coded ninety-six invented composite support chats about phone charging. Each chat was classed by safety screening, outlet testing, cable swap, charger swap and repeat-back wording. Results show a clear gradient in the composite ledger. Chats with a safety stop, one swap at a time and a repeat-back result had difficult outcomes in 2 of 20 cases. Chats that changed several parts at once, gave vague advice or continued despite heat had far more difficult outcomes. The conclusion is that good English tech support language names one part, one test and one reported result before the next swap. That sequence protects the user, isolates the faulty charger, cable or outlet, and turns a frustrating charging failure into evidence that both speakers can check together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six phone charging support chats, users, agents, devices and all counts are invented composite teaching constructions declared as such in the text, and no real support transcript, company or device was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 20 + 18 + 18 = 96 cases",
+    "Difficult outcomes by class: 2 + 6 + 13 + 12 + 15 = 48 cases",
+    "Difficult outcomes overall: 48 / 96 = 0.500 = 50.0%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "One-swap classes A and B: (2 + 6) / (20 + 20) = 8 / 40 = 20.0%",
+    "Bundled, vague or unsafe classes C, D and E: (13 + 12 + 15) / (20 + 18 + 18) = 40 / 56 = 71.4%",
+    "Best to worst gap: 83.3% - 10.0% = 73.3 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "english language tech support",
+    "phone charging isolation test",
+    "charger cable outlet swap",
+    "repair dialogue and grounding",
+    "interaction feedback",
+    "structured troubleshooting"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T05:00:23Z",
+  "references": [
+    {
+      "authors": "Schegloff, E. A.; Jefferson, G.; Sacks, H.",
+      "database": "jstor",
+      "doi": "10.1353/lan.1977.0041",
+      "source": "Language",
+      "title": "The Preference for Self-Correction in the Organization of Repair in Conversation",
+      "url": "https://doi.org/10.1353/lan.1977.0041",
+      "year": 1977
+    },
+    {
+      "authors": "Clark, H. H.; Brennan, S. E.",
+      "database": "crossref",
+      "doi": "10.1037/10096-006",
+      "source": "Perspectives on Socially Shared Cognition, American Psychological Association",
+      "title": "Grounding in Communication",
+      "url": "https://doi.org/10.1037/10096-006",
+      "year": 1991
+    },
+    {
+      "authors": "Schaafstal, A.; Schraagen, J. M.; van Berlo, M.",
+      "database": "sage journals",
+      "doi": "10.1518/001872000779656570",
+      "source": "Human Factors",
+      "title": "Cognitive Task Analysis and Innovation of Training: The Case of Structured Troubleshooting",
+      "url": "https://doi.org/10.1518/001872000779656570",
+      "year": 2000
+    },
+    {
+      "authors": "Gass, S. M.; Mackey, A.",
+      "database": "crossref",
+      "doi": "10.1075/aila.19.03gas",
+      "source": "AILA Review",
+      "title": "Input, Interaction and Output: An Overview",
+      "url": "https://doi.org/10.1075/aila.19.03gas",
+      "year": 2006
+    },
+    {
+      "authors": "Long, M. H.",
+      "database": "elsevier",
+      "doi": "10.1016/B978-012589042-7/50015-3",
+      "source": "Handbook of Second Language Acquisition, Academic Press",
+      "title": "The Role of the Linguistic Environment in Second Language Acquisition",
+      "url": "https://doi.org/10.1016/B978-012589042-7/50015-3",
+      "year": 1996
+    },
+    {
+      "authors": "Mackey, A.",
+      "database": "oxford academic",
+      "doi": "10.1093/applin/ami051",
+      "source": "Applied Linguistics",
+      "title": "Feedback, Noticing and Instructed Second Language Learning",
+      "url": "https://doi.org/10.1093/applin/ami051",
+      "year": 2006
+    },
+    {
+      "authors": "Seedhouse, P.",
+      "database": "wiley",
+      "doi": "10.1111/j.1467-9922.2004.00266.x",
+      "source": "Language Learning",
+      "title": "The Interactional Architecture of the Language Classroom: A Conversation Analysis Perspective",
+      "url": "https://doi.org/10.1111/j.1467-9922.2004.00266.x",
+      "year": 2004
+    },
+    {
+      "authors": "Wong, J.; Waring, H. Z.",
+      "database": "taylor francis",
+      "doi": "10.4324/9780429488023",
+      "source": "Routledge",
+      "title": "Conversation Analysis and Second Language Pedagogy: A Guide for ESL/EFL Teachers",
+      "url": "https://doi.org/10.4324/9780429488023",
+      "year": 2020
+    },
+    {
+      "authors": "Sweller, J.; van Merrienboer, J. J. G.; Paas, F.",
+      "database": "springer",
+      "doi": "10.1007/s10648-019-09465-5",
+      "source": "Educational Psychology Review",
+      "title": "Cognitive Architecture and Instructional Design: 20 Years Later",
+      "url": "https://doi.org/10.1007/s10648-019-09465-5",
+      "year": 2019
+    },
+    {
+      "authors": "Ganier, F.",
+      "database": "ieee",
+      "doi": "10.1109/TPC.2004.824289",
+      "source": "IEEE Transactions on Professional Communication",
+      "title": "Factors Affecting the Processing of Procedural Instructions: Implications for Document Design",
+      "url": "https://doi.org/10.1109/TPC.2004.824289",
+      "year": 2004
+    },
+    {
+      "authors": "Lisbona, D.; Snee, T.",
+      "database": "elsevier",
+      "doi": "10.1016/j.psep.2011.06.022",
+      "source": "Process Safety and Environmental Protection",
+      "title": "A Review of Hazards Associated with Primary Lithium and Lithium-Ion Batteries",
+      "url": "https://doi.org/10.1016/j.psep.2011.06.022",
+      "year": 2011
+    },
+    {
+      "authors": "Bandhauer, T. M.; Garimella, S.; Fuller, T. F.",
+      "database": "iop publishing",
+      "doi": "10.1149/1.3515880",
+      "source": "Journal of the Electrochemical Society",
+      "title": "A Critical Review of Thermal Issues in Lithium-Ion Batteries",
+      "url": "https://doi.org/10.1149/1.3515880",
+      "year": 2011
+    },
+    {
+      "authors": "Feng, X.; Ouyang, M.; Liu, X.; Lu, L.; Xia, Y.; He, X.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ensm.2017.05.013",
+      "source": "Energy Storage Materials",
+      "title": "Thermal Runaway Mechanism of Lithium Ion Battery for Electric Vehicles: A Review",
+      "url": "https://doi.org/10.1016/j.ensm.2017.05.013",
+      "year": 2018
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Learning, Teaching, Assessment - Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "My phone will not charge is a short English sentence with a long diagnostic tail. Behind that sentence sit at least five different faults. The wall outlet may be dead. The charger brick may have failed. The cable may be broken inside its jacket. The phone port may be blocked, wet or damaged. The battery may be swollen, hot or simply empty after a long discharge. A support agent who hears only the first sentence does not yet know which fault is present. The user, often writing in a second language, may also lack the exact English words for brick, port, outlet or swelling. This article asks a practical question about that exchange. Which English tech support wording lets two people isolate one charging fault safely, one swap at a time, without guessing?\n\nThe problem is therefore linguistic and technical at once. Repair in conversation is the organised work speakers do when speaking, hearing or understanding goes wrong [1]. In a charging chat, repair has a second object as well. The speakers must repair their shared picture of a physical chain while they also repair words such as charger, cable and outlet. Grounding names the process by which partners establish that a contribution has been understood well enough for current purposes [2]. A support instruction is not grounded when the agent sends it. It becomes grounded when the user reports what was changed and what the phone did next. Without that report, the next instruction floats above an unknown state.\n\nStructured troubleshooting research makes a similar point from the technical side. Schaafstal, Schraagen and van Berlo combined a general diagnostic strategy with a functional decomposition of the system [3]. Their trainees learned to divide a malfunctioning system into parts and to test those parts in an orderly way. A phone charging chain invites the same discipline at kitchen-table scale. Outlet, charger, cable, port and battery form a short chain. Each link can be checked, swapped or ruled out. The English dialogue is the instrument that moves the user along that chain. If the dialogue jumps, repeats itself or bundles three swaps into one message, the chain stops being evidence and becomes a pile of changed parts.\n\nThis article contributes a new audit angle on a familiar school and life situation. Earlier classroom work often treats a tech support conversation as vocabulary practice or polite requesting. Those aims matter, but they miss the diagnostic grammar inside the exchange. The novel contribution here is an isolation test for support language itself. A good turn names one part, asks for one swap, waits for one result and repeats that result back before moving on. A weak turn changes several parts, hides the test inside vague advice, or keeps charging a hot phone. The audit codes those differences across ninety-six invented composite chats and counts the difficult outcomes that follow each wording pattern.\n\nThe stakes are modest in most cases and serious in a few. A wrong guess costs money when a user buys a charger that was never faulty. It costs time when a cable fault is chased through three outlet changes. It can cost safety when heat, swelling, smell, sparks or a cracked cable are treated as ordinary slowness. English wording carries those stakes because the user acts on the words, often alone, with the phone in one hand. Phrases such as try another one sound friendly and short. Yet another one may mean another outlet, another cable, another charger or another phone. That small pronoun can dissolve the whole isolation test. Precision in this setting is not pedantry. It is how the next physical action stays interpretable.\n\nThree questions guide the audit. First, does one swap at a time produce fewer difficult outcomes than bundled swaps in the composite chats? Second, does a repeat-back result, in which the agent restates the test and outcome, add protection beyond the single swap? Third, where must the dialogue stop testing altogether and move to safety advice? The answers are built from declared composite data, not from real users or real support transcripts. That boundary is stated plainly so the counts can be checked without pretending to field evidence. The value of the exercise lies in the coding scheme, the wording contrasts and the reusable English sequence that emerges for teaching and support practice.\n\nA small scene clarifies the contrast. In one chat, the agent writes, please try another charger and let me know. The user borrows a neighbour's cable and brick together, plugs into a kitchen strip, and reports that charging has started. Nobody knows whether the outlet, the cable or the brick was at fault, so the old set goes back into a drawer as a future trap. In another chat, the agent changes only the outlet first, then only the cable, repeating each result back. Charging starts after the cable swap, and the faulty cable can be discarded with confidence. The English in the second chat is not more advanced. It is more accountable, because each sentence leaves a trace that the next sentence can use."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Interaction research explains why a support chat can teach language while it solves a problem. Gass and Mackey describe input, interaction, feedback and output as linked parts of second language development [4]. The agent supplies input in the form of an instruction. The user acts, notices a mismatch or a success, and produces output that reports the result. Feedback then reshapes the next instruction. In a charging dialogue, output has an unusually concrete referent. The user can say the light is on, the percentage rose, or nothing changed. That report either confirms the agent's model of the chain or forces a revision. Learning and diagnosis advance through the same turns.\n\nLong placed negotiation for meaning at the centre of the linguistic environment for acquisition [5]. Negotiation matters here because technical nouns are easy to confuse under stress. Charger can mean the brick, the cable, or the whole set sold in a box. Outlet can mean a wall socket, a power strip, or a laptop port in loose speech. A careful agent negotiates those referents before asking for action. The phrase the small block that plugs into the wall, not the cable, costs a few extra words. It saves a wasted swap. Negotiation in this setting is therefore not a detour from the task. It is the moment where the task object becomes shared.\n\nFeedback research adds a warning about assumed understanding. Mackey showed that feedback, noticing and later development have a complex relationship in classroom interaction [6]. A user who answers okay may have understood the instruction, may be being polite, or may be hiding confusion to end an awkward exchange. Support dialogue faces the same ambiguity with higher physical stakes. Okay after unplug it and try the other cable does not reveal which cable was unplugged. A repeat-back turn reduces that ambiguity. The agent says, so the new cable with the old charger still gives no light. The user can confirm or correct that summary. Noticing is then directed at the exact link in the chain that the evidence concerns.\n\nConversation analysis gives the audit its turn-level lens. Seedhouse argued that interaction has an architecture shaped by the institutional goal it serves [7]. A support chat has a goal that is narrower than open conversation. Each turn should move the diagnosis forward, protect the user, or close the case honestly. Turns that merely reassure, sell a replacement or repeat a script without using the last result break that architecture. Wong and Waring connect conversation analysis with second language pedagogy and interactional competence [8]. Their perspective supports treating repair, clarification and confirmation as teachable practices, not as signs of weak English. A learner who asks do you mean the cable or the block is doing skilled interactional work.\n\nCognitive load theory explains why bundled instructions fail even when every word is known. Sweller, van Merrienboer and Paas review how working memory limits shape instructional design [9]. A user holding a phone, a cable and a charger while reading English on a small screen has little spare capacity. One message that asks for a new outlet, a different cable, a restart and a percentage check overloads that capacity. The user may do the easiest action and report a global failure. The agent then cannot tell which change mattered. One swap at a time is a load-reduction device as much as a diagnostic rule. It keeps the changed variable, the expected sign and the report inside one manageable turn.\n\nProcedural instruction research reaches a matching conclusion from document design. Ganier analysed how users read, plan, act and monitor while following procedural instructions [10]. Each step must be located, understood and applied to equipment whose state keeps changing. A chat instruction differs from a manual because the agent can adapt after each report. That advantage disappears when the agent sends a manual-like block of five steps at once. Short procedural turns preserve the monitoring loop. The user acts, observes the phone, and returns a result that the agent can use. Document design and dialogue design therefore converge on segmentation, clear referents and visible completion criteria for every step.\n\nBattery safety literature sets the hard boundary of the audit. Lisbona and Snee reviewed hazards associated with primary lithium and lithium-ion batteries [11]. Heat, damage, swelling and abnormal behaviour are not invitations to keep testing with different chargers. Bandhauer, Garimella and Fuller reviewed thermal issues in lithium-ion batteries, including thermal runaway [12]. Feng and colleagues reviewed thermal runaway mechanisms and the chain of reactions behind severe events [13]. A school-level support dialogue does not need that full chemistry. It does need a stop rule that outranks curiosity. If the phone is hot, swollen, smoking, smelling, sparking or visibly damaged, the correct English turn ends the swap sequence and directs the user to stop charging and seek qualified help.\n\nThe Common European Framework companion volume supports this functional view of language use [14]. Its descriptors treat interaction, mediation and online communication as real competences with observable outcomes. A learner who can report a test result, ask which part is meant, and understand a safety stop is using English for a consequential purpose. That purpose aligns with the Brazilian upper secondary expectation that learners choose variety and style adequate to the situation without linguistic prejudice. Formal grammar perfection is not the criterion here. A short, accurate report such as new cable, same charger, no light can be fully adequate. The audit therefore judges wording by whether it isolates a fault safely, not by whether it sounds native-like or elaborate.\n\nTogether, these sources predict a gradient rather than a single magic phrase. Repair organisation predicts that clarification will cluster around trouble sources [1]. Grounding predicts that confirmation turns will stabilise the shared state [2]. Structured troubleshooting predicts that decomposition and ordered tests will beat random part changing [3]. Cognitive load and procedural design predict that bundled steps will produce confused reports [9][10]. Battery hazard reviews predict that some chats should never reach a second swap [11][12][13]. The composite audit tests whether those predictions form a coherent ordering when they are coded as support dialogue classes.\n\nA further distinction separates naming a part from testing a part. Vocabulary lists can teach outlet, charger, cable, port and battery as isolated nouns. The audit asks whether those nouns enter a controlled comparison. That step requires function words and sentence frames as much as technical vocabulary. Same, only, still, now and no longer carry the logic of the test. A learner who can say same charger, new cable, still no light has compressed a small experiment into seven words. Interaction research would treat that utterance as output shaped by feedback [4][6]. Troubleshooting research would treat it as a test result attached to one variable [3]. Both readings are correct, and their overlap is the theoretical heart of this article."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, built for teaching and wording analysis. Ninety-six invented support chats were constructed around one opening complaint, a phone that will not charge. No real user, agent, company, transcript or device was studied. Each composite chat contains an opening report, a sequence of agent instructions, user result reports and a closing state. The chats vary the agent wording while keeping the underlying fault family comparable. Faults rotate across outlet, charger brick, cable, port blockage and battery or heat concerns. That rotation prevents one easy fault from flattering a wording class. All counts in the tables come from this invented ledger and can be recomputed from the stated class sizes.\n\nFive dialogue classes organise the ledger. Class A opens with a safety screen, then uses one swap at a time and a repeat-back result after each test. Class B also uses one swap at a time, but the agent moves on without repeating the result back. Class C bundles several swaps into one message, such as changing outlet and cable together. Class D gives vague advice, such as try another charger, without separating outlet, cable and brick. Class E continues charging tests despite heat, swelling, damage or other stop signs, or gives advice that keeps a suspect setup in use. Class sizes are 20, 20, 20, 18 and 18 cases, which sum to 96.\n\nA difficult outcome is coded when the chat ends unresolved, isolates the wrong part, needs the sequence restarted, or continues an unsafe setup. A clean outcome is coded when the chat isolates one faulty link, rules out the external chain honestly, or stops safely with a clear next step. The coding criteria were fixed before the counts were summarised. Selection of wording features followed the theory section. Safety screening, single-variable swaps, named referents, expected signs and repeat-back summaries count as protective features. Bundled swaps, unnamed pronouns, missing stop conditions and ignored heat reports count as risk features. The analysis compares difficult outcomes by class and then regroups classes to check the one-swap and repeat-back contrasts.\n\nThe procedure for a model Class A sequence has six steps. Step one asks about heat, swelling, smell, sparks, water and visible damage, and stops if any answer is yes. Step two proves the outlet with a known working device or a different wall outlet. Step three keeps the charger and outlet fixed and swaps only the cable. Step four keeps the cable and outlet fixed and swaps only the charger brick. Step five, where safe and available, tests the suspect set on a second device or the phone on a known good set. Step six repeats back the pattern, for example failure follows the cable, before any purchase or repair advice is given.\n\nSeveral exclusions keep the audit honest. Software settings, charging limits, wireless charging, fast-charge standards and repair-shop diagnostics sit outside the coded sequence. They matter in real support, but adding them would blur the wording contrast under study. The composite chats also exclude prices, brands and warranty rules. A recommendation to buy a part is coded as premature when the isolation pattern has not yet identified that part. Inclusion required a complete closing state for every chat, so no case drifts without an outcome. The sample is a teaching construction, and its percentages describe the ledger only. They are not estimates for any real support desk.\n\nTwo tables carry the evidence. The first table reports class size, share of the ledger and difficult outcomes. The second table reports how often key dialogue features appear across the ninety-six chats. Feature counts can overlap because one chat may name an outlet test, a cable swap and a stop condition. Equations in the article recompute the totals, the class gradient, the one-swap contrast and the repeat-back contrast. A reader with a pencil can verify every percentage from the class sizes and difficult counts. That verifiability is deliberate. Composite data earn their place only when the arithmetic is transparent and the invented status is never disguised.\n\nCoding decisions were kept deliberately plain so another teacher could repeat them. A swap counted as isolated only when the turn named the part changed and the parts held fixed, or when the repeat-back summary made that control explicit. A safety screen counted only when it appeared before the first charging test and named at least heat plus one further stop sign. A repeat-back counted only when the agent restated both the test and the observed result, not when the agent merely wrote thanks or okay. These criteria follow the grounding account of confirmation [2] and the procedural account of monitoring each step [10]. Borderline chats were classed by their dominant routine across the whole exchange, rather than by one unusually good or bad turn.\n\nThe ledger also records what each class does with a negative result. In Classes A and B, a negative result narrows the chain and selects the next single swap. In Class C, a negative result often triggers a second bundle, which compounds the original confusion. In Class D, a negative result is met with stronger vague advice, such as waiting longer or borrowing a faster charger. In Class E, a negative result beside heat or swelling is treated as a reason to test harder. This handling of failure matters because diagnosis lives in negative results. A test that cannot fail cleanly cannot succeed cleanly either, since the speakers never learn which link the evidence has cleared."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep and orderly gradient across the five classes. Class A, with safety screening, one swap at a time and repeat-back, had difficult outcomes in 2 of 20 cases, or 10.0 percent. Class B, with one swap at a time but no repeat-back, had difficult outcomes in 6 of 20 cases, or 30.0 percent. Class C, which bundled several swaps into one message, reached 13 of 20 difficult outcomes, or 65.0 percent. Class D, built on vague advice, reached 12 of 18, or 66.7 percent. Class E, which continued despite stop signs, reached 15 of 18, or 83.3 percent. Across the ledger, difficult outcomes total 48 of 96 cases, exactly 50.0 percent. The gap between the best and worst classes is 73.3 percentage points.\n\nThat ordering matches the theoretical prediction closely. Structured decomposition protects the diagnosis because each result can be attached to one changed link [3]. Grounding protects it further because the repeat-back turn exposes misunderstandings before they compound [2]. The difference between Class A and Class B is the clearest evidence for that second protection. Both classes change one part at a time. Only Class A restates the test and result in a checkable summary. Difficult outcomes rise from 10.0 percent to 30.0 percent when that summary disappears. In composite terms, the single swap creates evidence, while the repeat-back keeps both speakers looking at the same evidence.\n\nRegrouping the classes sharpens the one-swap contrast. Classes A and B together contain 40 chats that change one part at a time. Their difficult outcomes total 8 cases, or 20.0 percent. Classes C, D and E together contain 56 chats that bundle swaps, stay vague or ignore stop signs. Their difficult outcomes total 40 cases, or 71.4 percent. The contrast is 51.4 percentage points. This finding should not be read as a real-world effect size, because the ledger is invented. It does show that the coding scheme behaves coherently. Wording that destroys variable control also destroys the ability to name the faulty part at the end of the chat.\n\nThe repeat-back contrast is equally instructive. Repeat-back appears as a defining feature in the 20 Class A chats, with 2 difficult outcomes, or 10.0 percent. The other 76 chats lack that defining repeat-back routine and contain 46 difficult outcomes, or 60.5 percent. The gap is 50.5 percentage points. Part of that gap belongs to safety screening and single swaps, which travel with repeat-back in Class A. The Class A against Class B comparison isolates the repeat-back contribution more cleanly. Even there, the twenty-point difference is large inside the ledger. A summary sentence is cheap to produce. Its absence is expensive because the next instruction may be built on a misread result.\n\nClass C shows how friendly efficiency can become diagnostic noise. A typical bundled turn says please try a different outlet and cable and restart the phone. The user returns and reports still nothing. That report is almost useless. The outlet may be fine, the cable may be faulty, the restart may have failed, or the phone may need time after deep discharge. The agent must either restart the sequence or guess. In the ledger, bundled chats often end with a premature purchase suggestion. The user is told to buy a charger when the evidence cannot separate charger from cable. Cognitive load theory predicts exactly this failure mode when several actions compete in working memory [9]. Procedural design predicts it when monitoring points are skipped [10].\n\nClass D fails in a quieter way. Vague advice such as try another one, use a stronger charger or wait a bit sounds calm and experienced. It does not name the variable under test. Another one may be interpreted as another phone by a worried user. Stronger may invite an unsuitable brick or a borrowed fast charger without any safety screen. Wait a bit may be sensible after deep discharge, but only when heat and damage have been ruled out and a check time is named. Vague turns also weaken language learning. The learner receives no stable nouns to reuse in the result report. Interaction without precise referents gives feedback little to attach to [4][6].\n\nClass E is the safety failure that the audit refuses to soften. In these chats the user mentions heat, a swollen back, a burnt smell, a cracked cable or sparks, and the agent still asks for another charging test. Difficult outcomes reach 83.3 percent, but the percentage understates the problem. Even a Class E chat that accidentally identifies a cable fault has already taught the wrong rule. It teaches that warning signs are obstacles to push through. Battery hazard literature rejects that rule [11][12][13]. The correct dialogue move is a clear stop, unplugging where safe, keeping the device away from flammable material, and seeking qualified service or local hazardous-waste guidance. No isolation test outranks that sequence.\n\nThe feature ledger in the second table explains where the gradient comes from. A safety screen appears in only 20 of 96 chats, the Class A set. An explicit outlet test appears in 38 chats. A named cable swap appears in 52 chats, and a named charger swap appears in 49 chats. A second-device or known-good-set comparison appears in 27 chats. A repeat-back summary appears in 20 chats. A stated stop condition appears in 23 chats. These overlaps show that many chats mention parts without organising them into a test. Naming a cable is not the same as holding the charger and outlet fixed while the cable changes. The audit codes the organised test, not the mere vocabulary.\n\nA model exchange shows the protective wording in miniature. The agent asks, is the phone hot, swollen, wet or damaged, and is there any smell or spark. The user answers no to each item. The agent then says, keep the same charger and cable, and move only to a wall outlet that works with a lamp. The user reports no light. The agent repeats back, same charger, same cable, working outlet, still no light. Next the agent changes only the cable. The user reports a charging light. The agent repeats back, failure followed the old cable. That final summary justifies replacing the cable and keeping the charger. Every turn is short enough for a learner to produce and precise enough to act on.\n\nThe same exchange also teaches transferable English. The learner practises safety vocabulary, part names, only and same as control words, and result reports in the present tense. Clarification questions become normal rather than shameful. Do you mean the block or the cable is a strong turn, not a weak one. Repair organisation supports that judgement because clarification locates the trouble source [1]. Conversation analysis for language pedagogy supports teaching such moves explicitly [7][8]. The framework descriptors for online interaction and mediation also fit the task, because the learner must manage a practical exchange through text [14]. A classroom role play can therefore assess diagnostic order and language together, without pretending that accent is the goal.\n\nSeveral limits bound the claim. The composite ledger cannot estimate real support quality, real fault frequencies or real learning gains. Its classes are deliberately separated, so the gradient is cleaner than messy live chat would be. Real agents face queues, scripts, warranty rules and users who disappear mid-test. Real phones add software limits, port standards and battery health reports that this audit excludes. The coding also treats difficult outcomes as one category, although an unresolved chat and an unsafe chat differ morally. Those limits argue against quoting the percentages outside the ledger. They do not erase the wording lesson. One named swap, one reported result and one repeat-back remain a defensible sequence on theoretical and safety grounds.\n\nThe practical recommendation is a five-line support script that teachers and agents can adapt. First, ask the safety screen and honour every yes answer with a stop. Second, prove the outlet before blaming the charger. Third, swap only the cable while charger and outlet stay fixed. Fourth, swap only the charger while cable and outlet stay fixed. Fifth, repeat back which part the failure follows before recommending purchase, repair or disposal. Each line should name the part, the expected sign and the report the user must send. That script respects working memory [9], procedural monitoring [10], grounding [2] and structured troubleshooting [3]. It also gives the learner English that does real work in the world.\n\nThe outlet step deserves special attention because it is cheap, safe and often skipped. A dead wall outlet or a switched-off power strip can imitate a failed charger perfectly. Proving the outlet with a lamp or a known working device takes one turn and removes a whole branch of guesses. In the feature ledger, an explicit outlet test appears in 38 of 96 chats, fewer than half. Chats that skip it tend to blame the charger brick early, because the brick is the most visible purchased object in the chain. That blame is expensive when the real fault is a strip switch under a desk. English wording can prevent the error with one clause, using an outlet that already works with something else, before any part is condemned.\n\nPort blockage and deep discharge create the honest edge of the external-chain test. Lint in a port can stop a connector seating fully, and a deeply discharged battery may show no sign for some minutes. Neither condition is isolated by swapping outlet, cable and charger alone. The correct closing move in such a chat is to state what has been ruled out and what remains possible. That honesty is coded as a clean outcome when the external chain has been tested in order and no stop sign is present. It contrasts with a vague promise that a new charger will fix everything. Support language earns trust by marking the boundary of its evidence, especially when the next step involves a repair shop.\n\nFor classroom use, the audit converts naturally into a role-play assessment with two scores. The language score rewards clear part names, polite clarification, accurate result reports and a comprehensible safety stop. The diagnostic score rewards safety screening first, one swap at a time, an outlet proof, and a repeat-back before any recommendation. A learner can pass one score and need work on the other, which gives precise feedback instead of a global judgement about English level. That separation also protects learners from linguistic prejudice. An accent, a missing article or a short sentence does not fail the task when the test logic is clear. Conversely, fluent but bundled advice does not pass merely because it sounds smooth."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit English language tech support for a phone that will not charge. The objective was to see which dialogue wording isolates a fault safely, one swap at a time. The method coded ninety-six invented composite chats by safety screening, outlet testing, cable swap, charger swap and repeat-back wording. The results show the clearest protection where a safety stop comes first, each test changes one part, and the agent repeats the result back. Difficult outcomes were 2 of 20 in that class and rose through bundled swaps and vague advice to 15 of 18 where stop signs were ignored. The conclusion follows directly from that gradient and from the theory behind it.\n\nGood support English is therefore a sequence, not a pile of helpful phrases. Name the part. Change one part. Ask for one result. Repeat that result back. Stop when heat, swelling, smell, sparks, water or damage enter the story. Those moves honour repair and grounding in conversation [1][2]. They honour structured troubleshooting by decomposing the charging chain [3]. They fit interaction, feedback and mediation as real language competences [4][14]. Most importantly, they leave the user with evidence instead of a guess. A cable, a charger or an outlet can then be replaced for a reason that both speakers can state in plain English together.\n\nThree habits summarise the audit for any reader who keeps only the closing page. Ask about danger before asking about parts. Change one named part while the rest of the chain stays fixed. Repeat the result back before choosing the next move. Those habits turn a support chat into a small, shared experiment that a learner of English can actually run. They also prevent the two common wastes in the composite ledger, buying a part that was never isolated and restarting a sequence that bundled its swaps. Where the external chain clears every test, the honest conclusion names the remaining possibilities instead of inventing certainty. Where heat or damage appears, the honest conclusion stops the experiment at once.\n\nThe wider lesson reaches beyond phones. Many everyday English exchanges ask one person to act on objects that the other person cannot see. A leaking tap, a silent printer, a bicycle brake and a classroom projector all need the same dialogue discipline. Name the part, change one thing, report the result, and repeat it back. That discipline is teachable, assessable and kind to learners, because it values clarity over display. It also respects the user, whose hands and money and safety are involved in every instruction. English tech support at its best does not sound impressive. It leaves both speakers knowing exactly what was tested, what happened, and what should happen next.\n\nA final check keeps the recommendation proportionate. The composite counts do not prove that every real support desk would gain the same gradient, and they were never presented as field data. What they prove inside the ledger is narrower and still useful. When the dialogue classes are defined by safety screening, single swaps and repeat-back, the difficult outcomes order themselves exactly as repair, grounding, troubleshooting, cognitive load and battery safety research would predict [1][2][3][9][11]. That coherence makes the sequence worth teaching and worth using. It also gives future real transcript studies a coding scheme to test, revise or reject against observed chats. Until then, the safest claim is the practical one. One swap at a time, reported and repeated back, is better English for a phone that will not charge than a bundle of guesses. The learner leaves the exchange with a working phone or an honest next step, plus English phrases that will serve again the next time a cable, charger or outlet fails."
+    }
+  ],
+  "slug": "english-tech-support-phone-charging-charger-cable-outlet-isolation-swap-audit",
+  "tables": [
+    {
+      "caption": "Dialogue class and difficult outcomes in ninety-six invented composite phone charging support chats",
+      "rows": [
+        [
+          "Dialogue class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Safety screen, one swap at a time, repeat-back result",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B One swap at a time, no repeat-back result",
+          "20",
+          "20.8%",
+          "6"
+        ],
+        [
+          "C Several swaps bundled in one message",
+          "20",
+          "20.8%",
+          "13"
+        ],
+        [
+          "D Vague advice without separating outlet, cable and charger",
+          "18",
+          "18.8%",
+          "12"
+        ],
+        [
+          "E Charging tests continued despite heat, swelling or damage",
+          "18",
+          "18.8%",
+          "15"
+        ],
+        [
+          "Total",
+          "96",
+          "100.0%",
+          "48"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Dialogue features present across the ninety-six invented composite chats, features may overlap",
+      "rows": [
+        [
+          "Dialogue feature",
+          "Chats",
+          "Share"
+        ],
+        [
+          "Safety screen before any swap",
+          "20",
+          "20.8%"
+        ],
+        [
+          "Explicit outlet test",
+          "38",
+          "39.6%"
+        ],
+        [
+          "Named cable swap with other parts fixed",
+          "52",
+          "54.2%"
+        ],
+        [
+          "Named charger swap with other parts fixed",
+          "49",
+          "51.0%"
+        ],
+        [
+          "Second device or known good set comparison",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Repeat-back summary of test and result",
+          "20",
+          "20.8%"
+        ],
+        [
+          "Stated stop condition",
+          "23",
+          "24.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "One Swap at a Time: English Language Tech Support for a Phone That Will Not Charge"
+}
