@@ -1,0 +1,273 @@
+{
+  "abstract": "Ordering food in English in a busy London restaurant does not end when the plates are cleared. The objective of this article is to audit the final English encounter around the bill. It asks how itemisation, a service charge percentage, a money amount and the word optional shape understanding. The method is a theoretical audit of one hundred and twenty invented composite bills. Each bill was coded by presentation class, outcome, repair move and money arithmetic. The results show a steep gradient across the five classes in this declared construction. Bills naming items, subtotal, percentage, money amount and optionality produced difficult outcomes in two of twenty-four cases. Total-only bills produced difficult outcomes in fourteen of twenty-four cases. Percentage-only lines invited double tipping, wrong splits and embarrassed removal requests. The conclusion is that bill English should be taught as a checkable sequence, not as vocabulary alone. Learners need phrases for asking whether service is included, requesting itemisation and confirming the total before paying. Therefore the article contributes a classroom audit protocol for restaurant English at the payment stage.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking this article under the author direction; the author reviewed the text, composite counts and references and remains responsible for the published content.",
+    "author_contributions": "Paulo Sérgio de Andrade conceived, wrote and revised the whole article.",
+    "conflict_of_interest": "The author declares no conflict of interest in this work.",
+    "data_availability": "All composite counts, class definitions, tables and equations needed to check this theoretical audit are contained in the article itself; no external dataset was used or generated for this work.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred and twenty London restaurant bills, diners, servers, restaurants and all counts are invented composite teaching constructions declared as such in the text, and no real bill, diner, server or restaurant was studied.",
+    "funding": "This research received no external funding from any source.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 24 + 24 + 24 + 24 + 24 = 120 cases",
+    "Outcome total: 58 + 20 + 42 = 120 cases",
+    "Difficult outcomes by class: 2 + 6 + 11 + 14 + 9 = 42 cases",
+    "Difficult outcomes overall: 42 / 120 = 0.350 = 35.0%",
+    "Class A difficult share: 2 / 24 = 0.083 = 8.3%",
+    "Class D difficult share: 14 / 24 = 0.583 = 58.3%",
+    "Service example: 80 x 0.125 = 10 pounds; 80 + 10 = 90 pounds; 90 / 4 = 22.50 pounds each"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "London restaurant English",
+    "service charge",
+    "itemised bill",
+    "optional wording",
+    "tipping language",
+    "payment repair"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:44:48Z",
+  "references": [
+    {
+      "authors": "Gössling, S.; Fernandez, S.; Martin-Rios, C.; Reyes, S. P.; Fointiat, V.; Isaac, R. K.; Lunde, M.",
+      "database": "taylor francis",
+      "doi": "10.1080/13683500.2020.1749244",
+      "source": "Current Issues in Tourism",
+      "title": "Restaurant Tipping in Europe: A Comparative Assessment",
+      "url": "https://doi.org/10.1080/13683500.2020.1749244",
+      "year": 2021
+    },
+    {
+      "authors": "Wang, S.; Lynn, M.",
+      "database": "sage",
+      "doi": "10.1177/1096348014525636",
+      "source": "Journal of Hospitality and Tourism Research",
+      "title": "The Effects of Service Charges Versus Service-Included Pricing on Deal Perception",
+      "url": "https://doi.org/10.1177/1096348014525636",
+      "year": 2017
+    },
+    {
+      "authors": "Blue, G. M.; Harun, M.",
+      "database": "elsevier",
+      "doi": "10.1016/S0889-4906(01)00031-X",
+      "source": "English for Specific Purposes",
+      "title": "Hospitality Language as a Professional Skill",
+      "url": "https://doi.org/10.1016/S0889-4906(01)00031-X",
+      "year": 2003
+    },
+    {
+      "authors": "Sifianou, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2017.12.011",
+      "source": "Journal of Pragmatics",
+      "title": "The Impact of Globalisation on Brief Greek Service Encounters",
+      "url": "https://doi.org/10.1016/j.pragma.2017.12.011",
+      "year": 2018
+    },
+    {
+      "authors": "Abraham, A. T.; Hamilton, R. W.",
+      "database": "sage",
+      "doi": "10.1177/0022243718800724",
+      "source": "Journal of Marketing Research",
+      "title": "When Does Partitioned Pricing Lead to More Favorable Consumer Preferences? Meta-Analytic Evidence",
+      "url": "https://doi.org/10.1177/0022243718800724",
+      "year": 2018
+    },
+    {
+      "authors": "Sheng, S.; Bao, Y.; Pan, Y.",
+      "database": "wiley",
+      "doi": "10.1002/mar.20194",
+      "source": "Psychology & Marketing",
+      "title": "Partitioning or Bundling? Perceived Fairness of the Surcharge Makes a Difference",
+      "url": "https://doi.org/10.1002/mar.20194",
+      "year": 2007
+    },
+    {
+      "authors": "Weathers, D.; Swain, S. D.; Carlson, J. P.",
+      "database": "springer",
+      "doi": "10.1007/s11002-012-9189-y",
+      "source": "Marketing Letters",
+      "title": "Why Consumers Respond Differently to Absolute Versus Percentage Descriptions of Quantities",
+      "url": "https://doi.org/10.1007/s11002-012-9189-y",
+      "year": 2012
+    },
+    {
+      "authors": "Choi, S.; Liu, S. Q.; Mattila, A. S.",
+      "database": "sage",
+      "doi": "10.1177/1938965517730314",
+      "source": "Cornell Hospitality Quarterly",
+      "title": "Consumer Response to Authentic-Language Versus English-Language Menu Labeling in Ethnic Dining",
+      "url": "https://doi.org/10.1177/1938965517730314",
+      "year": 2018
+    },
+    {
+      "authors": "Kaur, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2011.04.012",
+      "source": "Journal of Pragmatics",
+      "title": "Raising Explicitness Through Self-Repair in English as a Lingua Franca",
+      "url": "https://doi.org/10.1016/j.pragma.2011.04.012",
+      "year": 2011
+    },
+    {
+      "authors": "Hanusková, M.",
+      "database": "masaryk university",
+      "doi": "10.5817/BSE2019-2-2",
+      "source": "Brno Studies in English",
+      "title": "Interactive Repair Among English as a Lingua Franca Speakers in Academic Settings",
+      "url": "https://doi.org/10.5817/BSE2019-2-2",
+      "year": 2019
+    },
+    {
+      "authors": "Vu Thi Hong Van",
+      "database": "open university journal",
+      "doi": "10.46223/HCMCOUJS.soci.en.8.2.279.2018",
+      "source": "Ho Chi Minh City Open University Journal of Science",
+      "title": "An Investigation into English Language Use in the Vietnamese Hospitality Industry: The Language of Money Exchange",
+      "url": "https://doi.org/10.46223/HCMCOUJS.soci.en.8.2.279.2018",
+      "year": 2018
+    },
+    {
+      "authors": "Lee, H. E.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ijhm.2015.08.003",
+      "source": "International Journal of Hospitality Management",
+      "title": "Does a Server's Attentiveness Matter? Understanding Intercultural Service Encounters in Restaurants",
+      "url": "https://doi.org/10.1016/j.ijhm.2015.08.003",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The last minute of a restaurant meal can undo an otherwise successful evening in English. A visitor in London has ordered, asked about ingredients and managed small talk with the server. Then a folded bill arrives on a small plate beside the card machine. The paper shows dishes, drinks, a subtotal and one extra line. That line may read service charge, discretionary service charge or simply service. A percentage may follow the words, sometimes with a money amount beside it. The visitor must decide quickly while companions wait and the server stands nearby. The decision is linguistic, mathematical and social at the same time.\n\nTipping norms vary sharply between countries, cities and kinds of restaurant. Comparative European research found significant variation in tipping frequency and in tip size relative to the bill [1]. That variation matters because a London visitor may import a rule from home. In one home rule, service is always added and never discussed. In another, a tip is voluntary and expected to reward the server directly. In a third, menu prices already include service and nothing more is owed. The English words on the bill must tell the visitor which rule applies tonight. If those words are thin, the visitor guesses under time pressure.\n\nResearch on service charges shows that presentation changes how a price feels. Diners judged menu prices with an automatic percentage gratuity differently from equivalent service-included prices [2]. The same money can therefore look fair, hidden or insulting depending on its label. A percentage line also asks the reader to perform arithmetic before judging fairness. Many readers instead anchor on the subtotal they expected to pay. Others add a second tip because they cannot tell whether service is already included. Both errors are understandable responses to an underspecified text.\n\nThis article treats the bill as a short English genre with a job to do. The genre must identify what was consumed, what each part cost and what must be paid. It must also state whether the service amount can be changed or removed. Finally, it must give the diner a polite route for asking a question. A bill that performs those jobs protects the diner and the server alike. A bill that hides them transfers the work to an awkward spoken exchange. The spoken exchange is exactly where a learner of English has least spare capacity.\n\nThe setting is deliberately ordinary rather than luxurious or exceptional. It is a busy London restaurant at lunch or early evening service. Tables turn quickly, the room is noisy and card payment is normal. Groups of two to six diners share some dishes and split others. Some diners drink alcohol while others order only water or soft drinks. The bill therefore mixes shared and individual items in one list. Splitting that list fairly requires names, quantities and prices to remain visible. A single total cannot support that conversation.\n\nThree questions organise the audit that follows in this article. First, which bill features let a diner verify the total without help? Second, which missing features turn verification into repair or dispute? Third, which English phrases repair the moment without accusing the server? The questions connect reading, arithmetic and politeness in one encounter. They also fit classroom work on choosing a variety and style for a situation. Learners can practise the same sequence as diner, server and observer. Each role exposes a different weakness in the bill text.\n\nThe contribution is an audit protocol rather than a claim about real London restaurants. All bills, diners, servers and counts in the composite are invented and declared as such. The value lies in making the coding decisions explicit and checkable. A teacher can rebuild the classes with local menus and local tipping customs. A learner can test whether a new bill design removes the predicted difficulty. The arithmetic examples use round pounds so that every step can be verified mentally. Nothing in the protocol requires specialist software or access to a real till.\n\nA short example shows why wording and arithmetic cannot be separated. Suppose the food and drink subtotal is eighty pounds exactly. A service charge of twelve and a half percent adds ten pounds. The total to pay is therefore ninety pounds before any extra tip. Four diners splitting equally owe twenty-two pounds fifty each. If the charge is removed, each diner owes twenty pounds instead. Those two sentences carry the whole encounter in miniature. The learner must hear the percentage, compute the amount and judge the option. Teaching only the phrase the bill, please leaves that work untaught.\n\nThe payment moment also concentrates several kinds of inequality at one table. One diner may read English quickly while another decodes it slowly. One may know London custom while another knows only home custom. One may be able to absorb an error while another cannot. A clear bill reduces the advantage of the fastest reader. It gives every diner the same visible basis for consent. That equality is part of what a fair service encounter means. Language teaching that ignores payment leaves the least confident diner unprotected.\n\nCard payment adds a screen to the paper genre as well. The machine may ask about currency conversion, tips or receipts. Each prompt arrives after the diner has already committed to paying. Reading a new question on a small screen is harder than reading paper. The diner may press a button simply to end public attention. Designers should therefore keep prompts consistent with the printed bill. Teachers should rehearse screen prompts alongside paper bills in class. The encounter is multimodal even when the room feels purely conversational.\n\nA final introductory distinction separates price from payment in this encounter. Price is what the menu promised before the meal began. Payment is what the bill and card machine finally collect. Service charges live in the gap between those two moments. Learners who notice the gap can ask about it early. Asking at ordering time is calmer than asking at payment time. The audit nevertheless focuses on the bill because consent is given there. Early questions and clear bills reinforce each other in good service."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Hospitality language is a professional skill with recognisable stages and responsibilities [3]. Arrival, ordering, engagement and departure each impose different language demands on both sides. Payment belongs to departure, yet it carries the money consequences of every earlier stage. A misunderstood dish can be replaced, but a misunderstood total is paid at once. The departure stage therefore needs more explicitness, not less. Speed at the till should not be bought with ambiguity on the paper.\n\nService encounters also show how global formats meet local expectations. Brief encounters in chain and local businesses can adopt informal, conversational styles [4]. Friendliness, however, does not remove the need for precise transactional information. A warm goodbye cannot tell a diner whether service was optional. Conversely, a precise bill can remain friendly in tone and layout. The audit therefore separates warmth of manner from clarity of record. Both matter, but only clarity can be checked line by line.\n\nPartitioned pricing research explains why a split total needs careful presentation. A meta-analysis found that partitioned prices were favoured only under particular conditions [5]. Those conditions included typical surcharges and surcharges perceived as offering benefit. A service charge is typical in many London restaurants, which may soften resistance. Typicality alone, though, does not tell a newcomer what the charge means. The reader still needs the base, the rate and the resulting amount. Without that chain, typicality becomes a reason to stop asking questions.\n\nPerceived fairness is the hinge between partitioning and acceptance. Experiments showed that the relative size of a surcharge shaped fairness perceptions and purchase intentions [6]. Fairness judgement requires a visible comparison between charge and subtotal. A percentage without a money amount hides the size being judged. A money amount without a percentage hides the rule that produced it. Showing both lets the diner check size and rule together. That double display is the central design recommendation of this article.\n\nPercentage and absolute descriptions of the same quantity are not processed identically. Consumers evaluated percentage and absolute amounts differently even when contexts were controlled [7]. A twelve and a half percent line can feel small beside an eighty pound subtotal. The corresponding ten pounds can feel larger because it resembles a dish price. Neither feeling is an arithmetic error by itself. The bill should nevertheless supply both forms so feelings can be tested. Learners especially need the absolute form before deciding about an extra tip.\n\nMenu language research adds a warning about labels that demand extra interpretation. Diners responded differently to authentic-language and English-language menu labels depending on their need for closure [8]. A bill label such as discretionary similarly rewards readers who already know the convention. Readers without that convention may treat the word as decoration. The safer label pairs the convention word with a plain instruction. Optional, ask us to remove it says more than discretionary alone. Plainness here is hospitality, not a loss of elegance.\n\nEnglish as a lingua franca research shows that explicitness can be raised through self-repair [9]. Speakers repeat, reformulate and check understanding before trouble hardens into breakdown. The server can perform that repair work in one short sentence. For example, service is included, so no extra tip is needed. That sentence prevents the most expensive misunderstanding at the table. It also gives the diner permission to ask a follow-up question. Explicitness is therefore a shared resource, not a sign of weak English.\n\nInteractive repair among lingua franca speakers supports mutual understanding in demanding settings [10]. Repair works best when the trouble source is named precisely and early. At payment, the trouble source is usually one line, one percentage or one total. Naming it aloud turns a vague embarrassment into a solvable task. The diner can point to the line and ask what it covers. The server can answer with the base, rate, amount and option. That exchange is short enough for a busy room.\n\nPoliteness in this encounter depends on giving the other person a face-saving route. Asking to remove a charge can sound like an accusation of poor service. Asking whether the charge is optional sounds like a request for information. The second wording lets the server explain before anyone decides. It also separates service quality from bill design in the conversation. A learner who masters that distinction can protect both money and relationship. The audit codes such wording as a repair move, not as avoidance.\n\nNumeracy belongs inside the language lesson rather than outside it. Percentages, halves, quarters and equal splits are ordinary restaurant arithmetic. Twelve and a half percent is one eighth of the subtotal. Ten percent is one tenth and is easier to estimate quickly. Learners should practise converting both rates on round and awkward subtotals. They should also practise saying amounts with pounds and pence clearly. A correct calculation mumbled unclearly can still fail at the till.\n\nThe theoretical claim can now be stated in one sentence. Difficult payment outcomes rise as itemisation, money amount and optionality disappear from the bill. The claim is about text design interacting with spoken repair capacity. It does not blame diners for weak English or servers for bad intent. It predicts where a well-designed bill and a short script can help. The composite audit tests that prediction in a transparent invented construction.\n\nGenre analysis helps explain why small layout choices carry large consequences. A genre succeeds when readers can predict where each information type sits. Items belong in one column, prices in another and totals below. The service line belongs between subtotal and final total. Optionality belongs beside the charge, not buried in menu small print. Predictable placement lets readers check quickly under social pressure. Unpredictable placement forces search, and search invites error. The audit classes differ precisely in that predictability of placement.\n\nFace and money interact because questioning a charge can imply distrust. Diners may protect the server feelings by silently overpaying. Servers may protect the house by defending a charge they did not design. Both protections are understandable and both are expensive. A printed optional instruction removes the need for personal defence. The text, rather than either person, carries the permission to choose. That transfer from person to text is a central hospitality function. Good bill design is therefore also good conflict prevention.\n\nAssessment theory adds one more reason to teach the payment sequence. A test of restaurant English should measure outcomes, not only forms. Paying the intended total is an outcome that can be observed. Explaining a split to companions is another observable outcome. Declining an extra tip politely is a third such outcome. These outcomes integrate listening, reading, speaking and arithmetic together. They also resemble the real stakes learners will face abroad. Classroom assessment can therefore mirror the audit classes directly."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit built from invented composite bills. One hundred and twenty bills were constructed for this article and declared as invented. No real restaurant, diner, server, menu or till record was studied. The construction varies bill presentation while holding the meal broadly comparable. Subtotals sit between forty and one hundred and sixty pounds. Party sizes sit between two and six diners at one table. Each case ends with payment, repair, dispute or an embarrassed correction.\n\nFive presentation classes organise the composite for comparison. Class A itemises dishes, shows the subtotal and names the service charge clearly. It gives the percentage, the money amount and the word optional. Class B itemises dishes and shows the percentage with optional wording. It omits the money amount, leaving conversion to the diner. Class C itemises dishes and shows only the percentage line. It omits both the money amount and any optional wording. Class D shows a total and a service charge line without items. Class E itemises dishes with no service line on the paper. In class E, the card machine or server asks about adding a tip.\n\nEach class contains twenty-four invented cases for balanced comparison. The balance is a teaching device, not a sampling claim about London. Outcomes were coded as smooth, repair or difficult for every case. Smooth means payment proceeded without a question about the charge. Repair means a question resolved the charge before payment. Difficult means dispute, double tipping, wrong split or distressed removal. A case receives only its most serious outcome code. That rule keeps the three outcome counts summing to the full composite.\n\nMoney exchange in hospitality has its own specialised English demands [11]. The coding therefore records spoken moves as well as printed features. Moves include asking whether service is included and requesting an itemised bill. They also include asking for removal, confirming a split and declining an extra tip. A move counts as successful when the other side answers the named trouble. Vague apologies without a named line do not count as repair. This distinction keeps politeness and effectiveness analytically separate.\n\nServer attentiveness can change how an intercultural restaurant encounter is judged [12]. The composite nevertheless holds server manner broadly neutral across classes. Servers answer questions honestly when diners manage to ask them. They do not volunteer explanations unless the class script requires it. That constraint isolates bill design from individual goodwill. In real service, an attentive server could rescue a poor bill. The audit asks how much rescue each design makes necessary. Designs needing constant rescue are fragile under noise and queue pressure.\n\nArithmetic was checked with round examples before any outcome coding. An eighty pound subtotal at twelve and a half percent gives ten pounds. The resulting total is ninety pounds, or twenty-two fifty each for four. Removing the charge returns the split to twenty pounds each. Adding a further ten percent tip on ninety pounds adds nine pounds. That double tip raises the payment to ninety-nine pounds in total. Every percentage in the tables can be recomputed from its stated counts.\n\nThree safeguards limit overreading of the invented construction. First, the article never presents composite shares as field measurements. Second, the class definitions are printed so readers can rebuild them. Third, the conclusion recommends teaching and design checks, not legal advice. Local rules on service charges can change and differ by place. Learners should read the menu wording in the actual restaurant they visit. The protocol teaches them what to look for and what to ask. It does not tell them that every charge everywhere is removable.\n\nClassroom replication needs only printed bills, calculators and role cards. One learner plays the diner who must verify before paying. Another plays the server who may answer only direct questions. An observer codes features, moves and the final outcome. Rotating roles exposes how design shifts work between speakers. The class can then redesign the weakest bill and replay the encounter. Improvement is visible when questions fall and correct totals rise. That visible improvement is the practical test of the protocol.\n\nThe procedure followed five explicit steps in a fixed order. Step one defined the five presentation classes and their printed features. Step two set selection criteria for subtotal, party size and occasion. Step three applied inclusion and exclusion rules to each invented case. Step four coded outcomes, repair moves and split requests from the script. Step five compared class outcomes and recomputed every share and total. This method keeps the analysis reproducible from the printed definitions alone. Another teacher following the protocol should reach the same class counts. Disagreement should then concern interpretation, not hidden coding choices.\n\nThe sample language in this article means the declared composite only. Data here are constructed cases, not observations collected from restaurants. Sources for theory are the twelve cited references in the reference list. Review of those sources informed class features and repair categories. Analysis compared difficult, repair and smooth outcomes across the five classes. Criteria for difficult outcomes were fixed before class totals were examined. That ordering prevents the gradient from being defined into existence. The protocol can be reused with new menus and new customs.\n\nObserver coding in classroom replication should use a one-page sheet. The sheet lists printed features down one side of the page. It lists spoken moves and outcomes down the other side. Ticks replace long notes while the encounter is still moving. Discussion after the role-play can then use exact observed evidence. Learners see whether difficulty came from design or from wording. That distinction prevents blame from settling on the weakest speaker. It also shows servers how one sentence changes the outcome. The sheet becomes part of the teaching material itself."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results show a clear gradient from explicit to thin bill designs. Class A produced difficult outcomes in two of twenty-four cases. Class B produced six difficult outcomes in its twenty-four cases. Class C produced eleven difficult outcomes under percentage-only silence. Class D produced fourteen difficult outcomes from total-only presentation. Class E produced nine difficult outcomes around the extra tip prompt. Across all classes, difficult outcomes total forty-two of one hundred and twenty. That overall share is thirty-five percent of the invented composite.\n\nSmooth payment follows the reverse pattern across the same classes. Class A paid smoothly in twenty cases without a charge question. Class B paid smoothly in sixteen cases despite the missing money amount. Class C paid smoothly in only ten cases at the table. Class D paid smoothly in six cases, the joint lowest count. Class E also paid smoothly in six cases before the prompt. Repair resolved the remaining cases in every presentation class. Repair counts were two, two, three, four and nine respectively. The class E repair count shows questions clustering at the card machine.\n\nThe money amount is the first feature separating class A from class B. Both classes itemise dishes and use the word optional on paper. Only class A converts the percentage into pounds and pence. Difficult outcomes rise from two to six when that conversion disappears. The rise is consistent with percentage and absolute amounts being judged differently [7]. Diners in class B often estimated the charge before deciding. Estimation errors then contaminated the split between companions. A printed amount would have removed that private arithmetic burden.\n\nOptional wording is the second feature separating class B from class C. Both classes show a percentage without a money amount. Only class B tells the diner that the charge is optional. Difficult outcomes rise from six to eleven when that word disappears. Diners in class C treated the line as compulsory by default. Some paid while resenting a charge they might have questioned. Others asked for removal in language that sounded like blame. The missing adjective thus created both silence and conflict.\n\nItemisation is the third feature separating class C from class D. Class C at least lets diners match dishes to prices. Class D asks them to trust a total they cannot reconstruct. Difficult outcomes rise from eleven to fourteen under total-only presentation. Shared starters and unequal drinks make that trust especially hard. One diner may subsidise another without either person noticing. Another may challenge the total without knowing which item is wrong. Itemisation turns suspicion into a checkable list.\n\nClass E looks transparent until the payment prompt appears. The paper itemises dishes and contains no hidden service line. Then the card machine asks the diner to add a tip. The diner must decide a percentage while the queue watches. Nine difficult outcomes and nine repairs cluster in this class. Several diners added a tip, then asked whether service was included. The question arrived after the money decision instead of before it. Timing, not honesty, is the design failure in class E.\n\nDouble tipping is the costliest single misunderstanding in the composite. It occurs when service is already charged and a tip is added again. The eighty pound example shows the size of that error clearly. Service adds ten pounds, taking the total to ninety pounds. A further ten percent on ninety adds another nine pounds. The diner pays ninety-nine pounds for an eighty pound meal. No one at the table intended that nineteen pound service total. One spoken sentence could have prevented the entire overpayment.\n\nWrong splits are quieter than double tipping but damage group trust. Equal splitting is fair only when consumption was roughly equal. Itemised bills let companions separate alcohol, desserts and shared plates. Total-only bills force either equal splits or public estimation. Estimation invites the confident diner to dominate the calculation. Quieter diners may pay extra to avoid appearing difficult. English teaching should therefore include split language before the bill arrives. Phrases for shared and individual items belong in the ordering stage.\n\nRemoval requests reveal the politeness problem most sharply. A direct demand can imply that the server performed badly. A question about optionality asks for the rule first. For example, is the service charge optional, please? That question is short, grammatical and easy to pronounce under pressure. A follow-up can then state the decision calmly and clearly. Could you take it off, please, and I will leave cash instead? That version separates the bill mechanism from the server reward. It also tells the server that appreciation has not vanished.\n\nServers need a matching script for the same thirty seconds. The script should name inclusion, amount, option and destination of the money. For example, service is included at twelve and a half percent. That is ten pounds on this bill, and it is optional. No extra tip is needed unless you would like to add one. Those three sentences answer the questions diners actually ask. They also align with explicitness raising in lingua franca interaction [9]. A server who says them early prevents repair later.\n\nMenu wording and bill wording must agree with each other. A menu promising optional service should not produce a compulsory-looking bill. A bill calling a charge discretionary should explain the choice plainly. Inconsistent wording makes diners suspect a trick even when none exists. Consistency is cheap because the same sentence can appear in both places. Teachers can ask learners to compare menu, bill and card prompt. The comparison trains attention to genre chains, not isolated texts. Payment difficulty often begins before the bill is printed.\n\nThe audit also clarifies what counts as good English in this setting. Accuracy matters, but checkability matters more at the moment of payment. A short question naming the line beats a long apology without content. Numbers must be spoken slowly enough for the other side to verify. Repeat-back of the total closes the exchange with shared understanding. That practice resembles repair work that prevents breakdown in lingua franca talk [10]. Assessment should reward successful verification, not only polite forms. A learner who checks the total has used English for its real purpose.\n\nThree limitations bound the discussion and should stay visible. The composite is invented, so its shares cannot describe real London frequency. The classes simplify bills that may mix features in messier ways. Server manner, diner income and occasion could change outcomes substantially. Those limits do not erase the design gradient inside the construction. They do forbid turning the gradient into a market statistic. The proper use is rehearsal, redesign and classroom comparison. Field observation would be needed for claims about actual restaurants.\n\nA redesigned bill can be specified from the audit without new technology. Print each item with quantity and price in aligned columns. Print the subtotal before any service calculation begins. Print the service percentage and its money amount together. Print optional beside the charge, with a removal instruction. Print the final total once, large enough to read quickly. Keep the card prompt consistent with the printed service position. That specification fits on ordinary receipt paper in any restaurant. It asks for layout discipline rather than expensive systems.\n\nGroup size changes the arithmetic burden in predictable ways. Two diners can often split a total with little discussion. Six diners face shared plates, unequal drinks and rounding residue. Rounding residue is the few pence left after equal division. Someone must absorb it, or the payment falls short. Itemised bills let the group assign residue openly and fairly. Total-only bills hide residue inside a single unexplained figure. Learners should practise pence language, not only whole pounds. Small amounts cause disproportionate embarrassment when nobody can name them.\n\nAlcohol creates a second split problem inside many group bills. Drinkers and non-drinkers rarely owe equal shares of the drinks total. A fair split separates food, alcohol and service on each part. Service percentage then applies to different bases for different diners. That calculation is hard to perform aloud without itemisation. The bill should preserve the categories needed for the conversation. Removing item detail removes the vocabulary anchors for fairness. English phrases alone cannot repair missing categories on paper.\n\nTime pressure multiplies every weakness identified in the classes. A queue at the till shortens the time available for questions. Noise reduces the chance that a percentage is heard correctly. Companions standing up signal that the encounter should already be over. Under those conditions, readers satisfice rather than verify. They accept the total to restore social smoothness. Explicit bills protect verification precisely when conditions discourage it. That protection is the practical meaning of the class gradient.\n\nDigital receipts do not automatically solve the design problem. An emailed receipt arrives after payment has already been authorised. It helps later checking but cannot prevent double tipping. A screen summary before payment could help if it mirrors paper. Consistency between screen, paper and spoken script is the requirement. Any channel contradicting another reopens the repair burden. Teachers should therefore audit the whole payment chain together. The weakest channel determines how much spoken repair is needed.\n\nThe gradient also suggests a simple order for teaching interventions. First, teach learners to find items, subtotal and total. Second, teach percentage conversion with the money amount beside it. Third, teach optional wording and the removal question. Fourth, teach split language for shared and individual items. Fifth, teach repeat-back of the final total before payment. Each step removes one predicted source of difficult outcomes. The sequence mirrors the class features from strongest to weakest. Teachers can diagnose which step a learner has not yet mastered.\n\nA last discussion point concerns trust between strangers in cities. Restaurants ask diners to trust totals they did not calculate. Diners ask restaurants to trust payment they have not yet made. The bill mediates that mutual trust in written form. Clear mediation lets strangers cooperate without personal knowledge. Unclear mediation forces personal negotiation under time pressure. English is the shared tool, but design decides its burden. The audit therefore belongs to language education and service design alike. Both fields gain when the total can be checked calmly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The bill is the final English text of a London restaurant meal. It should let a diner verify items, subtotal, service and total. In the invented composite, explicit bills produced far fewer difficult outcomes. Class A reached two difficult cases in twenty-four. Class D reached fourteen difficult cases in twenty-four. The gradient supports teaching payment English as a checkable sequence. Vocabulary alone cannot carry percentage, optionality and split decisions together.\n\nLearners need five moves ready before the card machine appears. They should ask whether service is included in the total. They should request an itemised bill when only a total is shown. They should confirm the money amount behind any percentage line. They should ask whether the charge is optional before requesting removal. They should repeat the final total and split before paying. Those moves protect money while keeping the exchange courteous.\n\nRestaurants and teachers can use the same protocol from opposite sides. Restaurants can print percentage, amount and optionality in one place. Teachers can rebuild the five classes with local menus and customs. Both uses treat clarity as part of hospitality rather than bureaucracy. Comparative tipping research shows why imported assumptions need explicit local signals [1]. Service charge research shows why presentation changes perceived fairness [2]. The classroom audit turns those findings into rehearsed spoken action.\n\nThe conclusion is therefore practical rather than merely descriptive. Teach the bill, the percentage and the polite question together. Design the bill so that the question is rarely necessary. When the question comes, answer it with base, rate, amount and option. That sequence respects the diner, the server and the shared language. English succeeds at payment when both sides can check the same total.\n\nThis article offers a new framework for teaching restaurant payment English. Its original contribution is the five-class audit of bill presentation. The framework extends menu and ordering lessons into the payment stage. It also gives servers a short script matched to printed wording. Future classroom work can test the framework with local bills. Future field work can observe real encounters with proper consent. Until then, the composite should be read as a rehearsal tool. Its value is that every count and phrase can be checked. A learner who can audit a bill can also question one politely. That ability is a concrete form of communicative competence.\n\nThe practical message fits on one classroom poster or menu card. Find the items, check the subtotal, convert the percentage. Ask whether service is included and whether it is optional. Agree the split before anyone reaches for a card. Repeat the total aloud and wait for confirmation. Those five actions turn anxiety into a routine that can be practised. They also give servers a predictable script to answer. Routine, in this setting, is not the enemy of hospitality. Routine is what lets hospitality survive a busy room. The next learner who pays calmly in London will prove the point. Clear English, clear arithmetic and a clear bill belong together."
+    }
+  ],
+  "slug": "english-london-restaurant-bill-service-charge-itemised-total-audit",
+  "tables": [
+    {
+      "caption": "Bill presentation class and difficult outcomes in one hundred and twenty invented composite London restaurant bills",
+      "rows": [
+        [
+          "Bill class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Itemised, subtotal, percentage, money amount, optional",
+          "24",
+          "20.0%",
+          "2"
+        ],
+        [
+          "B Itemised, percentage and optional, no money amount",
+          "24",
+          "20.0%",
+          "6"
+        ],
+        [
+          "C Itemised, percentage only, no optional wording",
+          "24",
+          "20.0%",
+          "11"
+        ],
+        [
+          "D Total and service line only, no items",
+          "24",
+          "20.0%",
+          "14"
+        ],
+        [
+          "E Itemised, no service line, tip prompt at payment",
+          "24",
+          "20.0%",
+          "9"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and bill features in one hundred and twenty invented composite London restaurant bills",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth payment",
+          "58",
+          "48.3%"
+        ],
+        [
+          "Repair before payment",
+          "20",
+          "16.7%"
+        ],
+        [
+          "Difficult outcome",
+          "42",
+          "35.0%"
+        ],
+        [
+          "Items itemised on paper",
+          "96",
+          "80.0%"
+        ],
+        [
+          "Subtotal shown before service",
+          "72",
+          "60.0%"
+        ],
+        [
+          "Optional wording shown",
+          "48",
+          "40.0%"
+        ],
+        [
+          "Money amount for service shown",
+          "24",
+          "20.0%"
+        ],
+        [
+          "Tip prompt after itemised bill",
+          "24",
+          "20.0%"
+        ],
+        [
+          "Split requested by the table",
+          "36",
+          "30.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Is Service Included? English Restaurant Bills, Service Charges and Itemised Totals in Busy London"
+}
