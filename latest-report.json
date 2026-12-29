@@ -1,65 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "athletics-starter-commands-english-marks-set-false-starts",
-      "title": "Athletics Starter Commands in English: On Your Marks, Set, False Starts and Fair Racing",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T19:00:00Z",
-      "published_long": "22 December 2026, 19:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine how English functions during a sprint start sequence, with particular attention to the starter's commands, reaction to the gun, false-start decisions, and fairness at the blocks. It asks which words the starter chooses when time is short, noise is high, and sprinters in the blocks must act immediately. The method combines close analysis of characteristic calls, comparison with published guidance, and a staged account of a stadium track with starting blocks and loudspeakers. Each stage is examined for wording, timing, gesture, and the response it is designed to produce. The result is a practical repertoire in which short commands, named responsibilities, and brief explanations work together rather than competing. Effective speakers in this setting preview what comes next, confirm what has been understood, and correct one thing at a time. They also protect dignity, because public correction can silence the very people who most need information. The conclusion is that good sporting English is neither decoration nor mere vocabulary memorisation. It is a safety system, a teaching tool, and a form of respect, learned best through rehearsal, feedback, and honest review after performance. Teachers can therefore treat these calls as curriculum content with observable outcomes for every learner involved. The contribution of this article is a new framework linking the starter's commands, reaction to the gun, false-start decisions, and fairness at the blocks to teachable, assessable classroom routines.",
-      "keywords": [
-        "athletics starter",
-        "starting commands",
-        "false starts",
-        "sprint starts",
-        "fair racing"
-      ],
-      "code": "AqKPL35pMEPC",
-      "republished": true
-    },
-    {
-      "slug": "backchannel-signals-during-video-calls-with-overseas-cousins-in-english",
-      "title": "Backchannel signals during video calls with overseas cousins in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T13:00:00Z",
-      "published_long": "22 December 2026, 13:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine backchannel signals during video calls with overseas cousins in english through backchannel tokens, overlap management and laughter placement in a kitchen table with a laptop propped on cookbooks. The method combines close analysis of the frozen frame during a story, the chat box with typed reactions and the birthday candle held to a camera with scholarship on topic continuation and repair after freezing. Scenes such as a story told across a lagging connection and a grandmother learning to unmute provide the evidence base for comparing how cousins in three time zones handle presence signalled in tiny sounds across distance. The result shows that backchannel tokens mediates between closing rituals and practical judgement whenever the mute icon forgotten after a sneeze or the family photograph shared on screen becomes salient. Findings also indicate that explicit attention to overlap management improves outcomes for cousins in three time zones without removing the tension that makes backchannel signals on family video calls instructive. This novel and original contribution advances discussion by joining laughter placement to everyday evidence from the calendar invite with two time zones and a cousin joining from a night bus. The conclusion therefore supports calls where listening becomes visible, while recognising limits in a toast raised to a screen and in the wider literature on topic continuation.",
-      "keywords": [
-        "backchannelling",
-        "video calls",
-        "family talk",
-        "interaction English"
-      ],
-      "code": "1Qfn3GwADtLq",
-      "republished": true
-    }
-  ],
-  "rejected": [
-    {
-      "file": "linking-words-however-therefore-moreover-in-student-essay-paragraphs.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: linking-words-however-therefore-moreover-in-student-essay-paragraphs | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139629,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-AqKPL35pMEPC",
-    "Dragonfly-1Qfn3GwADtLq"
-  ]
+  "code_check": []
 }
