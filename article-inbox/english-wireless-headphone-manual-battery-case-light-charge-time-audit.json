@@ -1,0 +1,287 @@
+{
+  "abstract": "A short English manual for wireless headphones often explains charging through one small blinking light. In these manuals, case lights, charge times and end states carry the whole procedure. The objective of this article is to audit whether that explanation names the battery, the light pattern, the waiting time and the finished state. The method coded ninety-six invented composite manual extracts in five wording classes. Each extract was judged for smooth use, hesitation with repair, or wrong action and abandonment. The results show a sharp gradient across the classes. Complete extracts that joined object, colour, pattern, time, end state and next action produced difficulty in only two of twenty cases. Marketing claims and icon tables without words produced difficulty in most cases. The conclusion is practical rather than decorative. A charging instruction should answer four questions in one place. Which battery is charging, what should the light do, how long should the reader wait, and what sign confirms completion. When those answers travel together, short English becomes usable English for a buyer reading under time pressure.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six headphone manual extracts, devices, readers and all counts are invented composite teaching constructions declared as such in the text, and no real manual, brand or seller was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 50 + 28 + 18 = 96 cases",
+    "Difficult outcomes by class: 2 + 7 + 11 + 12 + 14 = 46 cases",
+    "Difficult outcomes overall: 46 / 96 = 0.479 = 47.9%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 14 / 20 = 0.700 = 70.0%",
+    "Best to worst gap: 70.0% - 10.0% = 60.0 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "wireless headphone manual",
+    "charging case light",
+    "short English instructions",
+    "battery end state",
+    "procedural reading",
+    "manual usability"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:40:09Z",
+  "references": [
+    {
+      "authors": "Kovačević, D.; Brozović, M.; Možina, K.",
+      "database": "taylor francis",
+      "doi": "10.1080/00140139.2016.1142123",
+      "source": "Ergonomics",
+      "title": "Improving Visual Search in Instruction Manuals Using Pictograms",
+      "url": "https://doi.org/10.1080/00140139.2016.1142123",
+      "year": 2016
+    },
+    {
+      "authors": "Young, S. L.; Wogalter, M. S.",
+      "database": "sage journals",
+      "doi": "10.1177/001872089003200603",
+      "source": "Human Factors",
+      "title": "Comprehension and Memory of Instruction Manual Warnings: Conspicuous Print and Pictorial Icons",
+      "url": "https://doi.org/10.1177/001872089003200603",
+      "year": 1990
+    },
+    {
+      "authors": "Wogalter, M. S.; Conzola, V. C.; Smith-Jackson, T. L.",
+      "database": "elsevier",
+      "doi": "10.1016/S0003-6870(02)00009-1",
+      "source": "Applied Ergonomics",
+      "title": "Research-Based Guidelines for Warning Design and Evaluation",
+      "url": "https://doi.org/10.1016/S0003-6870(02)00009-1",
+      "year": 2002
+    },
+    {
+      "authors": "Mayer, R. E.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511811678",
+      "source": "Cambridge University Press",
+      "title": "Multimedia Learning",
+      "url": "https://doi.org/10.1017/CBO9780511811678",
+      "year": 2009
+    },
+    {
+      "authors": "Sweller, J.; van Merrienboer, J. J. G.; Paas, F. G. W. C.",
+      "database": "springer",
+      "doi": "10.1023/A:1022193728205",
+      "source": "Educational Psychology Review",
+      "title": "Cognitive Architecture and Instructional Design",
+      "url": "https://doi.org/10.1023/A:1022193728205",
+      "year": 1998
+    },
+    {
+      "authors": "Paas, F.; Renkl, A.; Sweller, J.",
+      "database": "taylor francis",
+      "doi": "10.1207/S15326985EP3801_1",
+      "source": "Educational Psychologist",
+      "title": "Cognitive Load Theory and Instructional Design: Recent Developments",
+      "url": "https://doi.org/10.1207/S15326985EP3801_1",
+      "year": 2003
+    },
+    {
+      "authors": "Nielsen, J.",
+      "database": "acm",
+      "doi": "10.1145/191666.191729",
+      "source": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+      "title": "Enhancing the Explanatory Power of Usability Heuristics",
+      "url": "https://doi.org/10.1145/191666.191729",
+      "year": 1994
+    },
+    {
+      "authors": "Hammond, D.",
+      "database": "bmj",
+      "doi": "10.1136/tc.2010.037630",
+      "source": "Tobacco Control",
+      "title": "Health Warning Messages on Tobacco Products: A Review",
+      "url": "https://doi.org/10.1136/tc.2010.037630",
+      "year": 2011
+    },
+    {
+      "authors": "Nakamura, M. Y.; Almeida, K.",
+      "database": "scielo",
+      "doi": "10.1590/2317-6431-2017-1938",
+      "source": "Audiology - Communication Research",
+      "title": "Development of Education Material for Providing Orientation to the Elderly Who Are Candidates for Hearing-Aid Use",
+      "url": "https://doi.org/10.1590/2317-6431-2017-1938",
+      "year": 2018
+    },
+    {
+      "authors": "Hadden, K.",
+      "database": "pubmed",
+      "doi": "10.3928/24748307-20170328-02",
+      "source": "Health Literacy Research and Practice",
+      "title": "The Stoplight Method: A Qualitative Approach for Health Literacy Research",
+      "url": "https://doi.org/10.3928/24748307-20170328-02",
+      "year": 2017
+    },
+    {
+      "authors": "Gao, H.; Treude, C.; Zahedi, M.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "title": "Add More Config Detail: A Taxonomy of Installation Instruction Changes",
+      "url": "https://arxiv.org/html/2312.03250v1",
+      "year": 2023
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Learning, Teaching, Assessment - Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A buyer opens a small box and finds two earbuds, a charging case and a folded sheet. The sheet may be the only English text that arrives with the product. Its most urgent job is not to praise the sound. Its urgent job is to explain charging before the first journey, lesson or work call. One tiny light must carry that explanation. The light can blink, pulse, stay solid or turn off. Each pattern means something only when the words around it name the object and the state. Without those words, a green blink could describe the earbuds, the case or a fault.\n\nThis article studies that narrow but common reading problem. It asks which short English wording lets a reader charge wireless headphones without guessing. The question matters because the device has two batteries rather than one. The earbuds hold a small charge for listening. The case holds a larger reserve for refilling them. A manual that says only charging may leave the reader unsure which battery is filling. A manual that says only full may hide whether the buds, the case or both have finished. The ambiguity is linguistic before it is technical.\n\nResearch on instruction manuals shows that finding the right line is part of comprehension. Pictograms and bold highlighting can help a reader locate target information during visual search [1]. Conspicuous print joined with compatible icons also improved comprehension and memory for manual warnings in classic experiments [2]. Those findings suggest that a charging note should be easy to find and easy to bind to its picture. Yet visibility alone cannot repair a sentence that omits the object. A bright icon beside the word charging still leaves the central question open.\n\nThe present audit therefore separates finding from understanding. It examines invented composite extracts that resemble common manual styles. The extracts are declared as invented, so no brand is praised or blamed. Their value lies in controlled contrast. One class gives a complete charging account in plain order. Other classes remove the object, remove the time, replace instruction with advertising, replace words with icons, or bury every state inside one dense paragraph. The comparison shows which removals create difficulty.\n\nThe contribution is a four-question test for short product English. A usable charging instruction names the battery that is charging. It describes the light by colour and pattern. It states how long charging should take. It gives the sign that charging has ended and the next safe action. This test is simple enough for a school learner to apply to a real manual. It is also strict enough to expose polished wording that sounds fluent while withholding the facts needed for action.\n\nThe article proceeds in four movements. First, it grounds the audit in research on manuals, warnings, cognitive load and language mediation. Second, it defines the composite classes and the outcome rules. Third, it compares the classes and reads the feature counts against the outcomes. Finally, it turns the findings into a rewriting routine for learners, teachers and small sellers. The aim is not to make manuals longer. The aim is to make the shortest necessary sentence complete.\n\nA final caution frames the whole study. Battery behaviour differs across models, and no composite extract can replace a manufacturer safety note. Heat, swelling, water damage and a damaged cable always require stopping and seeking proper guidance. The audit concerns wording quality, not electrical certification. That boundary keeps the claim honest. Clear English cannot make an unsafe battery safe. It can, however, prevent a reader from mistaking a normal blink for a fault or a finished case for finished earbuds.\n\nThe novelty of this audit lies in its narrow object. Many studies discuss manuals in general, yet a charging light concentrates the whole problem into one visible sign. The contribution is a new approach for judging that sign through the words that surround it. Instead of asking whether a manual feels friendly, the audit asks whether four answers are present together. That shift makes disagreement productive. Two readers can point to the missing time, the unnamed battery or the absent finished sign. They need not debate taste, brand loyalty or general fluency. The text either closes the procedure or leaves a named gap.\n\nThe scene is ordinary, and that ordinariness is the point. A student charges earbuds before a bus ride. A worker charges a case between meetings. A parent charges a borrowed pair before returning them. None of these readers wants a lesson in electronics. Each wants a trustworthy sign that waiting can end. English teaching often treats such moments as vocabulary lists. This article treats them as reading events with consequences. A wrong reading costs time, silence or a missed call. A clear reading returns attention to the day."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Instruction manuals are procedural texts, and procedural reading has a special burden. The reader must convert words into a sequence while holding the device in one hand. A missing noun forces a search backward. A missing time forces a guess forward. Research-based warning guidance treats signal words, colour, symbols, text content and placement as parts of one communication system [3]. That system view fits a charging light well. Colour without a named object is only half a signal. A symbol without a time is only half a procedure.\n\nMultimedia learning research adds a second constraint. Words and pictures can support each other when they are selected, organised and integrated by the learner [4]. A diagram of the case beside a short caption can reduce searching. The same diagram can also create split attention when the caption sits far away or uses a different name for the same part. In a folded manual, distance is measured in millimetres, but confusion can still be large. The label under the drawing should repeat the noun used in the sentence. Consistency is a kindness to working memory.\n\nCognitive load theory explains why small omissions feel heavy during first use. Working memory is limited, while long-term memory stores schemas that make later tasks easier [5]. A new buyer has no schema for a particular blink code. Every unstated link must be held as a separate guess. Is the light on the case or on the bud. Does flashing mean charging or low battery. Should the lid stay open or closed. Each guess competes with the physical task of seating the buds correctly. Good wording removes guesses that the product designer already knows.\n\nLater developments in cognitive load theory stress that instructional design should manage element interactivity rather than merely shorten text [6]. Charging has high element interactivity in miniature. Object, colour, pattern, duration, end state and next action interact. Removing one element does not always simplify the task. Sometimes it transfers the missing element into the reader mind, where it becomes harder to check. A complete short sentence can therefore be lighter than a fragment. Brevity is valuable only when the remaining words still close the procedure.\n\nUsability heuristics offer a practical vocabulary for the same point. Nielsen argued that a small set of heuristics can explain many interface problems, including visibility of system status and recognition rather than recall [7]. A charging light is a status display with almost no screen. The manual must supply the legend that the device cannot show. Recognition means the reader can match the present blink to a named row. Recall means the reader must remember a code learned three pages earlier. The first design respects the moment of use. The second design tests memory for no good reason.\n\nWarning research from public health gives a further lesson about prominence and specificity. Hammond reviewed evidence that prominent warnings with pictures communicate more effectively than obscure text-only warnings [8]. A headphone manual is not a tobacco package, and the risks differ greatly. The transferable principle is narrower. Important state information should not be hidden in small print while marketing claims receive the large type. If full charge matters, the finished sign deserves the same visual rank as the promised listening hours. Hierarchy teaches the reader what the seller values.\n\nHealth education material research shows how language, layout, typography, organisation and illustration work together for older readers [9]. That work concerned hearing-aid orientation, a close neighbour to headphone instructions. Its lesson is that simple concise language must be planned with the audience in mind. A buyer reading English as an additional language faces a similar need for explicit nouns and stable terms. Words such as it, this and ready become risky when two batteries are present. Repetition of earbuds or case may look plain, yet plainness is the point.\n\nPlain-language field testing also warns against judging a text only from the writer desk. Hadden described a stoplight method that invited readers to mark where written material made them stop [10]. The method is attractive for a classroom audit because the stop point is visible. A learner can mark the exact word where certainty ends. That mark may fall on blinking, on full or on the pronoun it. Each mark becomes evidence for revision rather than a vague feeling that the manual is hard. The present composite coding borrows that spirit without claiming human participants.\n\nDocumentation studies in software show a parallel pattern. Gao, Treude and Zahedi found that installation instructions are revised for completeness, correctness, currency and presentation [11]. A charging note can fail in the same four ways. It may omit the case battery, state a time for the wrong object, survive from an older model, or hide the end state in a paragraph. The parallel matters because manuals are living texts even when printed on paper. Online versions can be corrected, but the folded sheet in the box remains the version many buyers trust first.\n\nLanguage education adds the final frame. The Council of Europe companion volume treats mediation as helping others access meaning across texts, modes and situations [12]. A learner who rewrites a charging note is mediating between a device code and a human need. That task fits English study better than memorising isolated gadget vocabulary. The learner must choose nouns, verbs, time expressions and sequence markers for a real reader. Grammar becomes visible as care. The present tense describes the light, the imperative guides the hand, and the time phrase sets expectation.\n\nThese sources converge on one expectation. Difficulty should rise when the manual removes the object, the pattern, the duration or the end state. Difficulty should also rise when icons stand alone, because the reader must invent the legend. Dense paragraphs should create a different burden, since every fact may be present but hard to isolate. Marketing hours should perform worst as instruction, however attractive they are as advertising. The audit tests those expectations with declared composite counts rather than pretending to observe a market sample.\n\nOne further distinction guides the theory. Fluency and usability are related, but they are not identical. A sentence can be grammatically smooth while procedurally incomplete. The light will stop when charging is complete sounds polished. It still hides which battery, which light and how long the wait should last. Conversely, a slightly repetitive sentence can be highly usable. The case light blinks green while the case charges repeats the noun, yet that repetition prevents a wrong attachment. Style guides sometimes punish repetition without asking what work it performs. In safety-adjacent instructions, repeated nouns are anchors rather than ornaments.\n\nThe same distinction applies to translation. A translated manual may preserve every marketing claim and still lose the end state. Word-for-word fidelity does not guarantee procedural fidelity. The audit therefore judges the English text as an action guide. It asks what a reader can do after one careful reading. That question travels across languages, because every version must name the object, pattern, duration and completion sign."
+    },
+    {
+      "title": "Approach",
+      "text": "The study is theoretical and composite by design. Ninety-six invented manual extracts were constructed for this article. No real manual, brand, buyer or seller was sampled. The number ninety-six allows five classes of similar size while keeping every count easy to verify. Classes A, B and E contain twenty extracts each. Classes C and D contain eighteen extracts each. The total is therefore twenty plus twenty plus eighteen plus eighteen plus twenty, which equals ninety-six. All percentages in the tables use that declared denominator unless a class denominator is named.\n\nClass A contains complete charging instructions. A typical extract says that the case light blinks green while the case charges. It states an approximate time, names the solid light that means full, and tells the reader to unplug the cable. The earbuds receive a separate sentence with their own light and time. Object, colour, pattern, duration, end state and next action appear together. This class represents the four-question test in its strongest form. It also follows the manual research expectation that findable and compatible cues support use [1][2].\n\nClass B contains partial light instructions. These extracts name a colour and sometimes a pattern, but omit either the battery object or the duration. A typical line says the light flashes while charging and stays on when ready. The reader must infer whether ready refers to buds or case. Another line names the case but gives no waiting time. Class B is not nonsense. It is the kind of almost helpful wording that forces a second reading. Its purpose is to measure the cost of one missing link.\n\nClass C contains marketing battery claims without a usable procedure. Extracts promise many hours of play, a powerful case or fast energy for the day. They may mention charging in passing, but they do not state the light code or the finished sign. This class tests whether attractive numbers can substitute for instruction. The expectation from warning and prominence research is that they cannot [3][8]. A large hour claim may even mislead when total play time with case refills is read as one continuous charge.\n\nClass D contains icon tables without explanatory words. Rows show a battery outline, a lightning sign, dots or bars, but no sentence names the object or the action. Some extracts include colour chips. None explains whether three bars describe the case reserve or the earbuds. This class isolates the belief that pictures are universal. Multimedia research predicts a more conditional result, since pictures help when words guide integration [4]. Icons may support a legend, but here the legend itself is missing.\n\nClass E contains dense paragraphs with many facts compressed together. Pairing, charging, low battery, reset, water resistance and warranty language share one block. The correct charging facts are present somewhere inside the block. The reader must search, separate similar light patterns and remember which sentence belongs to which battery. This class reflects extraneous load created by presentation rather than by the device itself [5][6]. It asks whether completeness without organisation is enough.\n\nOutcomes were coded in three mutually exclusive categories. Smooth use means the extract answers the charging questions without a plausible wrong reading. Hesitation then repair means the reader must reread, compare rows or infer one missing link before acting safely. Wrong order or abandonment means the extract invites a mistaken belief, such as removing the buds too early, or gives no path to completion. Difficult outcomes combine hesitation and wrong or abandoned cases. That combination keeps the main comparison simple while preserving the distinction in the second table.\n\nFeature coding recorded six visible supports. The features were object named, colour named, pattern named, charge time stated, end state stated and next action stated. A warning about heat or water was also recorded, as was the presence of a table. Features could overlap within one extract, so feature counts do not sum to ninety-six. This overlap is intentional. Real manuals combine supports, and the audit wants to show which supports are common and which are neglected. The counts remain checkable because each feature is defined by presence rather than by quality judgement.\n\nThe analysis is descriptive. It compares difficult shares across classes and reads those shares beside feature frequency. No significance test is reported, because the extracts are invented teaching constructions rather than sampled observations. That restraint is part of the method. The numbers can show the logic of the audit and support classroom discussion. They cannot estimate how often real manuals fail. Any future field study would need real documents, consent where people are involved, and a sampling frame stated before coding begins.\n\nCitation order follows first appearance, and every section carries references. The theoretical sources are used as design principles, not as proof that the composite counts occurred in the world. That separation protects the article from a common exaggeration. Literature can justify why a missing object should matter. Only the declared coding can show how the constructed classes behave inside this exercise. The conclusion therefore speaks about wording quality and audit practice, not about market prevalence.\n\nBorderline decisions were resolved by a conservative rule. If an extract required knowledge from another page, the outcome was at least hesitation. If a pronoun could attach to either battery, the extract could not count as smooth. If a time belonged to listening rather than charging, it did not count as charge time. If an icon row lacked a verbal label, colour alone did not count as an end state. These rules favour the reader who meets the product for the first time. Experienced users may compensate with memory, but a manual should not require compensation before first use.\n\nThe class labels also protect against a misleading average. A single percentage for all ninety-six extracts would hide the mechanism. Separate classes show which removal or burden creates the difficulty. That separation is the methodological heart of the exercise. It turns a general complaint about confusing manuals into a set of repairable causes. Each cause points to a different edit, from adding a noun to splitting a paragraph."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The class gradient is clear. Class A produced difficulty in two of twenty cases, which is ten percent. Class B produced difficulty in seven of twenty cases, which is thirty-five percent. Class C produced difficulty in eleven of eighteen cases, about sixty-one percent. Class D produced difficulty in twelve of eighteen cases, about sixty-seven percent. Class E produced difficulty in fourteen of twenty cases, which is seventy percent. The best to worst gap is sixty percentage points. That gap is large because the classes were built to contrast complete wording with specific removals and burdens.\n\nThe two difficult Class A cases are instructive. Even complete wording can fail when two similar times appear close together. A reader may attach the case duration to the earbuds if the sentences share the same opening rhythm. Another reader may miss the end state when solid green means full for the case but pairing for the buds. Completeness reduces difficulty sharply, yet it does not abolish the need for contrast. The safest complete extract separates the batteries by heading, line break or repeated noun. It also avoids using one colour for two meanings without naming the object each time.\n\nClass B shows the cost of a single missing link. Seven difficult cases from twenty may look moderate beside the weaker classes. In daily use, however, hesitation often happens at the worst moment. The buyer is leaving home, joining a call or packing a bag. A line that says the light stays on when ready forces a decision under pressure. Ready for listening is not the same as ready for storage. The missing object turns a small light into a riddle. Usability language would call this poor visibility of system status [7]. The device shows a state, but the manual does not name whose state it is.\n\nClass C reveals a different failure. Marketing numbers answer a buying question, not a charging question. Thirty hours may describe total listening with several case refills. Five hours may describe one earbud charge. Neither number tells the reader when to unplug the cable. Eleven difficult cases from eighteen show that fluent promotional English can be procedurally empty. The problem is not dishonesty in every case. The problem is placement and substitution. When the largest type promises endurance, the smallest type may hide the finished sign. Prominence research warns that hierarchy shapes what readers notice and remember [8].\n\nClass D is the most important corrective for icon faith. Twelve difficult cases from eighteen show that pictures without words often multiply readings. Three bars could mean case reserve, earbud charge, signal strength or volume. A lightning sign could mean charging now, fast charging available or electrical danger. Colour chips help only when the legend states the object and pattern. Pictograms can improve visual search when they accompany relevant text [1]. They are weaker when asked to replace the text entirely. The icon table needs a caption sentence, not merely a neater grid.\n\nClass E produced the highest difficult share, even though the facts were present. Fourteen difficult cases from twenty show that buried completeness is not usable completeness. The reader must hold pairing flashes, charging pulses and low-battery warnings in mind at once. Similar verbs repeat with different objects. A reset instruction may sit beside a charging instruction and invite the wrong hold time. Cognitive load theory predicts this burden when interacting elements are presented without organisation [5][6]. The cure is not deletion of safety facts. The cure is chunking by task, with charging separated from pairing and reset.\n\nOutcome totals sharpen the interpretation. Fifty extracts allowed smooth use, which is about fifty-two percent. Twenty-eight caused hesitation then repair, about twenty-nine percent. Eighteen led to wrong order or abandonment, about nineteen percent. Hesitation and wrong outcomes together equal forty-six difficult cases. That total matches the sum of difficult cases across classes. The arithmetic matters because it prevents double counting. A case can be difficult once, even if it has several flaws. The audit therefore measures reader outcome rather than counting every textual sin.\n\nFeature counts explain why the gradient appears. The object was named in sixty-one extracts, about sixty-four percent. Colour was named in seventy-two extracts, exactly seventy-five percent. Pattern was named in fifty-four extracts, about fifty-six percent. Charge time appeared in thirty-eight extracts, about forty percent. End state appeared in forty-four extracts, about forty-six percent. Next action appeared in forty-nine extracts, about fifty-one percent. Colour is the most common support, while time is the least common among the core supports. Manuals seem to describe what the eye sees more readily than what the reader must wait for.\n\nThat imbalance has a practical consequence. A reader who knows the colour but not the duration cannot plan. Should the case stay plugged in during breakfast or all morning. Should the buds be removed after ten minutes for a short call. Without time, the reader checks the light repeatedly. Repeated checking creates new chances to misread a pattern. A stated approximate time calms the procedure. It also gives a reference point when charging seems abnormally slow. Time is therefore both convenience information and safety information.\n\nThe end state deserves equal attention. Many extracts say charging but never say how completion looks. A light that turns off can mean full, disconnected, asleep or faulty. A solid light can mean full, paired or powered. The finished sign must be tied to the named battery. For example, the case is full when its green light stays solid. The earbuds are full when their white lights turn off inside the closed case. Those sentences are short. Their clarity comes from the repeated noun and the explicit contrast between solid and off.\n\nNext action is the forgotten final step. After full charge, should the reader unplug first, open the lid first or remove the buds first. Usually the order is forgiving, but a manual should not rely on forgiveness. A next action closes the procedure and prevents a new guess. It also helps learners practise sequence language in English. First, then, after that and finally become meaningful when attached to hands and objects. Mediation in the Council of Europe sense includes making a procedure usable for another person [12]. The final imperative is part of that mediation.\n\nWarnings appeared in only twenty-seven extracts, about twenty-eight percent. Tables appeared in forty-one extracts, about forty-three percent. The low warning count should not be read as a demand for fear. A short heat and water note belongs near charging because charging involves electricity, batteries and sometimes a damp gym bag. The note should be calm and specific. Stop charging if the case feels hot, swells or was dropped in water. That sentence is clearer than a general caution symbol. Warning guidance supports specific content and placement near the relevant action [3].\n\nTables help when they behave like legends rather than decorations. A good charging table has rows for earbuds and case. Columns name light pattern, meaning, approximate time and next action. Such a table supports recognition instead of recall [7]. A bad table lists icons without row labels or mixes pairing states with charging states. The feature count alone cannot capture that difference. Class D shows why table presence is not a quality guarantee. Structure must answer the four questions, not merely align symbols in columns.\n\nThe findings suggest a rewriting routine with five moves. First, split the batteries into separate lines or rows. Second, name the light colour and pattern in ordinary words. Third, add an approximate time for each battery. Fourth, state the finished sign with the battery noun repeated. Fifth, end with the next safe action and one calm warning. This routine can be taught with a stoplight marking exercise, where learners mark the exact stopping point in a weak extract [10]. Revision then begins at the mark rather than from a general impression.\n\nA model rewrite shows the gain. Weak wording says the light flashes during charging and stops when ready. Stronger wording says the case light blinks green while the case charges, for about two hours. It adds that the case is full when the green light stays solid, and then tells the reader to unplug the cable. A second sentence handles the earbuds separately. The stronger version is longer, but each added word removes a guess. That trade is the heart of the audit. Length should be spent on closure, not on praise.\n\nThe classroom value is considerable. Learners can compare extracts, code features and defend outcome judgements in English. They practise nouns for objects, adjectives for colour, verbs for pattern and time phrases for duration. They also learn that translation is not the only form of mediation. Rewriting a confusing instruction for a younger sibling or a grandparent is mediation with a visible beneficiary. Health material research for older readers supports attention to language, layout and illustration together [9]. A learner rewrite can honour that lesson on one folded sheet.\n\nSellers and small importers also gain a usable check. Before printing a manual, they can ask whether a first-time reader can answer the four questions without opening a video. If the answer requires a video, the sheet has failed at its basic job. Documentation revision research shows that completeness and presentation are recurring maintenance concerns [11]. A charging note should be revised when battery capacity, light colour or case design changes. Old wording copied from a previous model is a quiet source of error.\n\nLimitations remain plain. The extracts are invented, so the percentages describe the exercise rather than the market. The coding rules are transparent, but another coder might classify borderline hesitation differently. The audit also focuses on English wording, while many buyers receive multilingual sheets with layout compromises. Those limits do not erase the design lesson. They define the next study. Real manuals could be sampled by price band, sales channel and language layout, then coded with the same four questions.\n\nThe strongest claim is therefore modest and useful. When object, pattern, time, end state and next action travel together, short English becomes easier to act on. When one element is removed, difficulty rises in a predictable direction. When icons or marketing replace the procedure, difficulty rises further. When every fact is buried in one paragraph, presence alone does not save the reader. A manual should be judged at the moment of first charging, with the case in hand and the light already blinking.\n\nTwo worked contrasts make the repair concrete. In the first, an extract says the indicator flashes red and later turns green. The reader knows colours but not the battery, the pattern rhythm or the expected wait. Adding only a time would still leave the object uncertain. Adding only the object would still leave the wait open. The repair needs both, plus the finished meaning of green. In the second contrast, an extract gives every fact inside a paragraph about pairing and reset. The repair there is separation rather than addition. Headings for charge the case and charge the earbuds would let the eye land on the right row. Different failures need different edits, and the class system keeps those edits distinct.\n\nThe audit also speaks to digital manuals reached through a code on the box. A phone page can hold more detail, video and language choices. It should not become an excuse for an empty printed sheet. The first charge often happens before the reader wants to create an account, watch a video or search a support site. Print must carry the minimum safe procedure. Digital depth can then explain battery care, firmware and warranty. Layering is legitimate when the first layer is complete. It is not legitimate when the first layer is only an advertisement for the second."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit began with a small light and a practical question. Which English wording lets a reader charge wireless headphones without guessing. The composite evidence points to completeness in one place. Class A, with object, colour, pattern, time, end state and next action together, produced difficulty in only ten percent of cases. Partial wording, marketing claims, icon tables and dense paragraphs all produced much higher difficulty. The gradient supports the manual, usability and cognitive load principles used to build the classes [1][5][7].\n\nThe four-question test is the article main contribution. Which battery is charging. What should the light do. How long should the reader wait. What sign confirms completion, and what should happen next. A manual that answers those questions can remain short. A manual that avoids them may sound smooth while leaving the procedure open. For English learners, the test turns vocabulary study into mediation for a real reader [12]. For sellers, it offers a pre-print check that costs nothing beyond attention.\n\nFuture work should test the routine on real manuals and with real readers. Field marking could show where buyers stop, hesitate or misread a pattern [10]. Such work must separate earbud charge from case reserve and must record layout as well as wording. Until then, the present counts should be read as declared composite evidence. Their value lies in making the reasoning checkable. A blinking light is a sentence without words. The manual must supply the missing nouns, verbs and times before the reader has to invent them.\n\nThe practical recommendation can fit on an index card. Separate the earbuds from the case. Name the colour and the pattern in ordinary verbs such as blinks, pulses, stays solid or turns off. Give an approximate charging time for each battery. State the finished sign with the battery noun repeated. End with the next action, and place one calm heat or water warning beside the charging lines. Those five moves preserve brevity while closing the procedure. They also give teachers a visible standard for revision. A learner can check a rewrite against the card without needing specialist equipment.\n\nThe wider lesson reaches beyond headphones. Many small devices now speak through lights, beeps and icons. Kettles, toothbrushes, lamps, toys and medical accessories all ask readers to decode minimal signals. English instruction for such objects should teach signal reading as a language skill. Learners need nouns for parts, verbs for patterns, adjectives for colour and time phrases for waiting. They also need the confidence to say that a fluent sentence is still incomplete. That confidence is a form of literacy. It protects time, money and attention in ordinary consumer life.\n\nNo claim is made that ninety-six invented extracts describe the whole market. The claim is narrower and stronger for teaching. When the four answers travel together, difficulty falls sharply inside the declared exercise. When they are separated, replaced or buried, difficulty rises in understandable ways. A future field study can test the same questions on real sheets and real readers. Until then, the audit offers a checkable routine for writers, teachers and sellers. Make the light legible, name the battery, state the wait and confirm the end. Short English then does the work it promised to do.\n\nThat promise is modest, and its modesty is a strength. The reader does not need a longer manual, a louder claim or a cleverer icon. The reader needs the right noun beside the right light, a wait that can be planned and an ending that can be recognised. When those pieces meet on one line or in one small table, the device stops asking for guesswork. The English becomes quiet, exact and useful. A first charge then feels like a completed task rather than a test the buyer never agreed to take."
+    }
+  ],
+  "slug": "english-wireless-headphone-manual-battery-case-light-charge-time-audit",
+  "tables": [
+    {
+      "caption": "Manual wording class and difficult outcomes in ninety-six invented composite headphone extracts",
+      "rows": [
+        [
+          "Wording class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Complete object, pattern, time, end state and next action",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Partial light wording, object or time missing",
+          "20",
+          "20.8%",
+          "7"
+        ],
+        [
+          "C Marketing battery hours without procedure",
+          "18",
+          "18.8%",
+          "11"
+        ],
+        [
+          "D Icon table without explanatory words",
+          "18",
+          "18.8%",
+          "12"
+        ],
+        [
+          "E Dense paragraph with buried charging facts",
+          "20",
+          "20.8%",
+          "14"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "46"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and wording features in ninety-six invented composite headphone extracts",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth use",
+          "50",
+          "52.1%"
+        ],
+        [
+          "Hesitation then repair",
+          "28",
+          "29.2%"
+        ],
+        [
+          "Wrong order or abandonment",
+          "18",
+          "18.8%"
+        ],
+        [
+          "Object named",
+          "61",
+          "63.5%"
+        ],
+        [
+          "Colour named",
+          "72",
+          "75.0%"
+        ],
+        [
+          "Pattern named",
+          "54",
+          "56.2%"
+        ],
+        [
+          "Charge time stated",
+          "38",
+          "39.6%"
+        ],
+        [
+          "End state stated",
+          "44",
+          "45.8%"
+        ],
+        [
+          "Next action stated",
+          "49",
+          "51.0%"
+        ],
+        [
+          "Heat or water warning",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Table present",
+          "41",
+          "42.7%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Which Battery Is Blinking? Case Lights, Charge Times and End States in Short English Headphone Manuals"
+}

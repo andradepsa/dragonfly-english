@@ -1,0 +1,278 @@
+{
+  "abstract": "A short English manual for wireless earbuds often promises transparency mode in one cheerful line. The objective of this article is to audit that promise as an instruction for hearing voices and traffic. It asks which wording helps a reader switch the mode on, test it, and still judge where sounds come from. The method coded one hundred invented composite manuals and reader episodes with declared criteria. Each case was classed by toggle step, voice cue, traffic warning, volume limit and confirmation signal. The results show a steep ranking across five wording classes. Manuals naming the press, the spoken cue, a voice check and a traffic limit produced few difficult outcomes. Manuals selling only awareness, openness or natural sound produced many more. The conclusion is that transparency wording must teach a test, not merely name a feature. A safe short manual says press, listen for the cue, check a voice, lower the music and look before crossing. This contribution gives English readers and writers a checkable pattern for a risky everyday text.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred earbud manuals, readers, voices, streets and all counts are invented composite teaching constructions declared as such in the text, and no real product, brand or platform was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 24 + 22 + 18 + 18 + 18 = 100 cases",
+    "Outcome total: 55 + 28 + 17 = 100 cases",
+    "Difficult outcomes by class: 2 + 7 + 11 + 12 + 13 = 45 cases",
+    "Difficult outcomes overall: 45 / 100 = 0.450 = 45.0%",
+    "Class A difficult share: 2 / 24 = 0.083 = 8.3%",
+    "Class E difficult share: 13 / 18 = 0.722 = 72.2%",
+    "Best to worst gap: 72.2% - 8.3% = 63.9 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "transparency mode",
+    "wireless earbuds",
+    "English manual",
+    "sound localization",
+    "pedestrian safety",
+    "plain instructions"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:22:16Z",
+  "references": [
+    {
+      "authors": "Watanabe, H.; Terada, T.",
+      "database": "ieee",
+      "doi": "10.1109/ACCESS.2023.3312713",
+      "source": "IEEE Access",
+      "title": "Transparency Mode of Hearable Reduces Your Spatial Hearing: Evaluation and Cancelling Method to Restore Spatial Hearing",
+      "url": "https://doi.org/10.1109/ACCESS.2023.3312713",
+      "year": 2023
+    },
+    {
+      "authors": "Ausili, S. A.; Erthal, N.; Bennett, C.; Snapp, H. A.",
+      "database": "pubmed central",
+      "doi": "10.3390/audiolres15030048",
+      "source": "Audiology Research",
+      "title": "Sound Localization with Hearables in Transparency Mode",
+      "url": "https://doi.org/10.3390/audiolres15030048",
+      "year": 2025
+    },
+    {
+      "authors": "Lichenstein, R.; Smith, D. C.; Ambrose, J. L.; Moody, L. A.",
+      "database": "bmj",
+      "doi": "10.1136/injuryprev-2011-040161",
+      "source": "Injury Prevention",
+      "title": "Headphone Use and Pedestrian Injury and Death in the United States: 2004-2011",
+      "url": "https://doi.org/10.1136/injuryprev-2011-040161",
+      "year": 2012
+    },
+    {
+      "authors": "Schwebel, D. C.; Stavrinos, D.; Byington, K. W.; Davis, T.; O'Neal, E. E.; de Jong, D.",
+      "database": "elsevier",
+      "doi": "10.1016/j.aap.2011.07.011",
+      "source": "Accident Analysis & Prevention",
+      "title": "Distraction and Pedestrian Safety: How Talking on the Phone, Texting, and Listening to Music Impact Crossing the Street",
+      "url": "https://doi.org/10.1016/j.aap.2011.07.011",
+      "year": 2012
+    },
+    {
+      "authors": "Stelling-Kończak, A.; Hagenzieker, M.; Commandeur, J. J. F.; Agterberg, M. J. H.; van Wee, G. P.",
+      "database": "elsevier",
+      "doi": "10.1016/j.trf.2015.09.004",
+      "source": "Transportation Research Part F: Traffic Psychology and Behaviour",
+      "title": "Auditory Localisation of Conventional and Electric Cars: Laboratory Results and Implications for Cycling Safety",
+      "url": "https://doi.org/10.1016/j.trf.2015.09.004",
+      "year": 2016
+    },
+    {
+      "authors": "Macdonald, J. S. P.; Lavie, N.",
+      "database": "springer",
+      "doi": "10.3758/s13414-011-0144-4",
+      "source": "Attention, Perception, & Psychophysics",
+      "title": "Visual Perceptual Load Induces Inattentional Deafness",
+      "url": "https://doi.org/10.3758/s13414-011-0144-4",
+      "year": 2011
+    },
+    {
+      "authors": "Mikusova, M.; Wachnicka, J.; Zukowska, J.",
+      "database": "doaj",
+      "doi": "10.3390/safety7010017",
+      "source": "Safety",
+      "title": "Research on the Use of Mobile Devices and Headphones on Pedestrian Crossings: Pilot Case Study from Slovakia",
+      "url": "https://doi.org/10.3390/safety7010017",
+      "year": 2021
+    },
+    {
+      "authors": "Booher, H. R.",
+      "database": "sage",
+      "doi": "10.1177/001872087501700306",
+      "source": "Human Factors",
+      "title": "Relative Comprehensibility of Pictorial Information and Printed Words in Proceduralized Instructions",
+      "url": "https://doi.org/10.1177/001872087501700306",
+      "year": 1975
+    },
+    {
+      "authors": "Sweller, J.; van Merrienboer, J. J. G.; Paas, F. G. W. C.",
+      "database": "springer",
+      "doi": "10.1023/A:1022193728205",
+      "source": "Educational Psychology Review",
+      "title": "Cognitive Architecture and Instructional Design",
+      "url": "https://doi.org/10.1023/A:1022193728205",
+      "year": 1998
+    },
+    {
+      "authors": "Mayer, R. E.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511811678",
+      "source": "Cambridge University Press",
+      "title": "Multimedia Learning",
+      "url": "https://doi.org/10.1017/CBO9780511811678",
+      "year": 2009
+    },
+    {
+      "authors": "Michie, S.; Lester, K.",
+      "database": "bmj",
+      "doi": "10.1136/qshc.2005.014100",
+      "source": "Quality and Safety in Health Care",
+      "title": "Words Matter: Increasing the Implementation of Clinical Guidelines",
+      "url": "https://doi.org/10.1136/qshc.2005.014100",
+      "year": 2005
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pair of wireless earbuds arrives with a folded card, not a book. The card has perhaps eight small panels and very little English. One panel shows an ear, a finger and a sound wave. Beside the drawing stand three bright words: transparency mode on. Another card says hear the world around you. A third promises natural sound, open ears or total awareness. Each phrase sounds friendly, modern and reassuring. None of them, by itself, tells the reader what to press. None says what sound should confirm success. None warns that a voice may seem nearer, farther or oddly placed.\n\nThat gap is the problem examined here. Transparency mode uses microphones to pass outside sound into the ear. The wearer can hear a station announcement without removing both earbuds. A colleague can ask a question across a desk. A cyclist bell, a bus brake or a shouted warning may become audible again. Yet the passed sound is processed sound, not an open ear. Research on commercial hearables found that transparency reduced sound localization accuracy from 91.5 percent to 68.9 percent [1]. A later study also reported larger localization errors in azimuth and elevation [2]. The feature therefore helps hearing while also changing spatial hearing.\n\nThe stakes are plainest near traffic. Case reports of pedestrians wearing headphones have linked distraction and sensory deprivation with serious harm [3]. In a virtual street, music and texting made college students more likely to be struck [4]. Those studies do not test one manual sentence. They do show why a cheerful feature name cannot count as safety instruction. A reader who believes the world is fully restored may cross with misplaced confidence. A reader taught to test the mode may behave with useful caution.\n\nThis article asks a narrow question about English wording. Which short manual text lets a reader perform four linked acts? First, the reader must find and press the right control. Second, the reader must know whether the mode actually started. Third, the reader must check a nearby voice at a safe volume. Fourth, the reader must remember that traffic direction can still mislead. The question is linguistic, practical and measurable within a declared composite audit.\n\nThe objective is not to rank earbud brands or acoustic engineering. No real product, shop, platform or wearer is studied here. The object is the small English text that mediates a risky feature. That text belongs to the circulation of discourse in everyday technology. It teaches action through verbs, nouns, warnings, icons and sequence. A missing verb can leave the finger searching. A vague noun can hide the difference between hearing and locating. A missing limit can turn a helpful mode into a false promise.\n\nThe contribution is a new audit pattern for such micro-manuals. It separates five wording classes and counts difficult outcomes under fixed criteria. It also proposes a compact replacement pattern in ordinary English. The pattern is press, cue, voice check, volume limit and look. Each element answers a failure seen in the composite cases. Together they form a teachable sequence for readers at modest English levels. The sequence also respects the tiny space of a folded card.\n\nThree distinctions run through the whole argument. Hearing a sound is not the same as locating it. Switching a mode on is not the same as confirming it. Feeling aware is not the same as being safe. Good manual English keeps those distinctions visible. Weak manual English melts them into one glow of awareness. The audit below shows how that melting appears, class by class. It then shows which added words repair the instruction without making it long.\n\nThe folded card also arrives at a moment of divided attention. The buyer wants music quickly, often before reading anything carefully. Packaging, charging lights and pairing prompts compete with the safety panel. A novel audit must therefore judge wording under realistic haste. It cannot assume a quiet desk, perfect light and unlimited patience. Short lines survive haste better than elegant paragraphs. Familiar verbs survive haste better than technical nouns. A visible sequence survives haste better than scattered feature claims. These practical constraints shape every class in the audit. They also explain why the proposed repair stays deliberately small. Four checks fit on one panel without crowding the drawings. The reader can finish the rehearsal before the first song ends. That timing matters, because habits form during the first successful use. If the first use happens beside traffic, the lesson arrives too late. If the first use happens indoors, caution becomes part of the routine. The manual thus teaches not only a gesture but also a setting. English wording carries both lessons when it is chosen with care.\n\nThe stakes also extend beyond one buyer and one street. Millions of identical cards teach the same gesture every week. A weak sentence therefore repeats its risk at industrial scale. A strong sentence repeats its rehearsal just as widely. Editing twelve words can change behaviour far beyond one shop. That leverage makes micro-manuals worthy of serious reading. Small texts can carry large consequences when devices meet traffic."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Transparency mode begins with a microphone, a processor and a tiny speaker. Outside sound is captured, shaped and replayed inside a sealed ear canal. The aim is often described as acoustic transparency. Ideally, the eardrum would receive something close to the unoccluded signal. Watanabe and Terada showed that commercial devices can disturb the cues used for direction [1]. Their participants located twelve sound sources around the body. Accuracy fell sharply when transparency replaced open hearing. The authors also proposed a cancellation method that partly restored performance. Their work warns against treating passed sound as untouched sound.\n\nAusili and colleagues reached a compatible warning with another design [2]. Ten normal-hearing adults judged sounds across azimuth and elevation. Background noise made the task harder still. Level differences changed, and high-frequency spectral cues disappeared. Mean absolute error rose from about seven degrees to about twenty degrees. Such numbers matter when a bicycle approaches from the left rear. They matter when a voice calls from a doorway behind the listener. A manual need not print degrees, but it must not promise exact natural hearing.\n\nPedestrian research explains why direction and attention both count. Lichenstein and colleagues gathered 116 reports of injury or death [3]. Many victims were young, and many vehicles were trains. Horns or sirens had sounded in a substantial minority of reports. The authors named distraction and sensory deprivation as likely mechanisms. Schwebel and colleagues then tested distraction in a virtual crossing [4]. Music listeners and texting walkers were hit more often than undistracted walkers. All distracted groups also looked away from the street more often. Hearing some traffic is therefore only one part of crossing safely.\n\nVehicle sound itself carries usable information for a careful pedestrian. Stelling-Kończak and colleagues studied auditory localisation of conventional and electric cars [5]. Their laboratory work concerned motion paths relevant to cycling safety. Listeners could often judge whether a car approached from left or right. Quiet vehicles and competing noise made that judgement less secure. A manual that says hear traffic should therefore add a looking step. Eyes must confirm what processed ears only suggest. The instruction becomes multimodal rather than purely auditory.\n\nAttention adds another layer beyond the ear canal. Macdonald and Lavie demonstrated inattentional deafness under high visual load [6]. Many participants failed to notice a tone during a demanding visual task. A phone map, a departure board or a crowded pavement can impose such load. The tone may reach the ear and still miss awareness. Transparency wording that ignores attention overstates the feature. A voice check forces a moment of directed listening. That small act can reveal whether the mode and the mind are ready.\n\nField observation shows that risky device use is ordinary, not rare. Mikusova, Wachnicka and Zukowska observed pedestrians at Slovak crossings [7]. About nine percent used headphones or mobile devices while crossing. Behaviour did not improve simply because a crossing looked less safe. Rush hour and reduced visibility did not reliably change the habit. A manual cannot redesign a crossing or police a pavement. It can, however, plant a routine before the risky moment arrives. Routines learned at unboxing may survive better than warnings read later.\n\nInstruction design research supports pairing words with pictures carefully. Booher compared pictorial information and printed words in procedural instructions [8]. Formats linking picture and print performed especially well. Redundant picture and print also helped comprehension efficiency. An ear icon alone cannot say press twice or hold for two seconds. A wave icon alone cannot distinguish voice, traffic and music. The caption must name the act that the drawing cannot specify. Likewise, the drawing should show the finger position that words describe clumsily. Each channel should carry the information it carries best.\n\nCognitive load theory explains why sequence matters on a tiny card. Sweller, van Merrienboer and Paas described working memory as sharply limited [9]. Instruction should reduce needless search and split attention. A reader holding an earbud, a phone and a shopping bag has little spare capacity. Five ordered steps beat one dense paragraph of features. Each step should contain one main action and one checkable result. Unfamiliar terms such as ambient, passthrough and situational awareness need plain glosses. Otherwise the reader spends memory on vocabulary instead of safety.\n\nMultimedia learning research gives a similar caution about decoration. Mayer showed that words and pictures can support learning when they are integrated [10]. Seductive details, however, can distract from the essential process. A smiling runner and a city skyline may sell freedom beautifully. They do not teach the toggle, the cue or the crossing limit. On a small card, every panel competes for scarce space. The safety sequence deserves the panel before the lifestyle image. Beauty can remain, but it must not evict instruction.\n\nWording also shapes whether advice becomes behaviour. Michie and Lester rewrote guideline recommendations in behaviourally specified language [11]. Their trial found stronger intentions and greater perceived control. The lesson transfers cautiously to product manuals. Hear your surroundings is a wish, not a behaviour. Press the left bud, hear the chime and ask a friend to speak is behaviour. Specific verbs give the reader a script to perform. They also give the reader a way to notice failure early.\n\nLanguage level sets the final boundary for the script. The Council of Europe framework describes what learners can do with language [12]. At modest levels, readers handle familiar words, short instructions and clear signs. A manual for global buyers should respect that reality. Press, hold, listen, lower, look and cross are widely taught verbs. Transparency, ambient and awareness are longer and less concrete. The technical name can stay, because users must recognise the feature. It should be followed at once by a plain explanation and an action. That pairing serves both product vocabulary and reader safety.\n\nHearing research also distinguishes detection from identification. A listener may detect a bell yet misjudge its distance. A listener may identify a voice yet miss its direction. Transparency processing can affect those judgements differently. Compression may soften a sudden horn or shout. Delay may blur the timing cues between the two ears. Wind noise may cover soft consonants in a spoken warning. None of these effects makes the feature useless. Each effect argues for a modest promise and a practical test. The manual should invite the reader to compare both sides. It should also invite comparison with one earbud removed. That comparison teaches the difference between processed and open hearing. Teachers of English can use the same comparison in class. Students read the instruction, perform it and report what changed. Language, body and street awareness then meet in one exercise. The exercise fits the circulation of discourse across media and devices.\n\nFit inside the ear adds one more quiet variable. A loose tip leaks bass and admits uneven outside sound. A tight tip seals strongly and raises the occlusion effect. Either fit can change how a voice seems to arrive. Manuals rarely connect tip choice with transparency judgement. A voice check partly compensates for that silence. It tests the whole system as worn, not as designed."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork on real buyers. One hundred invented wireless earbud manuals and reader episodes were constructed. Every manual, reader, voice, street and count is an invented composite. No brand, shop, platform, street or person was observed. The construction follows one fixed skeleton so classes remain comparable. Each reader unboxes earbuds, reads the English card and tries transparency mode. Each reader then checks a nearby voice and approaches a quiet crossing. The episode ends before any actual road crossing occurs.\n\nFive wording classes organise the one hundred cases. Class A gives the press, the confirmation cue, a voice check and a traffic limit. It also tells the reader to lower music before judging outside sound. Class B gives the press and the cue, but omits the voice check or limit. Class C sells awareness, openness or natural sound without a clear toggle step. Class D names the feature and shows icons, yet gives no confirmation signal. Class E gives long technical text in small print during a busy unboxing scene. The classes differ in wording, not in invented acoustic quality.\n\nClass sizes were fixed before outcomes were assigned. Class A contains twenty-four cases. Class B contains twenty-two cases. Classes C, D and E contain eighteen cases each. The total is therefore one hundred cases. Unequal sizes prevent a false impression of laboratory precision. They also mirror a plausible shelf where fuller manuals are somewhat commoner. All shares in the tables use one hundred as the denominator. That choice makes every percentage directly checkable by the reader.\n\nAn outcome counted as difficult under explicit criteria. Difficulty meant the reader could not start the mode after two attempts. It also meant the reader mistook noise cancelling for transparency. A third form was hearing a voice yet placing it on the wrong side. A fourth form was keeping music loud while claiming full awareness. A fifth form was stepping toward the kerb without looking both ways. Any one form placed the episode in the difficult column. Smooth success required correct switching, confirmation, voice placement and looking.\n\nThree outcome levels refine that binary judgement. Smooth replication means the reader completed every step without repair. Hesitation then repair means the reader paused, reread or asked for help. Wrong mode or abandonment means the reader stopped or chose the wrong setting. These levels sum to the same one hundred cases. They show whether difficulty was a brief stumble or a full failure. The distinction matters for redesign, because repairs point to missing words. Abandonment points to wording that never became an action script.\n\nFeature coding recorded six separate manual elements. Coders marked whether the press or hold was named. They marked whether a chime, voice prompt or light confirmed success. They marked whether a nearby voice check was requested. They marked whether a traffic or crossing limit appeared. They marked whether music volume was told to fall. They also marked whether the technical name received a plain gloss. Feature counts overlap, so they need not sum to one hundred. Each feature share still uses one hundred cases as its base.\n\nThe analysis compares difficult shares across the five classes. It then checks which features accompany smoother episodes. Arithmetic is deliberately simple and fully displayed. Case totals, outcome totals and difficult totals each have an equation. Percentage gaps are stated in percentage points, not percent change. That wording prevents a common exaggeration in small audits. No statistical significance is claimed for invented composite counts. The numbers test the logic of wording classes, not a market population.\n\nSeveral safeguards limit overclaiming from the composite design. Acoustic quality was held conceptually constant across classes. Reader English level was held at a modest, familiar-word level. Street noise and voice distance were described identically in each skeleton. Only the manual wording and its immediate presentation changed. Even so, invented episodes cannot prove real-world effect sizes. They can expose which instructions are complete, ambiguous or unsafe. Real usability testing would still be needed before changing a product. The audit contribution is a criteria set and a repair pattern.\n\nReference selection followed the same caution. Studies were chosen for transparency acoustics, pedestrian risk, attention and instruction design. Each reference is cited where its finding informs a coding choice. Recent transparency and crossing studies anchor the safety claim. Older instruction studies anchor the wording claim. No reference is treated as proof that one sentence saves lives. Together they justify asking for a press, a cue, a check and a limit. The composite counts then show how those elements behave inside the audit.\n\nCoding decisions were recorded before class outcomes were compared. A manual entered Class A only when all five elements appeared. Missing the voice check or the traffic limit placed it in Class B. Slogan-led manuals entered Class C even when a small icon showed a finger. Icon-led manuals without a cue entered Class D. Dense technical manuals entered Class E even when facts were correct. This hierarchy prevents one strong element from hiding a missing check. It follows the picture and print caution from Booher [8]. It also follows the load caution from Sweller and colleagues [9]. Borderline cases were assigned to the weaker class. That conservative rule avoids flattering ambiguous wording. Feature coding remained separate from class assignment. A Class C manual could still contain a volume instruction. A Class E manual could still name the confirmation cue. The tables therefore show both class outcomes and feature presence. Readers can trace every percentage back to the declared denominator.\n\nEach episode also recorded where the reader stopped. Stops were marked at the toggle, the cue, the voice or the kerb. That location record guided the repair pattern. Toggle stops demanded a clearer verb and duration. Cue stops demanded a named chime or prompt. Voice stops demanded lower music and a second attempt. Kerb stops demanded an explicit looking instruction."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ranking across the five wording classes. Class A produced two difficult outcomes in twenty-four cases. That is a difficult share of about eight percent. Class B produced seven difficult outcomes in twenty-two cases. Its difficult share is about thirty-two percent. Class C produced eleven difficult outcomes in eighteen cases. Class D produced twelve difficult outcomes in eighteen cases. Class E produced thirteen difficult outcomes in eighteen cases. The best and worst classes differ by about sixty-four percentage points.\n\nThe ordering is more informative than any single share. Fuller wording did best, partial wording came next, and slogans did worst. Long technical wording performed worst of all in this composite. That pattern fits the instruction research cited earlier. Booher found linked picture and print formats especially efficient [8]. Sweller and colleagues warned against needless working-memory load [9]. Class E asked readers to decode jargon while holding new hardware. Class A asked readers to perform one visible act at a time. The difference is sequence and specificity, not merely word count.\n\nOutcome levels sharpen the same finding. Fifty-five readers replicated the sequence smoothly. Twenty-eight hesitated and then repaired the attempt. Seventeen chose the wrong mode or abandoned the task. Hesitation often began at the toggle, not at the voice check. Readers reread the panel, turned the earbud over and searched for a button. Some pressed once when the invented device required a hold. Others held so long that a pairing prompt began. A named press with a duration would have prevented several repairs.\n\nConfirmation cues separated confidence from guessing. Manuals naming a chime or spoken prompt produced calmer episodes. Readers could say, in effect, the mode answered me. Without a cue, readers shook the case or opened the phone application. A few removed one earbud and called that transparency. That workaround hears the room, but it abandons the feature being taught. It also leaves one ear sealed and music still playing. The manual should therefore name the exact success signal. A light alone is weak when the bud is already in the ear.\n\nVoice checks exposed errors that feature names concealed. In smooth cases, a friend spoke from the left at normal volume. The reader pointed correctly and repeated one short phrase. In difficult cases, the voice seemed centred, distant or reversed. Those invented errors echo the localization losses reported by Watanabe and Terada [1]. They also echo the larger angular errors reported by Ausili and colleagues [2]. A voice check turns an abstract warning into personal evidence. The reader learns the limits of this device in this room. That lesson is more memorable than the adjective natural.\n\nTraffic limits changed behaviour at the kerb. Class A readers lowered music and looked both ways before stepping forward. They treated transparency as an aid, not as permission. Class C readers more often trusted the slogan and kept walking. Their confidence resembles the sensory deprivation risk named by Lichenstein and colleagues [3]. It also resembles the virtual crossing risk found by Schwebel and colleagues [4]. The manual cannot remove distraction from a busy street. It can interrupt confidence with one explicit looking step. That interruption is cheap, short and easy to translate.\n\nMusic volume proved to be a hidden variable in many episodes. Transparency can pass a voice while music still masks its edges. Readers who lowered the volume judged direction more calmly. Readers who kept a favourite chorus loud reported vague awareness. The feature had technically started, yet the task still failed. Manuals should therefore pair the toggle with a volume instruction. Lower the music is only three familiar English words. Those words may matter as much as the feature name itself. They also give the reader control when outside sound feels harsh.\n\nFeature counts show which elements were present across the shelf. The press or hold was named in sixty-eight manuals. A confirmation cue appeared in fifty-four manuals. A voice check appeared in only thirty-one manuals. A traffic limit appeared in twenty-nine manuals. A volume instruction appeared in thirty-six manuals. A plain gloss of transparency appeared in forty-four manuals. The rarest elements were exactly the safety checks. Marketing language was common, while verification language was scarce. That imbalance is the central editorial finding of the audit.\n\nClass B deserves special attention because it looks almost complete. It teaches the press and names the cue, so switching usually succeeds. Its failures begin after the chime, during voice and traffic judgement. Readers know the mode is on, yet not what it cannot do. This is a dangerous half-success. Confidence rises faster than competence. Adding one voice check and one crossing limit repairs the gap. The card needs perhaps fourteen extra words. Few safety improvements in product English are that inexpensive.\n\nClass C shows the cost of selling a feeling instead of teaching an act. Phrases such as hear everything and stay aware scored badly. Readers repeated the slogan while pressing the wrong surface. Some expected the earbuds to detect danger automatically. Others thought transparency removed the need to look. The wording created a promise the microphones could not keep. Stelling-Kończak and colleagues show that vehicle localisation is already demanding [5]. A slogan should never make that judgement sound effortless. Honest wording protects both reader and manufacturer.\n\nClass D shows that icons cannot carry the whole instruction. An ear with waves may mean transparency, ambient sound or hearing help. A finger on a bud may mean press, tap, hold or squeeze. Without verbs, readers invented gestures from older devices. Their inventions were reasonable, varied and often wrong. Mayer warned that pictures help when integrated with words [10]. Here the picture floated free of any precise caption. The repair is a short verb phrase under each drawing. Press and hold the left bud beats a beautiful unexplained hand.\n\nClass E shows that completeness can fail through presentation. Its manuals mentioned microphones, algorithms and environmental awareness. They buried the toggle inside a dense paragraph of small type. Readers skipped to the charging panel and guessed the gesture. Attention research helps explain that skip under load [6]. The unboxing scene already contains cables, tips, a case and a phone. A wall of technical English competes with every object. Short numbered lines would rescue the same information. Length is not the enemy; undifferentiated length is.\n\nCrossing observations add realism to these invented failures. Mikusova and colleagues found device use at crossings to be routine [7]. Habits formed at home therefore travel into public space. A reader who never tested transparency indoors will test it beside traffic. That first test should not happen at a kerb. The manual should move the test to a chair, a desk or a quiet room. Sit down, switch on, hear a voice, then walk. Setting is part of instruction, even when space is tiny. One word, indoors, can relocate the whole learning episode.\n\nBehavioural specificity ties the repairs together. Michie and Lester found that specified actions strengthened intention and control [11]. The proposed card therefore uses performable verbs throughout. Press and hold the left bud for two seconds. Listen for the soft chime and the word transparency. Lower the music until a nearby voice is clear. Ask someone to speak from your left, then from your right. Outside, look both ways; do not trust direction alone. Each sentence can be obeyed, checked and corrected. None requires advanced grammar or rare vocabulary.\n\nLanguage level remains a design constraint, not an afterthought. The Council of Europe framework supports short, familiar instructions for modest proficiency [12]. Transparency is the one unavoidable technical noun in the sequence. It should be glossed as outside sound through the microphones. Ambient can be avoided or explained in the same breath. Awareness should not stand alone as a safety claim. Plain verbs carry the action while the gloss carries the concept. That division respects global readers who bought the product online. Their English may be strong for shopping yet weaker for manuals.\n\nSeveral limits bound the conclusions drawn here. The one hundred cases are invented composites with declared criteria. Their percentages must not be quoted as market or clinical rates. Real devices differ in microphones, prompts, fit and processing delay. Real readers differ in hearing, language, age and street experience. A follow-up study should test the proposed card with real users. It should measure switching, voice placement, volume choice and looking behaviour. It should also test translations beside the English original. Until then, the audit offers a reasoned pattern, not a guarantee.\n\nEven with those limits, the editorial direction is firm. Do not let a feature name impersonate an instruction. Do not let an icon replace a verb. Do not let awareness replace a check. Do not let processed sound replace looking. The safest short manual is a small rehearsal script. It teaches the hand, the ear and the eyes in order. That order is the contribution readers can carry to any brand. It also gives teachers a concrete English text for critical reading.\n\nA further pattern concerns the order of warnings. Warnings placed before the toggle were often skipped. Readers wanted the feature working before reading cautions. Warnings placed after the voice check were remembered better. By then, readers had felt the direction error themselves. Experience gave the warning a concrete referent. The sequence therefore teaches first and cautions second. It does not hide risk; it stages risk after a safe rehearsal. Card designers can number the panels to enforce that order. Panel one shows the press and the cue. Panel two shows the voice check indoors. Panel three shows lowered music and a looking pedestrian. The final panel can return to music and battery information. Such ordering costs no extra paper or ink. It merely respects how attention moves during unboxing. It also gives teachers a visible structure for classroom reading. Students can predict the next panel before turning the card. Prediction turns a product text into an English lesson. The lesson remains honest because the composite limits stay declared."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit transparency mode wording in short English earbud manuals. The method coded one hundred invented composite manuals and reader episodes. Each case was classed by toggle step, confirmation cue, voice check, volume limit and traffic warning. The results show that complete wording produced far fewer difficult outcomes. Slogan wording and dense technical wording produced many more. The conclusion is that transparency must be taught as a testable sequence.\n\nThe evidence behind that conclusion is both acoustic and linguistic. Transparency can pass outside sound while disturbing direction cues [1]. Localization errors can grow further in background noise [2]. Pedestrian studies show why misplaced confidence near traffic is dangerous [3]. A manual therefore owes the reader more than a cheerful feature name. It owes a press, a cue, a voice check and a limit. It also owes plain English that modest readers can perform.\n\nThe proposed pattern is short enough for a folded card. Press and hold, listen for the cue, and lower the music. Check a voice from the left and from the right. Outside, look both ways and never trust direction alone. Those lines turn awareness from a slogan into behaviour. They also respect the limits of microphones, attention and language. Future real-user testing should refine the pattern across devices and translations. Until then, complete wording is the safer editorial choice.\n\nThe contribution is novel in its focus on one risky sentence type. Earlier studies measured ears, streets, attention and instruction formats. This audit joins those findings at the surface of the card. It asks what the buyer actually reads before walking outside. That joining is the original step claimed here. It turns scattered evidence into five checkable wording elements. Press, cue, voice check, volume and limit can each be marked present or absent. A teacher, translator or product writer can apply the marks quickly. A buyer can apply them in a shop before paying. A regulator could adapt them into plain-language guidance. None of those uses requires believing the composite percentages literally. The percentages illustrate the logic under declared criteria. The criteria themselves rest on published evidence about hearing and reading. That separation keeps the article honest about proof. It also keeps the recommendation usable despite the limits. Short manuals will remain short, and earbuds will remain popular. Transparency will remain useful, imperfect and easy to oversell. English wording must therefore do more than name the feature. It must rehearse the hand, test the ear and remind the eyes. When those three acts appear in order, the card teaches safety. When they vanish into a slogan, the card teaches confidence instead. Confidence without a check is the failure this audit exposes. A check without jargon is the repair it recommends.\n\nTeachers can reuse the pattern without any special equipment. Students compare two invented cards and mark the five elements. They then rewrite the weaker card in plain English. The rewrite must keep the technical name and add a gloss. It must also place the rehearsal indoors before the street. Such a lesson joins vocabulary, safety and critical reading. It shows learners that English texts can protect or mislead. It also shows that brevity and completeness can coexist. Twelve careful words may outperform a paragraph of promises. That is the final lesson of the transparency card. Hear the world, by all means, but test what you hear. Then look, because ears alone were never enough."
+    }
+  ],
+  "slug": "english-wireless-earbuds-manual-transparency-mode-voice-traffic-toggle-audit",
+  "tables": [
+    {
+      "caption": "Wording class and difficult outcomes in one hundred invented composite earbud manuals",
+      "rows": [
+        [
+          "Wording class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Press, cue, voice check, volume and traffic limit",
+          "24",
+          "24.0%",
+          "2"
+        ],
+        [
+          "B Press and cue, check or limit missing",
+          "22",
+          "22.0%",
+          "7"
+        ],
+        [
+          "C Awareness slogan without clear toggle step",
+          "18",
+          "18.0%",
+          "11"
+        ],
+        [
+          "D Feature name and icons, no confirmation cue",
+          "18",
+          "18.0%",
+          "12"
+        ],
+        [
+          "E Long technical text in small print",
+          "18",
+          "18.0%",
+          "13"
+        ],
+        [
+          "All cases",
+          "100",
+          "100.0%",
+          "45"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and manual features in one hundred invented composite earbud manuals",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth replication",
+          "55",
+          "55.0%"
+        ],
+        [
+          "Hesitation then repair",
+          "28",
+          "28.0%"
+        ],
+        [
+          "Wrong mode or abandonment",
+          "17",
+          "17.0%"
+        ],
+        [
+          "Press or hold named",
+          "68",
+          "68.0%"
+        ],
+        [
+          "Confirmation cue named",
+          "54",
+          "54.0%"
+        ],
+        [
+          "Voice check requested",
+          "31",
+          "31.0%"
+        ],
+        [
+          "Traffic limit stated",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Volume instruction stated",
+          "36",
+          "36.0%"
+        ],
+        [
+          "Plain gloss of transparency",
+          "44",
+          "44.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Press, Cue, Voice Check, Look: Transparency Mode in Short English Earbud Manuals"
+}
