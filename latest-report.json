@@ -1,73 +1,36 @@
 {
   "approved": [
     {
-      "slug": "concessive-clauses-in-referee-reports-that-praise-a-manuscript-yet-demand-revision",
-      "title": "Concessive clauses in referee reports that praise a manuscript yet demand revision",
+      "slug": "contract-cheating-english-essay-mills-detection-prevention",
+      "title": "Contract Cheating in English: Essay Mills, Detection and Assessment Design",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T22:19:00Z",
-      "published_long": "22 December 2026, 22:19 UTC (GMT)",
-      "abstract": "An objective guides the pages that follow: to examine concessive clauses in referee reports that praise a manuscript yet demand revision through concession and critique together. The approach joins scene-by-scene analysis of an author reading the report twice to a small coded study of scenarios, sources and rival readings. Throughout, politeness and judgement in an editorial office reading referee reports serve as controls on claims about concession. Evidence favours neither pole cleanly, since praise that softens a verdict held 10 times in 18 and praise that sharpens the demand 9 times in 14. The strongest evidence sits in a manuscript annotated in three colours, where critique is enacted through detail instead of announced as doctrine. In conclusion, the review offers a novel mediation: critique negotiates between praise that softens a verdict and praise that sharpens the demand in concessive clauses. Therefore politeness, usually background, is treated here as the mechanism linking concession to judgement. It also explains why politeness, often treated as background, carries the argument at decisive moments. The approach is deliberately modest in scale and exact in its attention to wording, gesture and sequence. Such a reading keeps faith with the editor drafting a decision letter while refusing to let one example stand for the whole. Objective, method, result and conclusion are stated explicitly.",
+      "published_at": "2026-12-23T19:44:20Z",
+      "published_long": "23 December 2026, 19:44 UTC (GMT)",
+      "abstract": "This article examines contract cheating services that sell bespoke assignments to students in a university academic integrity office and an essay mill website. The objective is to explain how students commissioning essays and essay mill writers negotiate bespoke work evading text-matching software through commissioning bespoke assignments and detecting stylistic inconsistencies. The method is a comparative review and analysis of documentary, testimonial and material evidence concerning bespoke essay drafts, plagiarism detection reports and contract cheating. The results show that credible degrees that certify student learning depends on timing, intelligible language, answerable judgement and the material organisation of assignment briefs. A further finding is that student desperation and workload pressure becomes manageable when academic integrity officers can revise decisions and explain academic integrity in ordinary words. The conclusion is that contract cheating services that sell bespoke assignments to students should be judged by fairness, trust and lived experience as well as by formal outcomes. This original contribution advances debate by joining assessment design to everyday practice, artefacts and the distribution of responsibility. It therefore offers practitioners, researchers and policymakers a usable framework for improving assessment designs that reward process without eroding dignity or discretion. The discussion follows contract cheating, essay mills and academic integrity across the settings compared in this study.",
       "keywords": [
-        "concession",
-        "critique",
-        "concessive clauses",
-        "politeness"
+        "contract cheating",
+        "essay mills",
+        "academic integrity",
+        "assessment design",
+        "detection"
       ],
-      "code": "YV2G0Lh9AE4M",
-      "republished": true
-    },
-    {
-      "slug": "council-tax-reminder-letters-english-arrears-payment-plans-enforcement",
-      "title": "Council tax reminder letters in English: arrears, payment plans and the road to enforcement",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T02:00:00Z",
-      "published_long": "22 December 2026, 02:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine council tax reminder letters in English: arrears, payment plans and the road to enforcement. The approach is a critical genre analysis of the council tax reminder letter as it reaches householders who have missed an instalment through letters, messages, forms and spoken encounters. The review found that sequencing decides trust: help offered before threats is believed, while help buried after warnings is ignored. Evidence shows that deadlines without calendar dates, charges without arithmetic and refusals without reasons manufacture failure that services then record as non-compliance. A further finding is that vocabulary such as instalment, arrears and liability compresses whole rulebooks for insiders while excluding newcomers. The article therefore concludes that institutions should reorder messages around the reader's next action, name a human contact, explain exceptions early and test wording with the people most likely to fail. This contribution extends plain-language research into everyday public communication and offers a novel audit framework for front-line teams.",
-      "keywords": [
-        "council tax reminder",
-        "arrears letter english",
-        "payment plan",
-        "enforcement warning",
-        "local taxation",
-        "plain english"
-      ],
-      "code": "mSfxuxZazlf1",
+      "code": "ajO1YqnQXwyy",
       "republished": true
     }
   ],
-  "rejected": [
-    {
-      "file": "contract-clause-numbering-in-personal-statement-drafting.json",
-      "reasons": [
-        "theme already published or too similar to published 'subject-line-brevity-in-risk-workshop-facilitation' title 'Subject line brevity in risk workshop facilitation: Structure Meaning and Interactional Effect' (title word overlap 40%/25%, must be under 40%; shared words: ['effect', 'interactional', 'meaning', 'structure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: contract-clause-numbering-in-personal-statement-drafting | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'subject-line-brevity-in-risk-workshop-facilitation' title 'Subject line brevity in risk workshop facilitation: Structure Meaning and Interactional Effect' (title word overlap 40%/25%, must be under 40%; shared words: ['effect', 'interactional', 'meaning', 'structure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sign-language-interpreting-choices-in-prison-visiting-room-talk.json",
-      "reasons": [
-        "theme already published or too similar to published 'inscription-wording-on-memorials-in-coaching-session-questions' title 'Inscription wording on memorials in coaching session questions: Age Grading and Generational Change' (title word overlap 40%/22%, must be under 40%; shared words: ['age', 'change', 'generational', 'grading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sign-language-interpreting-choices-in-prison-visiting-room-talk | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'inscription-wording-on-memorials-in-coaching-session-questions' title 'Inscription wording on memorials in coaching session questions: Age Grading and Generational Change' (title word overlap 40%/22%, must be under 40%; shared words: ['age', 'change', 'generational', 'grading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 192573,
+  "batch_inbox_bytes": 47019,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-YV2G0Lh9AE4M",
-    "Dragonfly-mSfxuxZazlf1"
+    "Dragonfly-ajO1YqnQXwyy"
   ]
 }
