@@ -1,0 +1,277 @@
+{
+  "abstract": "Wireless earbuds may stop charging when sweat, dust, or lint covers small metal contacts. The objective of this article is to audit quick-start manual English for cleaning those contacts. It asks which wording lets a reader clean safely and test charging again. The method coded one hundred invented composite manuals with declared criteria. Each manual was classed by power state, cloth wording, prohibitions, diagram labels, and retest steps. The results show complete instructions produced 10.0% difficult outcomes in the composite set. Ambiguous alcohol wording produced 65.0%, and generic cleanliness advice produced 60.0%. Separated back-page warnings still produced 50.0% difficult outcomes. Feature contrasts ranged from 41.2 to 48.3 percentage points. The conclusion is that dry, soft, not, labels, and retest are safety words. Therefore manuals should state power off, dry soft cloth, forbidden materials, labelled contacts, and a charging retest together. Teachers can use the audit for critical procedural reading in English classes.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred manuals, readers, brands, earbuds, cases and all counts are invented composite teaching constructions declared as such in the text, and no real manual, product or company was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 20 + 20 + 20 = 100 cases",
+    "Difficult outcomes by class: 2 + 7 + 13 + 12 + 10 = 44 cases",
+    "Difficult outcomes overall: 44 / 100 = 0.440 = 44.0%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class C difficult share: 13 / 20 = 0.650 = 65.0%",
+    "Best to worst gap: 65.0% - 10.0% = 55.0 percentage points",
+    "Power-off feature gap: 63.3% - 15.0% = 48.3 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "wireless earbuds manual",
+    "charging contacts",
+    "dry cloth instruction",
+    "warning placement",
+    "procedural English",
+    "manual audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:51:40Z",
+  "references": [
+    {
+      "authors": "Marcus, N.; Cooper, M.; Sweller, J.",
+      "database": "apa psycnet",
+      "doi": "10.1037/0022-0663.88.1.49",
+      "source": "Journal of Educational Psychology",
+      "title": "Understanding Instructions",
+      "url": "https://doi.org/10.1037/0022-0663.88.1.49",
+      "year": 1996
+    },
+    {
+      "authors": "Rogers, W. A.; Lamson, N.; Rousseau, G. K.",
+      "database": "sage journals",
+      "doi": "10.1518/001872000779656624",
+      "source": "Human Factors",
+      "title": "Warning Research: An Integrative Perspective",
+      "url": "https://doi.org/10.1518/001872000779656624",
+      "year": 2000
+    },
+    {
+      "authors": "Sweller, J.; van Merrienboer, J. J. G.; Paas, F. G. W. C.",
+      "database": "springer",
+      "doi": "10.1023/A:1022193728205",
+      "source": "Educational Psychology Review",
+      "title": "Cognitive Architecture and Instructional Design",
+      "url": "https://doi.org/10.1023/A:1022193728205",
+      "year": 1998
+    },
+    {
+      "authors": "Ginns, P.",
+      "database": "elsevier",
+      "doi": "10.1016/j.learninstruc.2006.10.001",
+      "source": "Learning and Instruction",
+      "title": "Integrating Information: A Meta-analysis of the Spatial Contiguity and Temporal Contiguity Effects",
+      "url": "https://doi.org/10.1016/j.learninstruc.2006.10.001",
+      "year": 2006
+    },
+    {
+      "authors": "Mayer, R. E.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511811678",
+      "source": "Cambridge University Press",
+      "title": "Multimedia Learning",
+      "url": "https://doi.org/10.1017/CBO9780511811678",
+      "year": 2009
+    },
+    {
+      "authors": "Mayer, R. E.; Moreno, R.",
+      "database": "taylor francis",
+      "doi": "10.1207/S15326985EP3801_6",
+      "source": "Educational Psychologist",
+      "title": "Nine Ways to Reduce Cognitive Load in Multimedia Learning",
+      "url": "https://doi.org/10.1207/S15326985EP3801_6",
+      "year": 2003
+    },
+    {
+      "authors": "Wogalter, M. S.; DeJoy, D. M.; Laughery, K. R.",
+      "database": "taylor francis",
+      "doi": "10.1201/9780203983836",
+      "source": "Taylor and Francis",
+      "title": "Warnings and Risk Communication",
+      "url": "https://doi.org/10.1201/9780203983836",
+      "year": 1999
+    },
+    {
+      "authors": "Kalyuga, S.",
+      "database": "springer",
+      "doi": "10.1007/s10648-007-9054-3",
+      "source": "Educational Psychology Review",
+      "title": "Expertise Reversal Effect and Its Implications for Learner-tailored Instruction",
+      "url": "https://doi.org/10.1007/s10648-007-9054-3",
+      "year": 2007
+    },
+    {
+      "authors": "Paas, F.; Renkl, A.; Sweller, J.",
+      "database": "taylor francis",
+      "doi": "10.1207/S15326985EP3801_1",
+      "source": "Educational Psychologist",
+      "title": "Cognitive Load Theory and Instructional Design: Recent Developments",
+      "url": "https://doi.org/10.1207/S15326985EP3801_1",
+      "year": 2003
+    },
+    {
+      "authors": "Moreno, R.; Mayer, R.",
+      "database": "springer",
+      "doi": "10.1007/s10648-007-9047-2",
+      "source": "Educational Psychology Review",
+      "title": "Interactive Multimodal Learning Environments",
+      "url": "https://doi.org/10.1007/s10648-007-9047-2",
+      "year": 2007
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "Sweller, J.",
+      "database": "springer",
+      "doi": "10.1007/s11423-019-09701-3",
+      "source": "Educational Technology Research and Development",
+      "title": "Cognitive Load Theory and Educational Technology",
+      "url": "https://doi.org/10.1007/s11423-019-09701-3",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A wireless earbud can fail to charge for a very small reason. A film of sweat, dust, skin oil, or pocket lint covers a metal contact. The case closes, the light stays dark, and the user blames the battery. The quick-start manual then becomes the only repair tool in the room. Its English must tell the user what to clean, with what, and what never to use. A vague sentence such as keep the contacts clean sounds harmless. Yet it leaves the riskiest choices entirely to guesswork and habit.\n\nThis article audits that small but consequential piece of procedural English. The catalogue theme is the short manual for wireless earphones sold online. The new angle is charging-contact cleaning with a dry cloth. That angle matters because cleaning invites improvisation with liquids and sharp tools. A user may reach for alcohol, water, a pin, or a metal file. Each choice can damage a contact, a seal, a microphone mesh, or the case. Good wording therefore needs both a permitted action and a clear prohibition.\n\nThe research question is narrow enough to be checked. Which manual wording lets an English reader clean charging contacts safely and then test charging again? The objective is to separate complete instructions from partial, ambiguous, generic, and separated warnings. A complete instruction names power state, cloth type, dryness, forbidden materials, contact location, and retest. A partial instruction may name the cloth but omit the prohibition. An ambiguous instruction may mention alcohol without amount, place, or drying time. A generic instruction may praise cleanliness without giving any usable action. A separated warning may hide the prohibition far from the cleaning step.\n\nInstructions are not understood from verbs alone. Marcus, Cooper, and Sweller showed that instruction format interacts with element complexity [1]. When several elements must be held together, presentation can help or hinder understanding [1]. Charging-contact cleaning has exactly that hidden interactivity. Power, moisture, tool hardness, contact position, and waiting time affect one another. Removing one element changes the safety of all the others. The manual writer who treats each sentence as isolated misses the task.\n\nWarnings also fail in stages, not only at the moment of reading. Rogers, Lamson, and Rousseau described notice, encode, comprehend, and comply as linked components [2]. A warning on a back page may never be noticed during cleaning. A warning beside the step may be noticed but still misunderstood. A understood warning may still be ignored if the permitted alternative is unclear. This audit therefore codes placement and wording together, never as separate ornaments.\n\nThe Brazilian curricular anchor is EM13LGG101, on production and circulation of discourse. A product manual is discourse that circulates with a commodity across borders. It teaches English through use, risk, and material consequence. Learners meet imperatives, negation, sequence markers, and technical nouns in one short text. They also meet the social fact that global products assume local reading skill. Reading the manual critically is thus language study and consumer protection at once.\n\nThree claims guide the analysis that follows. First, dryness must be stated as a positive property of the cloth. Second, forbidden liquids and metal tools must be named beside the step. Third, the instruction must end with drying, reseating, and a charging retest. Without the retest, the user cannot tell dirt from battery failure. Without the prohibition, the user may clean more aggressively after a first failure. Without dryness, the word cloth can still mean a wet wipe.\n\nThe online sale adds another layer to this reading problem. A buyer may choose earbuds from photographs, star ratings, and translated specifications. The printed quick-start sheet may be the first complete English text encountered. It may also be photographed, enlarged, and read on a phone screen. Small type then competes with glare, hurry, and a partly charged case. Under those conditions, a warning separated from its step is easily missed. Warning research treats noticing as a real stage, not a formality [2]. Placement therefore belongs inside the language audit from the beginning.\n\nSecond-language reading sharpens every one of these choices. A learner may recognise earbud, case, clean, and light at sight. The harder words are the small operators around those nouns. Dry limits the cloth, soft limits its texture, and not forbids substitutes. First, then, wait, and finally order actions across time. Check converts a hope about charging into an observable result. This novel focus on small operators gives the audit its teaching value. The new framework reads safety as grammar made visible on a page.\n\nA further reason for this focus is the cost of failure. A dirty contact imitates a dead battery almost perfectly. The user may discard working earbuds or buy replacements unnecessarily. Retail returns, electronic waste, and lost listening time all follow. One complete cleaning sentence can interrupt that expensive misdiagnosis. The manual is therefore part of the product, not packaging filler. Its wording decides whether a small fault stays small. Instruction format matters most when several elements interact under pressure [1].\n\nThe article uses invented composite manuals, declared openly in the Approach. No real brand, manual, user, or product was studied. The counts are teaching constructions designed to make wording contrasts countable. That limitation is deliberate and is repeated wherever numbers appear. The contribution is an audit instrument for English classes and manual writers. It shows how five short features convert a risky chore into a repeatable procedure. It also shows why brevity is not the same as clarity in safety English."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Procedural reading joins language, memory, and the hand. The reader decodes a sentence, locates a tiny part, chooses a tool, and acts. Each switch between page and object costs attention. Cognitive load theory explains why unnecessary switches can overwhelm working memory [3]. Sweller, van Merrienboer, and Paas linked instructional design to cognitive architecture [3]. Their account predicts trouble when related elements are presented apart. A diagram on one page and a prohibition on another page force mental integration. The reader must carry both pieces while holding an earbud and a cloth.\n\nSpatial contiguity research supports placing labels beside the parts they name. Ginns integrated evidence on spatial and temporal contiguity in a meta-analysis [4]. The practical lesson is simple: related words and pictures belong close together. For earbuds, the label charging contact should touch the drawn metal dots. The prohibition no liquid should sit beside the cleaning verb. The retest light should be drawn where the user must look next. Distance in the manual becomes distance in memory during action.\n\nMultimedia learning theory adds a second caution about excess. Mayer argued that words and pictures should guide selection, organization, and integration [5]. Mayer and Moreno proposed ways to reduce cognitive load in multimedia learning [6]. A manual page crowded with marketing claims competes with the cleaning step. Decorative earbud photographs do not show which dot receives power. A small labelled diagram can carry more usable information than a glossy image. The audit therefore rewards diagrams only when they label both contact sets.\n\nWarnings research explains why a prohibition must be explicit. Rogers, Lamson, and Rousseau reviewed variables affecting the warning process [2]. Their framework separates noticing a warning from comprehending and complying with it [2]. Wogalter, DeJoy, and Laughery likewise treated warnings as risk communication, not decoration [7]. A symbol of a crossed droplet may help, but symbols need verbal anchoring. Some readers read the droplet as water resistance rather than a ban. The words do not use liquid remove that competing interpretation.\n\nNegation itself is a language problem for many English learners. The sentence do not use alcohol, water, or metal tools is compact and explicit. The weaker phrase avoid moisture leaves alcohol and wipes in a grey zone. The phrase keep dry describes a desired state, not a forbidden action. Learners may know dry and cloth yet miss the scope of not. Teaching the manual should therefore highlight negation scope across the whole list. One not must govern alcohol, water, wet wipes, pins, and metal tools.\n\nExpertise changes what counts as helpful detail. Kalyuga reviewed the expertise reversal effect for learner-tailored instruction [8]. Guidance that helps a novice can become redundant for an expert [8]. A first-time earbud owner needs power state and cloth type spelled out. A repair technician may need only contact location and test values. Consumer manuals address the novice, the tired traveller, and the second-language reader. They should not be written for the engineer who designed the case.\n\nPaas, Renkl, and Sweller described recent developments in cognitive load instruction [9]. Moreno and Mayer discussed interactive multimodal learning environments [10]. Both lines warn against splitting attention across redundant or separated sources [9][10]. In a manual, redundancy can also mislead when versions differ. If page two says dry cloth and page nine says alcohol wipe, conflict appears. The reader must decide which instruction governs the same contact. An audit should record that conflict as ambiguity, not as extra information.\n\nThe Common European Framework treats instructions as a real language-use domain [11]. Readers follow written instructions to complete practical tasks in everyday life [11]. That framing matters for English teaching in Brazil. A learner who can parse do not use liquid has gained usable English. A learner who can sequence first, then, wait, and finally has gained more. The manual becomes a compact text for imperatives, negation, and sequence.\n\nFive theoretical expectations follow from these sources. Complete instructions should produce fewer difficult outcomes than generic cleanliness advice [1][3]. Prohibitions beside the step should outperform prohibitions separated at the back [2][4]. Labelled diagrams should reduce wrong-part cleaning and missed contacts [4][5]. Explicit dry cloth wording should reduce wet-wipe improvisation [6][7]. A retest step should reduce repeated aggressive cleaning after failure [8][10]. The composite coding below tests whether those expectations form a coherent pattern.\n\nThe theory also sets a limit on interpretation. Composite counts cannot prove that real users behave in these proportions. They can show whether an audit rubric distinguishes wording classes cleanly. They can also reveal which feature carries the largest contrast in the construction. Real validation would need observed users, real manuals, and ethical safeguards. This article claims a reading instrument, not a market survey. That modesty keeps the English analysis honest and reusable.\n\nRecent cognitive load writing keeps the same warning for designers. Sweller argued that instructional recommendations should follow human cognitive architecture [12]. Working memory is limited when several novel elements interact at once [12]. A cleaning step joins energy, moisture, friction, location, and waiting time. None of those elements is difficult alone for an adult reader. Together, beside a tiny object, they can exceed comfortable attention. The manual should therefore carry part of the memory burden itself. Ordered sentences and adjacent labels act as external memory for the hand.\n\nSequence markers deserve the same theoretical attention as warnings. Words such as first, then, after, wait, and finally reduce ordering work. They tell the reader which action must precede every later action. Without them, a list can be read as a menu of options. With them, switch off becomes a gate before any wiping begins. Instruction research shows that format changes how elements are understood [1]. A numbered sequence is thus a cognitive device, not decoration. It also gives teachers visible evidence of procedural comprehension.\n\nIcons can support this sequence, but they cannot replace verbs. A crossed droplet does not say whether alcohol is included. A cloth icon does not say whether the cloth is dry. A light icon does not say how long the reader should wait. Each picture leaves one decisive adjective or verb unstated. Warnings research therefore joins symbol, wording, and placement in one system [2][7]. The strongest page pairs a small icon with a complete sentence. Redundancy helps only when both channels say the same thing.\n\nPlain language research in manuals also concerns sentence length. Short imperative sentences carry one action and one object each. Switch off the case is easier to execute than a subordinate clause. Wipe both contacts with a dry soft cloth keeps tool and target together. Do not use liquid keeps the ban in a single breath. Long sentences bury the verb among conditions, exceptions, and purposes. Readers then act on the fragment they remember best. Brevity serves safety when each sentence still carries its operators [6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method coded one hundred invented composite quick-start manuals. Every manual, brand, reader, earbud, case, and outcome is a teaching construction. No real product, company, platform, or person was studied. The construction is declared here, in the tables, and in the declarations. Counts were built so that every total can be checked by hand. The aim is transparent arithmetic, not simulated fieldwork disguised as data.\n\nEach composite manual contained a charging-contact cleaning passage. Passages were assigned to one of five wording classes. Class A gave power off, dry soft cloth, explicit prohibitions, labelled contacts, and retest. Class B named a dry cloth but omitted the explicit prohibition list. Class C mentioned alcohol cleaning without amount, power state, or drying rule. Class D said only keep the contacts clean or similar generic advice. Class E gave the cleaning step early and placed prohibitions on a back page. Each class contained twenty cases, for one hundred cases in total.\n\nA difficult outcome meant the composite reader could not complete safe cleaning. Difficulty included choosing liquid, choosing metal, cleaning the wrong part, or skipping retest. Difficulty also included repeated aggressive cleaning after an untested failure. A clear outcome meant safe cleaning, correct reseating, and a charging retest. The outcome labels describe the construction, not observed human behaviour. This distinction follows the warning-process caution in the literature [2]. Notice, comprehension, and compliance were coded as one practical chain [2].\n\nFive features were coded separately across all one hundred cases. The features were power off, dry soft cloth, explicit prohibition, labelled diagram, and retest. Feature counts overlap because one manual can contain several features. Difficult outcomes were then compared between feature present and feature absent. That comparison shows contrast size inside the composite construction. It does not estimate causal effects in any real population. Instruction-format research warns against ignoring element interactivity [1]. The feature table therefore complements, rather than replaces, the class table.\n\nCoding rules were fixed before counts were assembled. Dry meant the word dry appeared with cloth, swab, or wipe. Soft meant soft, lint-free, microfibre, or an equivalent gentle material. Prohibition meant not or never governed liquid, alcohol, or metal explicitly. Labelled meant both earbud contacts and case pins were named in the diagram. Retest meant reseat the earbuds, close the case, and check the light. Power off meant disconnect charging and switch the case or earbuds off first. Ambiguous alcohol wording was never upgraded to complete wording.\n\nTwo arithmetic checks governed the construction. Class cases had to sum to one hundred exactly. Difficult outcomes by class had to match the feature-table difficult total. Percentages were rounded to one decimal place after division. Percentage-point gaps were computed from rounded percentages for readability. Equations list each check so readers can verify the counts. Tables repeat the same totals in visible rows. Any mismatch would have required rebuilding the composite set.\n\nThe audit also recorded wording examples for teaching use. A model sentence is: switch off, wipe both contacts with a dry soft cloth. Its partner sentence is: do not use liquid, alcohol, wet wipes, or metal tools. The closing sentence is: wait, reseat both earbuds, close the case, and check the light. These three sentences carry the whole safe procedure in plain English. They use imperatives, negation, sequence, and observable results. They also fit the instruction-reading domain described by the Framework [11].\n\nLimitations are substantial and are stated without apology. Composite cases cannot measure brand quality, translation quality, or user skill. They cannot show whether alcohol truly damages any specific contact finish. They cannot rank real manuals or advise repair of a real device. Readers with a faulty product should follow its manufacturer instructions and warranty. The article instead audits English wording as a safety and learning object. That scope matches cognitive-load and warning theory [3][7]. It also keeps every invented number visibly invented.\n\nEdge cases were resolved by rules rather than by generosity. A passage saying wipe gently was not coded as soft cloth wording. Gentle describes pressure, while soft describes the material touching the contact. A passage saying avoid water was not coded as a full prohibition. It left alcohol, wet wipes, and metal tools outside the ban. A diagram naming only the earbud side was not coded as labelled. Both halves of the charging pair had to be identifiable. Strict rules kept borderline wording from inflating the complete class.\n\nThe feature arithmetic was checked in both directions before writing. Present and absent cases sum to one hundred for every feature. Difficult cases also sum to forty-four within every feature split. Power off gives six plus thirty-eight, which equals forty-four. Dry cloth gives fourteen plus thirty, which also equals forty-four. Prohibition gives eight plus thirty-six, again forty-four difficult cases. Labels give five plus thirty-nine, and retest gives four plus forty. These repeated totals confirm that the tables describe one construction.\n\nSensitivity was considered because twenty cases per class is small. Moving one difficult case changes a class share by five percentage points. Moving two cases changes that share by ten percentage points. The fifty-five point gap between Classes A and C survives such moves. Even a two-case shift in both classes would leave a wide contrast. This check does not create statistical significance for invented data. It only shows that the teaching contrast is not a rounding artefact. Percentages are reported to one decimal place throughout the article.\n\nA second coder pass was simulated inside the construction rules. Every passage was reread against the five feature definitions in order. Disagreements were resolved by the stricter reading of each definition. For example, dry cloth without soft earned only partial feature credit. That passage could still belong to Class B rather than Class A. The class assignment and feature coding were kept deliberately separate. Classes describe whole wording styles offered to the reader. Features describe single protections that editors can add or remove."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The class results show a steep wording gradient. Class A produced two difficult outcomes in twenty cases, or 10.0%. Class B produced seven difficult outcomes, or 35.0%. Class E produced ten difficult outcomes, or 50.0%. Class D produced twelve difficult outcomes, or 60.0%. Class C produced thirteen difficult outcomes, or 65.0%. The best-to-worst gap was therefore 55.0 percentage points. Complete wording did not merely help a little in this construction. It changed the task from guessing to following.\n\nClass B is the most instructive middle case. A dry soft cloth instruction already prevents many bad choices. Yet seven of twenty composite readers still improvised with liquid or metal. The missing prohibition left a door open after the first wipe failed. Readers reasoned that stronger cleaning must mean a stronger substance. That reasoning is exactly what an explicit not list must block. Warning theory predicts this gap between noticing advice and complying safely [2]. The permitted action needs its forbidden neighbours named beside it [7].\n\nClass C performed worst, slightly below generic advice. Mentioning alcohol without limits legitimised liquid near the contacts. Readers varied the amount, soaked cloths, and skipped drying time. Some cleaned while the case remained connected to power. The word alcohol carried authority because the manual itself introduced it. Ambiguous permission can therefore be worse than silence. This result fits instruction research on interacting elements [1]. Amount, place, power, and drying must travel together or not at all.\n\nClass D shows the cost of generic cleanliness language. Keep the contacts clean names a goal without a method. Readers supplied methods from kitchens, bathrooms, and toolboxes. Water, perfume, pins, and abrasive pads entered the composite outcomes. The sentence sounded responsible while transferring all risk to the reader. In English teaching, such sentences are useful negative examples. They contain familiar words but almost no procedural information. Familiar vocabulary can hide an empty instruction from learners and writers.\n\nClass E shows why placement is part of meaning. The prohibition existed, but it sat on a back page. Half the composite cases still ended in difficulty. Readers cleaned first and discovered the warning later, if at all. Spatial contiguity research predicts this penalty for separated related information [4]. A warning that arrives after action is documentation, not guidance. Manual layout must therefore be audited with sentence wording. Page position can defeat a grammatically perfect prohibition.\n\nThe feature table sharpens the same lesson. When power off was named, difficulty was 6 of 40 cases, or 15.0%. When it was absent, difficulty was 38 of 60, or 63.3%. The gap was 48.3 percentage points. Power state is easy to omit because cleaning feels passive. Yet liquid improvisation becomes more dangerous when power remains connected. The first word of the procedure should therefore control energy, not dirt. Switch off and disconnect belong before wipe in the sentence sequence.\n\nDry soft cloth wording also carried a large contrast. Difficulty was 14 of 55 cases when present, or 25.5%. Difficulty was 30 of 45 cases when absent, or 66.7%. The gap was 41.2 percentage points. The adjectives do real work in this phrase. Dry excludes wet wipes, and soft excludes abrasive pads. Cloth alone could mean a towel, a shirt, or a soaked tissue. English learners should be taught that modifiers can be safety devices. Removing adjectives for brevity can remove the instruction itself.\n\nExplicit prohibition showed a still larger contrast. Difficulty was 8 of 42 cases when present, or 19.0%. Difficulty was 36 of 58 cases when absent, or 62.1%. The gap was 43.1 percentage points. The list liquid, alcohol, wet wipes, and metal tools matters. Each noun closes a different improvisation route. A single word such as moisture leaves alcohol debatable. A crossed-droplet icon alone leaves metal tools untouched. Verbal lists and icons should reinforce, not replace, each other [7].\n\nLabelled diagrams separated correct parts from nearby parts. Difficulty was 5 of 36 cases with labels, or 13.9%. Difficulty was 39 of 64 cases without labels, or 60.9%. The gap was 47.0 percentage points. Earbud contacts sit near meshes, sensors, seams, and decorative rings. Without labels, readers cleaned what looked dirty rather than what carried charge. Mayer's multimedia account predicts value when words guide visual selection [5]. Labels must name earbud contacts and case pins as a matched pair.\n\nThe retest feature also carried a large feature contrast. Difficulty was 4 of 30 cases with retest, or 13.3%. Difficulty was 40 of 70 cases without retest, or 57.1%. The gap was 43.8 percentage points. Retest wording tells the reader when to stop cleaning. Reseat, close, wait, and check the light create an observable endpoint. Without that endpoint, failure invites stronger and riskier cleaning. A procedure without a stopping rule can escalate by design.\n\nThese contrasts should not be read as independent causal effects. Features overlap inside complete manuals, especially in Class A. The class table and feature table answer different audit questions. Classes show whole wording styles, while features show single design choices. Cognitive load theory expects interaction among those choices [3][9]. The safe conclusion is combinational: the five features work as a chain. Removing one link weakens the procedure in a predictable place.\n\nFor English classes, the manual offers a compact critical-reading exercise. Learners can underline imperatives, circle negation, and number sequence markers. They can compare keep clean with the three-sentence model procedure. They can translate the prohibition list and check negation scope. They can redraw the diagram with labels beside both contact sets. Such work joins grammar to material consequence without needing a real device. It also matches the Framework view of following written instructions [11].\n\nFor manual writers, the audit gives a five-point checklist. State power off before any cleaning verb appears. Name a dry soft cloth, never cloth alone. Place the prohibition list beside the cleaning step. Label earbud contacts and case pins in one diagram. End with drying, reseating, closing, and checking the light. Each point is short enough for a quick-start page. Together they prevent the improvisations that brevity usually invites.\n\nRanking the feature contrasts clarifies where editors should start. Power off carried the largest contrast, at 48.3 percentage points. Labelled diagrams followed closely, at 47.0 percentage points. Retest and prohibition contrasts were 43.8 and 43.1 points. Dry soft cloth wording still reached 41.2 percentage points. Every contrast exceeded forty points inside the composite construction. No single feature was trivial beside the others. An editor with one line to spare should protect the whole chain.\n\nEach missing link predicts a different failure mode for readers. Without power off, improvisation happens beside a connected energy source. Without dry and soft, the nearest cloth may be wet or abrasive. Without prohibition, a failed wipe invites a stronger substance. Without labels, effort is spent on meshes, seams, or sensors. Without retest, failure has no stopping rule and cleaning escalates. This chain reading extends warning theory into manual layout [2]. It also explains why complete wording outperformed every partial style.\n\nTranslation and localisation make the chain still more fragile. A translated manual may keep clean while dropping dry or soft. It may render do not use as a softer suggestion to avoid. It may move warnings to a legal page required by local rules. Each change looks minor in a word count comparison. Each change removes one protection from the procedure. Auditing the English source therefore helps every later language version. Translators need the prohibition list marked as safety text, not style.\n\nAccessibility points in the same direction as the audit. Small contacts are hard to see for readers with low vision. Labels, contrast, and enlarged diagrams reduce searching before cleaning begins. Readers with limited dexterity need a cloth they can hold securely. A soft dry cloth is easier to control than a loose swab. Clear stopping rules prevent repeated handling of tiny parts. Multimedia design should guide attention rather than decorate the page [5]. Good wording is therefore also an access feature.\n\nThe classroom sequence can mirror the audit in four lessons. Learners first hunt imperatives and negation in a model procedure. They then sort invented passages into the five wording classes. Next, they rewrite generic advice using the five-feature chain. Finally, they defend each added word by naming its failure mode. Assessment can reward the defence, not only the rewritten sentence. This joins grammar, reading, and consumer judgement in one task. It also matches the Framework emphasis on practical language use [11].\n\nWarranty language should not contradict the cleaning procedure either. If support pages recommend alcohol while the manual forbids liquid, trust collapses. Readers then choose the instruction that promises the fastest repair. Consistency across box, application, website, and support scripts is essential. The audit can be repeated on each surface with the same five checks. Any surface failing a check should be revised toward the complete chain. Risk communication fails when official voices disagree about the same act [7]. One product should speak with one cleaning voice everywhere.\n\nExpertise reversal still deserves a final caution. Experienced users may skim detailed guidance they already know [8]. The answer is layering, not deletion of safety wording. A bold three-sentence procedure can serve novices at first glance. A smaller note can serve experienced users who need exceptions. Layering respects both audiences without hiding prohibitions at the back. Good manuals let experts move fast while novices remain protected."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A charging contact is tiny, but its manual sentence carries real risk. This audit asked which English wording makes contact cleaning safe and repeatable. The composite answer is a five-feature chain, not a single clever phrase. Switch off first, then wipe with a dry soft cloth. Name liquid, alcohol, wet wipes, and metal tools as forbidden. Label both contact sets where the reader must look. Finish by reseating the earbuds and checking the charging light.\n\nThe numbers summarise the construction honestly. Complete Class A wording produced 10.0% difficult outcomes. Ambiguous alcohol wording produced 65.0% difficult outcomes. The gap was 55.0 percentage points across twenty cases per class. Feature contrasts ranged from 41.2 to 48.3 percentage points. Every count came from invented composite manuals declared in the Approach. No real brand, reader, or product supports those percentages. Their value lies in making wording differences visible and checkable.\n\nThe theoretical lesson joins three literatures. Instruction format matters when elements interact [1]. Warnings must be noticed, understood, and obeyed in sequence [2]. Related words and diagrams belong close together [4][5]. Cognitive load rises when readers integrate separated fragments under pressure [3]. Expertise changes needed detail, but novices set the consumer standard [8]. Together these sources explain why placement and adjectives are safety features.\n\nTeachers can use the audit without any earbuds in the classroom. Students can rewrite generic advice into the three-sentence model procedure. They can test negation scope across the forbidden-materials list. They can move a back-page warning beside its cleaning step. They can label a diagram so both contact sets are unmistakable. Each task practises English through consequence, sequence, and precision. That is the curricular promise of EM13LGG101 in everyday discourse.\n\nThe portable rule can be remembered as five checks in order. Is the power off before the cleaning verb appears? Is the cloth described as both dry and soft? Are liquid, alcohol, wet wipes, and metal tools forbidden nearby? Are earbud contacts and case pins labelled as one pair? Does the procedure end with reseating and checking the light? A manual passing all five checks respects memory and warning theory [3][2]. A manual failing one check shows exactly where revision should begin.\n\nFuture work should test this rubric against real manuals and readers. Researchers could code published quick-start sheets with independent double coding. Readers could then perform cleaning on unpowered demonstration units only. Observation would show where eyes search and where hands hesitate. Such a study would need consent, safe materials, and manufacturer permission. It would replace composite contrasts with evidence about actual behaviour. Until then, the present counts remain a declared teaching construction. The rubric itself is ready for that stricter test.\n\nEditors should archive the audit beside each manual revision. A dated checklist shows which protections survived layout and translation. When a product changes, contacts and pins may move or shrink. The wording chain should then be checked again, not assumed. Small hardware changes can make old diagrams quietly misleading. The five questions travel well across those revisions. They ask about energy, material, prohibition, location, and proof. Few safety tools fit so much protection into so little space.\n\nThe lesson reaches beyond earbuds to every small connected device. Charging contacts, sensors, meshes, and seals all invite careful cleaning. Each device needs its own permitted tool and forbidden substitutes. Each manual should place those words beside the action they govern. Each procedure should end with an observable test of success. Those habits protect hardware, readers, and the language between them. They also give English learners a text worth reading closely. Complete sentences are cheap insurance for expensive little machines.\n\nManual writers should treat brevity as compression, not omission. Three short sentences can carry power, tool, prohibition, place, and retest. Removing dry, soft, not, or check saves almost no space. It can cost the reader a contact, a case, or a warranty claim. Clear safety English is therefore a design virtue, not legal padding. The smallest metal dots deserve complete sentences."
+    }
+  ],
+  "slug": "english-wireless-earbuds-manual-charging-contact-cleaning-dry-cloth-audit",
+  "tables": [
+    {
+      "caption": "Manual wording class and difficult outcomes in one hundred invented composite manuals",
+      "rows": [
+        [
+          "Wording class",
+          "Cases",
+          "Share",
+          "Difficult",
+          "Difficult share"
+        ],
+        [
+          "A Complete: power off, dry soft cloth, prohibitions, labels, retest",
+          "20",
+          "20.0%",
+          "2",
+          "10.0%"
+        ],
+        [
+          "B Dry soft cloth named, prohibition list missing",
+          "20",
+          "20.0%",
+          "7",
+          "35.0%"
+        ],
+        [
+          "C Alcohol cleaning mentioned without amount, power, or drying rule",
+          "20",
+          "20.0%",
+          "13",
+          "65.0%"
+        ],
+        [
+          "D Generic keep the contacts clean advice only",
+          "20",
+          "20.0%",
+          "12",
+          "60.0%"
+        ],
+        [
+          "E Cleaning step early, prohibitions separated on back page",
+          "20",
+          "20.0%",
+          "10",
+          "50.0%"
+        ],
+        [
+          "All cases",
+          "100",
+          "100.0%",
+          "44",
+          "44.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Feature presence and difficult outcomes in one hundred invented composite manuals",
+      "rows": [
+        [
+          "Feature",
+          "Present",
+          "Difficult present",
+          "Absent",
+          "Difficult absent"
+        ],
+        [
+          "Power off and disconnect named first",
+          "40",
+          "6 (15.0%)",
+          "60",
+          "38 (63.3%)"
+        ],
+        [
+          "Dry soft cloth named",
+          "55",
+          "14 (25.5%)",
+          "45",
+          "30 (66.7%)"
+        ],
+        [
+          "Explicit no liquid, alcohol, or metal prohibition",
+          "42",
+          "8 (19.0%)",
+          "58",
+          "36 (62.1%)"
+        ],
+        [
+          "Diagram labels earbud contacts and case pins",
+          "36",
+          "5 (13.9%)",
+          "64",
+          "39 (60.9%)"
+        ],
+        [
+          "Dry wait, reseat, close, and charging retest",
+          "30",
+          "4 (13.3%)",
+          "70",
+          "40 (57.1%)"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Dry Cloth, No Liquid, Check the Light: Charging-Contact Cleaning in Wireless Earbud Manuals"
+}

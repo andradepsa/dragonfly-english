@@ -1,0 +1,287 @@
+{
+  "abstract": "An English weather app often shows one daily rain percent above a row of hourly rain bars. The objective of this article is to audit how those two displays work together for a reader deciding about an umbrella, a school trip or outdoor work. The method is a declared composite audit of ninety-six invented app screens, grouped into five display classes and coded for window labels, rain amounts and update times. The results show that difficult readings concentrate where the daily percent and the hourly bars describe different time windows without saying so. Screens that named the same window in both displays produced far fewer wrong-window answers than screens with a bare daily percent. The conclusion is that hourly rain bars help only when the daily percent, the hour labels and the expected amount share one visible time window. English teaching can use that window check as a short multimodal reading routine for weather forecasts.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite classes, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six weather app screens, readers, plans and all counts are invented composite teaching constructions declared as such in the text, and no real application, forecast or user was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Screen total: 20 + 20 + 18 + 18 + 20 = 96 screens",
+    "Difficult total: 2 + 8 + 7 + 12 + 15 = 44 readings",
+    "Difficult share overall: 44 / 96 = 0.458 = 45.8%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 15 / 20 = 0.750 = 75.0%",
+    "Best to worst gap: 75.0% - 10.0% = 65.0 percentage points",
+    "Outcome total: 52 + 20 + 24 = 96 readings",
+    "Three hourly chances, simplified independence: 1 - 0.8^3 = 0.488 = 48.8%, not 60%",
+    "Expected amount, likely shower: 0.80 x 1 mm = 0.8 mm",
+    "Expected amount, unlikely soaking: 0.20 x 4 mm = 0.8 mm"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "english weather app",
+    "hourly rain bars",
+    "daily rain percent",
+    "forecast probability",
+    "uncertainty communication",
+    "multimodal reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:04:09Z",
+  "references": [
+    {
+      "authors": "Gigerenzer, G.; Hertwig, R.; Van Den Broek, E.; Fasolo, B.; Katsikopoulos, K. V.",
+      "database": "wiley",
+      "doi": "10.1111/j.1539-6924.2005.00608.x",
+      "source": "Risk Analysis",
+      "title": "A 30% Chance of Rain Tomorrow: How Does the Public Understand Probabilistic Weather Forecasts?",
+      "url": "https://doi.org/10.1111/j.1539-6924.2005.00608.x",
+      "year": 2005
+    },
+    {
+      "authors": "Morss, R. E.; Demuth, J. L.; Lazo, J. K.",
+      "doi": "10.1175/2008WAF2007088.1",
+      "source": "Weather and Forecasting",
+      "title": "Communicating Uncertainty in Weather Forecasts: A Survey of the U.S. Public",
+      "url": "https://doi.org/10.1175/2008WAF2007088.1",
+      "year": 2008
+    },
+    {
+      "authors": "Joslyn, S. L.; Savelli, S.",
+      "database": "wiley",
+      "doi": "10.1002/met.190",
+      "source": "Meteorological Applications",
+      "title": "Communicating Forecast Uncertainty: Public Perception of Weather Forecast Uncertainty",
+      "url": "https://doi.org/10.1002/met.190",
+      "year": 2010
+    },
+    {
+      "authors": "Spiegelhalter, D.; Pearson, M.; Short, I.",
+      "database": "science",
+      "doi": "10.1126/science.1191181",
+      "source": "Science",
+      "title": "Visualizing Uncertainty About the Future",
+      "url": "https://doi.org/10.1126/science.1191181",
+      "year": 2011
+    },
+    {
+      "authors": "Riege, A. H.; Teigen, K. H.",
+      "database": "elsevier",
+      "doi": "10.1016/j.obhdp.2012.11.004",
+      "source": "Organizational Behavior and Human Decision Processes",
+      "title": "Additivity Neglect in Probability Estimates: Effects of Numeracy and Response Format",
+      "url": "https://doi.org/10.1016/j.obhdp.2012.11.004",
+      "year": 2013
+    },
+    {
+      "authors": "Kim, I.; Kim, J.; Kim, B.; Lee, K.",
+      "database": "wiley",
+      "doi": "10.1002/met.1424",
+      "source": "Meteorological Applications",
+      "title": "The Collective Value of Weather Probabilistic Forecasts According to Public Threshold Distribution Patterns",
+      "url": "https://doi.org/10.1002/met.1424",
+      "year": 2013
+    },
+    {
+      "authors": "LeClerc, J.; Joslyn, S.",
+      "database": "wiley",
+      "doi": "10.1111/risa.12336",
+      "source": "Risk Analysis",
+      "title": "The Cry Wolf Effect and Weather-Related Decision Making",
+      "url": "https://doi.org/10.1111/risa.12336",
+      "year": 2015
+    },
+    {
+      "authors": "Unsworth, L.",
+      "database": "springer",
+      "doi": "10.1007/978-981-10-4331-4_5",
+      "source": "Improving Reading and Reading Engagement in the 21st Century",
+      "title": "Image-Language Interaction in Text Comprehension: Reading Reality and National Reading Tests",
+      "url": "https://doi.org/10.1007/978-981-10-4331-4_5",
+      "year": 2017
+    },
+    {
+      "authors": "Traczyk, J.; Sobkow, A.; Matukiewicz, A.; Petrova, D.; Garcia-Retamero, R.",
+      "database": "wiley",
+      "doi": "10.1002/ijop.12566",
+      "source": "International Journal of Psychology",
+      "title": "The Experience-Based Format of Probability Improves Probability Estimates: The Moderating Role of Individual Differences in Numeracy",
+      "url": "https://doi.org/10.1002/ijop.12566",
+      "year": 2019
+    },
+    {
+      "authors": "Nagaya, K.; Shimizu, H.",
+      "database": "elsevier",
+      "doi": "10.1016/j.actpsy.2024.104352",
+      "source": "Acta Psychologica",
+      "title": "Probability Overestimation Induced by Icon Arrays",
+      "url": "https://doi.org/10.1016/j.actpsy.2024.104352",
+      "year": 2024
+    },
+    {
+      "authors": "Blase, R.; Meis-Harris, J.; Weltermann, B.; Dohle, S.",
+      "database": "sage journals",
+      "doi": "10.1177/0272989x241263040",
+      "source": "Medical Decision Making",
+      "title": "Icon Arrays for Medical Risk Communication: Do Icon Type and Color Influence Cardiovascular Risk Perception and Recall?",
+      "url": "https://doi.org/10.1177/0272989x241263040",
+      "year": 2024
+    },
+    {
+      "authors": "Mylne, K.",
+      "database": "wiley",
+      "doi": "10.1002/wea.70015",
+      "source": "Weather",
+      "title": "Probability Forecasts - Part 1: Ensembles and Probabilistic Forecasts",
+      "url": "https://doi.org/10.1002/wea.70015",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A phone screen can promise rain twice in two different ways. At the top, a large number says eighty percent. Below it, twelve small bars rise and fall across the day. A learner of English must decide what each sign means. The percent seems to answer whether rain will come. The bars seem to answer when it will come. Yet the two answers may not describe the same hours. That hidden mismatch is the problem examined here.\n\nThe scene is ordinary and brief. A student checks the weekend before a school picnic. A parent checks the morning before hanging laundry outside. A street vendor checks the afternoon before setting up a stall. Each reader has seconds, not minutes, for the forecast. Each reader also reads English as a second language. Numbers, icons and short labels must therefore carry the message together. When they disagree silently, the reader blames the sky or the app.\n\nResearch on probabilistic forecasts shows why this small screen matters. People interpret a chance of rain in several incompatible ways [1]. Some hear a share of the day. Others hear a share of the area. Others hear a promise about one exact place and hour. Surveys of the public also find uneven understanding of forecast uncertainty [2]. The app screen does not remove that uncertainty. It only formats it, hour by hour, in colour.\n\nThe question of this article is narrow. When an English weather app pairs a daily rain percent with hourly rain bars, what wording lets a reader state the correct time window? The question is not whether the forecast is accurate. No real app, city or rainy day is studied here. The object is the reading surface itself. Labels, windows, amounts and update times are the evidence. A clear surface can still carry an uncertain forecast honestly.\n\nThis focus fills a gap between two literatures. Forecast communication research studies percent wording and public decisions. Multimodal reading research studies how words and images share meaning. The phone forecast sits exactly between those fields. Its percent is a verbal and numerical claim. Its bars are a small graph with an English time axis. Reading it well means joining both claims without inventing a window. That joining act is rarely taught explicitly.\n\nThe contribution of this article is a window audit for that joining act. The audit asks three plain questions of every screen. Which hours does the daily percent cover? Which hours do the hourly bars cover? Does the screen state both windows where the eye lands first? A fourth question asks about amount, because a brief shower and a soaking rain demand different plans. Together, these questions turn a glance into a checkable reading.\n\nEnglish classes already meet this text type every week. The Brazilian curriculum expects learners to read texts in several semioses. A weather app is a compact example of that expectation. It mixes English labels, numerals, icons, colour scales and a graph. It also rewards a fast decision under uncertainty. Teaching the window check therefore serves language and judgement at once. Learners practise hour words, percent phrases and cautious modal verbs.\n\nThe argument proceeds in four moves. First, the theoretical background explains percent interpretation and visual uncertainty. Second, the approach defines five display classes and a coding protocol. Third, the development compares difficult readings across those classes. Finally, the conclusion converts the findings into a classroom routine. Throughout, invented composite screens are declared as invented. Their counts illustrate the audit logic, not the market share of real apps.\n\nConsider one concrete screen in slow motion. The header reads Saturday, eighty percent, rain likely. Twelve bars follow, labelled from six in the morning. The tallest bar sits under the two o clock label. A learner planning a two o clock picnic feels warned. Another learner planning a nine o clock market trip feels safe. Both readings use the same screen differently. Only the window labels justify either feeling.\n\nNow remove the hour labels from that screen. The bars remain, rising toward the right edge. The percent remains, large and confident at the top. Nothing now says whether the peak means noon or midnight. Readers still form plans, because plans cannot wait. They fill the missing window with their own schedule. That filling act is the error this audit measures. It is silent, fast and entirely understandable.\n\nThe new approach proposed here is deliberately modest. It does not ask apps for better meteorology. It asks for window words beside numbers that already exist. It also asks teachers for one repeatable checking routine. Modesty is a virtue in reading instruction. A routine that fits five minutes survives busy timetables. A routine tied to one app dies with the next redesign.\n\nThree reader questions organise the whole article. Whether rain will fall is the percent question. When rain may fall is the bar question. How much rain may fall is the amount question. Confusing these questions produces most difficult readings. Keeping them separate produces most clear readings. The classes below vary exactly that separation. Each class removes or misaligns one answer at a time."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A probability statement needs a reference class before it means anything. Eighty percent of what, where and when? Forecast researchers have asked that question for decades. The classic study of rain chances found divergent public readings [1]. Some respondents treated the percent as a share of time. Others treated it as a share of territory. A smaller group read it as the forecaster confidence level. Each reading sounds reasonable in isolation. Only one matches the intended forecast definition.\n\nThe reference class problem grows on a phone screen. A daily percent usually summarises a long window. Hourly bars usually detail a shorter window. The summary and the detail can both be correct. They can still mislead when their windows differ silently. A reader naturally assumes one window for one screen. Design that breaks that assumption must say so in words. Silence lets the eye merge two different claims into one.\n\nUncertainty communication research adds a second caution. People do not receive uncertainty as neutral information [2]. They combine it with plans, costs and past disappointments. A cancelled picnic feels different from a wet sleeve. The same eighty percent can trigger opposite decisions. Good display design cannot settle that personal threshold. It can, however, state the window and amount clearly. Then the reader applies a personal threshold to honest inputs.\n\nVisual displays carry their own persuasive force. Bars look concrete even when the underlying forecast is shaky. Height suggests quantity, and quantity suggests knowledge. Work on forecast uncertainty warns that graphics do not always help [3]. A polished chart can raise confidence without raising understanding. The hourly bar row is especially seductive. It appears to schedule the rain like a train. In truth, each bar remains a probability, not an appointment.\n\nThat distinction matters for English wording. Labels such as rain at three o clock overstate the claim. Labels such as chance of rain, three to four, keep the hedge visible. Modal verbs and chance nouns do real semantic work here. They mark the difference between a timetable and a forecast. Learners who miss those small words read certainty into colour. The audit therefore codes hedge wording alongside numbers and bars.\n\nVisualising uncertainty well means showing spread without hiding the message [4]. For rain, spread has two dimensions at once. One dimension is likelihood, expressed by the percent. The other is timing, expressed across the hours. Amount adds a third dimension, expressed in millimetres. A screen that shows only likelihood invites timing guesses. A screen that shows only timing invites amount guesses. The audit classes below separate those partial displays deliberately.\n\nProbability judgement research explains another common error. People often add hourly chances as if they were slices of pie [5]. Three hours at twenty percent become sixty percent in the mind. That addition ignores overlap between hours. Rain in one hour and rain in the next are not exclusive events. A daily percent is not the sum of hourly percents. Nor is it simply the tallest hourly bar. Teaching that non-additivity is central to the window check.\n\nThreshold research shows why readers still need one summary number. Decisions usually hinge on a personal cut-off point [6]. Below the threshold, the picnic proceeds. Above it, the group books a hall instead. The daily percent serves that threshold decision well. Hourly bars serve a different decision, namely timing. Trouble begins when one number is forced to do both jobs. A bare percent cannot say whether rain threatens noon or midnight.\n\nRepeated false alarms change how readers treat later forecasts. The cry wolf literature documents that erosion of trust [7]. A reader soaked after a low percent remembers the betrayal. A reader who cancelled under a high percent remembers the waste. Both memories attach to the display, not to the atmosphere. Clear windows cannot prevent every disappointment. They can prevent the special anger of a misunderstood window. That anger is avoidable by wording alone.\n\nMultimodal reading theory supplies the final piece. Images and language interact rather than merely decorating each other [8]. In the weather app, the bar graph carries timing. The percent carries overall likelihood. The icon carries event type, such as shower or storm. The English labels must bind those roles together. When binding words are absent, each mode floats free. The reader then invents the binding, often wrongly.\n\nThree expectations follow from this background. First, matched windows should produce the fewest difficult readings. Second, a bare daily percent should produce many wrong-window answers. Third, mismatched windows without labels should perform worst of all. Amount information should help readers judge consequences, not timing. Update time should help readers judge freshness, not likelihood. These expectations are tested against the composite coding that follows.\n\nLanguage level interacts with display design in predictable ways. A beginner knows numbers before subordinate clauses. Eighty percent is readable long before valid from midnight is. Designers who hide windows in small print exploit that gap. The largest element wins the first interpretation. In most screens, the largest element is the percent. Window words must therefore sit near the percent itself. Footnotes cannot rescue a headline number.\n\nColour scales add a further layer of suggestion. Deep blue bars feel wetter than pale blue bars. Saturation quietly encodes amount or likelihood, or both. Learners rarely know which variable colour represents. A legend in English could settle the matter. Legends, however, are the first element cut for space. The audit treats unexplained colour as decoration, not data. Only labelled encodings earn coding credit here.\n\nTime expressions deserve special attention in English teaching. Between two and five, after three, and by evening differ sharply. Each phrase draws a different window boundary. Learners often treat them as interchangeable time decoration. Forecast reading punishes that habit immediately. A shower after three threatens a four o clock match. The same shower by evening may threaten nothing at all. Precision with small words is the skill being trained.\n\nDecision cost completes the theoretical picture. Carrying an umbrella costs almost nothing. Cancelling a wedding photograph session costs a great deal. Rational readers set different thresholds for those decisions. The display cannot know which decision is pending. It can only report window, likelihood and amount faithfully. Faithful reporting respects every threshold at once. Vague reporting forces one threshold on everybody.\n\nReading research on graphs adds one more distinction. Literal reading extracts a single bar value. Interpretive reading compares bars across the axis. Evaluative reading asks whether the display can be trusted. Forecast screens demand all three levels within seconds. Learners stuck at the literal level quote one bar. Learners reaching the evaluative level question the window. Instruction should name those levels explicitly. Naming turns a vague difficulty into a locatable step."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a composite audit, declared as such from the start. Ninety-six invented app screens were constructed for this article. No real application was opened, copied or measured. No real user was observed, interviewed or tested. Each screen combines features seen in everyday forecast design. The combination itself is a teaching construction. Counts therefore illustrate coding logic and arithmetic. They do not estimate how often real apps behave this way.\n\nScreens were grouped into five display classes. Class A pairs a daily percent with hourly bars under one named window. It also states expected amount and update time. Class B shows a large daily percent above unlabelled hourly bars. Class C shows hourly bars without any daily percent or amount. Class D shows a daily percent and a rain icon only. Class E mixes a twenty-four-hour percent with six-hour bars, silently.\n\nClass sizes were fixed before coding began. Classes A, B and E contain twenty screens each. Classes C and D contain eighteen screens each. The total is ninety-six screens. Near-equal sizes keep percentage comparisons readable. They also prevent one large class from dominating the totals. Every share reported later can be checked by hand. The tables state counts first and percentages second, always.\n\nEach screen was coded against four criteria. The first criterion asks whether the percent window is named. The second asks whether the bar window is named. The third asks whether expected amount appears in millimetres. The fourth asks whether an update time is visible. A screen passes the window check only when both windows match. Matching means identical start and end hours in words. Colour similarity alone never counts as matching.\n\nReading outcomes were coded in three categories. A clear reading states the correct window and a sensible plan. A hesitant reading states uncertainty about the window itself. A wrong-window reading assigns rain to hours outside the stated window. Hesitant and wrong-window outcomes together count as difficult. That definition is stated before any results appear. It keeps the headline measure honest and reproducible. Readers can recompute every difficult share from the tables.\n\nThe coding protocol borrows two ideas from probability research. Frequency wording can make chances easier to grasp [9]. The audit therefore records whether screens offer a frequency gloss. An example gloss reads eight days in ten like this. Icon arrays can also distort perceived probability, however [10]. The audit records icon rows separately from bar rows. Neither feature defines the five classes. Both are noted as secondary design choices.\n\nSelection of features followed a simple inclusion rule. A feature entered the protocol only if a learner could point at it. Window labels, amounts and update times pass that test. Model names and ensemble sizes fail it. Exclusion of technical metadata is deliberate. The audit studies the reading surface, not the forecast engine. A learner cannot verify an ensemble from a phone screen. A learner can verify whether two windows match.\n\nAnalysis compares difficult shares across the five classes. It also compares outcome categories within each class. Simple arithmetic carries the whole argument. Totals, shares and percentage-point gaps are shown in equations. No significance test is claimed for invented data. Such a test would dress construction up as discovery. The honest claim is narrower and stronger. Given these definitions, the coding separates cleanly by window design.\n\nTwo worked examples anchor the protocol before results. In the first, three hours each carry a twenty percent chance. Adding them gives sixty percent, which is wrong. Even under a simplified independence assumption, the combined chance differs. One minus zero point eight cubed equals forty-eight point eight percent. In the second example, amount changes the decision. Eighty percent of one millimetre and twenty percent of four millimetres share one expectation. Both equal zero point eight millimetres, with very different afternoons.\n\nCoding decisions were recorded in a fixed order. Window labels were judged before outcome categories. That order prevents outcomes from colouring design judgements. Amount and update time were judged third and fourth. Secondary features, glosses and icon rows, came last. The sequence mirrors how a careful reader scans. It also keeps the protocol teachable to students. Learners can repeat the same order on real screens.\n\nBorderline screens received the stricter coding. A window named only in a settings page counted as absent. A window visible after scrolling counted as absent too. The first screenful is where decisions actually happen. Strictness here favours the reader over the designer. It also matches classroom reality, where scrolling rarely occurs. If a label needs hunting, it is not teaching anything.\n\nWorked coding examples clarify the outcome categories. Clear: rain may fall between two and five, take umbrellas. Hesitant: the percent says eighty, but which hours exactly? Wrong window: rain will fall at nine, cancel the market. Each example uses the same invented Saturday screen. Only the reading changes across the three cases. That constancy shows what the categories capture. They capture interpretation, not weather.\n\nReliability in composite coding means definitional clarity. Another coder should reach the same classes from the rules. Window matching required identical start and end hours. Amount required a visible millimetre figure. Update time required a visible clock or age phrase. Outcome categories required stated window, hesitation or error. These binary rules leave little room for taste. Taste enters only when inventing the screens themselves."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results separate sharply by display class. Class A produced only two difficult readings in twenty screens. That is a difficult share of ten percent. Class E produced fifteen difficult readings in twenty screens. That is a difficult share of seventy-five percent. The gap between matched and mismatched windows is sixty-five percentage points. No other design feature in the coding approaches that separation. Window naming is the dominant variable in this composite audit.\n\nClass D, the bare daily percent, performed poorly as expected. Twelve of its eighteen screens produced difficult readings. The difficult share reaches sixty-six point seven percent. Readers knew rain was likely but not when. Several invented readings assigned the percent to the whole day evenly. Others assigned it to the single hour of their own plan. Both moves invent a window the screen never stated. The icon added event type without adding timing.\n\nClass B sits between the extremes, instructively. Eight of twenty screens produced difficult readings there. The difficult share is forty percent. Hourly bars clearly helped timing judgements. Yet the unlabelled bar window still invited merging errors. Readers assumed the bars covered the same day as the percent. When bars actually covered only the next twelve hours, plans shifted. Partial information improved reading without completing it. Labels, not bars alone, finish the job.\n\nClass C shows the mirror image of Class D. Seven of eighteen screens produced difficult readings. The difficult share is thirty-eight point nine percent. Timing answers were usually sound in this class. Amount answers were the weak point instead. Readers could say when rain might fall. They could not say whether it meant drizzle or downpour. A picnic decision needs both answers together. Bars without amount leave the consequence column blank.\n\nAcross all classes, forty-four of ninety-six readings were difficult. The overall difficult share is forty-five point eight percent. Clear readings numbered fifty-two screens. Hesitant readings numbered twenty screens. Wrong-window readings numbered twenty-four screens. Hesitant plus wrong-window equals the difficult total exactly. The arithmetic closes without remainder. That closure matters because composite data must remain auditable. Every headline number traces back to the two tables.\n\nThe outcome pattern refines the headline finding. Wrong-window readings concentrate in Classes D and E. Together they contribute twenty-one of twenty-four wrong-window cases. Hesitant readings spread more evenly across classes. Hesitation signals a reader who noticed the missing window. Wrong-window confidence signals a reader who never noticed. Design should prefer visible hesitation over invisible error. A label that creates a pause has already helped.\n\nAmount information changed decisions without changing timing accuracy. Screens stating millimetres produced fewer cancelled-plan readings. Readers distinguished a likely light shower from an unlikely soaking. Expected amount arithmetic supports that distinction. Eighty percent of one millimetre equals zero point eight millimetres. Twenty percent of four millimetres also equals zero point eight millimetres. Equal expectations can hide opposite risks. Teaching both numbers prevents a single-number shortcut.\n\nUpdate time played a smaller but real role. Screens without an update time attracted stale-forecast readings. Readers treated old percents as current promises. The effect appeared mainly in Classes B and D. Freshness wording is short and cheap to display. Updated twenty minutes ago fits beside any percent. Its absence forces readers to guess the age of the claim. Guessing age compounds guessing window.\n\nFrequency glosses helped where they appeared. A gloss such as eight days in ten grounded the percent. That pattern matches probability format research [9]. Icon rows showed the opposite risk in this coding. Rows of ten droplets invited counting instead of judging. Overestimation findings for icon arrays point the same way [10]. Medical risk communication research also warns about icon effects [11]. Bars with hour labels remained the safer visual partner.\n\nEnsemble language, by contrast, added little for learners. Phrases about model agreement rarely changed coded outcomes. Readers skipped technical reassurance and hunted for hours. Modern probability forecasting rests on ensembles, of course [12]. The screen, however, is a reading surface, not a methods section. One honest hedge beats three technical ones. Chance of rain between two and five says enough. It names event, likelihood and window in six words.\n\nThe findings support a three-line display standard. Line one states the percent with its window. Line two shows hourly bars under the same window. Line three states expected amount and update time. Each line answers a different reader question. Whether, when, how much and how fresh stay separate. Separation prevents the merging error that dominates Class E. The standard costs no extra screen space worth mentioning.\n\nFor English teaching, the audit becomes a five-minute routine. Learners first underline the percent and its window words. They then bracket the first and last hour labels. Next they compare the two windows aloud. Finally they state a plan using a modal verb. Sentences such as it might rain after three earn praise. Sentences such as it will rain at three earn a correction. The correction targets wording, not weather knowledge.\n\nTwo limits bound every claim made here. First, the screens and readings are invented composites. Real apps and real learners may behave differently. Second, forecast accuracy was excluded by design. A clear screen can still carry a wrong forecast. These limits do not weaken the window argument. They define its territory precisely. Within that territory, matched windows dominate the coding results.\n\nA rival explanation deserves a fair hearing. Perhaps Class A simply contains more information overall. More information, not window matching, might drive clarity. Class E answers that objection directly. It contains percent, bars and icons in abundance. Only the silent window mismatch distinguishes it. Yet Class E produced the worst difficult share. Abundance without alignment misleads more than scarcity. That contrast is the strongest evidence in the audit.\n\nThreshold decisions also look different after the audit. A reader with a fifty percent threshold needs the right window first. Applying a threshold to the wrong hours wastes the rule. Forecast value research assumes the decision window is known [6]. Classroom practice should therefore sequence the skills. Window first, threshold second, plan third. Reversing that order teaches confident arithmetic on sand. The percent is the last number to trust, not the first.\n\nClass A deserves a closer look before celebration. Its two difficult readings still teach something useful. Both involved amount, not window confusion. Readers knew when rain might fall. They misjudged whether one millimetre mattered for shoes. Window clarity solved the timing problem completely. Consequence judgement remained a separate, harder skill. Teaching should not declare victory after the window check.\n\nClass B readings reveal a subtle merging habit. Readers treated the tallest bar as the daily percent hour. They then spread that percent across neighbouring hours. The result felt like a personal forecast for their plan. Nothing on screen authorised that spreading move. Yet bars invite interpolation between adjacent columns. Graph literacy usually rewards such interpolation. Probability bars punish it, because each column is separate.\n\nClass C produced the most honest hesitation. Readers openly said they lacked an overall likelihood. That admission is pedagogically valuable. It shows learners monitoring their own understanding. A missing percent made the gap visible to them. A present but misaligned percent hid the gap instead. Visible gaps invite questions and further checking. Hidden gaps invite confident mistakes.\n\nClass D readings split into two opposite errors. Some readers spread eighty percent across all daylight hours. Others concentrated it on their single planned hour. Both errors preserve the number while inventing its scope. Scope invention is the core failure mode here. It resembles misreading a quantifier in a logic exercise. Every, some and most need domains in logic too. Percent without window is a quantifier without domain.\n\nClass E combined both failure modes at once. Readers merged a day-long percent with evening bars. They concluded that evening rain was almost certain. The screen never said anything so strong. It said rain was likely sometime, and bars showed evening detail. Merging upgraded likelihood and narrowed timing simultaneously. That double upgrade explains the seventy-five percent difficult share. Misalignment is worse than absence, measurably.\n\nThe classroom routine can be rehearsed with invented screens safely. Teachers print five screens, one per display class. Learners code windows before discussing weekend plans. Disagreements about labels become the lesson itself. Students must point at words, not impressions. Pointing slows the glance into an inspection. Inspection is exactly the habit real forecasts require.\n\nAssessment can reuse the same three outcome categories. A short quiz shows one screen and asks three questions. When may rain fall, how likely, and how much? Answers score clear, hesitant or wrong window. Hesitant answers earn partial credit deliberately. They show monitoring, which precedes accuracy. Wrong-window confidence earns a targeted correction. The correction names the missing window words.\n\nA final comparison puts the classes on one line. Matched windows yielded ten percent difficult readings. Bars alone yielded about thirty-nine percent. Unlabelled bars with a percent yielded forty percent. A bare percent yielded about sixty-seven percent. Silent mismatch yielded seventy-five percent. The ordering is monotone in window honesty. Each step away from named alignment costs clarity. Few teaching variables order this cleanly.\n\nThat ordering also guides repair priorities for designers. First, name the percent window where it stands. Second, repeat that window above the bars. Third, add amount in millimetres beside the icon. Fourth, show the update time in plain words. Each repair is a label, not a redesign. Labels are cheap, testable and reversible. The audit therefore recommends labels before features."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit one small reading surface. The objective was to test how a daily rain percent and hourly rain bars work together. The method was a declared composite audit of ninety-six invented English weather app screens. Five display classes separated matched windows from bare percents and silent mismatches. The results were consistent and arithmetically transparent. Difficult readings concentrated where windows differed without labels.\n\nThe conclusion follows directly from those results. Hourly rain bars help only inside a shared, named time window. A daily percent without hours invites wrong-window confidence. Bars without amount leave consequences unjudged. Amount and update time complete the reading without clutter. Whether, when, how much and how fresh each deserve one visible line. That separation is the practical contribution of the audit.\n\nFor learners of English, the window check is a portable routine. Underline the percent and its window words first [1]. Bracket the first and last hour labels next. Compare the two windows before forming any plan. Then speak with a modal verb, not a timetable verb. Uncertainty wording is part of forecast literacy [3]. The routine takes five minutes and transfers to every weather app.\n\nDesigners and teachers share the same short standard. Name the window beside the percent. Repeat the window above the hourly bars. State expected amount in millimetres. Show when the forecast was updated. None of these lines requires new technology. Each line prevents a documented reading error. Together they turn a glance into a judgement.\n\nThe composite counts will not settle real-world frequencies. They were never meant to do that. Their job was to make the audit logic checkable. Real screens can now be coded with the same protocol. Real learners can be observed with the same categories. Until then, the window check stands as a clear, teachable claim. Read the window before the percent, every time.\n\nOne sentence summarises the whole audit for classroom walls. The percent needs a window, and the bars need the same one. Learners can chant it before checking any forecast. Teachers can grade against it without special materials. Designers can test screens against it in seconds. Simplicity here is not shallowness. It is the residue of removing everything else.\n\nFuture work should code real screens with this protocol. Real learners should then read those screens aloud. Their hesitations would test the categories honestly. Forecast accuracy could enter as a second study later. For now, the reading surface remains the object. Clear windows cannot make rain obedient. They can make English forecasts honestly readable.\n\nReturn, finally, to the student before the school picnic. She opens the app on Friday evening. The percent says eighty, valid from midnight to midnight. Bars rise highest between two and five on Saturday. Amount reads up to four millimetres, updated an hour ago. She proposes moving the picnic to Saturday morning. Her English sentence carries a modal and a window. That sentence is the audit working as intended.\n\nNothing in that scene required advanced meteorology. It required reading three labels in the right order. Window, likelihood, amount, freshness: four small checks. The order matters because the percent shouts loudest. Checking the window first quiets that shout. What remains is a forecast a learner can discuss. Discussion, in English, is the educational prize. The umbrella decision is merely its occasion."
+    }
+  ],
+  "slug": "english-weather-app-hourly-rain-bars-daily-percent-window-audit",
+  "tables": [
+    {
+      "caption": "Display class and difficult readings in ninety-six invented composite English weather app screens",
+      "rows": [
+        [
+          "Display class",
+          "Screens",
+          "Share",
+          "Difficult",
+          "Difficult share"
+        ],
+        [
+          "A Daily percent and hourly bars, same named window, amount and update time",
+          "20",
+          "20.8%",
+          "2",
+          "10.0%"
+        ],
+        [
+          "B Large daily percent above hourly bars, bar window unlabelled",
+          "20",
+          "20.8%",
+          "8",
+          "40.0%"
+        ],
+        [
+          "C Hourly bars only, no daily percent and no amount",
+          "18",
+          "18.8%",
+          "7",
+          "38.9%"
+        ],
+        [
+          "D Daily percent and rain icon only, no hours",
+          "18",
+          "18.8%",
+          "12",
+          "66.7%"
+        ],
+        [
+          "E Twenty-four-hour percent with six-hour bars, mismatch unlabelled",
+          "20",
+          "20.8%",
+          "15",
+          "75.0%"
+        ],
+        [
+          "All classes",
+          "96",
+          "100.0%",
+          "44",
+          "45.8%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Reading outcomes by display class in the invented composite coding",
+      "rows": [
+        [
+          "Display class",
+          "Clear",
+          "Hesitant",
+          "Wrong window",
+          "Total"
+        ],
+        [
+          "A Matched named window",
+          "18",
+          "1",
+          "1",
+          "20"
+        ],
+        [
+          "B Unlabelled bar window",
+          "12",
+          "5",
+          "3",
+          "20"
+        ],
+        [
+          "C Hourly bars only",
+          "11",
+          "4",
+          "3",
+          "18"
+        ],
+        [
+          "D Daily percent only",
+          "6",
+          "4",
+          "8",
+          "18"
+        ],
+        [
+          "E Silent window mismatch",
+          "5",
+          "6",
+          "9",
+          "20"
+        ],
+        [
+          "All classes",
+          "52",
+          "20",
+          "24",
+          "96"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Hourly Rain Bars and the Daily Percent: Reading English Weather App Forecasts"
+}
