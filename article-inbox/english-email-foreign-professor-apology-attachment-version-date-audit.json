@@ -1,0 +1,282 @@
+{
+  "abstract": "A student who misses a deadline must ask for time without sounding careless or demanding. The objective of this article is to audit English extension emails sent to a foreign professor. It asks which wording joins apology, reason, new date and attachment identity most clearly. The method coded ninety-six invented composite emails in five classes. Each case was judged for smooth acceptance, hesitation with repair, or refusal and abandonment. The results show that complete messages produced far fewer difficult outcomes than apology alone. Messages naming the file, version and proposed date also reduced checking work for the reader. The conclusion is that politeness in this genre is partly administrative clarity. A brief apology opens the door, but verifiable details let the professor decide quickly. This contribution offers a new approach for teaching extension requests as repair plus record. Teachers can use the audit to separate courtesy formulas from information that prevents another exchange.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six extension emails, students, professors, courses and all counts are invented composite teaching constructions declared as such in the text, and no real email, student, professor or institution was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 46 + 29 + 21 = 96 cases",
+    "Difficult outcomes by class: 3 + 8 + 13 + 11 + 15 = 50 cases",
+    "Difficult outcomes overall: 50 / 96 = 0.521 = 52.1%",
+    "Class A difficult share: 3 / 20 = 0.150 = 15.0%",
+    "Class E difficult share: 15 / 20 = 0.750 = 75.0%",
+    "Best to worst gap: 75.0% - 15.0% = 60.0 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "extension email",
+    "English requests",
+    "email politeness",
+    "attachment naming",
+    "deadline repair",
+    "academic writing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:54:08Z",
+  "references": [
+    {
+      "authors": "Economidou-Kogetsidis, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2011.06.006",
+      "source": "Journal of Pragmatics",
+      "title": "Please Answer Me as Soon as Possible: Pragmatic Failure in Non-Native Speakers' E-Mail Requests to Faculty",
+      "url": "https://doi.org/10.1016/j.pragma.2011.06.006",
+      "year": 2011
+    },
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511813085",
+      "source": "Cambridge University Press",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/CBO9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Biesenbach-Lucas, S.",
+      "database": "language learning and technology",
+      "doi": "10.64152/10125/44104",
+      "source": "Language Learning & Technology",
+      "title": "Students Writing Emails to Faculty: An Examination of E-Politeness among Native and Non-Native Speakers of English",
+      "url": "https://doi.org/10.64152/10125/44104",
+      "year": 2007
+    },
+    {
+      "authors": "Merrison, A. J.; Wilson, J. J.; Davies, B. L.; Haugh, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2012.05.009",
+      "source": "Journal of Pragmatics",
+      "title": "Getting Stuff Done: Comparing E-Mail Requests from Students in Higher Education in Britain and Australia",
+      "url": "https://doi.org/10.1016/j.pragma.2012.05.009",
+      "year": 2012
+    },
+    {
+      "authors": "Bjorge, A. K.",
+      "database": "wiley",
+      "doi": "10.1111/j.1473-4192.2007.00133.x",
+      "source": "International Journal of Applied Linguistics",
+      "title": "Power Distance in English Lingua Franca Email Communication",
+      "url": "https://doi.org/10.1111/j.1473-4192.2007.00133.x",
+      "year": 2007
+    },
+    {
+      "authors": "Waldvogel, J.",
+      "database": "wiley",
+      "doi": "10.1111/j.1083-6101.2007.00333.x",
+      "source": "Journal of Computer-Mediated Communication",
+      "title": "Greetings and Closings in Workplace Email",
+      "url": "https://doi.org/10.1111/j.1083-6101.2007.00333.x",
+      "year": 2007
+    },
+    {
+      "authors": "Chen, Y.-S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2014.05.009",
+      "source": "Journal of Pragmatics",
+      "title": "Developing Chinese EFL Learners' Email Literacy through Requests to Faculty",
+      "url": "https://doi.org/10.1016/j.pragma.2014.05.009",
+      "year": 2015
+    },
+    {
+      "authors": "Economidou-Kogetsidis, M.",
+      "database": "oxford academic",
+      "doi": "10.1093/elt/ccv031",
+      "source": "ELT Journal",
+      "title": "Teaching Email Politeness in the EFL/ESL Classroom",
+      "url": "https://doi.org/10.1093/elt/ccv031",
+      "year": 2015
+    },
+    {
+      "authors": "Chen, Y.-S.; Wu, H.-J.",
+      "database": "mdpi",
+      "doi": "10.3390/su142416868",
+      "source": "Sustainability",
+      "title": "Developing Sustainable Email Pragmatic Competence for EFL Learners through Reformulation",
+      "url": "https://doi.org/10.3390/su142416868",
+      "year": 2022
+    },
+    {
+      "authors": "Economidou-Kogetsidis, M.; Woodfield, H.; Savvidou, C.",
+      "database": "de gruyter",
+      "doi": "10.1515/pr-2020-0046",
+      "source": "Journal of Politeness Research",
+      "title": "E-Mail Requests to Faculty: EFL Teachers' Perceptions and Evaluations of E-Im/Politeness and Email Production",
+      "url": "https://doi.org/10.1515/pr-2020-0046",
+      "year": 2021
+    },
+    {
+      "authors": "Savic, M.",
+      "database": "journal of intercultural communication",
+      "source": "Journal of Intercultural Communication",
+      "title": "Relational Practices in Norwegian Students' E-Mail Requests in English: A Focus on Openings and Closings",
+      "url": "https://immi.se/index.php/intercultural/article/view/Savic-2019-1",
+      "year": 2019
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An extension email begins after something has already gone wrong. The deadline has passed, or it will pass before the work is ready. The student must admit delay, ask for discretion and protect a working relationship. In English, that small message carries several jobs at once. It must sound respectful without becoming theatrical. It must explain enough without turning private trouble into a long confession. It must also tell the professor exactly what will arrive, and when. Research on student email shows that requests to faculty often fail through directness, weak mitigation or missing acknowledgement of imposition [1]. The present article starts from that known risk. It then asks a narrower question about repair after delay.\n\nA polite opening cannot repair a vague plan. Consider a message that says only that the writer is very sorry. It may promise to send the assignment soon. The professor still does not know which assignment is meant. The new date remains hidden inside the word soon. The attachment, if one is mentioned, may have a name like final, new or corrected. Such a message asks the reader to supply the missing record. That extra work matters because a request already imposes on the reader. Politeness theory treats imposition, distance and relative power as central pressures in such choices [2]. In a student message, all three pressures are visible. The professor controls the decision, the relationship is formal, and extra time is a favour.\n\nThe opposite error is an email crowded with excuses. A long story can bury the request under illness, transport, family duties and software trouble. Some detail may be honest and relevant. Yet the professor needs a decision point, not a diary. If the proposed date appears only in the last line, it can be missed. If three dates appear, the reader must choose among them. If the file name contradicts the date in the body, trust falls quickly. Clarity is therefore not coldness. It is a form of respect for limited attention.\n\nThis article examines the extension email as a repair-and-record genre. Repair covers apology, acknowledgement and a softened request. Record covers course, task, original deadline, proposed date and attachment identity. The distinction is the article contribution. Earlier teaching often separates grammar, politeness formulas and email layout. That separation can leave the decisive administrative details untaught. A learner may master could you possibly and still write an unusable message. Another learner may use plain English and succeed because every needed fact is present. The audit below compares those possibilities in controlled composite cases.\n\nThe setting is deliberately ordinary. A Brazilian secondary or early university student writes in English to a foreign professor. The course may be online, exchange based or taught by a visiting lecturer. The student is not assumed to be fluent or careless. The professor is not assumed to be hostile or generous. Both sides need a short text that can be read once. That ordinariness is useful for teaching. It matches the catalogue situation of an English email requesting more time. It also gives learners a genre they may need before advanced academic writing begins.\n\nThree questions guide the analysis. First, does apology alone predict a smooth outcome? Second, which record details reduce hesitation or repair? Third, can excessive explanation harm an otherwise courteous message? The answers are developed through ninety-six invented composite emails. Those cases are teaching constructions, not observations of real students. Their value lies in making contrasts visible and countable. The article does not claim that real professors would react in identical proportions. It claims that the coding exposes decisions a writer can control before pressing send.\n\nThe new approach proposed here is a four-anchor check. The anchors are sorry, reason, date and file. Sorry acknowledges the missed obligation. Reason gives one brief, relevant cause. Date states one exact replacement deadline. File names the attachment with task, version and date. A subject line and closing frame those anchors. This model extends politeness teaching toward verifiable completion. It also gives teachers a marking tool that is faster than impressionistic comments. A message can be warm and still fail the date anchor. A message can be brief and still pass every anchor.\n\nReaders should not mistake the model for a magic formula. Some institutions forbid extensions except through a formal system. Some professors require medical evidence or a tutor signature. Some deadlines are fixed by examinations, funding or accreditation. No wording can override those rules. The audit therefore judges communicative difficulty, not entitlement. A smooth outcome means the invented reader could decide without repair. It does not mean every real request deserves approval. That boundary keeps the article honest about power and policy.\n\nThe structure follows the problem. The next section reviews politeness, email requests and framing moves. Approach then defines the composite cases and coding rules. Development and Discussion compares five message classes and several features. It also gives rewrite examples and classroom uses. The conclusion returns to the four anchors. Throughout, the central claim remains practical. In an extension email, courtesy must carry a record that another person can act on."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Email requests to faculty have been studied as pragmatic action, not merely as grammar. Biesenbach-Lucas compared native and non-native graduate students writing to faculty [3]. That work distinguished directness from the devices that soften a request. The distinction matters here because an extension request is both an admission and an appeal. A writer can be grammatically correct while sounding entitled. A writer can also be hesitant while hiding the actual request. Effective teaching must therefore name the speech acts inside the message. Apology, explanation, request, promise and thanks do different work.\n\nMerrison and colleagues compared student email requests in Britain and Australia [4]. Their analysis treated openings, closings and relational work as part of getting things done. That perspective prevents a narrow focus on the request sentence. A greeting can establish recognition before the bad news arrives. A closing can leave the relationship usable after a refusal. Yet relational warmth cannot replace the task name or date. The present audit joins those layers instead of ranking one above the other. It asks whether the whole message lets a busy reader act.\n\nPower distance also shapes expectations in English lingua franca email. Bjorge found more formal greetings and closings among writers from high power distance settings [5]. A Brazilian learner may transfer respectful forms from Portuguese academic culture. Those forms are not errors simply because they are formal. Trouble begins when formality becomes distance without information. Very respectful language can still omit the proposed date. Conversely, a short greeting can be acceptable when the course relationship is established. Register must fit the situation, the interlocutor and the genre. That is the educational point behind the catalogue skill.\n\nOpenings and closings carry institutional culture as well as individual style. Waldvogel showed that greetings and closings in workplace email reflected organisational culture [6]. A university inbox has its own culture of queues, deadlines and records. Professors often read messages between classes, meetings and marking. They may search later by course code, surname or assignment title. A subject line is thus part of the record, not decoration. The same applies to an attachment name. File names survive forwarding, downloading and storage better than body text. Teaching learners to name files is therefore language teaching with administrative consequences.\n\nInstruction can improve email literacy, but framing moves may improve faster than content moves. Chen followed Chinese EFL learners writing requests to faculty [7]. After instruction, subject, greeting and closing improved more than request strategy and support. That finding warns against templates that only polish the frame. Learners can copy Dear Professor and Kind regards in one lesson. Choosing a credible reason and a realistic date requires judgement. Naming a version requires attention to the actual file. The four-anchor model responds to that imbalance. It keeps the frame, then forces content decisions into the open.\n\nEmail politeness can be taught explicitly in the EFL and ESL classroom [8]. Economidou-Kogetsidis used authentic student messages and lecturer evaluations for that purpose. The classroom value lies in contrast. Learners see why please plus an imperative can sound abrupt to some readers. They also see that mitigation is not the same as vagueness. Could I submit the essay on Friday is softer than Give me until Friday. It is also more informative because Friday is named. Softening and specifying can reinforce each other. Good revision usually does both at once.\n\nRecent work on reformulation suggests that guided rewriting can build sustainable email pragmatic competence [9]. Chen and Wu examined reformulation as a route to better learner messages. Reformulation is useful because it preserves the learner intention. The teacher does not replace the student voice with a ceremonial script. Instead, missing anchors are inserted and risky wording is recast. A vague soon becomes Tuesday, 14 May, before noon. A file called work2 becomes essay-draft-2026-05-14. Those changes are small, visible and repeatable. They also teach that revision is part of politeness.\n\nTeacher perceptions matter because learners write for evaluators, not for an abstract native speaker. Economidou-Kogetsidis, Woodfield and Savvidou studied EFL teachers evaluating email requests to faculty [10]. Their work reminds us that judgements of impoliteness are situated. A form accepted in one department may irritate another. A professor who knows the student may read brevity as trust. A professor meeting the student first by email may read brevity as presumption. The audit therefore avoids universal etiquette rules. It codes difficulty for an invented reader who lacks prior context. That is the safest assumption for a first extension request.\n\nOpenings and closings also perform relational practice in student requests. Savic examined Norwegian students writing email requests in English [11]. The study supports attention to self-identification and leave-taking. In an extension email, identification should include course and task context. A signature with only a first name may not help a professor with several classes. A full name, course code and group can prevent a search. Such details are sometimes dismissed as formatting. In a crowded inbox, they are acts of consideration.\n\nThe Common European Framework treats written interaction as purposeful communication with an interlocutor [12]. That framing suits the extension email well. The learner is not displaying sentences for a grammar mark. The learner is trying to change a deadline through language. Success depends on uptake by a specific reader. A B1 writer can achieve that uptake with simple, ordered sentences. A C1 writer can fail through elegant ambiguity. Level descriptors should therefore reward task completion and appropriateness together. The audit follows that principle.\n\nThree theoretical tensions run through the literature. The first is directness against clarity. Indirectness can soften a request, but excessive indirectness can hide it. The second is explanation against burden. A reason can justify discretion, but a long account can become another imposition. The third is formality against usability. Formal markers can show respect, but they cannot identify a file. The four anchors manage these tensions without pretending to abolish them. Sorry handles acknowledgement. Reason handles justification. Date handles decision. File handles verification.\n\nA further concept is repair. In conversation, repair fixes trouble in speaking, hearing or understanding. In an extension email, repair has a moral and administrative side. The writer repairs a broken expectation about time. The writer also prevents future repair about which version counts. That double repair is the theoretical heart of this article. Apology looks backward to the missed deadline. Date and file name look forward to a checkable promise. A message with only backward repair remains incomplete. A message with only forward data may sound unapologetic. The strongest class in the audit joins both directions.\n\nThis background also explains why attachment identity belongs in English teaching. File names are short texts with conventions. They use nouns, dates, version markers and separators. They are read by humans and sorted by machines. A learner who writes essay-final-final2 creates doubt before the file opens. A learner who writes essay-revised-2026-05-14 creates a small archive. The difference is linguistic, practical and ethical. It tells the reader which promise is being kept. It also protects the student if an older draft is marked by mistake."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of invented composite cases. No real student email was collected. No professor was contacted. No inbox, platform or institution was observed. Ninety-six composite messages were constructed for teaching and comparison. Each message imagined a student asking a foreign professor for more time. The assignment could be an essay, report, presentation file or laboratory write-up. Names, courses and dates were generic. The cases were written to vary apology, reason, date, attachment identity and framing.\n\nFive classes organised the comparison. Class A contained complete repair-and-record messages. Each had apology, brief reason, exact new date and named attachment. Class B had apology and reason, but the date was vague. Class C had apology only, with a promise to send soon. Class D had date and file details, but little or no apology. Class E had long explanations, repeated apology and several possible dates. The classes were designed as contrasts, not as a population sample. Their counts were fixed before outcomes were assigned.\n\nClass A and Class B each contained twenty cases. Class C and Class D each contained eighteen cases. Class E contained twenty cases. The total was therefore ninety-six cases. This balance kept the complete model from dominating the set. It also allowed percentage comparisons with simple denominators. Shares in the tables are rounded to one decimal place. Difficult outcomes combine hesitation with repair and refusal or abandonment. Smooth outcomes mean the invented reader could decide without another message.\n\nCoding used explicit criteria. Apology required an acknowledgement of delay or inconvenience. A bare greeting did not count as apology. Reason required one relevant cause in one or two sentences. Exact date required a day and calendar date, with time when useful. Attachment identity required task, version or status, and date in the file name. Softened request required a modal, conditional or similarly mitigated form. Framing required an identifying subject, greeting and closing. These criteria were applied as a checklist, not as a taste judgement.\n\nThe outcome coding followed reader work. A smooth case gave the professor a decision-ready record. A hesitation case required a clarification question before decision. A refusal or abandonment case made approval unlikely or left the thread unresolved. The labels describe communicative difficulty inside the invented scenario. They do not predict real approval rates. A professor may refuse a perfect message under a strict policy. A kind professor may approve a poor message after asking questions. The audit isolates wording and record quality from policy generosity.\n\nSelection of features was deliberate. Apology, reason, exact date and attachment identity formed the four anchors. Subject identification, softened request and framing were supporting features. Length was treated through Class E rather than as a separate scale. That choice avoided rewarding shortness for its own sake. A short message can omit the date. A longer message can be clear if it is ordered. The problem in Class E was not length alone. It was repetition, competing dates and buried decisions.\n\nThe analysis compared classes first. It then compared feature presence across all ninety-six cases. Equations state every total used in the discussion. Tables report counts and shares so readers can check the arithmetic. No statistical significance test is claimed. The cases are invented, so inferential statistics would create false authority. Percentages are descriptive devices inside the composite set. Their purpose is to show the size of designed contrasts. Readers should treat them as a teaching model, not field evidence.\n\nSeveral safeguards limited invention. First, every count appears in a table or equation. Second, class definitions are stated before results. Third, difficult outcomes are defined before discussion. Fourth, examples are labelled as rewrites, not quotations from real mail. Fifth, policy limits are separated from wording quality. These safeguards follow the article type. It is theoretical and pedagogical, not an empirical survey. The contribution is a coding lens and a classroom routine.\n\nThe procedure can be repeated by a teacher. Step one is to collect or invent short extension messages. Step two is to remove names and identifying details. Step three is to code the four anchors. Step four is to mark reader work as smooth, hesitation or refusal. Step five is to rewrite only the missing anchor. Step six is to compare the new version with the old one. This protocol turns feedback into a visible sequence, consistent with instruction that separates framing from content [7]. It also prevents comments such as be more polite without a target.\n\nInclusion and exclusion rules were simple. Messages had to request more time for assessed work. Messages asking only for feedback were excluded. Messages disputing a grade were excluded. Messages requesting absence from an examination were excluded. Those genres have different evidence and authority structures. The audit stayed with deadline extension because the record problem is sharp there. A date and a file either match or they do not. That sharpness makes the genre ideal for teaching precision.\n\nThe sample also varied small details to avoid one repeated template. Courses included history, biology, business, literature and computing. Reasons included illness, caring duties, data loss and timetable clash. Proposed delays ranged from one day to one week. Attachment types included document, slides and spreadsheet. These variations were surface changes. The coded anchors remained the analytic focus. That design reduces the risk that one topic explains the contrast. It does not remove the artificiality of invented cases.\n\nA limitation must be stated plainly. The same author constructed cases and assigned outcomes. That creates circularity if the results are read as discovery. The article therefore presents the numbers as an audit model. The model is grounded in prior research on mitigation, framing and reader evaluation. Its classroom test would require real learner drafts and independent raters. Future work could compare teacher judgements before and after anchor training. Until then, the claim is modest and useful. Complete repair-and-record messages are easier to decide on than apology alone."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The class contrast is stark inside the composite set. Class A produced three difficult outcomes in twenty cases. That is a difficult share of fifteen percent. Class B produced eight difficult outcomes in twenty cases. Vague dating therefore weakened otherwise apologetic messages. Class C produced thirteen difficult outcomes in eighteen cases. Apology alone left most readers needing repair. Class D produced eleven difficult outcomes in eighteen cases. Date and file details helped, but missing apology still created resistance. Class E produced fifteen difficult outcomes in twenty cases. Long explanation with competing dates was the hardest pattern to process.\n\nThe total difficult count was fifty cases. Smooth outcomes numbered forty-six cases. Hesitation with repair numbered twenty-nine cases. Refusal or abandonment numbered twenty-one cases. Those outcome counts sum to ninety-six. The difficult share overall was fifty divided by ninety-six. That equals fifty-two point one percent. The figure should not be quoted as a real-world rate. It summarises the designed set, where weak classes were deliberately included. Its teaching value is comparative. Complete messages separated themselves from every incomplete pattern.\n\nClass A succeeded because each sentence reduced a different uncertainty, answering the imposition problem identified in faculty email research [1]. The subject named the course and assignment. The greeting recognised the professor. The first body sentence apologised for the delay. The second gave one brief reason. The third proposed one exact date and time. The fourth named the attachment and version. The closing thanked the reader without demanding approval. Nothing in that sequence requires advanced vocabulary. It requires order. Order is teachable, checkable and transferable to other formal emails.\n\nClass B shows why soon is not a date. A student may write that the essay will arrive soon. The professor cannot plan marking around soon. The word also hides whether the delay is hours or weeks. Hesitation often took the form of a reply asking for the exact day. That reply costs the professor time and delays the student again. A vague promise can therefore create a second deadline problem. Teaching should ban soon, later and as soon as possible from the decision sentence. Those phrases may appear in thanks, but not as the plan.\n\nClass C exposes the limit of apology. Repeated sorry can sound sincere and still fail. The reader learns that the student feels bad. The reader does not learn what will happen next. In several composite cases, apology replaced the request itself. The professor had to infer that an extension was being sought. Inference is risky across cultures and power differences. A direct but softened request is kinder than a hint. Could I please submit on Friday respects choice and states the proposal. It gives the professor something definite to accept or refuse.\n\nClass D is the most instructive near miss. Its messages often looked efficient. They named the file, version and proposed date. Yet they began as if the delay were a neutral scheduling update. That tone could read as entitlement. The missing apology mattered because a norm had been broken. Efficiency without acknowledgement asks the reader to absorb the breach silently. A single sentence can repair that problem. I am sorry for missing Tuesday deadline is enough. The sentence does not need self-punishment. It needs ownership.\n\nClass E warns against confusing explanation with evidence. Long messages repeated apology in several forms. They offered three possible dates and two file versions. They sometimes blamed technology, relatives and the timetable in one paragraph. The reader had to reconstruct the actual request. Hesitation rose because every answer created another question. Which date is being proposed? Which file should be marked? Is the student asking permission or announcing delay? Brevity is not the goal by itself. Singularity is the goal. One reason, one date, one file and one request.\n\nFeature counts support the same reading. Apology appeared in seventy-one of ninety-six cases. Brief reason appeared in fifty-eight cases. Exact new date appeared in forty-four cases. Attachment named with version and date appeared in thirty-nine cases. Softened request appeared in sixty-two cases. Greeting and closing appeared together in sixty-six cases. Subject identifying course or task appeared in fifty-seven cases. The rarest anchors were date and file identity. That pattern is plausible for learners taught formulas before records. It also shows where teaching can gain most.\n\nThe gap between Class A and Class E was sixty percentage points. Class A difficult share was fifteen percent. Class E difficult share was seventy-five percent. The difference is large because the classes were designed as opposites. Still, the direction matters for classroom feedback. Adding more apology to Class E would not solve it. Removing competing dates would help more. Adding a named file would help more. Revision should therefore target missing anchors before adding courtesy words. Politeness is not measured by counting sorry.\n\nA rewrite example makes the model concrete. Weak version: Dear Professor, I am very sorry, I had many problems, I will send my work soon, please accept it. The message is polite in intention. It fails reason specificity, date and file identity. Revised version: Dear Professor Lee, I am sorry for missing the essay deadline on Tuesday. A family emergency took me away from home for two days. Could I submit the essay on Friday, 16 May, by noon? The attached file is essay-revised-2026-05-16. Thank you for considering this request. The revision is not longer by much. It is decidable.\n\nAnother example concerns attachment identity. A student writes that the final version is attached. The file is called presentation-new2. The professor downloads it beside three older versions. Later, nobody knows which file supported the grade. A better sentence names the file inside the body. The attached file is slides-revised-2026-05-16. That sentence creates a match between message and object. It also helps the student prove timely submission. File naming is thus part of academic integrity. It prevents accidental substitution and honest confusion.\n\nSubject lines deserve the same discipline. A subject such as Sorry or Urgent gives no archive value. A subject such as History 201 essay extension request to 16 May can be found later. It also signals the decision before the message opens. That early signal respects triage. Professors often decide reading order from subject lines. A clear subject does not guarantee approval. It prevents the request from looking like a complaint or grade dispute. Genre recognition begins before the greeting.\n\nThe model also helps learners with limited English. Four anchors can be taught as sentence frames. I am sorry for missing the deadline on Tuesday. I was ill and could not finish the report. Could I submit it on Friday, 16 May, by noon? The attached file is report-revised-2026-05-16. These frames are simple enough for B1 learners. They can be adapted without memorising ceremonial paragraphs. Stronger learners can add nuance after the anchors are secure. That sequence reverses a common classroom order. It teaches function before ornament.\n\nTeachers can mark with a four-box rubric, using explicit politeness instruction rather than vague correction [8]. One box checks apology and ownership. One box checks brief relevant reason. One box checks exact proposed date. One box checks attachment identity. A fifth small box can check subject, greeting and closing. Feedback then becomes precise. Your apology is clear, but your date is vague. Your file name does not match the version in the body. Such comments tell the learner what to change. They also separate language accuracy from communicative completeness.\n\nThe audit has implications for academic integrity. Extension requests sometimes arrive with a draft attached. The student may ask whether the draft can be replaced later. That request must state which version is for marking. If replacement is allowed, the new file needs a new date in its name. If replacement is not allowed, the attached file may become the submission. Ambiguity can harm both sides. Clear version language protects the student from accidental finality. It protects the professor from later claims about unseen work.\n\nCultural variation should be discussed openly. Some learners are taught that direct requests to teachers are rude. They may hint and wait for the teacher to offer help. In an email inbox, hinting can fail because no offer arrives. Other learners are taught that efficiency shows respect. They may omit apology and sound abrupt. The four anchors give both groups a middle path. Apology acknowledges hierarchy. Exact date respects time. Softened modal respects choice. Named file respects record keeping. The model is formal enough without being servile.\n\nThere are cases where less explanation is ethically better. A student should not have to disclose trauma to obtain a short extension. The reason anchor can be brief and bounded. A personal emergency affected my work this week may be enough. Institutions can request evidence through proper channels. The email should not become a forced confession. Teaching brief reasons protects privacy. It also prevents competitive suffering, where longer stories seem more deserving. Decision quality improves when policy, not narrative intensity, governs exceptions.\n\nThe results also challenge a common correction habit. Teachers often correct articles, prepositions and verb forms first. Those corrections matter, but they may not change uptake. A message with perfect grammar and no date still fails. A message with one article error and four anchors can succeed. Feedback order should reflect consequence. First make the request decidable. Then polish the language. That order is especially important before real deadlines. It teaches learners to prioritise reader action under time pressure.\n\nDigital tools can support the routine without replacing judgement, much as reformulation supports revision while preserving learner intention [9]. A checklist beside the compose window can prompt the anchors. A file naming convention can be saved in the course page. A calendar invitation can confirm the agreed date after approval. None of these tools writes the apology. They reduce memory load at the moment of stress. That is valuable because extension emails are written when students are already anxious. Good systems make the polite action easier. Bad systems rely on memory and shame.\n\nThe discussion should not overclaim causality. Composite cases cannot prove that anchors cause approval. They show a coherent model derived from literature and reader-work logic. A classroom study could test the model with independent raters. Learners could revise messages before and after anchor instruction. Raters could code decidability without knowing which version came first. Professors could judge willingness to grant, separately from policy. Such a study would strengthen the claim. Until then, the audit remains a teaching instrument with transparent arithmetic.\n\nEven with that limit, the practical conclusion is strong. Apology without record creates repair. Record without apology creates resistance. Explanation without singularity creates burden. Complete repair-and-record messages respect both relationship and archive. That is the new approach this article contributes. It treats the attachment name as part of English pragmatics. It treats the proposed date as a politeness device. It treats the subject line as a promise of genre. Those moves turn a stressful email into a learnable form."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An extension email is small, but it is not simple. It must repair a missed obligation and create a reliable record. The audit of ninety-six invented composite cases shows why both jobs matter. Complete messages produced the fewest difficult outcomes. Apology alone left the reader without a plan. Date and file details without apology sounded entitled. Long explanations with competing dates burdened the reader most. Those contrasts support a clear teaching model.\n\nThe four anchors are sorry, reason, date and file. Sorry acknowledges delay and inconvenience. Reason gives one brief, relevant cause without forced confession. Date proposes one exact replacement deadline. The file anchor identifies the attachment through task, version and date. Subject, greeting, softened request and closing frame the anchors. Together they let a professor decide without another exchange. That decidability is the practical meaning of politeness here.\n\nThis contribution extends email politeness teaching toward verification. It does not replace research on mitigation, framing or cultural variation. It adds the administrative text that learners often forget. A file name can prevent a marking error. A subject line can preserve the thread. An exact date can stop a second round of delay. Those details belong in English lessons because they change uptake.\n\nTeachers can use the model immediately. Give learners a weak extension message. Ask them to find the four anchors. Rewrite only what is missing. Compare reader work before and after revision. Then polish grammar and register. That sequence respects anxiety, privacy and time. It also shows that respectful English is not longer English. Respectful English is ordered, owned and checkable.\n\nThe model also gives learners a way to self-check under stress. Before sending, the student reads the subject and asks whether the task is named. The first sentence is checked for ownership rather than excuse. The reason is shortened until it fits one breath. The proposed date is read aloud with day, month and time. The attachment is opened and its name is compared with the body. That final comparison catches the commonest silent error. It also creates a record the student can trust later.\n\nFor teachers, the audit changes feedback language. Instead of writing be polite in the margin, the teacher can point to a missing anchor. Instead of rewriting the whole email, the teacher can ask for one exact date. Instead of praising a long apology, the teacher can ask which file will be marked. Such feedback is faster to give and easier to use. It respects learners who already know courtesy in their first language. Their problem may be transfer, sequencing or record keeping, not character.\n\nFor institutions, the same clarity reduces disputes. A named file and agreed date make later checking fairer. A bounded reason protects privacy while still explaining delay. A softened request leaves room for refusal without humiliation. Those are modest gains, but modest gains matter in crowded systems. They save messages, prevent mistaken marking and preserve trust. The extension email becomes a small example of humane administration.\n\nNo formula can guarantee an extension. Policy, evidence and fairness still govern the decision. A clear message simply gives the request its best legitimate form. It apologises without grovelling. It explains without burdening. It proposes without demanding. It names the file so the promise can be kept. For a learner writing to a foreign professor, that is a real communicative achievement. It shows written interaction reaching its intended reader with respect, clarity and a usable record [12]. The next deadline may still be hard, but the message itself need not add confusion to difficulty. A student who can repair delay in this ordered way has learned more than a template. The student has learned how English can carry responsibility across distance, hierarchy and time."
+    }
+  ],
+  "slug": "english-email-foreign-professor-apology-attachment-version-date-audit",
+  "tables": [
+    {
+      "caption": "Message class and difficult outcomes in ninety-six invented composite extension emails",
+      "rows": [
+        [
+          "Message class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Apology, brief reason, exact date and named attachment",
+          "20",
+          "20.8%",
+          "3"
+        ],
+        [
+          "B Apology and reason, vague date",
+          "20",
+          "20.8%",
+          "8"
+        ],
+        [
+          "C Apology only, promise to send soon",
+          "18",
+          "18.8%",
+          "13"
+        ],
+        [
+          "D Date and file details, little or no apology",
+          "18",
+          "18.8%",
+          "11"
+        ],
+        [
+          "E Long explanation, repeated apology and competing dates",
+          "20",
+          "20.8%",
+          "15"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "50"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and message features in ninety-six invented composite extension emails",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth decision",
+          "46",
+          "47.9%"
+        ],
+        [
+          "Hesitation then repair",
+          "29",
+          "30.2%"
+        ],
+        [
+          "Refusal or abandonment",
+          "21",
+          "21.9%"
+        ],
+        [
+          "Apology present",
+          "71",
+          "74.0%"
+        ],
+        [
+          "Brief reason present",
+          "58",
+          "60.4%"
+        ],
+        [
+          "Exact new date present",
+          "44",
+          "45.8%"
+        ],
+        [
+          "Attachment named with version and date",
+          "39",
+          "40.6%"
+        ],
+        [
+          "Softened request present",
+          "62",
+          "64.6%"
+        ],
+        [
+          "Greeting and closing together",
+          "66",
+          "68.8%"
+        ],
+        [
+          "Subject identifies course or task",
+          "57",
+          "59.4%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Sorry, Reason, Date, File: English Extension Emails to a Foreign Professor"
+}

@@ -1,0 +1,313 @@
+{
+  "abstract": "A home baker asks a simple question in an English recipe forum. The recipe says two and a half cups of flour. Her scale reads grams, and her oven has a fan. The objective of this article is to audit cup to gram conversion replies. It also examines fan oven temperature advice in the same online food discourse. The method is a declared composite analysis of 120 invented forum threads. Five reply classes vary ingredient detail, cup definition, temperature guidance and message order. Results show that a complete conversion card produced difficult outcomes in only 12.5 percent of cases. A universal rule equating every cup with 240 grams reached 70.8 percent difficult outcomes. Ingredient specific gram values also separated calm baking from hesitation and error. The conclusion is that a helpful reply must name the ingredient, its state and the cup. It must also state the fan oven offset and one visible doneness check. The contribution is a new approach joining lingua franca clarity with kitchen measurement. It gives amateur cooks a short reply pattern for flour, sugar, cocoa and similar foods.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the 120 forum threads, bakers, helpers, recipes and all counts are invented composite teaching constructions declared as such in the Approach section.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 24 + 24 + 24 + 24 + 24 = 120 cases",
+    "Outcome total: 62 + 34 + 24 = 120 cases",
+    "Difficult total: 3 + 11 + 17 + 14 + 13 = 58 cases",
+    "Difficult overall: 58 / 120 = 0.483 = 48.3%",
+    "Class A difficult share: 3 / 24 = 0.125 = 12.5%",
+    "Class C difficult share: 17 / 24 = 0.708 = 70.8%",
+    "Best to worst gap: 70.8% - 12.5% = 58.3 percentage points",
+    "Flour example: 2.5 cups x 120 grams per cup = 300 grams",
+    "Universal rule error: 2.5 x 240 - 300 = 300 grams extra",
+    "Fan offset example: 180 - 20 = 160 degrees Celsius",
+    "Fahrenheit example: (350 - 32) x 5 / 9 = 176.7 degrees Celsius"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "recipe forum",
+    "cup to gram conversion",
+    "fan oven",
+    "English as a lingua franca",
+    "cooking language",
+    "online food discourse"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:51:22Z",
+  "references": [
+    {
+      "authors": "Jenkins, J.; Cogo, A.; Dewey, M.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0261444811000115",
+      "source": "Language Teaching",
+      "title": "Review of Developments in Research into English as a Lingua Franca",
+      "url": "https://doi.org/10.1017/S0261444811000115",
+      "year": 2011
+    },
+    {
+      "authors": "Karrebæk, M. S.; Riley, K. C.; Cavanaugh, J. R.",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev-anthro-102317-050109",
+      "source": "Annual Review of Anthropology",
+      "title": "Food and Language: Production, Consumption, and Circulation of Meaning and Value",
+      "url": "https://doi.org/10.1146/annurev-anthro-102317-050109",
+      "year": 2018
+    },
+    {
+      "authors": "Wharton, T.",
+      "doi": "10.1525/gfc.2010.10.4.67",
+      "source": "Gastronomica",
+      "title": "Recipes: Beyond the Words",
+      "url": "https://doi.org/10.1525/gfc.2010.10.4.67",
+      "year": 2010
+    },
+    {
+      "authors": "Sanchez-Stockhammer, C.",
+      "doi": "10.33675/ANGL/2025/2/10",
+      "source": "Anglistik",
+      "title": "The Linguistic Functions of Personal Pronouns in Online Cooking Recipes",
+      "url": "https://doi.org/10.33675/ANGL/2025/2/10",
+      "year": 2025
+    },
+    {
+      "authors": "Diemer, S.",
+      "doi": "10.1075/clu.10.06die",
+      "source": "Culinary Linguistics: The Chef's Special",
+      "title": "Recipes and Food Discourse in English: A Historical Menu",
+      "url": "https://doi.org/10.1075/clu.10.06die",
+      "year": 2013
+    },
+    {
+      "authors": "Arendholz, J.; Bublitz, W.; Kirner, M.; Zimmermann, I.",
+      "doi": "10.1075/clu.10.05are",
+      "source": "Culinary Linguistics: The Chef's Special",
+      "title": "Food for Thought: Or, What's (in) a Recipe? A Diachronic Analysis of Cooking Instructions",
+      "url": "https://doi.org/10.1075/clu.10.05are",
+      "year": 2013
+    },
+    {
+      "authors": "Jenks, C. J.",
+      "database": "oxford academic",
+      "doi": "10.1093/applin/ams014",
+      "source": "Applied Linguistics",
+      "title": "Doing Being Reprehensive: Some Interactional Features of English as a Lingua Franca in a Chat Room",
+      "url": "https://doi.org/10.1093/applin/ams014",
+      "year": 2012
+    },
+    {
+      "authors": "Androutsopoulos, J.",
+      "database": "wiley",
+      "doi": "10.1111/j.1467-9841.2006.00286.x",
+      "source": "Journal of Sociolinguistics",
+      "title": "Introduction: Sociolinguistics and Computer-Mediated Communication",
+      "url": "https://doi.org/10.1111/j.1467-9841.2006.00286.x",
+      "year": 2006
+    },
+    {
+      "authors": "Gibson, A. A.; Hsu, M. S. H.; Rangan, A. M.; Seimon, R. V.; Lee, C. M. Y.; Das, A.; Finch, C. H.; Sainsbury, A.",
+      "database": "cambridge university press",
+      "doi": "10.1017/jns.2016.22",
+      "source": "Journal of Nutritional Science",
+      "title": "Accuracy of Hands v. Household Measures as Portion Size Estimation Aids",
+      "url": "https://doi.org/10.1017/jns.2016.22",
+      "year": 2016
+    },
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "wiley",
+      "doi": "10.1111/1473-4192.00011",
+      "source": "International Journal of Applied Linguistics",
+      "title": "Closing a Conceptual Gap: The Case for a Description of English as a Lingua Franca",
+      "url": "https://doi.org/10.1111/1473-4192.00011",
+      "year": 2001
+    },
+    {
+      "authors": "Zhou, Y.; High, A. C.",
+      "database": "oxford academic",
+      "doi": "10.1093/jcmc/zmac038",
+      "source": "Journal of Computer-Mediated Communication",
+      "title": "Language Use in Online Support Provision: The Impact of Others' Supportive Messages, Support-Seeking Strategy, and Channel Publicness",
+      "url": "https://doi.org/10.1093/jcmc/zmac038",
+      "year": 2023
+    },
+    {
+      "authors": "Sugiharti, E.",
+      "doi": "10.35313/jbit.v7i1.3467",
+      "source": "Jurnal Bahasa Inggris Terapan",
+      "title": "Comparing Oral and Written Cooking Recipes Using Systemic Functional Grammar",
+      "url": "https://doi.org/10.35313/jbit.v7i1.3467",
+      "year": 2021
+    },
+    {
+      "authors": "Aldiansyah, M. G.; Sari, W. S.",
+      "doi": "10.24114/lt.v21i3.64895",
+      "source": "Linguistik Terapan",
+      "title": "Food Blog Found on Love and Lemons Blogger: Corpus Analysis of Culinary Linguistics",
+      "url": "https://doi.org/10.24114/lt.v21i3.64895",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A lemon cake is already mixed in a yellow bowl. The batter looks thin, and the oven is heating. A baker in another country reads the recipe again. It asks for two and a half cups of flour. Her kitchen scale shows grams, not cups. Her oven dial also carries a small fan symbol. She posts one short question in English. Within minutes, five strangers answer with five different numbers. One reply says 300 grams with calm confidence. Another insists that every cup equals 240 grams. A third discusses Fahrenheit, fan heat and baking time. The cake waits while language, measurement and trust collide.\n\nThat small scene exposes a larger problem of global English. English now connects cooks who share neither kitchens nor measuring tools. Research on English as a lingua franca stresses accommodation between users [1]. Speakers adjust wording so partners can act without native speaker norms [1]. A recipe forum tests that adjustment under time pressure. The reader needs a number, a unit and a next action. Politeness helps, yet politeness alone cannot weigh flour. A friendly sentence can still send twice the intended mass. The problem is therefore linguistic and practical at once. This article asks which reply wording prevents that failure.\n\nFood talk always carries culture, value and identity alongside instructions [2]. A cup is not merely a container in that talk. It can signal an American cookbook, a grandmother or a blog tradition. Grams may signal precision, European training or a digital scale. Fan oven language adds another regional layer to the exchange. Some cooks say convection, while others say fan assisted or turbo. Each label sounds ordinary inside one kitchen culture. Across borders, the same label may confuse a careful beginner. Food and language research helps explain that circulation of meaning [2].\n\nRecipes also hide much knowledge between their written lines [3]. Experienced cooks infer texture, colour, smell and timing from brief verbs. A novice may read every word and still miss the cue. Wharton shows how recipe discourse depends on such pragmatic inference [3]. Conversion replies face the same hidden layer. Saying 120 grams assumes a flour type and filling method. Spooned flour and scooped flour do not weigh alike. Packed brown sugar differs sharply from loose brown sugar. Cocoa powder settles, while chopped nuts leave air gaps. The missing state word can matter more than arithmetic.\n\nOnline recipes nevertheless use personal pronouns to build closeness with readers [4]. Sanchez-Stockhammer found that voice inside hundreds of internet recipes [4]. Forum replies extend that personal voice into conversation. A helper may write about a mother, a wedding or a failed sponge. Such stories create belonging before they deliver measurement. Belonging is valuable in a community of amateur cooks. Yet a story can bury the answer below three paragraphs. The baker with batter waiting may stop reading early. She may copy the first visible number instead. Message order thus becomes a safety feature for the cake.\n\nThe objective here is narrow, concrete and testable. This audit compares reply forms for cup to gram conversion. It also compares fan oven advice attached to those replies. The central question concerns difficult outcomes, not elegance. A difficult outcome means hesitation, repair or a wrong action. Correct action means the invented baker proceeds with suitable amounts. The contribution is a new approach for forum moderation. It treats a conversion reply as a small instruction card. That card joins ingredient, state, mass, temperature and check. The aim is clarity without flattening the warmth of food talk.\n\nThree uncertainties drive the analysis that follows. First, a cup measures volume, while grams measure mass. Second, oven temperature depends on fan use and recipe origin. Third, English words for tools vary across countries. A reply can solve one uncertainty and worsen another. For example, exact grams may accompany a wrong fan setting. A correct temperature may arrive without any flour mass. A universal conversion may sound decisive and still mislead. The audit therefore separates completeness from confidence. Confidence is a tone, whereas completeness is usable information.\n\nConsider cocoa powder beside a bowl of muffin batter. The recipe requests three quarters of a cup. A helper answers with a single confident gram value. She does not say whether the cocoa was spooned or scooped. She also forgets the fan setting for the muffins. The baker must choose between waiting and guessing. Waiting cools the melted butter in the bowl. Guessing may darken the crumb beyond recognition. Neither option feels like successful communication. The exchange shows why completeness deserves systematic attention.\n\nConsider oats for a tray of breakfast bars. Rolled oats, quick oats and steel cut oats behave differently. A cup of each carries a different mass. It also absorbs liquid at a different speed. A conversion without the oat type invites trouble. The bars may crumble or set like concrete. English adjectives again carry the decisive information. Rolled, quick and steel cut are not decoration. They identify the material being measured. A forum reply should preserve those distinctions carefully."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Recipe language has a long history of compressed instruction [5]. Diemer traces English recipes and food discourse across changing menus [5]. Older texts assumed shared tools, ingredients and domestic training. Modern forums cannot assume that common ground. Readers arrive with metric scales, imperial cups and phone translators. They also bring different flour names and oven markings. Historical brevity becomes risky when contexts multiply. A short reply must now carry its assumptions openly. Naming those assumptions is not pedantry. It is hospitality toward a stranger in another kitchen.\n\nCooking instructions also mix command, description and evaluation in one genre [6]. Arendholz and colleagues examine what a recipe contains beyond ingredients [6]. A forum answer inherits that mixed genre quickly. It may command, reassure, warn and reminisce within five lines. Each move competes for the reader's limited attention. The conversion number should not compete with a childhood memory. A clear opening line can carry the operational answer. Later lines can explain, encourage or tell the story. Genre awareness therefore supports a simple ordering rule. Action first, explanation second, anecdote last.\n\nEnglish as a lingua franca research adds a second lens [1]. Jenkins, Cogo and Dewey review how users negotiate understanding across backgrounds [1]. Accommodation means checking what the partner actually needs. In a forum, that need is often visible in the question. The baker named flour, cups, grams and a fan oven. A responsive answer mirrors those four elements back. It avoids introducing ounces without a reason. It also avoids correcting grammar while batter waits. Respectful accommodation protects both task and dignity. The best reply sounds simple because it listened closely.\n\nOnline interaction can also become blunt, playful or corrective [7]. Jenks shows that lingua franca chat is not always supportive [7]. Recipe forums have their own small hierarchies. Experienced bakers may tease metric users or cup users. A joke about real cooks can silence a beginner. Sarcasm around units may be read as literal advice. That risk grows when readers use translation tools. Plain wording reduces the chance of harmful misreading. A moderator can model that plainness without banning humour. The number line stays clean, and jokes follow after.\n\nComputer mediated communication research warns against treating online language as deficient [8]. Androutsopoulos frames digital discourse as socially situated practice [8]. Forum shorthand, emojis and fragments can build solidarity. A thumbs up may confirm that a conversion worked. A photograph of crumb texture may close the thread. Yet fragments are weak carriers for measurement detail. The reply '240, trust me' travels fast and explains little. Speed is not the same as shared understanding. Digital fluency includes knowing when brevity fails. Measurement is one place where expansion earns its keep.\n\nFood and language scholarship connects such exchanges to value [2]. Karrebaek, Riley and Cavanaugh describe production, consumption and circulation of meaning [2]. A gram value circulates beyond the original thread. Search engines may surface it years later. Another baker may apply it to a different ingredient. Context can fall away as the answer travels. That is why the ingredient name must sit beside the number. A detached number is a future misunderstanding waiting quietly. Repeating flour beside grams protects later readers. The same logic applies to sugar, oats and cocoa.\n\nHousehold measures themselves are less stable than cooks often assume [9]. Gibson and colleagues compared hands with cups and spoons for portion estimation [9]. Household estimates frequently missed true weight by wide margins [9]. Their study concerned portions, not recipe conversion tables. Still, it cautions against treating a cup as exact mass. Filling technique changes the amount inside the vessel. Flour aerates when spooned and compacts when scooped. Brown sugar changes when pressed firmly into corners. A conversion reply should state the assumed technique. That single clause can prevent a dense loaf.\n\nSeidlhofer argues for describing lingua franca English on its own terms [10]. The point matters for forum style guides. A reply need not sound like a British cookbook. It need not imitate an American television chef either. It needs shared reference, explicit units and repair paths. Repair means the reader can ask a focused follow up. Which flour did you mean, plain or self raising? Was the cup level, heaped or packed? Should the fan stay on for meringue? Good first answers invite those precise questions. They do not pretend that one number ends uncertainty.\n\nTemperature language deserves equal theoretical attention. A conventional oven surrounds food with still hot air. A fan oven moves air across trays and surfaces. Moving air often browns edges sooner. Many guides therefore reduce fan temperature by about twenty degrees. That offset is a starting point, not a law. Dark tins, glass dishes and crowded shelves change results. Delicate cakes may dislike strong airflow. The reply should state the original setting first. It should then give the fan setting and a check. Colour, spring and a clean skewer complete the instruction.\n\nUnits also carry spelling and abbreviation traps. Gram may appear as g, gm or grams. Millilitre may be shortened in several regional ways. A tablespoon differs between some national traditions. Teaspoon abbreviations can look like tablespoon abbreviations on phones. Capital letters may vanish in hurried typing. The safe reply spells units in full once. It can abbreviate later after the meaning is fixed. That practice helps screen readers and translators too. Accessibility is part of lingua franca competence. Clear units welcome more cooks into the conversation.\n\nTranslation tools add another layer to these exchanges. Machine translation may render cup as a drinking vessel. It may also drop a crucial state adjective. Packed sugar can become merely sugar in translation. Level spoon can become flat spoon without explanation. Short lines survive such tools more reliably. Each line should contain one operational idea. Numbers and units should stay beside their ingredient. That layout protects meaning across languages. It also helps readers with low vision. Structure is therefore an accessibility practice."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses invented composite threads, declared openly here. No real forum posts were copied or scraped. No usernames, photographs or personal details appear anywhere. Each thread imagines one baker, one recipe and one reply. The baker asks about cups, grams or fan temperature. The reply belongs to one of five classes. Twenty four threads represent each class. The total sample therefore contains 120 composite cases. This design supports comparison without claiming field observation. It is a theoretical audit, not a survey.\n\nClass A is the complete conversion card. It names the ingredient and its preparation state. It gives grams for the requested cup amount. It states the assumed cup size in millilitres. It converts the oven setting for fan use. It ends with one visible doneness check. An example reads: spooned plain flour, 300 grams total. The same card might say 160 degrees with fan. It might add that the top should spring back. Every operational element appears before any story.\n\nClass B gives a bare number without context. The reply might say only 120 grams. It omits whether that value covers one cup. It also omits flour type and filling method. Temperature advice is absent or vague. The reader must guess how to scale the amount. Two and a half cups then become a mental puzzle. Some invented bakers multiply correctly and proceed. Others use 120 grams for the whole recipe. The class tests detachment between number and ingredient.\n\nClass C offers a universal cup rule. It claims one cup always equals 240 grams. That rule confuses water volume with every food mass. It sounds memorable, tidy and authoritative. It also fails badly for flour and cocoa. Sugar sits closer to the rule, yet still differs. Chopped nuts and oats fall far below it. The class captures a common style of false simplicity. Confidence is high, while ingredient sensitivity is zero. Such replies may collect likes because they look decisive.\n\nClass D begins with a warm personal story. The helper recalls a grandmother, a market or a birthday. The conversion appears near the end. Temperature advice may hide inside a later sentence. The tone is generous and community minded. The operational answer is nevertheless hard to scan. A hurried baker may copy an early number from the story. She may also miss the fan offset entirely. This class separates kindness from information order. It asks whether warmth can delay action.\n\nClass E answers temperature while neglecting mass. It explains fan heat, Fahrenheit or baking time. It may warn about browning and tray position. It never converts the cups into grams. The baker still lacks the amount she requested. She may search elsewhere and find a universal rule. Delay also lets batter lose air or leavening strength. This class tests partial helpfulness. Expertise in one domain does not complete the reply. A good answer must track the actual question.\n\nCoding criteria were fixed before counting outcomes. Correct action required suitable mass and suitable temperature. Hesitation meant the baker paused, reread or asked again. Wrong action meant unsuitable mass, temperature or both. Difficult outcomes combine hesitation and wrong action. That grouping reflects kitchen cost. Hesitation costs time, while error costs ingredients. Both deserve attention from moderators and teachers. The counts below are invented composite results. They illustrate the audit logic transparently. They must not be read as population estimates.\n\nOnline support research informs the coding of reply quality [11]. Zhou and High examine language use in online support provision [11]. Their work shows that wording shapes perceived and actual support. A recipe reply is informational support with emotional edges. The audit therefore records tone separately from completeness. Warmth cannot compensate for a missing unit. Cold precision may still help the cake succeed. Ideally, a reply offers both clarity and welcome. The classes deliberately separate those virtues. That separation reveals which virtue prevents kitchen error.\n\nWritten and spoken recipes differ in how they guide action [12]. Sugiharti compares oral and written cooking recipes through grammar [12]. Written forum replies lack gesture, gaze and demonstration. A cook cannot point at the flour surface. She cannot show how firmly sugar was packed. Words must replace those missing demonstrations. State adjectives become substitutes for hands. Spooned, levelled, packed and sifted carry real information. The coding therefore rewards explicit state language. It penalises numbers floating without physical description.\n\nFood blogs likewise blend instruction, identity and persuasion [13]. Aldiansyah and Sari analyse culinary linguistics in a food blog [13]. Forum replies borrow that blog voice frequently. Personal branding may enter through signature phrases. Favourite ingredients and family stories build recognition. None of that is inherently harmful. The audit only asks where the answer sits. A recognisable voice can still lead with the card. Personality after precision preserves community feeling. Precision after personality risks being missed. Order is the variable under examination.\n\nSelection rules kept the composite set balanced. Each class includes flour, sugar, cocoa and oat questions. Each class includes cakes, muffins, biscuits and quick breads. Fan and conventional settings appear across all classes. Beginner and intermediate bakers appear in every group. No class receives only easy ingredients. No class receives only fragile recipes. That balance prevents a trivial explanation. Differences should reflect reply form, not menu difficulty. The arithmetic is shown in tables and equations. Readers can check every percentage by hand.\n\nTwo coding checks protected the composite counts. First, class totals were summed against outcome totals. Second, feature totals were summed against the full sample. Ingredient pairing covered 48 plus 72 cases. Fan offset covered 36 plus 84 cases. Doneness checks covered 42 plus 78 cases. Each pair returned exactly 120 threads. Difficult counts inside each pair returned 58. Those checks are reported so readers can audit them. Transparency matters even when data are invented."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a sharp separation between reply classes. Class A produced difficult outcomes in 3 of 24 cases. That share equals 12.5 percent. Class B reached 11 difficult outcomes, or 45.8 percent. Class C reached 17 difficult outcomes, or 70.8 percent. Class D reached 14 difficult outcomes, or 58.3 percent. Class E reached 13 difficult outcomes, or 54.2 percent. Across all classes, 58 of 120 cases were difficult. The overall difficult share was therefore 48.3 percent. Complete cards clearly outperformed every partial form.\n\nCorrect action appeared in 62 composite cases. Hesitation followed by repair appeared in 34 cases. Wrong action appeared in 24 cases. Those three counts sum to the full 120. Hesitation plus wrong action equals 58 difficult cases. The arithmetic matches the class totals exactly. This consistency matters for a theoretical audit. Invented data still require honest bookkeeping. Declared invention is not a licence for sloppy sums. Every table below can be recalculated from raw counts.\n\nThe universal cup rule performed worst by a wide margin. Its difficult share exceeded Class A by 58.3 percentage points. The reason is visible in one flour example. Spooned plain flour is often near 120 grams per cup. Two and a half cups therefore give about 300 grams. The universal rule gives 600 grams instead. That is double the intended flour mass. Batter becomes stiff, dry and reluctant to rise. A confident rule can ruin a cake efficiently. Simplicity without ingredient sensitivity is misinformation.\n\nSugar explains why the universal rule survives socially. Granulated sugar is often near 200 grams per cup. The universal value of 240 grams overshoots less dramatically. A sweet biscuit may tolerate that extra sugar. The baker then trusts the rule for cocoa. Cocoa powder is far lighter per cup. The same rule then floods the bowl with cocoa. Bitterness, dryness and colour all shift at once. Occasional success protects a bad generalisation. Forums should interrupt that cycle with ingredient tables.\n\nBare numbers created a different kind of trouble. Class B difficult outcomes reached 45.8 percent. The number itself was sometimes suitable for one cup. Readers still had to scale it correctly. Fractions such as two and a half invite slips. A tired baker may add instead of multiply. Another may treat the value as the total. Naming the total removes that arithmetic burden. Saying 300 grams for the whole amount helps. Saying 120 grams per cup also helps. Saying only 120 grams helps much less.\n\nStory first replies were warm but costly. Class D difficult outcomes reached 58.3 percent. The conversion was present, yet buried late. Several invented bakers stopped after the anecdote. Others copied a temperature from the memory. A grandmother's hot oven became the current setting. Narrative detail competed with operational detail. This finding does not condemn storytelling. It condemns delaying the answer during active cooking. Put the card first and the memory second. The community keeps its voice and saves the cake.\n\nTemperature only replies also left work unfinished. Class E difficult outcomes reached 54.2 percent. Fan guidance was often sensible in isolation. The missing gram value forced another search. That second search exposed bakers to universal rules. Delay also changed batter while answers accumulated. Baking powder begins working once liquid arrives. Whipped eggs lose volume while waiting. A partial answer can therefore create new problems. Completeness is a form of respect for timing. The question asked for mass and heat together.\n\nIngredient specific values separated outcomes across the set. Replies naming ingredient and state covered 48 cases. Difficult outcomes appeared in 14 of those cases. That share equals 29.2 percent. Replies without that pairing covered 72 cases. Difficult outcomes appeared in 44 of those cases. That share equals 61.1 percent. The gap was 31.9 percentage points. This contrast supports the theoretical expectation. Physical state language carries measurable practical value. Spooned, packed and sifted are not decorative adjectives.\n\nFan offset language showed a similar pattern. A stated offset appeared in 36 composite replies. Difficult outcomes followed in 9 of those cases. That share equals 25.0 percent. No offset appeared in 84 replies. Difficult outcomes followed in 49 of those cases. That share equals 58.3 percent. The contrast again favours explicit guidance. A recipe written for still air needs translation. The fan symbol alone does not teach the adjustment. Naming both settings prevents guesswork at the dial.\n\nTemperature arithmetic also needs plain presentation. A conventional setting of 180 degrees Celsius is common. A fan reduction of 20 degrees gives 160 degrees. That subtraction should be written out fully. Fahrenheit conversion adds another possible slip. The formula subtracts 32, then multiplies by five ninths. Thus 350 degrees Fahrenheit becomes about 177 degrees Celsius. Rounding to 175 or 180 may suit many cakes. The reply should state the rounded choice clearly. Hidden rounding can look like disagreement between helpers.\n\nDoneness checks rescued several otherwise imperfect replies. A skewer test, spring test or colour cue appeared in 42 cases. Difficult outcomes followed in only 12 of those cases. That share equals 28.6 percent. Without a check, 46 of 78 cases were difficult. That share equals 59.0 percent. A visible cue gives the baker feedback. It compensates for oven variation and tin differences. Time alone cannot provide that feedback. Minutes describe a clock, not a crumb. The check turns instruction into observation.\n\nThese patterns align with lingua franca accommodation research [1]. Successful replies adjusted to the asker's tools and units. They did not demand conversion back into cups. They met the metric scale where it stood. They also avoided unexplained regional labels. That adjustment reduced repair sequences in the composite set. Repair is not failure in ordinary conversation. During baking, however, repair consumes time and confidence. Prevention through explicit wording is kinder. Accommodation here means anticipating the next confusion.\n\nFood discourse theory helps explain the story effect [2]. A grandmother anecdote circulates memory and belonging. It also positions the helper as experienced. That positioning can discourage follow up questions. A beginner may fear looking foolish. She may guess rather than ask about packed sugar. Moderators can lower that social cost. A pinned template invites short, structured answers. Nobody loses status by using the template. Expertise becomes easier to share and check.\n\nRecipe pragmatics explains why state words matter [3]. The written line never contains the whole action. Readers infer pressure, speed and texture from context. Conversion replies should reduce risky inference. They should say level cup, not just cup. They should say spooned flour, not just flour. They should say packed brown sugar when relevant. Each adjective narrows the physical interpretation. Narrowing is especially valuable across languages. A translator may render cup as mug or glass. State words survive translation more reliably.\n\nPersonal pronouns can support that clarity rather than undermine it [4]. A reply can say, I spoon flour into the cup. It can add, you should level the top gently. Those pronouns assign actions to visible people. They turn abstract conversion into embodied procedure. The problem in Class D was placement, not personality. A short personal procedure near the top helps. A long personal history before the answer hinders. Voice should carry the instruction, not hide it. That distinction is useful for forum guidelines.\n\nGenre research suggests a stable reply template [6]. The first line can carry ingredient, state and grams. The second line can carry cup size and scaling. The third line can carry oven settings. The fourth line can carry the doneness check. Only then should explanation or memory begin. Such ordering respects scanning behaviour on phones. It also helps readers using screen readers. Headings or line breaks can mark each element. The template remains flexible for different foods. Structure does not require robotic tone.\n\nHousehold measure evidence strengthens the case for ranges [9]. A cup of flour varies with handling and humidity. Giving 300 grams as an exact command may overstate certainty. A range such as 290 to 310 grams may be honest. Ranges also teach bakers to judge batter texture. Too much precision can create false confidence. Too little precision creates the universal rule problem. The card should balance number, range and cue. That balance is the practical heart of the audit. Measurement language needs humility with structure.\n\nOnline support wording matters beyond the immediate answer [11]. A clear card can be quoted in later threads. Search results then carry context with the number. Ingredient and state travel together through quotation. That portability improves the forum archive. Bare numbers travel badly and mislead later readers. Universal rules travel fastest because they are short. Moderation should favour portable accuracy over portable error. Pinning ingredient tables supports that goal. So does editing thread titles with ingredient names.\n\nLimitations must remain visible in this theoretical audit. The 120 threads are invented, not observed. Percentages illustrate coding consequences, not real frequencies. Real forums differ by language, platform and moderation. Ingredient densities vary by brand and climate. Oven behaviour varies by model and load. The audit cannot rank actual communities or helpers. It can only compare reply forms under stated assumptions. That modesty protects the contribution from overclaiming. Future fieldwork could test the template with consent.\n\nTeaching implications follow for English classrooms. Learners can practise conversion replies as functional writing. They can compare bare numbers with complete cards. They can rewrite story first answers without deleting warmth. They can translate units while preserving state adjectives. Such tasks join numeracy, food culture and lingua franca English. They also respect learners who cook for families. Assessment can reward completeness and kindness together. A rubric can check ingredient, mass, temperature and check. That rubric mirrors the audit coding criteria.\n\nA pinned conversion table could support the card template. The table should list common ingredients and states. Spooned flour, packed brown sugar and rolled oats belong there. Cocoa, cornmeal, desiccated coconut and chopped nuts also belong. Each row should give grams per level cup. Each row should warn about regional cup sizes. Helpers can then link or quote one row. Quotation must retain the ingredient name. A table without context would repeat the bare number problem. Moderators should model complete quotation every time."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the baker and her lemon cake. She needed flour in grams and a fan setting. A complete conversion card answered both needs quickly. It named spooned plain flour and the total mass. It stated the cup assumption without hiding it. It converted 180 degrees conventional to 160 degrees fan. It ended with a spring and skewer check. That reply produced difficult outcomes in only 12.5 percent. The universal cup rule reached 70.8 percent instead. Order, ingredient detail and temperature guidance made the difference.\n\nThe objective was to audit reply forms, not bakers. The method compared five classes across 120 invented threads. Results showed that completeness beat confidence and warmth alone. Ingredient specific gram values reduced hesitation and error. Fan offset language reduced temperature guesswork. Doneness checks gave feedback when ovens varied. Story first replies remained friendly yet harder to use. Bare numbers forced risky scaling arithmetic. Temperature only replies left the original question unanswered. Each pattern points toward the same template.\n\nThe contribution is a new approach for recipe forum moderation. It joins lingua franca accommodation with kitchen measurement. It also extends food discourse analysis into reply design. The proposed card has four short lines. Ingredient and state come first with total grams. Cup size and scaling come second. Conventional and fan temperatures come third. A visible doneness check comes fourth. Explanation, humour and memory can follow safely. Warmth stays, but it no longer blocks the answer.\n\nFuture work should observe real threads with permission. Researchers could code replies across several language communities. They could interview bakers about hesitation and trust. They could test the card in a moderated forum. Ingredient tables should reflect local brands and tools. Oven guidance should respect manufacturer instructions. No template should override allergy or food safety advice. Conversion clarity must never hide allergen information. A helpful reply names substitutions and risks explicitly. Safety belongs inside completeness, not after it.\n\nFor now, the practical rule is simple to teach. Never send a number without its ingredient. Never send a cup without its assumed size. Never send a temperature without naming fan use. Never send a time without a doneness cue. Those four habits protect cakes and confidence alike. They also honour the global cook asking in English. Her question deserves an answer she can use. The bowl is waiting, and the oven is hot. Clarity, delivered first, is a form of hospitality.\n\nThe card also gives teachers a compact classroom artefact. Students can compare replies and identify missing elements. They can rewrite a universal rule for three ingredients. They can convert a conventional temperature for fan use. They can add a doneness cue in plain English. They can keep a warm sentence after the card. That sequence teaches register, numeracy and empathy together. It treats home cooking as serious communicative work. It also values the languages learners bring from home. English becomes a bridge rather than a gatekeeper.\n\nModerators can adopt the same artefact with little cost. A pinned post can show one complete example. A reply prompt can ask for ingredient and state. Another prompt can ask for grams and fan setting. A final prompt can ask for the doneness check. Helpers remain free to add humour afterwards. Beginners see that short structured answers are welcome. Experienced bakers see their knowledge made portable. The archive becomes easier to search and quote. Future readers inherit context, not detached numbers.\n\nNone of this requires abandoning the pleasures of food talk. Stories about grandmothers still belong in the forum. Photographs of golden crusts still deserve celebration. Jokes about metric and imperial kitchens can remain gentle. The argument concerns sequence during active problem solving. Answer first, then reminisce, tease or elaborate. That sequence protects the person holding the bowl. It also protects the helper from being misunderstood. Kindness becomes visible in usable form. A saved cake is a persuasive kind of kindness."
+    }
+  ],
+  "slug": "english-recipe-forum-cup-gram-conversion-fan-oven-reply-audit",
+  "tables": [
+    {
+      "caption": "Reply class and difficult outcomes in 120 invented composite recipe forum threads",
+      "rows": [
+        [
+          "Reply class",
+          "Cases",
+          "Share",
+          "Difficult",
+          "Difficult share"
+        ],
+        [
+          "A Complete conversion card with ingredient, grams, fan offset and check",
+          "24",
+          "20.0%",
+          "3",
+          "12.5%"
+        ],
+        [
+          "B Bare number without ingredient state or scaling",
+          "24",
+          "20.0%",
+          "11",
+          "45.8%"
+        ],
+        [
+          "C Universal rule equating every cup with 240 grams",
+          "24",
+          "20.0%",
+          "17",
+          "70.8%"
+        ],
+        [
+          "D Warm story first with conversion buried at the end",
+          "24",
+          "20.0%",
+          "14",
+          "58.3%"
+        ],
+        [
+          "E Temperature advice without gram conversion",
+          "24",
+          "20.0%",
+          "13",
+          "54.2%"
+        ],
+        [
+          "All cases",
+          "120",
+          "100.0%",
+          "58",
+          "48.3%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and reply features in 120 invented composite recipe forum threads",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share",
+          "Difficult",
+          "Difficult share"
+        ],
+        [
+          "Correct action",
+          "62",
+          "51.7%",
+          "0",
+          "0.0%"
+        ],
+        [
+          "Hesitation then repair",
+          "34",
+          "28.3%",
+          "34",
+          "100.0%"
+        ],
+        [
+          "Wrong action",
+          "24",
+          "20.0%",
+          "24",
+          "100.0%"
+        ],
+        [
+          "Ingredient and state named",
+          "48",
+          "40.0%",
+          "14",
+          "29.2%"
+        ],
+        [
+          "Ingredient and state not paired",
+          "72",
+          "60.0%",
+          "44",
+          "61.1%"
+        ],
+        [
+          "Fan offset stated",
+          "36",
+          "30.0%",
+          "9",
+          "25.0%"
+        ],
+        [
+          "Fan offset absent",
+          "84",
+          "70.0%",
+          "49",
+          "58.3%"
+        ],
+        [
+          "Doneness check present",
+          "42",
+          "35.0%",
+          "12",
+          "28.6%"
+        ],
+        [
+          "Doneness check absent",
+          "78",
+          "65.0%",
+          "46",
+          "59.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Two and a Half Cups of What? Cup-to-Gram and Fan-Oven Replies in an English Recipe Forum"
+}
