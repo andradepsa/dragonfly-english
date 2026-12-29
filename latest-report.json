@@ -1,64 +1,43 @@
 {
   "approved": [
     {
-      "slug": "currency-exchange-counter-english-rates-commission-identification",
-      "title": "Currency Exchange Counter English: Rates, Commission and Identification Checks",
+      "slug": "technology-vocabulary-download-upload-stream-in-senior-digital-classes",
+      "title": "Technology Vocabulary Download Upload Stream in Senior Digital Classes",
       "discipline": "English",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:57:58Z",
-      "published_long": "23 December 2026, 14:57 UTC (GMT)",
-      "abstract": "The objective of this article is to examine exchanging cash at a currency exchange counter as a sequence of decisions made by customers with exchange clerks at the exchange counter. The method reviews scholarship and practical guidance facet by facet, coding the quoted rate, the commission charge, the banknote condition and the denomination request for wording, timing, ownership and written record. Scenarios and documents are compared across routine and strained cases, with attention to the identification check, the counted total, the buy-back promise and the counterfeit concern. The main result is that alignment matters more than confidence, because explicit wording, named ownership and a durable record prevent the failures that improvisation invites. Evidence shows that preparation before the encounter and review afterwards protect trust between customers and exchange clerks. A novel eight-facet framework orders familiar advice into a teachable sequence that teachers and practitioners can audit. The conclusion is that exchanging cash at a currency exchange counter should be taught and assessed as a chain of linked moves rather than as isolated tips. This contribution helps learners use English with precision, courtesy and accountability in consequential travel and city settings. The case named in the title, Currency Exchange Counter English Rates Commission and Identification Checks, anchors every facet that follows.",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "This article examines technology vocabulary download upload stream in senior digital classes, asking how technology Vocabulary Download Upload Stream in Senior Digital Classes influences more independent study habits among museum volunteers. Its objective is to connect collocation patterns with register choice, lexical meaning and word formation in a single account. The approach reviews pronunciation ratings alongside recorded interaction, giving weight to studies from university seminars. Findings show that repeated encounters matters more than exposure alone when learners must use semantic relations under real communicative pressure. The evidence further suggests that feedback, task design and audience expectations redirect attention towards collocation patterns. A novel contribution lies in treating identity and register as part of learning rather than background variables. The conclusion therefore recommends short cycles of noticing, guided practice and reflection for register choice. Such cycles support more precise professional language while respecting the varieties that museum volunteers already command. Examples involving collocation patterns and lexical meaning illustrate how small linguistic choices redirect interpretation, social response and subsequent choices by speakers and writers.",
       "keywords": [
-        "currency exchange",
-        "exchange rate",
-        "commission charge",
-        "identification check",
-        "banknotes"
+        "collocation patterns",
+        "register choice",
+        "lexical meaning",
+        "word formation",
+        "semantic relations"
       ],
-      "code": "a3eGxCmewYSF",
-      "republished": true
+      "code": "QC9IN55DQrJ8"
     }
   ],
   "rejected": [
     {
-      "file": "anticoagulant-clinic-english-warfarin-inr-bleeding-advice.json",
+      "file": "two-truths-lie-game-in-getting-to-know-you-lessons.json",
       "reasons": [
-        "already published as Dragonfly-LCEHSZTJK43I; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "error-message-politeness-in-staff-room-briefings.json",
-      "reasons": [
-        "theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 40%/25%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "abstract too similar to published 'model-united-nations-speeches-and-resolution-writing-in-english' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: error-message-politeness-in-staff-room-briefings | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'timetable-footnote-symbols-in-trade-fair-demonstrations' title 'Timetable footnote symbols in trade fair demonstrations: Frequency Context and Learner Uptake' (title word overlap 40%/25%, must be under 40%; shared words: ['context', 'frequency', 'learner', 'uptake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "falls-prevention-english-occupational-therapy-home-hazards.json",
-      "reasons": [
-        "abstract too similar to published 'anticoagulant-clinic-english-warfarin-inr-bleeding-advice' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: falls-prevention-english-occupational-therapy-home-hazards | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'anticoagulant-clinic-english-warfarin-inr-bleeding-advice' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "slogan-rhyme-in-bus-stop-small-talk.json",
-      "reasons": [
-        "theme already published or too similar to published 'quiz-question-phrasing-in-linkedin-profile-headlines' title 'Quiz question phrasing in linkedin profile headlines: Motivation Confidence and Willingness to Communicate' (title word overlap 40%/25%, must be under 40%; shared words: ['communicate', 'confidence', 'motivation', 'willingness']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: slogan-rhyme-in-bus-stop-small-talk | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'quiz-question-phrasing-in-linkedin-profile-headlines' title 'Quiz question phrasing in linkedin profile headlines: Motivation Confidence and Willingness to Communicate' (title word overlap 40%/25%, must be under 40%; shared words: ['communicate', 'confidence', 'motivation', 'willingness']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: two-truths-lie-game-in-getting-to-know-you-lessons | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'model-united-nations-speeches-and-resolution-writing-in-english' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 249840,
+  "batch_inbox_bytes": 90938,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-a3eGxCmewYSF"
+    "Dragonfly-QC9IN55DQrJ8"
   ]
 }
