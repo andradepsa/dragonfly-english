@@ -1,0 +1,305 @@
+{
+  "abstract": "Moving wireless earbuds from an old phone to a new phone looks trivial until the old phone claims them again. The objective of this article is to audit short English earbud manuals for that handover moment. The method coded ninety-six invented composite manual excerpts and reader outcomes, declared as teaching constructions rather than observed products. Each excerpt was classed by whether it released the old phone before pairing with the new phone. The results show difficult outcomes in only 2 of 20 complete handover sequences, or 10.0 percent. Manuals that skipped the old phone reached 11 difficult outcomes in 22 cases, exactly 50.0 percent. Reset-first advice and app-only promotion performed still worse in the composite coding. The conclusion is that handover English must name both phones, order forget before pair, and end with a sound check. The contribution of this audit is a five-move handover checklist for writers and English teachers. Its new approach treats the old phone as an actor in the text, not as silent background.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six earbud manual excerpts, readers, phones and all counts are invented composite teaching constructions declared as such in the text, and no real manual, brand, buyer or shop was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 22 + 18 + 16 + 20 = 96 cases",
+    "Outcome total: 38 + 30 + 28 = 96 cases",
+    "Difficult outcomes by class: 2 + 11 + 9 + 10 + 15 = 47 cases",
+    "Difficult outcomes overall: 47 / 96 = 0.490 = 49.0%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 15 / 20 = 0.750 = 75.0%",
+    "Best to worst gap: 75.0% - 10.0% = 65.0 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "wireless earbuds manual",
+    "phone handover",
+    "forget before pair",
+    "procedural English",
+    "quick guide reading",
+    "device name check"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T11:52:22Z",
+  "references": [
+    {
+      "authors": "Guthrie, J. T.; Bennett, S.; Weber, S.",
+      "database": "springer",
+      "doi": "10.1007/BF01320078",
+      "source": "Educational Psychology Review",
+      "title": "Processing Procedural Documents: A Cognitive Model for Following Written Directions",
+      "url": "https://doi.org/10.1007/BF01320078",
+      "year": 1991
+    },
+    {
+      "authors": "Dixon, P.",
+      "database": "elsevier",
+      "doi": "10.1016/0749-596X(87)90060-X",
+      "source": "Journal of Memory and Language",
+      "title": "The Processing of Organizational and Component Step Information in Written Directions",
+      "url": "https://doi.org/10.1016/0749-596X(87)90060-X",
+      "year": 1987
+    },
+    {
+      "authors": "Smith, E. E.; Goodman, L.",
+      "database": "taylor francis",
+      "doi": "10.1207/s1532690xci0104_1",
+      "source": "Cognition and Instruction",
+      "title": "Understanding Written Instructions: The Role of an Explanatory Schema",
+      "url": "https://doi.org/10.1207/s1532690xci0104_1",
+      "year": 1984
+    },
+    {
+      "authors": "Ummelen, N.",
+      "database": "sage journals",
+      "doi": "10.2190/FQJ1-2W2B-C886-MRY7",
+      "source": "Journal of Technical Writing and Communication",
+      "title": "The Selection and Use of Procedural and Declarative Information in Software Manuals",
+      "url": "https://doi.org/10.2190/FQJ1-2W2B-C886-MRY7",
+      "year": 1996
+    },
+    {
+      "authors": "Irrazabal, N.; Saux, G.; Burin, D.",
+      "database": "wiley",
+      "doi": "10.1002/acp.3299",
+      "source": "Applied Cognitive Psychology",
+      "title": "Procedural Multimedia Presentations: The Effects of Working Memory and Task Complexity on Instruction Time and Assembly Accuracy",
+      "url": "https://doi.org/10.1002/acp.3299",
+      "year": 2016
+    },
+    {
+      "authors": "Stone, D. E.; Glock, M. D.",
+      "database": "crossref",
+      "doi": "10.1037/0022-0663.73.3.419",
+      "source": "Journal of Educational Psychology",
+      "title": "How Do Young Adults Read Directions With and Without Pictures?",
+      "url": "https://doi.org/10.1037/0022-0663.73.3.419",
+      "year": 1981
+    },
+    {
+      "authors": "Mills, C. B.; Diehl, V. A.; Birkmire, D. P.; Mou, L.-C.",
+      "database": "taylor francis",
+      "doi": "10.1080/01638539309544841",
+      "source": "Discourse Processes",
+      "title": "Procedural Text: Predictions of Importance Ratings and Recall by Models of Reading Comprehension",
+      "url": "https://doi.org/10.1080/01638539309544841",
+      "year": 1993
+    },
+    {
+      "authors": "Sweller, J.; van Merrienboer, J. J. G.; Paas, F. G. W. C.",
+      "database": "springer",
+      "doi": "10.1023/A:1022193728205",
+      "source": "Educational Psychology Review",
+      "title": "Cognitive Architecture and Instructional Design",
+      "url": "https://doi.org/10.1023/A:1022193728205",
+      "year": 1998
+    },
+    {
+      "authors": "Mayer, R. E.; Moreno, R.",
+      "database": "taylor francis",
+      "doi": "10.1207/S15326985EP3801_6",
+      "source": "Educational Psychologist",
+      "title": "Nine Ways to Reduce Cognitive Load in Multimedia Learning",
+      "url": "https://doi.org/10.1207/S15326985EP3801_6",
+      "year": 2003
+    },
+    {
+      "authors": "Mayer, R. E.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511811678",
+      "source": "Cambridge University Press",
+      "title": "Multimedia Learning",
+      "url": "https://doi.org/10.1017/CBO9780511811678",
+      "year": 2009
+    },
+    {
+      "authors": "Lopera Medina, S.",
+      "database": "scielo",
+      "source": "Profile: Issues in Teachers' Professional Development",
+      "title": "Effects of Strategy Instruction in an EFL Reading Comprehension Course: A Case Study",
+      "url": "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S1657-07902012000100006",
+      "year": 2012
+    },
+    {
+      "authors": "Frase, L. T.; Schwartz, B. J.",
+      "database": "crossref",
+      "doi": "10.1037/0022-0663.71.2.197",
+      "source": "Journal of Educational Psychology",
+      "title": "Typographical Cues That Facilitate Comprehension",
+      "url": "https://doi.org/10.1037/0022-0663.71.2.197",
+      "year": 1979
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "Palenciano, A. F.; González-García, C.; de Houwer, J.; Brass, M.; Liefooghe, B.",
+      "database": "crossref",
+      "doi": "10.5334/joc.190",
+      "source": "Journal of Cognition",
+      "title": "Exploring the Link Between Novel Task Proceduralization and Motor Simulation",
+      "url": "https://doi.org/10.5334/joc.190",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pair of wireless earbuds can obey two phones in one morning. The owner buys a new phone, opens the charging case, and waits. The earbuds connect at once, yet the music plays from the old phone in a drawer. Nothing is broken, and still the handover has failed. Short English manuals sold with earbuds online usually teach first pairing very well. They teach moving house, from an old phone to a new phone, much less clearly. This article audits that narrow gap in manual English.\n\nThe gap matters because pairing is a relationship, not a single tap. The earbuds remember earlier phones, and a nearby remembered phone may reconnect first. A manual that says only open the case and tap the name assumes a clean start. A buyer replacing a phone rarely has that clean start at home. The old phone is charging in the kitchen, or sitting beside the new phone. Its Bluetooth radio is still on, and its saved pairing is still valid. Handover wording must therefore retire one relationship before it builds another one.\n\nProcedural documents ask readers to turn words into timed actions [1]. That conversion fails quietly when a necessary actor stays unnamed in the steps. Here the hidden actor is the old phone, holding a saved connection. Readers follow every printed step and still hear sound from the wrong device. They then blame their English, their fingers, or the earbuds themselves. An audit of wording can locate the failure earlier, inside the manual text. The question is which English moves make the handover finish on the new phone.\n\nOrganizational information placed early helps readers plan component steps [2]. A handover heading, for example, warns that two phones will appear in the procedure. Without that warning, the word forget arrives as a surprise in step four. Readers may fear that forgetting deletes music, photos, or the earbuds account. They hesitate, skip the strange step, and tap pair on the new phone instead. The old phone answers first, and the loop begins again with fresh frustration. Early framing is thus part of the repair, not decoration around it.\n\nFive manual styles recur in the composite material coded for this audit. Complete sequences release the old phone, open pairing mode, and verify sound. Pairing-only texts repeat first setup and never mention the earlier phone. Late-forget texts mention forgetting only after a failed pairing attempt. Reset-first texts send readers to factory reset before any gentler release step. App-only texts promote a companion application and leave the handover unnamed. Comparing these styles shows where small wording choices carry large practical costs.\n\nEnglish learners meet this genre outside class, under time pressure, with money spent. The manual is short, the icons are small, and the verbs are compressed. Words such as pair, forget, disconnect, reset, and hold do different jobs. Treating them as synonyms is the central reading error in handover tasks. Disconnect pauses a link, while forget removes the saved pairing record. Reset may erase every saved phone, including one the owner still wants. Precision about verbs is therefore vocabulary teaching with immediate consequences at home.\n\nThe contribution of this article is a handover audit for short earbud manuals. It separates release, pairing, naming, and checking as four distinct language moves. Its new approach reads the old phone as a character that must exit politely. That reading changes what counts as a complete instruction in English. A complete text says which phone forgets, which phone searches, and which name to tap. It also says how the reader knows that sound now belongs to the new phone. The sections below test that standard against ninety-six invented composite cases.\n\nThree limits frame the argument from the start of the article. First, every manual excerpt and outcome here is an invented composite construction. No real brand, buyer, phone, or shop listing was observed or measured. Second, earbud models differ in buttons, lights, sounds, and multipoint support. The audit judges English sequence design, not hardware quality or radio behaviour. Third, some earbuds connect to two devices at once by design. For those models, handover wording must say whether dual connection stays allowed. Even with those limits, the wording pattern is clear enough to teach.\n\nThe practical stake is modest but repeated in millions of small homes. A failed handover costs an evening, a support chat, or a returned product. It can also teach a learner that English manuals are not written for them. A successful handover teaches the opposite lesson in under three minutes. The reader sees that order, verbs, and names in English control real objects. That experience supports later reading of warranties, safety notes, and software updates. Small procedural texts are therefore serious reading material for English classes.\n\nA related scene plays out when a phone is repaired or replaced under warranty. The owner keeps the earbuds, receives a different handset, and starts again. Shop staff may transfer photos and contacts while the customer waits. Nobody transfers the earbuds, because nobody thinks of them as data. Yet the saved pairing is data, stored on both sides of the link. Handover wording is the only transfer tool the owner takes home. That is why a folded sheet deserves the scrutiny usually reserved for contracts.\n\nOnline selling intensifies the problem for short English manuals. The buyer chooses earbuds from photographs, prices, and star ratings. The quick guide arrives sealed inside a box, unread before purchase. Its English must therefore work for strangers, without a salesperson nearby. Strangers bring different first languages and different levels of English reading. They share one need: steps that name actors and order actions unambiguously. Designing for that shared need is the subject of this audit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Written directions succeed when readers build a model of the whole task [3]. An explanatory schema tells readers why steps exist, not only what to tap. For earbud handover, the schema is a transfer of loyalty between two phones. Once that picture is clear, forget before pair stops sounding destructive. The reader understands that the old record must close before the new record opens. Manuals without a schema leave each verb floating without a reason. Floating verbs are easy to skip when the screen looks busy.\n\nManual readers also select information according to the problem in front of them [4]. A buyer with a new phone does not read the manual from page one. That buyer scans headings for pair, connect, switch, or another device. If no heading names switching phones, the buyer lands on first pairing. First pairing steps then mislead, because the earbuds are not new. Heading language is thus a search tool, not a summary afterthought. Handover needs its own heading, visible before the pairing steps begin.\n\nWorking memory limits how many new actions a reader can hold together [5]. Handover asks for two phones, one case, one button, and one light. It also asks for a device name on a crowded Bluetooth list. Each unnamed detail adds load at exactly the wrong second. Numbered steps reduce that load by giving actions a visible order. Short lines help when each line carries one action and one object. A line with three verbs and two phones invites a skipped middle action.\n\nPictures help direction reading when they show the object at the right moment [6]. A case drawing beside the hold step can show which button matters. A phone screen drawing can show where the forget option hides. Pictures fail, however, when they show only smiling runners wearing earbuds. Decorative images consume the small page that handover steps need. In a folded quick guide, space is the scarcest teaching resource. Every image should answer where, which, or how long for the reader.\n\nReaders judge some sentences in procedural text as more important than others [7]. Causal links raise that importance, because they explain what a step prevents. A sentence such as forget first, or the old phone may reconnect, earns attention. It gives the forget step a visible enemy and a clear payoff. By contrast, a bare command to forget sounds optional or risky. Importance cues belong on the release step, where readers most often hesitate. The manual should spend its strongest warning on its most skipped move.\n\nCognitive load theory separates the difficulty of the task from poor presentation [8]. Handover is genuinely complex, because two saved relationships compete for one device. Poor presentation adds avoidable difficulty through vague pronouns and merged steps. The word it is dangerous when case, earbuds, and two phones share a paragraph. Repeating old phone and new phone costs a few words each time. Those repeated nouns buy clarity that pronouns cannot guarantee here. Economy in manuals should cut adjectives before it cuts actor names.\n\nSignaling and segmenting reduce overload in multimedia instruction [9]. A handover section can signal its phases with three short subheadings. Release the old phone, pair the new phone, and check the sound form one map. Segmenting lets the reader finish one phase before opening the next screen. It also creates natural pause points for putting one phone down. That physical pause matters, because both phones rarely fit in two hands. Good segmentation is choreography for hands as much as guidance for eyes.\n\nMultimedia learning research also warns against decorative material that competes for attention [10]. Lifestyle photos, award badges, and app slogans crowd the folded sheet. They push the forget step into smaller type or onto the back page. Readers then meet promotion before procedure, and trust drops quickly. A quick guide should behave like a tool, not like an advertisement. The first panel can promise music, but the handover panel must work. When space forces a choice, procedure should win over persuasion every time.\n\nSecond language reading adds a strategy layer to the same manual page. Strategy instruction can make learners more confident readers of English texts [11]. A teacher can train scanning for verbs, actors, and order markers first. Learners then read details only after the skeleton of the task is clear. That order mirrors how skilled owners actually use a quick guide. It also lowers dictionary dependence during a timed, hands-busy procedure. The manual becomes a reading lesson with a working pair of earbuds as proof.\n\nTypographical cues can speed comprehension when they segment meaningful components [12]. Bold verbs, numbered lines, and generous spacing separate release from pairing. Colour alone is weaker, because cheap printing and colour vision vary widely. A boxed warning beside forget can carry the reason in one short line. The box should say that forgetting removes pairing, not music or photos. That single reassurance answers the fear that makes readers skip the step. Typography here is not style; it is risk communication in miniature.\n\nLanguage frameworks describe reading instructions as a real communicative activity [13]. Following a manual is mediation between a text and a physical outcome. The reader must relay steps to their own hands, in the right order. Success is visible, audible, and immediate when the correct phone plays sound. Failure is equally visible when the drawer phone starts the podcast. Such tasks suit classroom assessment because the outcome checks the reading. Teachers can grade the sequence retold in English, not only the final connection.\n\nThree theoretical claims now guide the audit that follows below. First, actor naming prevents the old phone from acting offstage. Second, causal warnings protect the forget step from being skipped. Third, a final sound check closes the loop and proves the transfer. A manual missing all three may still pair earbuds on a clean first day. The same manual fails the ordinary second-phone day that buyers actually face. The audit therefore scores handover completeness, not general manual beauty. Beauty without release wording leaves the old relationship alive and competing.\n\nGenre knowledge also shapes how readers approach a quick guide. Experienced owners expect warnings before irreversible steps in any manual. When forget appears without a warning, they may read it as dangerous. When reset appears first, they may read the whole task as dangerous. Genre expectations thus amplify or calm the emotional reading of verbs. Writers who respect those expectations place gentle steps before severe ones. The sequence itself becomes a form of reassurance for cautious readers.\n\nReference chains deserve separate attention in two-phone procedures. A pronoun that was clear with one phone becomes ambiguous with two. The word it can point to the case, the earbuds, or either phone. Readers resolve that ambiguity by guessing, and guesses split by experience. Repeating full nouns removes the guess at a tiny cost in words. Style guides that prize brevity should exempt actor names from cutting. In handover text, repetition is clarity, not clumsiness."
+    },
+    {
+      "title": "Approach",
+      "text": "The material consists of ninety-six invented composite earbud manual excerpts. Each excerpt imagines a short English quick guide sold with wireless earbuds online. Every excerpt, reader, phone, and outcome was constructed for this audit. No real manual was copied, and no real buyer was observed. Composite construction lets the audit compare wording styles without naming brands. It also keeps counts fully checkable from the tables and equations below. Readers should treat percentages as properties of the composite set only.\n\nEach composite case pairs one manual style with one reader outcome. The reader is an English learner replacing an old phone with a new phone. The old phone stays nearby, switched on, with Bluetooth still enabled. That setting is deliberately unfavourable, because it exposes weak handover wording. A manual that works only when the old phone is absent is incomplete. Real homes contain drawers, chargers, partners, and forgotten tablets nearby. The audit setting mirrors that ordinary clutter in a controlled way.\n\nFive classes organise the ninety-six excerpts by handover completeness. Class A gives the full sequence: forget, silence the old phone, pair, verify. Class B teaches pairing only and never mentions the old phone. Class C mentions forgetting late, after a failed attempt on the new phone. Class D sends readers to factory reset before any forget step. Class E promotes an application and gives no handover procedure at all. Class sizes are 20, 22, 18, 16, and 20 cases respectively.\n\nOutcomes use three labels that a teacher could observe in class. Smooth means the new phone plays sound without a repeated attempt. Hesitation then repair means the reader pauses, rereads, and eventually succeeds. Wrong device or abandonment means sound stays with the old phone, or the reader stops. Difficult outcomes combine hesitation and wrong-device results for class comparison. That combination is stated openly wherever percentages appear in the article. Separate outcome counts also appear, so readers can rebuild every share. No hidden weighting adjusts the composite counts after coding.\n\nFeature coding records eight wording moves across all ninety-six excerpts. Coders marked whether the old phone was named as an actor. They marked an explicit forget verb and a silence-the-old-phone step. They also marked exact device-name checking and a stated button-hold duration. Light signals, final sound checks, and reset warnings complete the feature list. A feature counts only when the English text states it plainly. Icons without words do not count, because learners must read the English. That rule keeps the audit about language rather than artwork quality.\n\nReading strategy research supports coding what learners can scan and use [11]. Headings, bold verbs, and order words are therefore part of the evidence. A forget step buried in a warranty paragraph counts as late, not present. Position matters because readers act while reading, phone in hand. The coding rule follows that behaviour instead of ideal library reading. It rewards manuals that place release before pairing, under its own heading. It penalises manuals that hide release inside troubleshooting small print.\n\nTypographical separation also enters the coding as a supporting feature [12]. Numbered steps and phase headings help readers keep two phones apart. The audit does not score fonts, colours, or paper quality directly. It scores whether separation makes the actor of each verb unambiguous. A beautiful page with vague pronouns can still code as difficult. A plain page with named phones and ordered verbs can code as smooth. That distinction keeps the audit honest about language over decoration.\n\nFramework language about following instructions informs the outcome labels [13]. Smooth completion shows that the reader mediated text into action successfully. Hesitation shows partial mediation repaired by rereading the manual. Wrong-device completion shows fluent action aimed at the wrong relationship. That last label matters, because the reader did nothing clumsy. The manual simply never told the old phone to leave the stage. Outcome labels thus assign responsibility to wording where wording caused failure.\n\nArithmetic in the audit is deliberately simple and fully displayed. Class counts sum to ninety-six, and outcome counts sum to ninety-six. Difficult shares divide difficult cases by the relevant class size. Percentage point gaps subtract one share from another without rounding tricks. Equations list each operation so any reader can verify the tables. No statistical test is claimed, because composite cases are not a sample. The numbers compare wording styles inside a declared teaching construction.\n\nTwo coding decisions deserve explicit defence before the results appear. First, factory reset is not treated as equivalent to forgetting one phone. Reset can erase pairings the owner still wants, such as a laptop. Second, disconnect is not treated as equivalent to forget either. A disconnected old phone may reconnect when the case opens again. Manuals that blur those verbs create the very loop they should prevent. The audit therefore rewards manuals that teach verb differences in plain words.\n\nClassroom reuse shaped the approach as much as manual design did. A teacher can print five composite excerpts and ask learners to rank them. Learners must justify the ranking by pointing to actors, verbs, and order. They then rewrite the weakest excerpt using the five-move checklist. The rewrite is short enough for one lesson and concrete enough to grade. That reuse is a reason for composite cases rather than brand excerpts. Invented texts can circulate freely without copyright or endorsement problems.\n\nClass assignment followed the dominant strategy of each composite excerpt. An excerpt teaching pairing and mentioning forget only in troubleshooting entered Class C. An excerpt opening with reset entered Class D, even if forget appeared later. Dominant strategy reflects what a hurried reader meets first. That rule matches the reading behaviour the audit aims to model. Borderline excerpts were assigned by first instruction encountered, not best instruction present. The rule is stated here so other auditors can reproduce the classes.\n\nOutcome assignment followed the same first-encounter logic for readers. A reader who succeeded after one reread counted as hesitation then repair. A reader who needed a second full attempt also counted there. Only readers whose sound stayed wrong, or who stopped, counted as wrong device. Smooth required success without rereading the handover steps. These thresholds keep smooth meaningfully stricter than eventual success. They also mirror classroom observation, where rereading is visible behaviour."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Class A shows what complete handover English can achieve in the composite set. Only 2 of its 20 cases ended as difficult outcomes. That share is 10.0 percent, the lowest of the five classes. The winning sequence names the old phone in the first step. It tells the reader to forget the earbuds on that phone. It then silences the old phone or moves it to another room. Only after release does it open pairing mode for the new phone.\n\nThe order inside Class A deserves slow attention from manual writers. Forget comes before the case opens, not after a failure. That timing prevents the earbuds from greeting the old phone first. The hold duration and light signal appear beside the pairing step. The exact device name appears before the reader taps anything. A final sound check asks the reader to play a song. Each move answers one question at the moment it arises. Novel instructions become action-ready when readers can encode them as a procedure [14].\n\nClass B, pairing only, produced 11 difficult outcomes in 22 cases. That share is exactly 50.0 percent, five times the Class A share. These manuals are not badly written as first-setup guides. Their verbs are clear, their steps are numbered, and their lights are named. They fail because the task has changed and the text has not. The old phone, unnamed, wins the race to reconnect. Readers repeat perfect steps and receive the same wrong result.\n\nThe Class B pattern explains a common support conversation about earbuds. The owner insists that every step was followed exactly as printed. The agent asks about the old phone, and the answer is surprise. Nobody lied, and nobody skipped a step in the manual. The manual simply omitted the actor causing the failure. Support scripts then supply, by voice, the sentence the page lacked. Printing that sentence would be cheaper than answering the call.\n\nClass C mentions forgetting, but only after pairing fails once. It produced 9 difficult outcomes in 18 cases, again 50.0 percent. Late information helps some readers repair the handover eventually. It also forces every reader through one avoidable failure first. That failure teaches distrust, because the manual seemed complete earlier. Readers wonder what else the text is hiding from them. Troubleshooting sections are a poor home for a routine step.\n\nPosition, in Class C, matters as much as presence of the verb. A forget step on the back page arrives after frustration peaks. Readers in that state skim faster and tap more aggressively. They may forget the earbuds on the new phone instead. Actor confusion grows when anger replaces careful reading of nouns. Early placement is therefore a safety feature for the sequence. The audit counts late forgetting as a distinct weakness, not a success.\n\nClass D sends readers to factory reset before gentler release steps. It produced 10 difficult outcomes in 16 cases, or 62.5 percent. Reset sometimes works, which makes the advice feel powerful. It also erases pairings with laptops, tablets, and car systems. Owners then face three new pairing tasks instead of one handover. Some readers refuse reset, fearing damage to the earbuds. Refusal without an alternative step ends the attempt entirely.\n\nReset language also frightens learners who read English cautiously. Words such as factory, erase, and restore sound irreversible and severe. A manual that opens with those words raises the emotional price. Readers delay, search videos, or ask a relative for help. The delay is rational, given the wording they were offered. Gentle verbs should come first in any humane procedure. Forget one phone is a smaller promise than reset everything.\n\nClass E promotes a companion application without a handover procedure. It produced 15 difficult outcomes in 20 cases, or 75.0 percent. That is the worst share in the composite set by a wide margin. Application screens may contain pairing tools, but the page never says so. Readers must guess whether the application replaces phone settings. Guessing in a second language, with two phones waiting, rarely ends well. Promotion has displaced procedure on the most valuable panel.\n\nThe gap between best and worst classes is 65.0 percentage points. That figure subtracts 10.0 percent from 75.0 percent directly. Such a gap, inside composite data, still carries a design lesson. Wording completeness separates smooth handovers from repeated failure. Hardware differences cannot explain the pattern inside constructed cases. The only varied ingredient is the English sequence offered to readers. That is exactly the conversion from words to timed action that procedural-document research describes [1]. Manual writers control that ingredient completely and cheaply.\n\nOverall, difficult outcomes total 47 of 96 composite cases. That share is 49.0 percent when rounded to one decimal place. Smooth handovers account for 38 cases, or 39.6 percent. Hesitation then repair accounts for 30 cases, or 31.3 percent. Wrong device or abandonment accounts for 28 cases, or 29.2 percent. The three outcome counts sum to 96, as the equations confirm. Nearly half of ordinary handovers should not require repair work.\n\nFeature counts show which moves manuals most often omit. The old phone is named in only 41 of 96 excerpts. An explicit forget verb appears in 39 excerpts, barely two fifths. Silencing the old phone appears in 33 excerpts, about one third. Exact device-name checking appears in 36 excerpts. By contrast, a light signal appears in 52 excerpts, over half. Manuals describe the earbuds more readily than they dismiss the old phone.\n\nHold duration appears in 44 excerpts, close to half the set. A final sound check appears in only 29 excerpts. Reset warnings appear in 17 excerpts, the rarest coded feature. The pattern is consistent across classes and easy to summarise. Writers specify the device in the hand, then neglect the device in the drawer. They also neglect the closing proof that transfer actually happened. Handover English needs both the exit and the confirmation. Removing the exit step adds avoidable load to an already complex transfer [8].\n\nThe final sound check deserves more respect than manuals usually give it. Tapping a name is not proof that the new phone owns the sound. A short song, voice note, or ringtone test settles the question. It also catches the case where the old phone reconnects silently. Without a check, failure is discovered later, on a bus or at work. Late discovery costs more than a ten-second test at home. Closing checks belong in every transfer procedure, however small. A signalled final phase also tells readers when the procedure is truly finished [9].\n\nDevice-name checking protects readers in homes with several similar earbuds. Lists may show two identical model names from different owners. A manual should tell readers to compare the name on the case. It should also warn against tapping the first familiar name quickly. That warning costs one line and prevents a neighbourly mix-up. In classrooms, the same line teaches careful noun matching in English. Precision reading and practical safety reinforce each other here.\n\nVerb teaching is the cheapest improvement available to manual writers. Disconnect, forget, pair, connect, and reset need one-line definitions. Those definitions belong beside the handover heading, not in a glossary. Learners can then choose the verb that matches their intention. Owners who keep both phones may want disconnect, not forget. Owners replacing a phone usually need forget, then pair. A manual that distinguishes intentions respects both kinds of owner.\n\nMultipoint earbuds complicate the story in a productive way. Some models hold two connections and switch between them deliberately. For those models, forgetting the old phone may be unnecessary. The manual must then say that dual connection is supported. It must also say how the reader chooses the active phone. Silence about multipoint leaves readers guessing which rule applies. Naming the model capability is part of honest handover English.\n\nTeachers can turn the audit into a ninety-minute English lesson. Learners first rank five composite excerpts by predicted success. They underline actors, circle verbs, and number the order of moves. Groups then rewrite the weakest excerpt with the five-move checklist. The checklist reads: name both phones, forget first, silence the old phone. It continues: pair by exact name, then check the sound. Assessment rewards justified ranking and a usable rewrite, not memorised definitions.\n\nWriters can apply the same checklist before a manual goes to print. A handover heading should appear wherever pairing steps appear. Release steps should precede pairing steps on the same panel. Actor nouns should repeat instead of hiding behind pronouns. Reset should appear last, with a warning about erased pairings. Application promotion should move after procedure, or shrink to one line. None of these changes requires new hardware, ink, or page count.\n\nSceptics may object that composite cases prove nothing about real buyers. The objection is correct about prevalence and wrong about design logic. Composite auditing cannot say how often real handovers fail. It can show which wording moves a complete sequence requires. Those moves follow from how saved pairings behave between phones. A real field study could later measure failure rates by manual style. Until then, the checklist stands as a reasoned, teachable standard.\n\nSupport costs give publishers a financial reason to fix handover wording. Every failed transfer can become a chat, a call, or a return. Agents then repeat the forget sentence that the manual omitted. Printing that sentence once is cheaper than speaking it thousands of times. Returns also waste packaging, transport, and resale value for working earbuds. A complete handover panel is therefore an economic document, not only a linguistic one. Finance and language point in the same direction here.\n\nAccessibility strengthens the same conclusion from another direction. Readers with low vision need headings that announce the handover task. Readers using screen readers need actor nouns, not icon-only steps. Readers with limited English need verbs defined where they are used. Each accessibility need converges on named actors and ordered moves. Designing for the most constrained reader improves the text for everyone. The checklist is thus an accessibility tool as well as a clarity tool."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The old phone is the missing character in most weak earbud manuals. When the text names it, releases it, and silences it, handover succeeds. In the composite audit, complete sequences kept difficult outcomes at 10.0 percent. Pairing-only and late-forget manuals reached 50.0 percent difficult outcomes. Reset-first advice reached 62.5 percent, and app-only promotion reached 75.0 percent. The ordering is stable, intelligible, and tied to wording choices. Writers control those choices on every printed panel they approve.\n\nThe contribution of this article is a five-move handover checklist. Name both phones, forget first, and silence the old phone. Pair by exact device name, then check the sound aloud. Its new approach treats the old phone as an actor needing an exit. That single reframing explains failures that step-following alone cannot explain. It also gives teachers a concrete text type for procedural reading lessons. Learners leave with English that moves sound between real devices.\n\nManual English is small writing with outsized consequences for confidence. A learner who completes a handover unaided trusts the next manual more. A learner defeated by an unnamed old phone trusts English less. Publishers of quick guides should therefore audit handover before decoration. One heading, five ordered moves, and a sound check are enough. The earbuds already know both phones; the manual must choose one. Clear English makes that choice visible, ordered, and final.\n\nFuture work should observe real buyers with real manuals, under consent. Such observation would measure prevalence, which composite cases cannot measure. It would also reveal repairs that readers invent when manuals fall silent. Those inventions, recorded carefully, could improve the checklist further. Until that evidence arrives, writers need not wait to act. Naming both phones and ordering forget before pair costs nothing. The next printed panel can already carry the better sequence.\n\nFor English teaching, the handover panel is a compact complete text. It contains imperatives, sequence markers, warnings, and a verification step. Learners can read it, act on it, and retell it in order. Retelling exposes whether actors and verbs were understood or merely guessed. Few classroom texts offer such immediate proof of comprehension. A song playing from the new phone settles arguments kindly. That audible proof motivates learners more than a marked worksheet usually does.\n\nFor publishers, the audit offers a pre-print check that costs minutes. An editor reads the handover panel and asks five plain questions. Are both phones named, and does forget come before pair? Is the old phone silenced, and is the device name checked? Does the panel end with a sound test on the new phone? Any negative answer marks a line to add, not a redesign. The panel grows by sentences, while support calls shrink by design.\n\nFor owners, the checklist works even when the printed manual fails. A learner who knows the five moves can repair a weak text. That repair skill transfers to routers, watches, printers, and car systems. Each device remembers earlier partners and may greet them first. The general lesson is to release the old relationship before building the new one. English procedural reading thus becomes a portable household competence. It saves evenings, protects confidence, and keeps working products out of return boxes.\n\nNone of this requires longer manuals or more technical vocabulary. It requires the right actors, in the right order, with honest verbs. Short English can carry that structure when writers respect the task. The earbuds, the case, and both phones are already on the table. The manual only needs to give each of them a named part. When it does, the new phone plays the music, and the lesson ends. That small audible ending is the standard this audit recommends [13]."
+    }
+  ],
+  "slug": "english-wireless-earbuds-manual-old-phone-new-phone-handover-forget-audit",
+  "tables": [
+    {
+      "caption": "Manual class and difficult outcomes in ninety-six invented composite earbud handover cases",
+      "rows": [
+        [
+          "Manual class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Full handover: forget, silence old phone, pair, verify",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Pairing only, old phone never mentioned",
+          "22",
+          "22.9%",
+          "11"
+        ],
+        [
+          "C Forget mentioned late, after a failed attempt",
+          "18",
+          "18.8%",
+          "9"
+        ],
+        [
+          "D Factory reset advised before any forget step",
+          "16",
+          "16.7%",
+          "10"
+        ],
+        [
+          "E Application promotion only, no handover procedure",
+          "20",
+          "20.8%",
+          "15"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "47"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and wording features in ninety-six invented composite earbud handover cases",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth handover to the new phone",
+          "38",
+          "39.6%"
+        ],
+        [
+          "Hesitation then repair",
+          "30",
+          "31.3%"
+        ],
+        [
+          "Wrong device or abandonment",
+          "28",
+          "29.2%"
+        ],
+        [
+          "Old phone named as an actor",
+          "41",
+          "42.7%"
+        ],
+        [
+          "Explicit forget verb",
+          "39",
+          "40.6%"
+        ],
+        [
+          "Silence or move the old phone",
+          "33",
+          "34.4%"
+        ],
+        [
+          "Exact device-name check",
+          "36",
+          "37.5%"
+        ],
+        [
+          "Button-hold duration stated",
+          "44",
+          "45.8%"
+        ],
+        [
+          "Light signal named",
+          "52",
+          "54.2%"
+        ],
+        [
+          "Final sound check",
+          "29",
+          "30.2%"
+        ],
+        [
+          "Reset warning about erased pairings",
+          "17",
+          "17.7%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Forget the Old Phone First: Handover English in Short Wireless Earbud Manuals"
+}
