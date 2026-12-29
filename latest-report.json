@@ -1,64 +1,51 @@
 {
   "approved": [
     {
-      "slug": "resultative-construction-hammer-flat-english-caused-change",
-      "title": "Resultative constructions in English: hammering metal flat and caused change of state",
+      "slug": "book-trailers-and-recommendation-videos-in-library-english-lessons",
+      "title": "Book Trailers and Recommendation Videos in Library English Lessons",
       "discipline": "English",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:11:00Z",
-      "published_long": "29 December 2026, 02:11 UTC (GMT)",
-      "abstract": "Objective: This study examines the resultative construction in English, illustrated by the smith hammered the metal flat, and asks how result phrase, verb manner, object affectedness and endpoint scale govern acceptability. Method: A transparent logistic simulation crossed the four factors in sixteen conditions, generating predicted judgments for matched lexical items in varied contexts and registers. Result: Predicted success reached 99.5 percent when all favourable conditions combined, fell to 61.7 percent when all unfavourable conditions combined, and gave 96.0 percent for a mixed profile. The strongest evidence concerned result phrase, where a bounded adjective such as flat or clean consistently outperformed an unbounded or incompatible adjective, while register and discourse context produced smaller gradient shifts. Conclusion: The resultative construction is a layered English pattern with a grammatical core and predictable boundary cases. The findings contribute a testable ordering of conditions for teaching, editing and future human experiments on the resultative construction. Boundary cases involving freeze the lake solid beside the systematic educated clarify where the pattern weakens. Boundary cases involving shake the bottle empty beside the accidental attending clarify where the pattern weakens.",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "This article examines book trailers and recommendation videos in library english lessons, asking how book Trailers and Recommendation Videos in Library English Lessons influences clearer communication among engineering students. Its objective is to connect learner participation with feedback routines, scaffolding support and classroom interaction in a single account. The approach reviews reading logs alongside corpus frequency counts, giving weight to studies from hospital communication training. Findings show that feedback and revision matters more than exposure alone when learners must use task design under real communicative pressure. The evidence further suggests that feedback, task design and audience expectations redirect attention towards learner participation. A novel contribution lies in treating identity and register as part of learning rather than background variables. The conclusion therefore recommends short cycles of noticing, guided practice and reflection for feedback routines. Such cycles support clearer public information while respecting the varieties that engineering students already command. Examples involving learner participation and scaffolding support illustrate how small linguistic choices redirect interpretation, social response and subsequent choices by speakers and writers.",
       "keywords": [
-        "resultative construction",
-        "caused change",
-        "English argument structure",
-        "telicity",
-        "secondary predication"
+        "learner participation",
+        "feedback routines",
+        "scaffolding support",
+        "classroom interaction",
+        "task design"
       ],
-      "code": "7iZjyTCPUqtU"
-    },
-    {
-      "slug": "right-node-raising-shared-constituent-english-coordination",
-      "title": "Right node raising in English coordination: shared constituents at the right edge",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:12:00Z",
-      "published_long": "29 December 2026, 02:12 UTC (GMT)",
-      "abstract": "Objective: This study examines right node raising in English, illustrated by John likes, and Mary dislikes, opera, and asks how shared constituent, prosodic break, parallelism and identity govern acceptability. Method: A transparent logistic simulation crossed the four factors in sixteen conditions, generating predicted judgments for matched lexical items in varied contexts and registers. Result: Predicted success reached 99.6 percent when all favourable conditions combined, fell to 50.0 percent when all unfavourable conditions combined, and gave 92.9 percent for a mixed profile. The strongest evidence concerned shared constituent, where a heavy final noun phrase consistently outperformed a light pronoun at the edge, while register and discourse context produced smaller gradient shifts. Conclusion: Right node raising is a layered English pattern with a grammatical core and predictable boundary cases. The findings contribute a testable ordering of conditions for teaching, editing and future human experiments on right node raising. Boundary cases involving studied and taught medieval Latin beside the gradient chew clarify where the pattern weakens. Boundary cases involving planted and pruned the orchard beside the dusty climax clarify where the pattern weakens.",
-      "keywords": [
-        "right node raising",
-        "coordination",
-        "shared constituent",
-        "English ellipsis",
-        "prosody"
-      ],
-      "code": "UiaUVLdaLl6h"
+      "code": "6aHQSx2PLzCD"
     }
   ],
   "rejected": [
     {
-      "file": "quotative-inversion-said-she-english-narrative-reporting.json",
+      "file": "binomial-pairs-law-and-order-in-political-speech-rhetoric.json",
       "reasons": [
-        "theme already published or too similar to published 'locative-inversion-presentational-verb-class-english-word-order' title 'Locative inversion in English: presentational verbs, scene setting and subject placement' (title word overlap 44%/27%, must be under 40%; shared words: ['english', 'inversion', 'subject', 'verbs']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: quotative-inversion-said-she-english-narrative-reporting | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'locative-inversion-presentational-verb-class-english-word-order' title 'Locative inversion in English: presentational verbs, scene setting and subject placement' (title word overlap 44%/27%, must be under 40%; shared words: ['english', 'inversion', 'subject', 'verbs']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: binomial-pairs-law-and-order-in-political-speech-rhetoric | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sequence-of-tense-backshift-english-reported-speech.json",
+      "reasons": [
+        "theme already published or too similar to published 'reported-speech-backshift-english' title 'Reported Speech and Backshift in English: Reporting Verbs beyond Say and Tell' (title word overlap 50%/31%, must be under 40%; shared words: ['backshift', 'english', 'reported', 'speech']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'reported-speech-backshift-in-courtroom-summaries-read-to-jurors' title 'Reported speech backshift in courtroom summaries read to jurors' (title word overlap 43%/25%, must be under 40%; shared words: ['backshift', 'reported', 'speech']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sequence-of-tense-backshift-english-reported-speech | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'reported-speech-backshift-english' title 'Reported Speech and Backshift in English: Reporting Verbs beyond Say and Tell' (title word overlap 50%/31%, must be under 40%; shared words: ['backshift', 'english', 'reported', 'speech']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'reported-speech-backshift-in-courtroom-summaries-read-to-jurors' title 'Reported speech backshift in courtroom summaries read to jurors' (title word overlap 43%/25%, must be under 40%; shared words: ['backshift', 'reported', 'speech']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 132712,
+  "batch_inbox_bytes": 134032,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-7iZjyTCPUqtU",
-    "Dragonfly-UiaUVLdaLl6h"
+    "Dragonfly-6aHQSx2PLzCD"
   ]
 }
