@@ -1,66 +1,27 @@
 {
-  "approved": [
-    {
-      "slug": "assertion-evidence-slide-titles-english-academic-presentations",
-      "title": "Assertion-Evidence Slide Titles in English Academic Presentations: Claims, Images and Speaker Transitions",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T17:00:00Z",
-      "published_long": "22 December 2026, 17:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine assertion-evidence slide titles in English presentations for graduate presenters hiding claims behind topic labels. The setting is a departmental seminar with a projector and restless audience, where a slide titled Results appears, and nobody knows what was found. The method is a structured documentary analysis of guidance from twelve institutions, combined with a review of multimedia learning and signalling. Eight elements were coded for wording, ownership, timing, evidence and repair, including the claim title, evidence image and label wording. The results show that opening moves are usually explicit, while evidence, repair and review remain implicit or absent in most guidance. Reusable phrases appeared in only 6 of twelve guidance sets, and 20 of twenty-four phrases named an actor, an action and a moment. The findings indicate that explicit, dated wording anchors fairness, especially for learners working in an additional language. The conclusion contributes a new framework for assertion-evidence slide titles in English presentations: publish the exact phrase, name the owner, date the promise and state the repair route. Each element can be taught, practised and checked against the tables, without new buildings, software or committees. Local piloting and observation of real encounters are recommended as the next steps for institutions and researchers.",
-      "keywords": [
-        "assertion evidence",
-        "slide titles",
-        "academic presentations",
-        "english speaking",
-        "visual evidence"
-      ],
-      "code": "sKNzdrhwn4MB"
-    },
-    {
-      "slug": "tempo-variation-and-pausing-in-audiobook-narration-for-children",
-      "title": "Tempo Variation and Pausing in Audiobook Narration for Children",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "How does tempo Variation and Pausing in Audiobook Narration for Children shape reduced misunderstanding for trainee teachers? That question organises this study of tempo variation and pausing in audiobook narration for children. The objective is to trace intonation contours, connected speech and listener intelligibility through library reading groups and comparable settings. Methodologically, the article synthesises longitudinal case studies and listening tests, comparing populations, tasks and outcome measures. Results indicate that perceptual tuning converts repeated encounters with sound contrasts into deliberate, audience-sensitive choice. Evidence also shows that assessment formats can narrow teaching unless stress patterns is sampled across genres. The analysis contributes an original framework linking form, meaning, identity and institutional expectations. Therefore, materials should sequence intonation contours from recognition to independent production with feedback at each stage. The conclusion argues that this sequencing improves stronger intercultural rapport without imposing a single prestige norm. The discussion also addresses equity, since access to connected speech is unevenly distributed across schools, workplaces, regions and communities with different histories of English use.",
-      "keywords": [
-        "intonation contours",
-        "connected speech",
-        "listener intelligibility",
-        "sound contrasts",
-        "stress patterns"
-      ],
-      "code": "Dj16kppMF1u3"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "paraphrasing-textbook-definitions-english-without-copying-sentences.json",
+      "file": "temporal-clauses-sequencing-events-in-railway-timetable-explanations.json",
       "reasons": [
-        "theme already published or too similar to published 'summary-writing-paraphrase-english' title 'Summary Writing and Paraphrasing in English: Condensation without Copying' (title word overlap 57%/31%, must be under 40%; shared words: ['copying', 'english', 'paraphrasing', 'without']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'dictation-tests-english-spelling-punctuation-listening-school-learners' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "abstract too similar to published 'seminar-discussion-english-turn-taking-interruption-yielding-university' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: paraphrasing-textbook-definitions-english-without-copying-sentences | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'summary-writing-paraphrase-english' title 'Summary Writing and Paraphrasing in English: Condensation without Copying' (title word overlap 57%/31%, must be under 40%; shared words: ['copying', 'english', 'paraphrasing', 'without']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'dictation-tests-english-spelling-punctuation-listening-school-learners' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. abstract too similar to published 'seminar-discussion-english-turn-taking-interruption-yielding-university' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: temporal-clauses-sequencing-events-in-railway-timetable-explanations | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "video-pen-pal-calls-and-intercultural-questions-in-partner-classes.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: video-pen-pal-calls-and-intercultural-questions-in-partner-classes | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 138760,
+  "batch_inbox_bytes": 92359,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-sKNzdrhwn4MB",
-    "Dragonfly-Dj16kppMF1u3"
-  ]
+  "code_check": []
 }
