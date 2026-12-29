@@ -1,12 +1,94 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "heritage-plaque-inscriptions-commemoration-brevity-and-public-memory-politics",
+      "title": "Heritage Plaque Inscriptions Commemoration Brevity and Public Memory Politics",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "This article examines heritage plaque inscriptions commemoration brevity and public memory politics, asking how heritage Plaque Inscriptions Commemoration Brevity and Public Memory Politics influences improved revision quality among call-centre agents. Its objective is to connect text organisation with genre conventions, audience design and rhetorical moves in a single account. The approach reviews discourse analysis alongside textbook analysis, giving weight to studies from vocational colleges. Findings show that move structure matters more than exposure alone when learners must use stance and evaluation under real communicative pressure. The evidence further suggests that feedback, task design and audience expectations redirect attention towards text organisation. A novel contribution lies in treating identity and register as part of learning rather than background variables. The conclusion therefore recommends short cycles of noticing, guided practice and reflection for genre conventions. Such cycles support greater willingness to participate while respecting the varieties that call-centre agents already command. Examples involving text organisation and audience design illustrate how small linguistic choices redirect interpretation, social response and subsequent choices by speakers and writers.",
+      "keywords": [
+        "text organisation",
+        "genre conventions",
+        "audience design",
+        "rhetorical moves",
+        "stance and evaluation"
+      ],
+      "code": "OlDcSOaoKfCc"
+    },
+    {
+      "slug": "quotative-be-like-thought-stance-english-narrative",
+      "title": "I was like: quotative be like, thought and stance in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T23:40:00Z",
+      "published_long": "28 December 2026, 23:40 UTC (GMT)",
+      "abstract": "Objective: This study examines quotative be like in English, asking how quote content, grammatical person, tense and speaker age shape its use against say, go and think. Method: A parameterised simulation crossed quotative choice with direct speech, reported thought, sound effects and hypothetical dialogue, across age groups and registers, with 40000 simulated tokens and seed 20261228. Result: Be like dominated reported thought and performed dialogue, while say retained an advantage for verifiable direct quotation in formal narration. First-person subjects and present-tense framing favoured be like most strongly. Older simulated speakers used it less but interpreted it accurately. Conclusion: Be like is a structured quotative with discourse functions beyond casual speech. Its contribution is to stage stance, voice and inner reaction, so teaching should distinguish quotation accuracy from performed meaning in everyday narrative, classroom discussion, transcription practice and formal reporting contexts alike in contemporary spoken and written English in use today.",
+      "keywords": [
+        "quotative be like",
+        "reported speech",
+        "stance",
+        "narrative",
+        "sociolinguistics",
+        "English grammar"
+      ],
+      "code": "oj6lri1QfrCV"
+    },
+    {
+      "slug": "uptalk-rising-intonation-statement-english-prosody",
+      "title": "Ending on a rise: uptalk, statement rises and listener judgment in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T23:58:00Z",
+      "published_long": "28 December 2026, 23:58 UTC (GMT)",
+      "abstract": "Objective: This study examines uptalk in English, the rising intonation at the end of declarative utterances, asking how rise shape, discourse function, speaker age and listener expectations shape interpretation. Method: A parameterised simulation crossed statement, continuation, listing and question contexts with early and late rise alignment, pitch excursion and prolongation, across age groups and registers, using 40000 simulated judgments and seed 20261228. Result: Late, wide rises with prolongation were heard as uptalked statements inviting alignment, while early rises were heard as questions. Younger listeners penalised uptalk less and recognised its discourse functions more accurately. Formal contexts increased competence penalties without reducing comprehension. Conclusion: Uptalk is a structured intonational resource, not mere uncertainty. Its contribution is to manage common ground and turn-taking, so teaching should separate comprehension of rises from stereotypes about their speakers, voices, identities, generations, regions and social positions in contemporary English speech in everyday spoken interaction in public life today.",
+      "keywords": [
+        "uptalk",
+        "intonation",
+        "prosody",
+        "high rising terminal",
+        "perception",
+        "English speech"
+      ],
+      "code": "UOk7cJxMEliZ"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "greek-english-private-language-institutes-and-certificate-examination-culture.json",
+      "reasons": [
+        "theme already published or too similar to published 'argentinian-english-private-institutes-and-british-examination-traditions-persisting' title 'Argentinian English Private Institutes and British Examination Traditions Persisting' (title word overlap 50%/33%, must be under 40%; shared words: ['english', 'examination', 'institutes', 'private']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: greek-english-private-language-institutes-and-certificate-examination-culture | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'argentinian-english-private-institutes-and-british-examination-traditions-persisting' title 'Argentinian English Private Institutes and British Examination Traditions Persisting' (title word overlap 50%/33%, must be under 40%; shared words: ['english', 'examination', 'institutes', 'private']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "singular-they-antecedent-exposure-english-pronoun.json",
+      "reasons": [
+        "theme already published or too similar to published 'singular-they-antecedent-specificity-agreement-english-pronoun-change' title 'One person, they are: singular they, antecedent specificity and agreement in English' (title word overlap 43%/25%, must be under 40%; shared words: ['english', 'singular', 'they']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: singular-they-antecedent-exposure-english-pronoun | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'singular-they-antecedent-specificity-agreement-english-pronoun-change' title 'One person, they are: singular they, antecedent specificity and agreement in English' (title word overlap 43%/25%, must be under 40%; shared words: ['english', 'singular', 'they']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 221625,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-OlDcSOaoKfCc",
+    "Dragonfly-oj6lri1QfrCV",
+    "Dragonfly-UOk7cJxMEliZ"
+  ]
 }
