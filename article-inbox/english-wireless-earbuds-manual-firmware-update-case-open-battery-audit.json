@@ -1,0 +1,297 @@
+{
+  "abstract": "A firmware update looks like one tap in a short English earbud manual. The objective of this article is to audit the warning that should precede that tap. The method codes ninety invented composite manuals and update screens by guardrail completeness. Classes range from a full pre-tap checklist to a benefit slogan with no operating limits. Results show difficult outcomes in 44 of 90 cases, or 48.9 percent overall. The complete guardrail class reached only 11.1 percent difficult outcomes. The benefit-only class reached 77.8 percent, a gap of 66.7 percentage points. Lid position, recovery advice and a final version check were the elements most often missing. The conclusion is that do not interrupt is too vague to guide hands, batteries and Bluetooth links. A useful warning names placement, charge, lid state, distance, waiting and completion before updating begins. This contribution offers a new approach for reading, teaching and rewriting compact procedural English.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety earbud manuals, update screens, readers, devices and all counts are invented composite teaching constructions declared as such in the text, and no real manual, brand or update session was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 18 + 18 + 18 + 18 + 18 = 90 cases",
+    "Outcome total: 30 smooth + 16 hesitant + 44 difficult = 90 cases",
+    "Difficult outcomes by class: 2 + 7 + 9 + 12 + 14 = 44 cases",
+    "Difficult outcomes overall: 44 / 90 = 0.489 = 48.9%",
+    "Class A difficult share: 2 / 18 = 0.111 = 11.1%",
+    "Class E difficult share: 14 / 18 = 0.778 = 77.8%",
+    "Best to worst gap: 77.8% - 11.1% = 66.7 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "wireless earbuds manual",
+    "firmware update warning",
+    "procedural English",
+    "guardrail checklist",
+    "battery threshold",
+    "multimodal instructions"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:33:43Z",
+  "references": [
+    {
+      "authors": "Ganier, F.",
+      "database": "ieee",
+      "doi": "10.1109/TPC.2004.824289",
+      "source": "IEEE Transactions on Professional Communication",
+      "title": "Factors Affecting the Processing of Procedural Instructions: Implications for Document Design",
+      "url": "https://doi.org/10.1109/TPC.2004.824289",
+      "year": 2004
+    },
+    {
+      "authors": "Guthrie, J. T.; Bennett, S.; Weber, S.",
+      "database": "springer",
+      "doi": "10.1007/BF01320078",
+      "source": "Educational Psychology Review",
+      "title": "Processing Procedural Documents: A Cognitive Model for Following Written Directions",
+      "url": "https://doi.org/10.1007/BF01320078",
+      "year": 1991
+    },
+    {
+      "authors": "Rajivan, P.; Aharonov-Majar, E.; Gonzalez, C.",
+      "database": "oxford academic",
+      "doi": "10.1093/cybsec/tyaa002",
+      "source": "Journal of Cybersecurity",
+      "title": "Update Now or Later? Effects of Experience, Cost, and Risk Preference on Update Decisions",
+      "url": "https://doi.org/10.1093/cybsec/tyaa002",
+      "year": 2020
+    },
+    {
+      "authors": "Dixon, P.",
+      "database": "elsevier",
+      "doi": "10.1016/0749-596X(87)90060-X",
+      "source": "Journal of Memory and Language",
+      "title": "The Processing of Organizational and Component Step Information in Written Directions",
+      "url": "https://doi.org/10.1016/0749-596X(87)90060-X",
+      "year": 1987
+    },
+    {
+      "authors": "Kieras, D. E.; Bovair, S.",
+      "database": "eric",
+      "doi": "10.1207/s15516709cog0803_3",
+      "source": "Cognitive Science",
+      "title": "The Role of a Mental Model in Learning to Operate a Device",
+      "url": "https://doi.org/10.1207/s15516709cog0803_3",
+      "year": 1984
+    },
+    {
+      "authors": "Carroll, J. M.; Smith-Kerker, P. L.; Ford, J. R.; Mazur-Rimetz, S. A.",
+      "database": "taylor francis",
+      "doi": "10.1207/s15327051hci0302_2",
+      "source": "Human-Computer Interaction",
+      "title": "The Minimal Manual",
+      "url": "https://doi.org/10.1207/s15327051hci0302_2",
+      "year": 1987
+    },
+    {
+      "authors": "Ummelen, N.",
+      "database": "sage journals",
+      "doi": "10.2190/FQJ1-2W2B-C886-MRY7",
+      "source": "Journal of Technical Writing and Communication",
+      "title": "The Selection and Use of Procedural and Declarative Information in Software Manuals",
+      "url": "https://doi.org/10.2190/FQJ1-2W2B-C886-MRY7",
+      "year": 1996
+    },
+    {
+      "authors": "Sweller, J.; van Merrienboer, J. J. G.; Paas, F.",
+      "database": "springer",
+      "doi": "10.1007/s10648-019-09465-5",
+      "source": "Educational Psychology Review",
+      "title": "Cognitive Architecture and Instructional Design: 20 Years Later",
+      "url": "https://doi.org/10.1007/s10648-019-09465-5",
+      "year": 2019
+    },
+    {
+      "authors": "Mayer, R. E.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781316941355",
+      "source": "Cambridge University Press",
+      "title": "Multimedia Learning",
+      "url": "https://doi.org/10.1017/9781316941355",
+      "year": 2021
+    },
+    {
+      "authors": "Irrazabal, N.; Saux, G.; Burin, D.",
+      "database": "wiley",
+      "doi": "10.1002/acp.3299",
+      "source": "Applied Cognitive Psychology",
+      "title": "Procedural Multimedia Presentations: The Effects of Working Memory and Task Complexity on Instruction Time and Assembly Accuracy",
+      "url": "https://doi.org/10.1002/acp.3299",
+      "year": 2016
+    },
+    {
+      "authors": "Walker, S.; Bravo, J.; Edwards, A.; Hart, J.; Little, G.",
+      "database": "john benjamins",
+      "doi": "10.1075/idj.22011.wal",
+      "source": "Information Design Journal",
+      "title": "Instructions for COVID-19 Self-Tests: What Parts of the Test Are the Most Difficult to Get Right and How Can Information Design Help?",
+      "url": "https://doi.org/10.1075/idj.22011.wal",
+      "year": 2022
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Learning, Teaching, Assessment - Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "oxford academic",
+      "doi": "10.1093/elt/cci064",
+      "source": "ELT Journal",
+      "title": "English as a Lingua Franca",
+      "url": "https://doi.org/10.1093/elt/cci064",
+      "year": 2005
+    },
+    {
+      "authors": "Lopera Medina, S.",
+      "database": "scielo",
+      "source": "Profile: Issues in Teachers' Professional Development",
+      "title": "Effects of Strategy Instruction in an EFL Reading Comprehension Course: A Case Study",
+      "url": "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S1657-07902012000100006",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A phone offers a firmware update while music is still playing through wireless earbuds. One bright button says update now, and a short English manual sits folded inside the box. The reader must decide quickly whether to tap, wait, charge, or close the case. That small decision joins language, batteries, Bluetooth distance and the position of two tiny buds. A careless tap can interrupt transfer, drain one side, or leave versions mismatched between left and right. The problem is therefore not vocabulary alone, although unfamiliar words certainly matter. It is the order in which a warning turns scattered conditions into a safe sequence [1].\n\nProcedural reading differs from reading a story because action begins before comprehension feels complete. Readers glance, act, glance again, and revise their understanding while the device changes state [2]. During a firmware update, however, experimentation has a cost that ordinary pairing does not. Closing a lid, removing a bud, or walking away from the phone may break the very process being explained. The manual must therefore front-load constraints that cannot be repaired halfway through the transfer. When those constraints appear after the update button, the text arrives too late for the hands it governs.\n\nPeople also delay or rush updates for reasons that wording can either calm or inflame. Update decisions respond to time cost, perceived risk and prior experience with disruptive installations [3]. A vague promise of better sound invites an immediate tap during a bus ride or workout. A concrete estimate, charge threshold and waiting signal instead help the reader choose a quieter moment. Good procedural English thus manages timing as carefully as it names buttons. It tells the reader when not to begin, which is a different speech act from telling how to begin.\n\nThe research question is precise: which English wording lets a reader protect an earbud firmware update before tapping? A related question asks which omissions make difficulty likely even when every sentence is grammatically correct. The gap lies between technical correctness and operational completeness in very short manuals. Many guides correctly say do not interrupt, yet never define interruption through observable actions. Others state a battery percentage but omit lid position, bud placement, phone distance and completion checks. This article treats those omissions as measurable design choices rather than minor stylistic preferences.\n\nThe contribution is a guardrail audit for compact update instructions in English. It is a new approach because the unit of analysis is the pre-tap warning, not the whole manual. Five classes separate complete guardrails, late warnings, battery-only advice, abstract prohibitions and benefit-only promotion. Each class is tested against invented composite cases with declared counts and checkable arithmetic. The aim is not to rank real brands or expose a particular manufacturer. It is to reveal which sentence elements carry protective weight when space is severely limited.\n\nEnglish learners meet this genre outside classrooms, often while a device is already misbehaving. They may know update, battery and case as isolated vocabulary items from school lists. The harder task is mapping keep both buds seated and the lid open onto physical objects. Modal verbs, negation, percentages, sequencing adverbs and conditional clauses all interact under time pressure. A learner who translates word by word can still miss that above fifty percent modifies each bud and the case. Reading instruction should therefore rehearse whole guardrail sentences, not only device nouns.\n\nBrazilian secondary education expects learners to produce and circulate discourse across languages and media. A folded earbud manual belongs to that everyday circulation just as surely as a poster or video. Its English travels with imported goods, phone applications, support pages and peer advice in online forums. Critical reading means asking who benefits when an update is framed only as improvement. It also means noticing whose time, battery and risk disappear behind an enthusiastic button. The manual becomes a small site where commerce, technology and language competence meet.\n\nThree distinctions organize the argument that follows. First, a warning can be present yet functionally late if it follows the irreversible tap. Second, a prohibition can be emphatic yet empty if interruption remains undefined in bodily terms. Third, a procedure can end visually while remaining unverified if no version check confirms success. These distinctions explain why length alone is a weak predictor of safety. A forty-word checklist may protect better than a glossy paragraph about immersive audio. Precision, placement and closure matter more than decorative reassurance.\n\nThe article proceeds from theory to a transparent composite audit and then to rewriting principles. Theoretical Background connects procedural cognition, minimal manuals, cognitive load and update behaviour. Approach defines the ninety invented cases, five classes, outcomes and counting rules in full. Development and Discussion compares difficult outcomes, missing elements and model sentences for each failure type. Conclusion returns to the objective and states what teachers, translators and manual writers should change first. No real manual, learner, brand or update session was observed for this theoretical exercise.\n\nA second everyday scene sharpens the stakes further. A student buys imported earbuds, opens the application at night and sees an update notice before an examination. The buds still play music, so postponement feels safe, yet the notice promises stability and clearer calls. Without a guardrail checklist, the student must improvise a risk judgement in a second language. That improvisation happens while tired, rushed and reluctant to search support pages. The manual either supplies calm structure at that moment or abandons the reader to guesswork."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Procedural instructions ask readers to coordinate goals, objects, actions and feedback in working memory [1]. Ganier emphasises that design should support exploration, comprehension and execution as connected activities. A firmware warning compresses all three into seconds before a consequential tap. Exploration means finding the update note among pairing, charging and warranty fragments. Comprehension means grasping thresholds and prohibitions without translating every clause aloud. Execution means seating buds, checking charge, positioning the phone and then waiting without touching anything.\n\nGuthrie and colleagues model direction following as a cycle of goal formation, search, action and monitoring [2]. That cycle becomes fragile when the goal is invisible software rather than a visible mechanical result. The reader cannot watch firmware move from phone to bud in any literal sense. Progress bars, blinking lights and version numbers must substitute for direct perception. If the manual never explains those substitutes, monitoring collapses into anxious guessing. Guessing then produces lid closures, repeated taps and premature removal from the case.\n\nUpdate behaviour research adds a motivational layer to this cognitive account [3]. Rajivan and coauthors show that cost and risk preference shape whether people install updates promptly. In earbud manuals, cost includes silence, waiting, battery use and fear of breaking a working pair. Risk includes failed transfer, unequal versions, lost pairing and a support conversation in another language. Wording that hides cost may win an immediate tap but lose trust after failure. Wording that states cost honestly can support deliberate postponement until conditions are safe.\n\nDixon distinguishes organisational information from component step information in written directions [4]. Organisational cues tell readers where they are in a larger procedure and what phase comes next. Component steps specify the exact movement, setting or value required at one moment. Firmware guidance needs both layers in miniature. Before you tap is an organisational boundary, while charge each bud above fifty percent is a component rule. Without the boundary, accurate component rules can still be read after the dangerous action has started.\n\nMental models help users predict how a device will respond to their interventions [5]. Kieras and Bovair link successful operation to an internal representation of device behaviour. For earbuds, that model must include three linked devices rather than one accessory. Phone, left bud, right bud and charging case form a small distributed system. Updating only one visible item in the reader mind leaves the other nodes unprotected. Naming both buds and the case repeatedly builds the correct system model in language.\n\nThe minimal manual tradition argues for task-focused, error-recovering documentation instead of exhaustive description [6]. Carroll and colleagues showed that learners benefit from active exploration supported by concise guidance. Firmware updating is a boundary case for minimalism because exploration during transfer can cause harm. The manual should be minimal before the tap and generous about recovery after failure. Brevity is valuable only when it removes decoration, not when it removes guardrails. A short checklist respects minimalism while refusing dangerous underspecification.\n\nReaders select procedural and declarative information differently depending on task and experience [7]. Ummelen found that manual users do not consume every section in a fixed linear order. They jump to headings, warnings, diagrams and troubleshooting entries that match an immediate need. An update warning buried under general care advice will therefore be missed by many readers. Placement beside the update step, in the application screen and on the case diagram, matters. Repetition at the point of action is not redundancy; it is access design.\n\nCognitive load theory warns that working memory is narrow when novel elements interact [8]. Charge levels, lid state, Bluetooth range, waiting time and version numbers interact simultaneously here. Presenting them as one long sentence forces learners to hold every condition while decoding grammar. A vertical checklist externalises memory and lets each line be verified against the physical scene. Numbers should use one format, verbs should stay consistent, and each line should carry one check. Such formatting reduces extraneous load without simplifying the underlying technical reality.\n\nMultimedia learning research likewise stresses signalling, segmenting and spatial contiguity [9]. Mayer synthesis supports cues that direct attention to essential relations between words and images. A diagram showing buds seated, lid open and phone nearby can anchor three clauses at once. The image must match the required state exactly, including which light colour means waiting. Decorative photographs of smiling runners add no operational information and may imply use during updating. In this genre, every visual element either guards the procedure or competes with it.\n\nWorking memory and task complexity also affect procedural multimedia performance [10]. Irrazabal and colleagues connect presentation format with instruction time and assembly accuracy. Firmware updating resembles assembly in reverse: parts must stay still while invisible change occurs. Stillness itself needs instruction because ordinary habits favour closing cases and pocketing phones. The manual should explicitly suspend those habits for a bounded interval. Saying keep the case open on a table gives stillness a place, posture and duration.\n\nInformation design studies of self-test instructions show where users stumble despite motivated reading [11]. Walker and colleagues demonstrate that difficult steps need targeted redesign rather than generic simplification. The hardest earbud step is not tapping update; it is preparing and then refraining from action. Designers should therefore spend their limited words on preparation, restraint and verification. A final check that both buds report the new version closes the loop. Recovery advice for interrupted transfer completes the safety net when prevention fails.\n\nNegation deserves separate theoretical attention in compact warnings. English prohibitions can attach to one verb, several coordinated verbs, or an entire time interval. Do not close the lid or remove the buds during the update contains two forbidden actions and one duration. Learners may process the first prohibition and miss the second after or. Separate checklist lines reduce that scope problem by giving each prohibition its own visual unit. Typography thus performs grammatical work that punctuation alone cannot guarantee.\n\nNumbers also carry hidden grammar that manuals often leave implicit. Above fifty percent sets a threshold, while at fifty percent may or may not satisfy a device rule. Each bud and the case distributes that threshold across three components. Before tapping places the numerical check in a protected phase. A bare percentage beside a battery icon leaves all three relations uncertain. Explicit comparatives, distributors and time markers turn a number into an instruction.\n\nHeadings can either reveal or conceal the update phase structure. A heading such as Before you update promises preparation and invites checking. A heading such as New features promises promotion and invites immediate tapping. Readers scanning under time pressure use headings as relevance signals. Writers should therefore label guardrail content by action and timing, not by novelty. The same principle applies to application cards, folded panels and support-page titles."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical composite audit, not a field study of commercial manuals. Ninety invented cases combine plausible manual fragments, application screens and learner actions. Every case was constructed for this article and declared as composite teaching data. No brand text was copied, no participant was recruited and no device was updated. This design permits controlled comparison of wording classes while avoiding false claims about market prevalence. Counts describe the constructed corpus only and must not be read as industry statistics.\n\nSelection criteria required each composite case to contain an English firmware update prompt. The prompt could appear on paper, inside an application, or across both surfaces. Each case also included a reader who understood basic device vocabulary but not update guardrails. Battery states, lid positions, phone distances and interruptions varied systematically across scenarios. Exclusion criteria removed pairing-only, reset-only and charging-only fragments without an update decision. Those neighbouring procedures appear in earlier audits and would blur the present question.\n\nClass A contains complete guardrails stated before the update tap. It names both buds seated, case charge, lid position, phone proximity, non-use and completion signal. Class B contains similar information placed after the tap or inside a late footnote. Class C gives a battery threshold but omits placement, lid, distance or waiting rules. Class D relies on an abstract prohibition such as do not interrupt the update. Class E promotes benefits and invites tapping without operational limits or recovery advice.\n\nEach class holds eighteen cases, giving ninety cases in total. Equal class sizes prevent a frequent style from dominating the comparison. Outcomes were coded as smooth, hesitant with recovery, or difficult. Smooth means preparation, waiting and version verification occurred without a risky action. Hesitant means the reader paused, reread or asked for help before any harmful interruption. Difficult means a bud was removed, lid state changed wrongly, phone moved away, or verification failed.\n\nCoding followed a fixed protocol with three passes over every composite case. The first pass recorded guardrail elements present before the tap. The second pass recorded placement, wording form and whether interruption was defined through actions. The third pass assigned the outcome from the scenario script, not from intuition about quality. Arithmetic was checked by summing classes, outcomes and difficult cases through independent routes. Percentages use one decimal place, and percentage-point gaps are distinguished from percent change.\n\nTable 1 reports cases, share and difficult outcomes for the five wording classes. Table 2 reports how often eight guardrail elements appeared before the tap across all ninety cases. Equations in the article record totals, overall difficulty, class extremes and the best-to-worst gap. Together these objects let readers verify every headline number without trusting prose alone. They also separate two questions that are often confused. One question concerns outcome by class; the other concerns which elements manuals most often omit.\n\nLanguage level was judged against international descriptors for reading instructions and technical information [12]. The Council of Europe framework helps distinguish recognising familiar words from following detailed procedural conditions. A learner may identify battery and update yet miss negation scope in do not close or remove. Percentages, comparatives and conditional clauses raise the reading demand beyond single-word knowledge. The audit therefore codes sentence function, not only vocabulary difficulty. It asks whether an intermediate reader can convert English into a protected physical arrangement.\n\nEnglish as a lingua franca also shapes how these manuals circulate across countries [13]. Seidlhofer reminds readers that successful communication need not imitate one native-speaker variety. For update warnings, clarity for multilingual users outweighs idiomatic flourish or brand personality. Short imperatives, repeated nouns and explicit numbers travel better across language backgrounds. Pronouns such as it and them become risky when phone, case and buds compete as referents. Repeating the noun is slightly longer but far safer in this compressed genre.\n\nStrategy instruction research supports teaching learners how to approach such texts actively [14]. Lopera Medina reports value in explicit reading strategies for English comprehension courses. Applied here, learners can underline conditions, circle numbers, bracket prohibitions and sequence actions. They can also rehearse a pre-tap checklist aloud before touching a real device. The composite cases serve as safe practice material because failure harms no equipment. Teachers can ask learners to rewrite Class D and E fragments into Class A guardrails.\n\nScenario scripts varied reader context as well as wording class. Some readers updated at a desk, others on transport, in bed, or before exercise. Some had one bud nearly empty, a case below threshold, or a phone in another room. These variations prevented Class A from succeeding merely through ideal conditions. They also prevented Class E from failing only through unusually careless behaviour. Context was balanced narratively across classes so wording remained the principal contrast.\n\nOutcome coding distinguished risky action from mere slow reading. Hesitation was not punished when rereading prevented an interruption. Asking another person for help counted as recovery, not failure. Difficulty required an action or omission that threatened transfer, verification or later troubleshooting. This distinction respects real reading behaviour, where pausing is often intelligent. A manual that produces thoughtful delay before tapping may be safer than one producing instant confidence.\n\nWording examples were normalised only for obvious spelling consistency across composite fragments. Imperatives, percentages, headings and placement were preserved as coded features. This choice avoided rewarding one national variety of English over another. It also kept attention on operational completeness rather than accent, idiom or brand voice. A fragment could sound polished and still score poorly if guardrails arrived late. Conversely, plain sentences scored well when every protective element preceded action."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep gradient from complete guardrails to benefit-only promotion. Difficult outcomes numbered 2 in Class A, 7 in Class B and 9 in Class C. They rose to 12 in Class D and 14 in Class E. The difficult total is therefore 44 cases out of 90, or 48.9 percent. Smooth outcomes totalled 30 cases, while hesitant recovery accounted for 16 cases. Table 1 makes the ordering visible without requiring readers to trust a single summary statistic.\n\nClass A difficult share was 2 divided by 18, equal to 11.1 percent. Class E difficult share was 14 divided by 18, equal to 77.8 percent. The gap between extremes is 66.7 percentage points, not 66.7 percent. That distinction matters because percentage-point language prevents exaggerated claims in educational writing. Even with invented data, arithmetic discipline models honest reporting for learners. The finding indicates association inside the composite corpus, not proof about every real manual.\n\nComplete guardrails worked because they converted caution into a sequence of verifiable states. Before tapping, the reader could confirm both buds seated inside the case. Charge could be checked for left bud, right bud and case separately. Lid position was stated as open or closed according to the invented device design. Phone proximity was expressed through a concrete distance or same-table instruction. Non-use was explicit: do not wear, call, play music or close the case during transfer.\n\nClass B shows that correct information can fail through timing alone. Seven of eighteen late-warning cases became difficult, a share of 38.9 percent. Readers tapped first because the button appeared before the protective conditions. Once transfer began, opening a footnote competed with progress bars and blinking lights. Some readers then moved the phone to read more comfortably, weakening the connection. The lesson is blunt: a warning after an irreversible action is documentation, not protection.\n\nClass C demonstrates the seduction of a single memorable number. Battery thresholds appeared in 48 of 90 cases, or 53.3 percent overall. Yet battery-only guidance still produced difficulty in half its cases. A charged bud can still be worn during updating if non-use is unstated. A charged case can still be closed when lid position remains ambiguous. Numbers create confidence, and confidence without placement rules can accelerate the wrong action.\n\nClass D exposes the emptiness of abstract prohibition. Do not interrupt sounds serious, but interruption has no visible boundary for a novice. Is closing the lid interruption, or is that normal storage behaviour? Is answering a call interruption if the buds stay in the case? Is walking to another room interruption when music usually survives that distance? Twelve difficult outcomes among eighteen cases show how unanswered questions become risky improvisation.\n\nClass E performed worst because promotion actively pulled readers toward immediate tapping. Benefit phrases promised clearer calls, stronger bass, longer battery or smarter noise control. None of those phrases told readers to sit down, charge devices or wait. Fourteen difficult outcomes among eighteen cases equal 77.8 percent. Marketing language is not neutral filler in a procedural space. It occupies attention, supplies motivation and hides cost at exactly the wrong moment [3].\n\nTable 2 identifies which guardrail elements were most often present before the tap. Both buds seated appeared in 54 cases, exactly 60.0 percent of the corpus. Phone proximity appeared in 45 cases, or 50.0 percent. A completion or waiting signal appeared in 52 cases, or 57.8 percent. These relatively common elements still left large minorities without essential orientation. Presence in a manual somewhere was not counted unless it preceded the tap.\n\nMissing elements cluster around restraint, closure and recovery. Lid position was stated before tapping in only 36 cases, or 40.0 percent. Do not use the buds appeared in 40 cases, or 44.4 percent. A final version check appeared in 27 cases, or 30.0 percent. Recovery advice after interruption appeared in only 22 cases, or 24.4 percent. The pattern suggests designers imagine success more vividly than hesitation, error or partial failure.\n\nLid position deserves special attention because habits differ across devices and contexts. Some invented designs required an open lid to maintain connection during transfer. Others required a closed lid to keep buds seated and charging contacts stable. The audit does not claim one universal lid rule for all earbuds. It claims the required state must be named, pictured and repeated at the tap point. Silence forces readers to import habits from storage, pairing or charging routines.\n\nBattery language also needs finer distinctions than a single percentage. Left and right buds can hold different charges after uneven use. The case can be nearly empty while both buds appear ready. A threshold such as above fifty percent should therefore attach to each component. The sentence charge both buds and the case above fifty percent is compact and explicit. Adding plug in the case if any level is low gives readers a repair action.\n\nDistance language benefits from ordinary spatial anchors rather than radio terminology. Keep the phone beside the case on the same table is immediately actionable. Within one metre is precise but may require estimation across a room. Bluetooth range claims from marketing pages can mislead during firmware transfer. The update link deserves a stricter, calmer instruction than music playback. Readers should not test wireless freedom while software is being rewritten.\n\nWaiting needs a signal, a duration range and a forbidden-actions list. A progress bar alone cannot tell whether stillness remains necessary. Wording such as wait until the light turns green and the application shows the new version closes the loop. Estimated minutes help readers choose a suitable moment and resist touching the case. If transfer pauses, recovery wording should say whether to wait, reconnect or restart. Uncertainty during waiting is where many otherwise careful readers intervene.\n\nVersion verification transforms an apparently finished update into a checked result. Readers should confirm that left and right buds report the same new version. If only one side changed, the manual should direct a safe repeat procedure. Without verification, mismatched firmware may surface later as pairing or audio faults. Those later faults are harder to connect with the original update session. Closure language therefore protects troubleshooting as well as the transfer itself.\n\nA model Class A warning can fit inside roughly forty-five English words. Charge both buds and the case above fifty percent before updating. Keep both buds seated, the lid open and the phone beside the case. Tap update, then do not wear the buds or close the lid. Wait for the green light, then check that both versions match. Each sentence carries one phase: prepare, position, act, wait and verify.\n\nTeachers can turn the five classes into a rewriting laboratory for English learners. Students first underline conditions, numbers, prohibitions and completion signals in each fragment. They then sort fragments by whether protection arrives before or after the tap. Next, they rewrite benefit-only text without deleting the promised improvement entirely. A balanced version might say update later at a table for clearer calls. That sentence preserves motivation while moving action to safer conditions [14].\n\nTranslators and technical writers should treat guardrails as non-negotiable content units. Localisation may shorten sentences, but it must not drop lid state or recovery advice. Icons can support each checklist line if they match the required physical arrangement. Application screens should repeat the checklist immediately above the update button. Support pages should index failure phrases readers actually type, such as update stopped halfway. Findability after failure is part of procedural quality, not an optional extra [7].\n\nLimitations remain substantial and should accompany any use of these findings. The ninety cases are invented composites, so frequencies cannot describe the real market. Outcomes were scripted from coding rules rather than observed from learners handling devices. Device designs differ, and lid or charging requirements must follow manufacturer specifications. Future empirical work could test rewritten warnings with consenting readers and dummy equipment. Until then, the contribution is a transparent audit framework and a set of plausible design principles.\n\nContext interacted with wording in ways the headline gradient only partly reveals. Desk settings forgave weak instructions because stillness came naturally and chargers were nearby. Transport settings punished benefit-only promotion because vibration, stops and announcements invited movement. Bedtime settings punished abstract prohibition because sleepiness shortened rereading and increased habit-driven lid closure. Exercise settings punished battery-only advice because wearing the buds felt like the obvious next step. Guardrails matter most precisely where ordinary routines pull against update requirements.\n\nThe hesitant outcomes deserve a positive interpretation in design evaluation. Sixteen readers paused, reread or sought help and then completed the simulated update safely. Their behaviour shows that uncertainty can become protection when text offers a place to resolve it. Class B sometimes produced hesitation after tapping, which was riskier than hesitation before tapping. Class A moved hesitation earlier, into preparation, where checking cost nothing. Moving doubt to a safe phase is a central achievement of good procedural wording.\n\nAccessibility considerations strengthen rather than weaken the guardrail argument. Small print, low contrast and colour-only lights exclude readers before language comprehension begins. Checklist lines should use readable type, strong contrast and words beside every icon. A green light should also be named in text for readers who cannot distinguish colours reliably. Audio prompts should not assume both buds are worn when the procedure requires them seated. Inclusive design and clear English are the same safety project viewed from different angles.\n\nA rewritten application screen could present the checklist as five tickable lines. Charge, placement, lid, distance and non-use would be confirmed before the update button activates. That interaction design would make preparation visible instead of merely recommended. It must still allow postponement without shame, repeated nagging or loss of basic functions. Forced updating at an unsafe moment would recreate the pressure this article criticises. The goal is informed timing, not compliance extracted through interface friction.\n\nSupport conversations begin where manuals end, so recovery wording has economic and emotional value. A reader who knows whether to wait, reconnect, recharge or restart is less likely to force a reset. Resetting may erase pairing information and create a second problem beyond the interrupted update. Clear recovery steps also reduce dependence on forums where advice mixes device generations. The cheapest support sentence is the one printed before failure, beside the warning it completes."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit the English warning that should precede a firmware update tap. The method coded ninety invented composite manuals and screens by guardrail completeness. Results show difficult outcomes in 44 cases, or 48.9 percent overall. Complete pre-tap guardrails produced 11.1 percent difficult outcomes in Class A. Benefit-only promotion produced 77.8 percent difficult outcomes in Class E. The conclusion is that placement, charge, lid state, distance, waiting and verification must arrive before updating begins.\n\nThis contribution offers a new approach to reading short procedural English. It shifts attention from isolated vocabulary toward timing, restraint and closure. Do not interrupt is too vague unless interruption is translated into observable actions. Keep both buds seated, keep the lid in the stated position and keep the phone beside the case. Those concrete clauses protect batteries and Bluetooth links better than enthusiasm. They also give learners sentences they can rehearse, check and reuse.\n\nManual writers should place a compact checklist immediately before the update button. Charge both buds and the case above the stated threshold first. Name lid position, non-use, waiting signal and final version check in separate lines. Add recovery advice for interrupted transfer instead of assuming flawless success. Repeat the checklist in the application screen, not only on folded paper. Small repetition at the point of action prevents large confusion afterward.\n\nTeachers can use the five classes as safe material for critical English reading. Learners can identify missing guardrails, rewrite slogans and sequence preparation before action. They can compare battery-only advice with complete warnings and justify each added clause. They can also discuss how benefit language influences timing and risk decisions. Such work joins language study with digital citizenship and consumer protection. It respects learners as device users whose everyday English has real consequences.\n\nFuture research should test these principles with real readers under ethical, low-risk conditions. Dummy devices, simulated screens and think-aloud protocols could reveal where wording still fails. Studies should include multilingual readers, older users and people with visual or motor accessibility needs. Designers should report difficult outcomes, recovery paths and version verification, not only satisfaction. Evidence from observation would strengthen or revise the composite patterns reported here. The present article supplies the audit categories such studies could adopt.\n\nShort manuals will remain short, and update buttons will remain tempting. The choice is whether brevity carries guardrails or merely carries promotion. A complete warning respects the reader time, battery, device and language effort. It says prepare, position, tap, wait and verify in that order. It treats stillness as an action and postponement as a legitimate decision. That is the standard compact English instructions should meet before firmware begins to change.\n\nThe practical test for any revised warning is simple to state. Can a tired intermediate reader, holding a phone and a small case, answer five questions before tapping? Are both buds charged and seated, is the case charged, and what lid position is required? Where must the phone stay, what actions are forbidden, and which signal ends waiting? How will both versions be checked, and what happens if transfer stops? If English answers those questions early, brevity has done its proper work.\n\nThat standard also gives editors a fair way to judge competing drafts. Count guardrails before the tap, check their order, and test whether recovery and verification survive shortening. Reject any version that trades lid position, charge distribution or waiting signals for a brighter benefit claim. Keep the sentence that prevents the risky action, even when space feels scarce. Protection is not extra wording; it is the reason the warning exists."
+    }
+  ],
+  "slug": "english-wireless-earbuds-manual-firmware-update-case-open-battery-audit",
+  "tables": [
+    {
+      "caption": "Wording class and difficult outcomes in ninety invented composite earbud firmware update manuals",
+      "rows": [
+        [
+          "Wording class",
+          "Cases",
+          "Share",
+          "Difficult",
+          "Difficult share"
+        ],
+        [
+          "A Complete guardrail checklist before the update tap",
+          "18",
+          "20.0%",
+          "2",
+          "11.1%"
+        ],
+        [
+          "B Guardrails after the tap or in a late footnote",
+          "18",
+          "20.0%",
+          "7",
+          "38.9%"
+        ],
+        [
+          "C Battery threshold only, placement and waiting missing",
+          "18",
+          "20.0%",
+          "9",
+          "50.0%"
+        ],
+        [
+          "D Abstract do-not-interrupt prohibition only",
+          "18",
+          "20.0%",
+          "12",
+          "66.7%"
+        ],
+        [
+          "E Benefit promotion only, no operational limits",
+          "18",
+          "20.0%",
+          "14",
+          "77.8%"
+        ],
+        [
+          "Total",
+          "90",
+          "100.0%",
+          "44",
+          "48.9%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Guardrail elements stated before the update tap across ninety invented composite cases",
+      "rows": [
+        [
+          "Guardrail element before tap",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Both buds seated in the case",
+          "54",
+          "60.0%"
+        ],
+        [
+          "Battery threshold for buds and case",
+          "48",
+          "53.3%"
+        ],
+        [
+          "Lid position stated explicitly",
+          "36",
+          "40.0%"
+        ],
+        [
+          "Phone kept beside the case",
+          "45",
+          "50.0%"
+        ],
+        [
+          "Do not use buds during update",
+          "40",
+          "44.4%"
+        ],
+        [
+          "Waiting or completion signal named",
+          "52",
+          "57.8%"
+        ],
+        [
+          "Final version check for both buds",
+          "27",
+          "30.0%"
+        ],
+        [
+          "Recovery advice if interrupted",
+          "22",
+          "24.4%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Keep the Case Open, Keep Both Buds In: Firmware Update Warnings in Short English Earbud Manuals"
+}
