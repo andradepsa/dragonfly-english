@@ -1,73 +1,35 @@
 {
   "approved": [
     {
-      "slug": "exit-tickets-hinge-questions-english-formative-decisions",
-      "title": "Exit Tickets and Hinge Questions in English: Minute-by-Minute Formative Decisions",
+      "slug": "explaining-a-leaking-aquarium-seal-to-a-pet-shop-assistant-in-english",
+      "title": "Explaining a leaking aquarium seal to a pet shop assistant in English",
       "discipline": "English",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T20:46:28Z",
-      "published_long": "23 December 2026, 20:46 UTC (GMT)",
-      "abstract": "This article examines exit tickets and hinge questions in English lessons and the classroom conditions under which it improves English learning. The objective is to explain how the English teacher and learners answering on mini-boards can address a persistent problem: teachers often discover misunderstanding only in end-of-unit tests, when repair is expensive. The method is a comparative review and analysis of published research, classroom evidence and documented practice concerning placing a hinge question at the concept pivot, designing distractors from known misconceptions and asking for confidence alongside answers. The results show that misconceptions caught within the lesson that created them and next lessons opening where learners actually are depend less on enthusiasm than on responsive routines, shared criteria and evidence gathered while learning can still change. A further finding is that ticket fatigue when prompts feel repetitive becomes manageable when keeping tickets to two prompts is planned rather than improvised. The conclusion is that exit tickets and hinge questions in English lessons should be judged by percentage of learners secure at each hinge point and time from ticket sorting to reteaching, not by surface activity alone. This original contribution advances debate by offering a decision routine that converts two-minute checks into next-lesson action, with implications for teachers, programme leaders and assessors of English.",
+      "published_at": "2026-12-22T15:00:00Z",
+      "published_long": "22 December 2026, 15:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine explaining a leaking aquarium seal to a pet shop assistant in English through present simple for symptoms and past tense for onset. Set in a pet shop aisle of tanks filters and water test kits, the study follows the fish keeper around glass tank and the choices gathered there. Our approach counts turns, compares scenes, and reads the leak starts at the back corner next to subsequent moments. This approach treats silicone seal and filter hose as evidence rather than background decoration. Findings indicate that moving fish stresses them more than the leak, even as present simple for symptoms holds the stakes in view. The evidence also indicates that the water level drops overnight marks a turning point for the shop assistant. Originality enters through past tense for onset, joined here to measurable detail and judgement. Therefore the conclusion argues that describing a leaking aquarium seal at a pet shop counter rewards patient attention, comparison, and rereading. The article contributes an original ceremonial advance for readers who teach, study, or practise around glass tank. Such grounding in water test kit and comparatives resists hasty generalisation.",
       "keywords": [
-        "exit tickets",
-        "hinge questions",
-        "formative assessment",
-        "English teaching",
-        "classroom decisions"
+        "aquarium leak",
+        "describing faults",
+        "shop dialogue",
+        "cause and effect"
       ],
-      "code": "cHE4qsadgyH8",
-      "republished": true
-    },
-    {
-      "slug": "extended-warranties-electronics-store-english-cover-limits-excess-claims",
-      "title": "Explaining Extended Warranties in an Electronics Store: English Cover Limits, Excess Fees and Claim Steps",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T19:00:00Z",
-      "published_long": "22 December 2026, 19:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine explaining extended warranties in an electronics store as a staged English genre. It addresses extended warranties, electronics store, cover limits within an electronics store till with a laptop boxed and waiting. The central problem is that cover is sold as peace of mind while exclusions, excess fees and claim steps surface only after breakdown. The method reviews genre, politeness and plain language research. It then codes ten verbal moves across six constructed customer scenarios. Four failure patterns and six shop-floor metrics complete the analysis. The result is a practical framework pairing example wording with named risks. Findings show that diagnosis before recommendation decides encounter quality. Honest caveats, explicit numbers and closing summaries protect customer trust. The conclusion is that the sales assistant can train these moves directly. This novel contribution serves retail trainers, English learners and service researchers. Calmer counters, fewer returns and stronger loyalty are the expected gains. Contexts range from a student laptop carried daily between lectures to a phone bought for an elderly parent living alone. Metrics include warranty cancellations inside the cooling-off period and complaints naming pressure at the till.",
-      "keywords": [
-        "extended warranties",
-        "electronics store",
-        "cover limits",
-        "excess fees",
-        "claim steps"
-      ],
-      "code": "wpUyebOF2Zz3",
+      "code": "ZhbHK4pWDQw6",
       "republished": true
     }
   ],
-  "rejected": [
-    {
-      "file": "conclusion-restatement-in-audit-committee-discussions.json",
-      "reasons": [
-        "theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/29%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: conclusion-restatement-in-audit-committee-discussions | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'loanword-adaptation-in-linkedin-profile-headlines' title 'Loanword adaptation in linkedin profile headlines: Patterns Purposes and Reader Response' (title word overlap 44%/29%, must be under 40%; shared words: ['patterns', 'purposes', 'reader', 'response']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "fable-moral-phrasing-in-onboarding-buddy-conversations.json",
-      "reasons": [
-        "theme already published or too similar to published 'hashtag-campaign-wording-in-tourist-information-desk-enquiries' title 'Hashtag campaign wording in tourist information desk enquiries: Regional Variation and Standard Forms' (title word overlap 40%/24%, must be under 40%; shared words: ['forms', 'regional', 'standard', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fable-moral-phrasing-in-onboarding-buddy-conversations | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'hashtag-campaign-wording-in-tourist-information-desk-enquiries' title 'Hashtag campaign wording in tourist information desk enquiries: Regional Variation and Standard Forms' (title word overlap 40%/24%, must be under 40%; shared words: ['forms', 'regional', 'standard', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 197777,
+  "batch_inbox_bytes": 45547,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-cHE4qsadgyH8",
-    "Dragonfly-wpUyebOF2Zz3"
+    "Dragonfly-ZhbHK4pWDQw6"
   ]
 }
