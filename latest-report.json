@@ -1,20 +1,66 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "dredger-officers-english-trailing-suction-hopper-disposal",
+      "title": "Dredger Officers in English: Trailing Suction, Hopper Loads and Disposal Grounds",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T23:00:00Z",
+      "published_long": "22 December 2026, 23:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how dredger officers use English around trailing suction, hopper loads and disposal grounds. Trailing suction hopper dredgers deepen channels, reclaim land and maintain berths while navigating busy waterways. The method reviews dredging guidance, human error research, multilingual crew studies and scenario analysis of loading, overflow, disposal and survey acceptance. The main result is that efficient dredging depends on named dredge areas, production figures, environmental limits and clear radio agreement with traffic services and surveyors. Evidence shows that measured loads, depths and turbidity limits prevent disputes about payment and environmental harm. The conclusion is that dredger officers should train in English through realistic production meetings, bridge exchanges and disposal reports. This contribution extends maritime English teaching by treating trailing suction, hopper loads and disposal grounds as accountable operational language. The article also examines handovers at a silted approach channel, night work, fatigue, accent diversity and the written records that follow spoken decisions by dredger officers. Its recommendations address teachers, examiners, managers and practitioners who share responsibility for safe communication in ports. It also considers how written handovers, radio discipline and respectful challenge change outcomes when weather, traffic and commercial pressure converge during a single demanding shift.",
+      "keywords": [
+        "dredger officers",
+        "trailing suction",
+        "hopper loads",
+        "disposal grounds",
+        "channel maintenance"
+      ],
+      "code": "GRStYQ7HUv2H",
+      "republished": true
+    },
+    {
+      "slug": "egg-carton-labels-english-laying-dates-size-grades-cracked-shells",
+      "title": "Egg Carton Labels in English: Laying Dates, Size Grades and Cracked Shells",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T18:04:33Z",
+      "published_long": "23 December 2026, 18:04 UTC (GMT)",
+      "abstract": "The objective of this article is to improve egg carton labels in english for farmers, vendors and rural workers who must act quickly on written English. The method combined document collection at the hen house, reader trials with the poultry keeper and a cafe buyer, and three rounds of draft revision tested during real work. The main result is that notices naming the actor, action, figure and deadline in the first two lines produced faster, fairer decisions about laying date, size grade and cracked shell. Evidence shows that plain wording, courteous refusals and visible numbers such as large eggs from 63 to 73 grams reduced disputes and prevented salmonella entering through cracked shells. This novel contribution extends English for specific purposes toward the packing table and similar rural settings where language governs income, safety and trust. The conclusion is that tested phrase banks, short glossaries and reader feedback should become routine maintenance, like repairing gates or calibrating scales, wherever laying dates, size grades and cracked shells shape the working day.",
+      "keywords": [
+        "egg carton labels",
+        "laying date",
+        "size grades",
+        "cracked shells",
+        "poultry English"
+      ],
+      "code": "6sTJr54u7cXL",
+      "republished": true
+    }
+  ],
   "rejected": [
     {
-      "file": "adverb-position-with-auxiliary-verbs-in-weather-presenter-scripts.json",
+      "file": "asking-directions-strangers-in-tourist-information-centre-dialogues.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: adverb-position-with-auxiliary-verbs-in-weather-presenter-scripts | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: asking-directions-strangers-in-tourist-information-centre-dialogues | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45737,
+  "batch_inbox_bytes": 140609,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-GRStYQ7HUv2H",
+    "Dragonfly-6sTJr54u7cXL"
+  ]
 }
