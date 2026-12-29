@@ -1,0 +1,282 @@
+{
+  "abstract": "An English course advertisement can promise fluency in twelve weeks in very large letters. The placement test, the starting level and the refund conditions may sit in much smaller letters. The objective of this article is to audit that contrast in English course ads. It asks what a reader must be told before a fluency claim becomes checkable. The method coded one hundred and twenty invented composite advertisements with declared criteria. Each case was classed by placement testing, target level, weekly hours, total hours and refund disclosure. The result shows that full disclosure beside the price produced few difficult readings. Slogan only advertisements and hidden refund conditions produced most difficult readings. Hours mattered as much as wording, because twelve weeks can contain very different amounts of study. A placement test also mattered, since fluency from one starting point is not fluency from another. The conclusion is that a twelve week promise is neither automatically false nor automatically honest. Therefore sellers should state the starting level, target level, study load and refund conditions together. Teachers can use the same audit to teach critical reading of media promises. This contribution extends fluency research toward the advertising language learners actually meet.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred and twenty English course advertisements, learners, sellers, testimonials and all counts are invented composite teaching constructions declared as such in the text, and no real advertisement, company or platform was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 24 + 24 + 24 + 24 + 24 = 120 cases",
+    "Difficult outcomes by class: 3 + 9 + 11 + 17 + 21 = 61 cases",
+    "Difficult outcomes overall: 61 / 120 = 0.508 = 50.8%",
+    "Class A difficult share: 3 / 24 = 0.125 = 12.5%",
+    "Class E difficult share: 21 / 24 = 0.875 = 87.5%",
+    "Best to worst gap: 87.5% - 12.5% = 75.0 percentage points",
+    "Twelve weeks at five hours weekly: 12 x 5 = 60 guided hours",
+    "Twelve weeks at fifteen hours weekly: 12 x 15 = 180 guided hours"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English course advertising",
+    "fluency claim",
+    "placement test",
+    "refund conditions",
+    "guided learning hours",
+    "CEFR levels"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:21:20Z",
+  "references": [
+    {
+      "authors": "Peltonen, P.",
+      "database": "oxford academic",
+      "doi": "10.1093/elt/ccad047",
+      "source": "ELT Journal",
+      "title": "Fluency Revisited",
+      "url": "https://doi.org/10.1093/elt/ccad047",
+      "year": 2024
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Learning, Teaching, Assessment - Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "Cambridge English",
+      "database": "cambridge university press",
+      "source": "Cambridge English",
+      "title": "Guided Learning Hours",
+      "url": "https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours",
+      "year": 2026
+    },
+    {
+      "authors": "Segalowitz, N.",
+      "database": "taylor francis",
+      "doi": "10.4324/9780203851357",
+      "source": "Routledge",
+      "title": "Cognitive Bases of Second Language Fluency",
+      "url": "https://doi.org/10.4324/9780203851357",
+      "year": 2010
+    },
+    {
+      "authors": "Nation, I. S. P.",
+      "database": "eric",
+      "source": "The Canadian Modern Language Review",
+      "title": "How Large a Vocabulary Is Needed for Reading and Listening?",
+      "url": "https://eric.ed.gov/?id=EJ750537",
+      "year": 2006
+    },
+    {
+      "authors": "Schmitt, N.; Schmitt, D.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0261444812000018",
+      "source": "Language Teaching",
+      "title": "A Reassessment of Frequency and Vocabulary Size in L2 Vocabulary Teaching",
+      "url": "https://doi.org/10.1017/S0261444812000018",
+      "year": 2014
+    },
+    {
+      "authors": "DeKeyser, R. M.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0272263197002040",
+      "source": "Studies in Second Language Acquisition",
+      "title": "Beyond Explicit Rule Learning: Automatizing Second Language Morphosyntax",
+      "url": "https://doi.org/10.1017/S0272263197002040",
+      "year": 1997
+    },
+    {
+      "authors": "Kim, S. K.; Webb, S.",
+      "database": "wiley",
+      "doi": "10.1111/lang.12479",
+      "source": "Language Learning",
+      "title": "The Effects of Spaced Practice on Second Language Learning: A Meta-analysis",
+      "url": "https://doi.org/10.1111/lang.12479",
+      "year": 2022
+    },
+    {
+      "authors": "Ross, S.",
+      "database": "sage journals",
+      "doi": "10.1191/026553298666994244",
+      "source": "Language Testing",
+      "title": "Self-assessment in Second Language Testing: A Meta-analysis and Analysis of Experiential Factors",
+      "url": "https://doi.org/10.1191/026553298666994244",
+      "year": 1998
+    },
+    {
+      "authors": "Cowley, E.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jbusres.2005.12.004",
+      "source": "Journal of Business Research",
+      "title": "Processing Exaggerated Advertising Claims",
+      "url": "https://doi.org/10.1016/j.jbusres.2005.12.004",
+      "year": 2006
+    },
+    {
+      "authors": "Bakos, Y.; Marotta-Wurgler, F.; Trossen, D. R.",
+      "database": "jstor",
+      "doi": "10.1086/674424",
+      "source": "The Journal of Legal Studies",
+      "title": "Does Anyone Read the Fine Print? Consumer Attention to Standard-Form Contracts",
+      "url": "https://doi.org/10.1086/674424",
+      "year": 2014
+    },
+    {
+      "authors": "Jordan, K.",
+      "database": "doaj",
+      "doi": "10.19173/irrodl.v16i3.2112",
+      "source": "The International Review of Research in Open and Distributed Learning",
+      "title": "Massive Open Online Course Completion Rates Revisited: Assessment, Length and Attrition",
+      "url": "https://doi.org/10.19173/irrodl.v16i3.2112",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Fluent in twelve weeks, says the advertisement, above a smiling traveller at an airport. A countdown clock urges the reader to enrol before midnight. A former student reports that she now speaks without fear. Lower down, in pale grey type, a line mentions conditions for a money back guarantee. Nothing on the screen says where the learner starts. Nothing says which level counts as fluent at the end. Nothing states how many hours of study each week requires. The problem is therefore not simply that the promise sounds fast. The deeper problem is that the reader cannot reconstruct what was promised. A claim that cannot be reconstructed cannot be checked, compared or refused with confidence.\n\nThis article asks a precise question about such English course advertising. Which disclosures turn a fluency slogan into a testable offer for a named learner? The question matters because fluency is an attractive but slippery word. In everyday speech it often means general oral proficiency and confidence. In research it can mean speed, pausing and repair during speech [1]. An advertisement can borrow the warm everyday meaning while hiding the measurable one. The buyer then imagines easy conversation in any situation. The seller may later point to a narrow course test or a rehearsed dialogue. Both sides use the same word, yet they bought and sold different things. Naming the gap is the first step toward closing it.\n\nA public scale can reduce that ambiguity when sellers choose to use it. The Common European Framework describes what learners can do at successive levels [2]. Its B1 descriptors still allow evident pausing for grammar and vocabulary planning. Its B2 descriptors expect a fairly even tempo with few long pauses [2]. That contrast gives the word fluency a visible neighbourhood. A learner moving from A2 to B1 has made real progress. That learner has not reached the same independence as a B2 speaker. An honest advertisement should say which neighbourhood it is selling. Without a starting level and a target level, twelve weeks is only a calendar.\n\nTime also needs translation from weeks into hours of guided learning. Cambridge English guidance treats progress between framework levels as a matter of hundreds of hours [3]. Those figures are cumulative guidelines, not guarantees for any individual learner [3]. Still, they expose a simple arithmetical point. Twelve weeks at three hours a week contains thirty six hours. Twelve weeks at fifteen hours a week contains one hundred and eighty hours. The calendar phrase is identical in both advertisements. The educational offer is entirely different. A reader who sees only the number of weeks cannot judge intensity, fatigue or feasibility. Weekly load and total load therefore belong beside the headline, not behind a link.\n\nThe refund guarantee creates a second, quieter promise inside the first one. Money back sounds like protection against disappointment. Yet the protection may depend on attendance, homework completion, test scores or a short claim window. It may require the learner to finish every lesson before asking. It may exclude registration fees, materials or a second attempt. None of those conditions is necessarily unfair by itself. The unfairness begins when the guarantee is shouted and its conditions are whispered. A learner who cannot attend live classes at fixed times may never qualify. That fact should be known before payment, while refusal is still free.\n\nThe objective here is to audit placement tests and refund conditions together. Earlier readings of fluency advertisements often stop at the unrealistic deadline. This article makes a novel contribution by treating disclosure order as part of the claim. It proposes a new framework with five advertisement classes and eight reconstruction checks. The framework asks who starts, who finishes, with what load, and under which refund rules. Its contribution is practical rather than merely critical. Sellers can use it to rewrite an offer without abandoning ambition. Teachers can use it to train learners in media reading. Learners can use it before paying for hope in twelve weekly instalments.\n\nThe stakes are ordinary, which is why they are easy to miss. A learner may spend savings, rearrange work shifts and refuse family time. A parent may buy the course for a teenager facing an examination or exchange. A worker may need English for a promotion interview already scheduled. In each case the deadline feels like rescue rather than advertising. Urgency narrows attention exactly when conditions deserve slow reading. Countdown clocks, expiring discounts and limited seats all push in one direction. They reward the click and punish the question. A critical reader therefore needs a habit that works under pressure. Five short questions, asked in order, can restore the missing information. From where, to where, with how much study, tested how, refunded how? The rest of this article builds those questions from evidence and tests them on composite cases."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Fluency research warns against treating one smooth performance as complete proficiency. Peltonen reviews fluency as smoothness and effortlessness in second language speech [1]. The narrow research sense attends to speech rate, pauses and repairs [1]. The broad everyday sense comes close to overall oral ability. Advertisements profit from sliding between those senses without marking the move. A learner may deliver a memorised self introduction very smoothly. The same learner may freeze when a shop assistant changes the question. Speed in a rehearsed monologue is evidence of something real. It is not evidence of flexible interaction across unfamiliar topics. Any audit must therefore ask which performance the course will actually test.\n\nSegalowitz separates cognitive fluency, utterance fluency and perceived fluency [4]. Cognitive fluency concerns the efficiency of the processes behind speaking [4]. Utterance fluency appears in measurable features of the speech itself. Perceived fluency is the impression formed by a listener. Advertising testimonials usually sell perceived fluency through a confident face. They rarely report utterance measures or the task that produced them. A smiling graduate may indeed have improved a great deal. The testimonial still cannot tell a beginner what twelve weeks will do. Starting point, task difficulty and listener expectations remain invisible. The audit therefore treats testimonials as decoration unless those details accompany them.\n\nThe framework levels give buyers a shared map for starting and finishing points [2]. At B1, a speaker can keep going comprehensibly despite evident planning pauses [2]. At B2, stretches of language arrive with a fairly even tempo. Interaction at B2 can proceed without strain for either party in many settings. Those descriptors are not marketing adjectives; they are can do statements. A course that promises B1 conversation for travel may be perfectly respectable. A course that calls the same outcome total fluency inflates the map. Placement testing matters because the distance travelled depends on the entry point. Twelve weeks from strong B1 is not twelve weeks from silent A1.\n\nGuided learning hours convert the calendar into an educational quantity [3]. Cambridge English presents cumulative hours as approximate guidance for reaching each level [3]. The guidance also implies roughly two hundred hours for one level step. Such numbers must not be read as a law of individual learning. Prior languages, memory, teaching quality and exposure outside class all matter. Even so, a benchmark prevents magical arithmetic. Sixty hours cannot be discussed as if it were one hundred and eighty. An intensive course may legitimately compress the calendar by raising weekly load. The honest variable is then effort per week, openly declared. Effortless fluency and intensive fluency are opposite advertisements wearing similar clothes.\n\nVocabulary size explains part of the distance between levels. Nation estimated thousands of word families for unassisted comprehension of spoken English [5]. The estimate depends on the coverage demanded and the kind of text heard [5]. Schmitt and Schmitt argue that high frequency vocabulary should reach three thousand families [6]. That threshold supports basic oral communication, not effortless discussion of everything. A twelve week course can teach a useful core of frequent words and chunks. It cannot quietly install the whole lexical range of an independent speaker. Advertisements that promise any conversation therefore owe the buyer a scope. Travel, work meetings, interviews and family talk impose different vocabulary demands.\n\nPractice research adds a second reason to respect time. DeKeyser showed that explicitly learned rules automatise gradually through systematic practice [7]. Comprehension practice and production practice also build partly separate skills [7]. Knowing a grammar rule is not the same as retrieving it while speaking. Fluency requires that retrieval become faster and less fragile under pressure. A course built only on watching videos may raise recognition without speaking ease. A course built only on conversation may leave accuracy and range underdeveloped. The audit therefore asks whether speaking practice is scheduled, feedback is given and tasks repeat. A deadline without a practice architecture is only a date.\n\nSpacing further separates a short calendar from durable learning. Kim and Webb found a medium to large effect for spaced practice in second language learning [8]. Longer spacing helped especially when posttests were delayed [8]. Cramming many hours into a few days can produce a bright immediate performance. The same performance may fade quickly after the course ends. A twelve week offer should therefore state what happens after week twelve. Review sessions, conversation clubs or spaced homework can protect the gain. Without maintenance, the refund test may measure a peak rather than a possession. Buyers deserve to know whether fluency is rented for the final lesson or built to last.\n\nPlacement testing is the hinge between a general slogan and a personal promise. Self assessment can help, but its validity varies with experience and skill [9]. Ross found that self assessment validity depended on learners familiarity with the assessed skill [9]. A beginner may overrate speaking because familiar phrases feel easy. Another learner may underrate reading because school grammar was punishing. A short placement test cannot capture everything, yet it beats a guess. It should sample listening, speaking, reading and writing in proportion to the promise. It should also report a level in plain language before payment. A test used only to collect an email address is marketing, not placement.\n\nAdvertising psychology explains why exaggerated claims survive reader scepticism. Cowley showed that exaggerated claims can inflate brand evaluations even when recognised as exaggerated [10]. Comprehension may accept a claim briefly before discrediting it [10]. That brief acceptance can leave a warmer memory of the seller. Fluent without effort is exactly the kind of phrase that lingers. The reader may laugh at the promise and still feel that the course is powerful. Disclosure must therefore compete at the same visual level as the slogan. A footnote cannot easily undo a headline that has already done its work. Order, size and proximity are part of truth telling in media design.\n\nFine print research shows how rarely buried conditions receive attention. Bakos, Marotta-Wurgler and Trossen tracked shoppers who almost never opened licence terms [11]. Only one or two in a thousand accessed the agreement in that setting [11]. Course refund terms are shorter than software licences, but the lesson travels. A link labelled terms does not prove that conditions were communicated. Online course completion research adds another caution about promised outcomes [12]. Jordan found wide variation and a low median completion rate across many open courses [12]. Paid language courses differ from open courses, yet attrition remains a real risk. A guarantee conditioned on perfect completion may protect few disappointed learners.\n\nMotivation and identity also shape how such promises are heard. A learner who feels ashamed of hesitant speech may crave a total transformation. The advertisement offers a new self, not merely a new skill. Airport smiles, office handshakes and foreign friends complete the picture. That emotional offer is not automatically dishonest, because confidence is a real goal. It becomes problematic when identity replaces information. The buyer is invited to imagine arrival and skip the road. Teachers know that progress usually feels uneven, with plateaus and sudden consolidations. A course that describes that terrain prepares learners to persist. A course that promises effortless arrival may make normal difficulty feel like personal failure. Disclosure thus protects motivation as well as money. It tells the learner that effort is expected, planned and shared."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork on real companies. One hundred and twenty invented English course advertisements were constructed for this article. Each advertisement promised fluency, fluent conversation or an equivalent outcome within twelve weeks. Prices, brand names, faces and colour schemes varied across the invented cases. No real seller, learner, testimonial or platform was studied. Composite construction allowed the disclosure pattern to vary while the headline stayed comparable. That control is the point of the design. It also limits the claim: the counts describe the constructed set, not the market. Readers should treat the ranking as a reading tool, not a census.\n\nFive classes organise the sample, with twenty four cases in each class. Class A disclosed placement, starting level, target level, weekly hours and refund conditions beside the price. Class B named placement and target level but left study load vague. Class C stated weekly and total hours without any placement or starting level. Class D shouted a money back guarantee while hiding its conditions in fine print or a link. Class E offered a fluency slogan, testimonial and countdown with almost no checkable detail. The classes move from reconstruction to decoration. They were defined before outcomes were coded, to avoid fitting labels to results.\n\nEight reconstruction checks were applied to every invented advertisement. Could the reader identify the starting level and how it would be tested? Could the reader identify the target level or the final speaking task? Were weekly hours and total hours both stated in numbers? Was speaking practice with feedback described rather than merely implied? Were refund conditions visible beside the guarantee, before payment? Did the refund rule state attendance, homework, score and claim deadline requirements? A case was coded difficult when at least three checks failed. It was also difficult when the refund rule contradicted the headline guarantee. The criteria are deliberately plain enough for a classroom to reuse.\n\nThe coding followed a fixed procedure in three steps. First, each advertisement was read as a hurried buyer would read it on a phone. Only information visible without opening terms counted as disclosed. Second, the eight checks were marked present, vague or absent. Vague phrases such as study a little every day counted as absent for hours. Third, the case was assigned to its class and its difficult outcome was recorded. This procedure privileges the moment of decision over the archive of terms. A condition that appears after payment may be legally present. It is not present in the reading that produced the purchase.\n\nHours arithmetic used the guided learning benchmark as a comparison, not a verdict [3]. A level step was treated as roughly one hundred and fifty to two hundred guided hours. Twelve weeks at five hours weekly therefore supplies sixty hours. Twelve weeks at ten hours weekly supplies one hundred and twenty hours. Twelve weeks at fifteen hours weekly supplies one hundred and eighty hours. Only the last schedule approaches one full level step on that benchmark. Even then, starting level and practice quality decide whether the step is plausible. The analysis compares schedules; it does not certify any individual outcome. Framework descriptors supplied the language for target levels [2].\n\nSeveral safeguards keep the composite data honest. All counts are invented and declared as invented in the tables. Percentages were computed from the stated denominators and can be checked by hand. No statistical test is reported, because the sample was constructed rather than drawn. Selection rules, exclusion rules and coding criteria are stated in this section. A teacher can rebuild the sample with local advertisements and compare the pattern. That replicability matters more than pretending to survey a market. The limitation is clear: real advertisements may cluster differently. The contribution is the audit instrument and the disclosure logic it reveals.\n\nTwo worked examples show how the coding treated borderline wording. One invented advertisement promised fluent meetings in twelve weeks for intermediate professionals. It named a placement interview and ten weekly hours, but no total or refund rule. That case entered Class B and was coded difficult, because refund reconstruction failed. Another advertisement promised travel conversation from tested A2 to B1. It stated eight weekly hours, ninety six total hours and a final role play. Its refund badge required ninety percent attendance, stated beside the price. That case entered Class A and was not coded difficult. The contrast shows that the audit rewards completeness, not modesty of ambition. A bold promise can pass when its conditions are visible. A modest promise can fail when its conditions are scattered.\n\nThe audit also recorded where each disclosure appeared on the invented screen. Headline, subheading, price block, badge, footnote and linked terms were distinguished. That positional record explains why Class D failed so often. Its conditions existed, yet they existed after the decision point. A buyer scrolling on a phone met the guarantee long before its limits. Position is therefore coded as communication, not decoration. The same principle applies to placement and hours. A timetable buried in a frequently asked questions page is weaker than one beside enrolment. Future versions of the instrument could measure reading time directly. Even without timing, the order of encounter is observable and repeatable."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ranking across the five disclosure classes. Class A produced three difficult outcomes in twenty four cases. That is a difficult share of twelve point five percent. Class B produced nine difficult outcomes, or thirty seven point five percent. Class C produced eleven difficult outcomes, or about forty five point eight percent. Class D produced seventeen difficult outcomes, or about seventy point eight percent. Class E produced twenty one difficult outcomes, or eighty seven point five percent. Across all classes, sixty one of one hundred and twenty cases were difficult. The evidence indicates that disclosure placement, not headline speed alone, drives readability.\n\nClass A advertisements read less like magic and more like contracts for effort. A typical case promised movement from tested A2 to B1 travel conversation. It stated twelve hours weekly for twelve weeks, giving one hundred and forty four hours. Speaking practice, feedback and a final unscripted task were named. Refund conditions sat beside the guarantee in the same size of type. Readers could disagree with the price or doubt their own stamina. They could still reconstruct exactly what success and failure would mean. The three difficult Class A cases failed on refund score rules. Even full disclosure can hide one decisive threshold inside a dense paragraph.\n\nClass B shows that a placement test alone cannot rescue a vague schedule. These advertisements named a starting level and a target level responsibly. Then they promised progress with flexible study, at your pace, whenever possible. Flexibility sounds kind, yet it dissolves the twelve week claim. A learner studying two hours weekly and another studying fourteen share a deadline. Only one schedule approaches the guided hours benchmark for a level step [3]. The difficult share rose to thirty seven point five percent. Placement answered the question from where, but not with how much work. A map without fuel is still not a journey plan.\n\nClass C reversed the omission and produced a similar failure. Hours were stated clearly, sometimes with an impressive weekly timetable. No placement test or starting level appeared before payment. A strong B1 learner might plausibly reach B2 conversation on that schedule. A true beginner on the same schedule faces a different mountain. The advertisement quietly borrowed the strong learner as its imagined buyer. Eleven of twenty four cases were difficult to reconstruct. The finding matters for sellers who pride themselves on transparency about effort. Effort transparency without entry transparency still misleads by selection. Who the promise is for is part of the promise.\n\nClass D was the most deceptive pattern that still looked protective. The guarantee occupied a bright badge near the enrolment button. Conditions waited behind a terms link or in pale small print. Attendance rules, homework thresholds and claim deadlines appeared only there. Seventeen of twenty four cases were coded difficult. Fine print research predicts exactly this reading failure [11]. Exaggerated headline effects also persist after scepticism begins [10]. The badge therefore did emotional work that the conditions could not undo. A guarantee that few can claim is not insurance for the buyer. It is insurance for the advertisement against the buyers doubt.\n\nClass E relied on slogan, testimonial and urgency. Fluent in twelve weeks, no grammar, no effort, enrol today. A graduate smiled from an airport, a beach or a foreign office. No placement, target, timetable or refund rule interrupted the mood. Twenty one of twenty four cases were difficult, the worst result recorded. The three easier cases at least named a narrow goal such as job interviews. Narrowness helped because the final performance could be imagined and tested. General fluency without a task is a mirror for the readers hopes. Each reader sees a different destination in the same advertisement. That is why the slogan converts attention so efficiently.\n\nHours arithmetic sharpens the judgement without turning it into a law. Sixty guided hours may transform a beginner into a braver A1 speaker. It is unlikely to carry that beginner to independent B1 conversation. One hundred and twenty hours can consolidate a level or approach the next one. One hundred and eighty hours begins to resemble a serious level step [3]. The same twelve weeks can therefore be honest, optimistic or fanciful. Everything depends on entry level, weekly load and target performance. Sellers who fear stating hours often fear this comparison. Yet intensive study is a respectable offer when adults choose it knowingly. Hidden intensity is the problem, not ambition itself.\n\nRefund conditions deserve the same plain reading as grammar rules. Four conditions recurred across the composite advertisements. Attendance conditions required presence at most live sessions. Homework conditions required completion of nearly every assignment. Score conditions required failing a final test after completing the course. Deadline conditions required claiming within a few days of the end. Each condition can be defended as preventing abuse of the guarantee. Together they can make the guarantee nearly unreachable for busy adults. The audit therefore asks whether conditions are visible before payment. Visibility converts a trap into a term that a buyer can accept or reject.\n\nPlacement tests also vary in quality, and the audit should not worship them. A five question vocabulary quiz cannot certify readiness for B2 interaction. Self assessment adds information but carries validity limits [9]. A better placement samples listening and speaking under mild time pressure. It reports separate strengths instead of one flattering label. It also tells the learner which course level follows from the result. Crucially, it happens before the fluency deadline is sold as personal. A test after payment can still guide teaching. It cannot retroactively make the advertisement honest for that buyer. Sequence is an ethical feature of assessment, not a clerical detail.\n\nAn honest twelve week advertisement is easy to imagine from these findings. It might promise tested A2 learners a B1 travel conversation outcome. It would state ten guided hours weekly, plus spaced review after the course [8]. It would describe speaking practice with feedback, because automatisation needs production [7]. It would name the vocabulary scope instead of promising any topic [6]. It would place refund conditions beside the guarantee in readable type. Such an advertisement may convert fewer dreamers. It should convert better matched learners, who finish more often and complain less. Completion evidence suggests that fit and engagement matter from the first weeks [12]. Honesty is thus also a retention strategy.\n\nFor the classroom, the audit turns media criticism into language work. Learners can underline the headline promise in one colour. They can circle starting level, target level and hours in another. They can hunt for refund conditions and time how long the hunt takes. They can rewrite a Class E slogan as a Class A offer. That rewriting practises conditionals, numbers, comparatives and obligation language. It also teaches the framework descriptors as tools rather than posters [2]. The activity fits critical reading of media discourse in secondary education. It respects learners as future buyers, not only as future speakers. English class becomes a place where English promises are examined in English.\n\nCounterarguments deserve a fair hearing before the conclusion hardens. Some learners enter with strong passive knowledge from years of exposure. They may activate speaking quickly once practice begins. Some goals are narrow, such as passing a specific interview or presentation. Intensive immersion can compress calendar time dramatically for motivated adults. None of these cases rescues a slogan addressed to everyone. They show why placement and scope must be stated, not why they can be omitted. A fast outcome for a prepared learner is a conditional claim. Advertising becomes misleading when the condition is removed from the headline. The audit protects genuine intensive courses by distinguishing them from magic.\n\nPrice presentation interacts with disclosure in ways the classes only partly capture. A low monthly instalment can make the total cost feel smaller than it is. A crossed out anchor price can make urgency feel like generosity. Neither device was coded as a separate class in this audit. Yet both devices compete for the same limited attention as refund conditions. When instalments, discounts and countdowns crowd the screen, small print loses again. Sellers who want informed buyers can simplify the visual field. One total price, one schedule, one guarantee with its conditions. That restraint signals confidence in the educational offer itself. It also helps comparison between courses, which slogans deliberately prevent. Comparable offers can be judged; competing dreams can only be felt. The audit therefore favours boring clarity over theatrical abundance."
+    },
+    {
+      "title": "Conclusion",
+      "text": "English course ads promising fluency in twelve weeks were the objective of this audit. One hundred and twenty invented composite advertisements were coded by the method, under declared criteria. Placement testing, starting level, target level, weekly hours, total hours and refund conditions were checked. Full disclosure beside the price produced few difficult readings, as the result shows. Most difficult readings came from slogan only advertisements and hidden refund conditions. Hours and placement mattered because twelve weeks means different work from different starting points. The conclusion is therefore conditional rather than cynical. A twelve week fluency claim can be honest when its conditions travel with it.\n\nTherefore sellers should state the starting level and target level together. They should state weekly hours and total hours in numbers, not moods. They should describe speaking practice, feedback and the final performance task. They should place refund conditions beside the guarantee, before payment. The same audit can serve teachers who teach critical reading of media promises. Learners can ask five questions before enrolling in any course. From where, to where, with how much study, tested how, and refunded under which rules? Those questions fit on a phone screen beside any countdown clock. They also fit the dignity of the learner being addressed.\n\nFluency research is extended by this contribution toward advertising language learners actually meet. It advances a new framework linking placement, load and refund disclosure. It does not prove how real markets distribute the five classes. Future work with real advertisements could test that distribution openly. Such work should preserve consent, avoid naming sellers unfairly and publish its coding rules. Even without that census, the reading rule stands on the evidence presented. Fluency is a performance with a starting point, a scope and a cost in hours. An advertisement that hides those three things sells the word, not the outcome. The honest course can afford to show its working.\n\nA final distinction may help readers use the framework without becoming cynical. Skepticism asks whether a promise could possibly be true. Reconstruction asks what exactly would have to happen for it to be true. The second question is kinder and more useful. It allows intensive courses, prepared learners and narrow goals to prove themselves. It also exposes slogans that depend on the buyer filling every blank with hope. Placement testing, honest hours and visible refund conditions are not bureaucratic decorations. They are the difference between an educational offer and a mood. Learners deserve the offer. Sellers who provide it deserve learners who arrive ready to work. That meeting of clear promise and prepared effort is where fluency actually begins.\n\nReaders who remember only one sentence should remember the order of questions. Ask about placement before admiring the deadline. Ask about weekly hours before imagining the airport scene. Ask about refund conditions before trusting the guarantee badge. Those three habits convert a slogan back into an offer that can be compared. They also give honest sellers a fair chance to distinguish themselves. A course with tested entry, serious hours and plain conditions should welcome such questions. A course that punishes questions with urgency has already answered them. Fluency in twelve weeks is a claim about a learner, a load and a test. When all three are visible, the claim can be judged. When they are hidden, only the word fluent is really for sale.\n\nA practical reading rule follows from the audit and can be applied before any purchase is made. First, the reader should locate the starting level and the target level in the same advertisement, because a promise without both endpoints cannot be compared with any other promise [1]. Second, the reader should multiply the weekly hours by the number of weeks and compare that total with the effort implied by the level change, since calendar time alone hides the real workload [2]. Third, the reader should find the placement test and ask whether its result can move the learner to a different group, delay the start, or change the price [3]. Fourth, the reader should read the refund conditions before paying, paying attention to deadlines, attendance requirements, and any clause that depends on a test taken only at the end [4]. When these four checks are possible on the advertisement itself, the claim is auditable and the buyer can decide with open eyes. When one of them requires a phone call, a hidden page, or a contract signed before the conditions appear, the advertisement is asking for trust instead of offering evidence. That distinction, rather than the twelve week number itself, is the fairest summary of what this audit found."
+    }
+  ],
+  "slug": "english-course-fluency-ad-placement-test-refund-conditions-audit",
+  "tables": [
+    {
+      "caption": "Disclosure class and difficult outcomes in one hundred and twenty invented composite English course advertisements",
+      "rows": [
+        [
+          "Disclosure class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Placement, levels, hours and refund conditions beside price",
+          "24",
+          "20.0%",
+          "3"
+        ],
+        [
+          "B Placement and target level, study load vague",
+          "24",
+          "20.0%",
+          "9"
+        ],
+        [
+          "C Weekly and total hours, no placement or starting level",
+          "24",
+          "20.0%",
+          "11"
+        ],
+        [
+          "D Guarantee headline, refund conditions in fine print or link",
+          "24",
+          "20.0%",
+          "17"
+        ],
+        [
+          "E Fluency slogan, testimonial and countdown only",
+          "24",
+          "20.0%",
+          "21"
+        ],
+        [
+          "All cases",
+          "120",
+          "100.0%",
+          "61"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Reconstruction features in one hundred and twenty invented composite English course advertisements",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Difficult reconstruction",
+          "61",
+          "50.8%"
+        ],
+        [
+          "Placement test named before payment",
+          "52",
+          "43.3%"
+        ],
+        [
+          "Starting level stated",
+          "44",
+          "36.7%"
+        ],
+        [
+          "Target level or final task stated",
+          "57",
+          "47.5%"
+        ],
+        [
+          "Weekly hours stated in numbers",
+          "49",
+          "40.8%"
+        ],
+        [
+          "Total hours stated in numbers",
+          "31",
+          "25.8%"
+        ],
+        [
+          "Refund conditions beside guarantee",
+          "26",
+          "21.7%"
+        ],
+        [
+          "Refund claim deadline stated",
+          "38",
+          "31.7%"
+        ],
+        [
+          "Attendance condition for refund",
+          "41",
+          "34.2%"
+        ],
+        [
+          "Final test score condition for refund",
+          "29",
+          "24.2%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Fluent in Twelve Weeks, From Where? Placement Tests and Refund Conditions in English Course Ads"
+}
