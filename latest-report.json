@@ -1,44 +1,28 @@
 {
-  "approved": [
-    {
-      "slug": "by-this-time-next-year-in-future-perfect-plans-at-a-retirement-seminar",
-      "title": "By this time next year in future perfect plans at a retirement seminar",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T01:12:00Z",
-      "published_long": "24 December 2026, 01:12 UTC (GMT)",
-      "abstract": "The objective of this review is to examine by this time next year in future perfect plans at a retirement seminar, where completion before a point and life planning compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a retirement seminar in a community centre, coded against simple future plans without a deadline and weighed against published criticism. Attention falls on the adviser sketching plans on a flip chart, on flip chart and mortgage letter, and on the contrast between completion before a point and life planning under pressure. The result is a finding of uneven pressure, with completion before a point holding in 9 of 18 variants and simple future plans without a deadline recovering in the remainder. Evidence from the coded scenes shows timing, audience and orchard sapling deciding whether life planning strengthens or dissolves. The conclusion is that future perfect plans should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing completion before a point, life planning and simple future plans without a deadline in ordinary settings.",
-      "keywords": [
-        "completion before a point",
-        "life planning",
-        "flip chart",
-        "English grammar"
-      ],
-      "code": "GhpgXkYEXts5",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "press-release-writing-companies-in-product-launch-media-kits.json",
+      "file": "cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock.json",
       "reasons": [
-        "abstract too similar to published 'newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly' (abstract similarity 0.59, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "repeated series theme: title starts with 'press release' like 2 already published in this discipline ['press-release-quotes-and-the-voice-of-a-mayor-during-a-river-emergency', 'press-release-writers-english-news-hooks-quotations-embargo-times-journalists']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+        "page/JSON missing reference [5]: expected 'Chierchia, G. (2013). Even\\n                    <i>Negative Polarity Items and</i'",
+        "page/JSON missing reference [9]: expected 'Toosarvandani, M. (2015). Letting negative polarity alone for \"let alone\". Seman'"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: press-release-writing-companies-in-product-launch-media-kits | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly' (abstract similarity 0.59, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. repeated series theme: title starts with 'press release' like 2 already published in this discipline ['press-release-quotes-and-the-voice-of-a-mayor-during-a-river-emergency', 'press-release-writers-english-news-hooks-quotations-embargo-times-journalists']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [5]: expected 'Chierchia, G. (2013). Even\\n                    <i>Negative Polarity Items and</i'\n2. page/JSON missing reference [9]: expected 'Toosarvandani, M. (2015). Letting negative polarity alone for \"let alone\". Seman'\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "product-description-writing-online-in-e-commerce-catalogue-listings.json",
+      "reasons": [
+        "abstract too similar to published 'theatre-programme-notes-director-vision-and-audience-preparation-material' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: product-description-writing-online-in-e-commerce-catalogue-listings | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'theatre-programme-notes-director-vision-and-audience-preparation-material' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96130,
+  "batch_inbox_bytes": 92138,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-GhpgXkYEXts5"
-  ]
+  "code_check": []
 }
