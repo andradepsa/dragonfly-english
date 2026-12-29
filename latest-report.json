@@ -1,43 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "reading-circles-literature-discussion-roles-in-advanced-english-classes",
-      "title": "Reading Circles Literature Discussion Roles in Advanced English Classes",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine reading circles literature discussion roles in advanced english classes and to explain how reading Circles Literature Discussion Roles in Advanced English Classes affects greater listener comfort for exam candidates. The method is a meta-analytic summary drawing on learner diaries, classroom observation and established work on task design, learner participation and feedback routines. Key terms including scaffolding support and classroom interaction are treated as connected choices rather than isolated forms. The results show that comprehensible input links exposure to durable control, especially in research writing groups. Evidence also indicates that assessment and materials shape what learners notice about task design. A further finding is that context, audience and identity alter the value of apparently similar forms. The article contributes a novel framework joining linguistic description, learning mechanisms and classroom practice. Therefore, teachers and assessors should design tasks in which learner participation is noticed, practised and reviewed. The conclusion argues that reading Circles Literature Discussion Roles in Advanced English Classes expands the choices available to speakers and writers of English. Implications are drawn for curriculum design, materials development and fair assessment in research writing groups, in related professional settings and beyond the immediate classroom context.",
-      "keywords": [
-        "task design",
-        "learner participation",
-        "feedback routines",
-        "scaffolding support",
-        "classroom interaction"
-      ],
-      "code": "LaRf219yExc9"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "sunscreen-skin-checks-english-shade-reapplication-mole-changes.json",
+      "file": "running-dictation-teamwork-and-memory-in-mixed-ability-english-classes.json",
       "reasons": [
-        "abstract too similar to published 'asthma-inhaler-technique-english-spacers-triggers-action-plans' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "abstract too similar to published 'cv-writing-workshops-and-achievement-evidence-in-careers-education' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sunscreen-skin-checks-english-shade-reapplication-mole-changes | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'asthma-inhaler-technique-english-spacers-triggers-action-plans' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: running-dictation-teamwork-and-memory-in-mixed-ability-english-classes | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'cv-writing-workshops-and-achievement-evidence-in-careers-education' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96018,
+  "batch_inbox_bytes": 45824,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-LaRf219yExc9"
-  ]
+  "code_check": []
 }
