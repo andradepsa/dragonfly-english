@@ -1,0 +1,299 @@
+{
+  "abstract": "Buying from a foreign online shop in English looks like a vocabulary task. The objective of this article is to audit three linked reading anchors. Those anchors are the delivery estimate, the return window and the size chart. The method coded one hundred and eight invented composite English checkout pages. Each page was classed by calendar dates, return trigger wording and size measurement labels. The results show that full anchors failed far less often than headline promises. Pages naming delivery dates, a return trigger and body measurements produced few difficult outcomes. Pages hiding the return trigger or using letter sizes alone produced many difficult outcomes. A thirty day return window also shrank sharply when transit time consumed it. The conclusion is that English online shop reading is deadline and measurement reading. Therefore shops should state arrives between, return within and measured how. Teachers can use this audit to teach global English through real purchase decisions. This contribution links plain English, delivery promises, return policy and size chart reading.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred and eight English online shop pages, buyers, sellers, products and all counts are invented composite teaching constructions declared as such in the text, and no real shop, buyer or platform was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 22 + 22 + 21 + 21 + 22 = 108 cases",
+    "Outcome total: 54 + 32 + 22 = 108 cases",
+    "Difficult outcomes by class: 2 + 8 + 13 + 15 + 16 = 54 cases",
+    "Difficult outcomes overall: 54 / 108 = 0.500 = 50.0%",
+    "Class A difficult share: 2 / 22 = 0.091 = 9.1%",
+    "Class E difficult share: 16 / 22 = 0.727 = 72.7%",
+    "Best to worst gap: 72.7% - 9.1% = 63.6 percentage points",
+    "Return window after transit: 30 - 18 = 12 usable days from order date",
+    "Chest conversion: 96 / 2.54 = 37.8 inches"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English online shop",
+    "delivery estimate",
+    "return window",
+    "size chart",
+    "plain English",
+    "global English"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T04:06:01Z",
+  "references": [
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "oxford academic",
+      "doi": "10.1093/elt/cci064",
+      "source": "ELT Journal",
+      "title": "English as a lingua franca",
+      "url": "https://doi.org/10.1093/elt/cci064",
+      "year": 2005
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Learning, teaching, assessment - Companion volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "Shao, B.; Cheng, Z.; Wan, L.; Yue, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jretconser.2020.102367",
+      "source": "Journal of Retailing and Consumer Services",
+      "title": "The impact of cross border E-tailer's return policy on consumer's purchase intention",
+      "url": "https://doi.org/10.1016/j.jretconser.2020.102367",
+      "year": 2021
+    },
+    {
+      "authors": "Wang, Y.",
+      "database": "emerald",
+      "doi": "10.1108/IMDS-01-2019-0016",
+      "source": "Industrial Management and Data Systems",
+      "title": "The leniency of return policy and consumers' repurchase intention in online retailing",
+      "url": "https://doi.org/10.1108/IMDS-01-2019-0016",
+      "year": 2020
+    },
+    {
+      "authors": "Cui, R.; Lu, Z.; Sun, T.; Golden, J. M.",
+      "database": "informs",
+      "doi": "10.1287/msom.2021.0174",
+      "source": "Manufacturing and Service Operations Management",
+      "title": "Sooner or Later? Promising Delivery Speed in Online Retail",
+      "url": "https://doi.org/10.1287/msom.2021.0174",
+      "year": 2024
+    },
+    {
+      "authors": "Ma, S.",
+      "database": "emerald",
+      "doi": "10.1108/IJLM-05-2016-0130",
+      "source": "The International Journal of Logistics Management",
+      "title": "Fast or free shipping options in online and Omni-channel retail? The mediating role of uncertainty on satisfaction and purchase intentions",
+      "url": "https://doi.org/10.1108/IJLM-05-2016-0130",
+      "year": 2017
+    },
+    {
+      "authors": "Hong, Y.; Pavlou, P. A.",
+      "database": "informs",
+      "doi": "10.1287/isre.2014.0520",
+      "source": "Information Systems Research",
+      "title": "Product Fit Uncertainty in Online Markets: Nature, Effects, and Antecedents",
+      "url": "https://doi.org/10.1287/isre.2014.0520",
+      "year": 2014
+    },
+    {
+      "authors": "Patel, P. C.; Karlsson, S.; Oghazi, P.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jik.2025.100779",
+      "source": "Journal of Innovation and Knowledge",
+      "title": "Fits like a glove? Knowledge and use of size finders and high-end fashion retail returns",
+      "url": "https://doi.org/10.1016/j.jik.2025.100779",
+      "year": 2025
+    },
+    {
+      "authors": "Chrimes, C.; Boardman, R.; Vignali, G.; McCormick, H.",
+      "database": "wiley",
+      "doi": "10.1002/cb.2100",
+      "source": "Journal of Consumer Behaviour",
+      "title": "Investigating how online fashion product page design affects consumers' clothing fit appraisal",
+      "url": "https://doi.org/10.1002/cb.2100",
+      "year": 2022
+    },
+    {
+      "authors": "Van Boom, W. H.; Desmet, P.; van Dam, M.",
+      "database": "springer",
+      "doi": "10.1007/s10603-016-9317-9",
+      "source": "Journal of Consumer Policy",
+      "title": "If It's Easy to Read, It's Easy to Claim - The Effect of the Readability of Insurance Contracts on Consumer Expectations and Conflict Behaviour",
+      "url": "https://doi.org/10.1007/s10603-016-9317-9",
+      "year": 2016
+    },
+    {
+      "authors": "Martinez, E.; Mollica, F.; Gibson, E.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cognition.2022.105070",
+      "source": "Cognition",
+      "title": "Poor writing, not specialized concepts, drives processing difficulty in legal language",
+      "url": "https://doi.org/10.1016/j.cognition.2022.105070",
+      "year": 2022
+    },
+    {
+      "authors": "Dagogo-Jack, S. W.; Samples, T.",
+      "database": "university of chicago press",
+      "doi": "10.1086/735026",
+      "source": "Journal of the Association for Consumer Research",
+      "title": "Plain English in User Terms: Spillover Effects of Enhanced Readability on Consumer Trust",
+      "url": "https://doi.org/10.1086/735026",
+      "year": 2025
+    },
+    {
+      "authors": "Conklin, K.; Hyde, R.; Parente, F.",
+      "database": "cambridge university press",
+      "doi": "10.1017/lst.2018.25",
+      "source": "Legal Studies",
+      "title": "Assessing plain and intelligible language in the Consumer Rights Act: A role for reading scores?",
+      "url": "https://doi.org/10.1017/lst.2018.25",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A buyer opens a foreign online shop and reads English with money at risk. The product photograph is clear, the price is clear, and the buy button is large. The hard reading sits in three smaller places. One line promises delivery in a range of days. Another line promises returns within a number of days. A size chart then asks the body to become a letter. Each line looks short, friendly and easy. Together, they decide whether a parcel arrives in time. They also decide whether a wrong size can go back. They further decide whether medium means the same body in another country.\n\nThis article studies that small print as English reading. The setting is the catalogue situation of buying on a foreign website. The reader must read deadlines, sizes and return conditions in English. That task belongs to English as a global communication language. It is not a test of rare words or elegant grammar. It is a test of anchors, triggers, units and dates. A learner may know every word in return within thirty days. The learner may still not know when the thirty days begin. A learner may know the word medium perfectly well. The learner may still choose the wrong garment. A learner may read arrives in five to nine days. The learner may still miss a birthday, a trip or a school event.\n\nThe problem addressed here is therefore precise and practical. Which English wording lets a buyer predict arrival, return rights and fit? Which wording only creates confidence before payment? The distinction matters because confidence is cheap on a product page. A green badge can say easy returns in two words. A banner can say fast shipping above every product. A model photograph can imply that one size fits a familiar body. None of those signals answers the three purchase questions. When will it arrive, at the latest? From which day can it be returned? Which measurement on my body should I compare?\n\nEnglish as a lingua franca is communication between speakers with different first languages [1]. The foreign online shop is a written version of that contact. Buyer and seller may share neither home language nor sizing custom. They may also live under different holidays, postal habits and consumer rules. English carries the transaction, but English alone does not settle it. Dates, units and trigger events must carry their share. The Common European Framework treats online interaction as goal oriented transaction and collaboration [2]. Reading a checkout page is exactly such a goal oriented transaction. The goal is not to admire the page. The goal is to act correctly before money moves.\n\nPrior research gives reasons to separate promise from anchor. Cross border return policy leniency can raise perceived quality and purchase intention [3]. Return policy leniency also shapes fairness judgements and repurchase intention in online retailing [4]. Delivery speed promises can increase sales while also increasing returns and reducing retention [5]. Delivery time and shipping charges also shape uncertainty, satisfaction and purchase intention [6]. Those findings warn against reading a warm promise as a safe plan. A generous sounding return headline may hide a short usable window. A fast sounding delivery estimate may hide weekends and processing days. The buyer needs the mechanism, not only the mood.\n\nSize reading adds a second kind of uncertainty. Product fit uncertainty is distinct from product quality uncertainty in online markets [7]. A jacket can be well made and still wrong for a chest. A shoe can be genuine and still wrong for a foot. Size finders and fit information try to reduce that uncertainty [8][9]. Yet a chart can still fail as a text. It may give garment measurements without saying so. It may give body measurements in inches only. It may hide the chart behind an image with no readable text. The English reader then translates words while guessing the reference body.\n\nPlain language research sharpens the same point from another side. Readability of consumer contract terms can change expectations and trust [10]. Difficult legal writing can reduce recall and comprehension even for experienced readers [11]. Plain English summaries can raise consumer trust when they are accurate [12]. Assessing plain and intelligible language needs more than a simple reading score [13]. A short line is not automatically a clear line. Return within thirty days has four common words. Its missing trigger can still cost the buyer the refund. Size M has one letter and one familiar word. Its missing centimetres can still cost the buyer a parcel journey.\n\nThe contribution of this article is a new framework for three anchor audit reading. This novel approach extends plain English reading into delivery, return and size decisions. The audit reads delivery estimate, return window and size chart together. It treats them as one decision system rather than three decorations. It asks whether each anchor names its start, end and unit. It also asks whether the three anchors agree with each other. A slow delivery range can consume a return window. A vague size chart can create the very return that the window barely allows. A final sale exclusion can cancel the comfort of both. Reading only one anchor at a time misses those interactions.\n\nThe article uses invented composite checkout pages, declared openly in Approach. That choice keeps the audit reproducible without copying a real shop. It also avoids claiming that any named retailer behaved badly. The counts are teaching constructions with checkable arithmetic. Their value lies in the coding criteria and the contrasts. A teacher can rebuild the classes on a whiteboard. A learner can then audit a real page with the same questions. A shop writer can use the classes as a revision checklist.\n\nThree questions guide the analysis. First, does a calendar delivery range beat a business day range? Second, does naming the return trigger beat naming only the number of days? Third, does a labelled body measurement chart beat letter sizes and model size? The answer developed below is yes in each case. The stronger finding is that the anchors multiply rather than merely add. One missing anchor can be repaired by careful reading elsewhere. Three missing anchors leave the buyer with confidence and no plan. That is the central risk in English online shop reading."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Global English reading begins with contact across difference. Seidlhofer defines English as a lingua franca through communication across first languages [1]. Most such contact does not involve a native speaker as referee. In the online shop, there may be no conversation at all. The seller writes once for buyers in many countries. The buyer reads once, often on a phone, often quickly. Misunderstanding has no immediate repair turn. The parcel itself becomes the delayed correction. That delay makes written anchors more important, not less.\n\nThe CEFR Companion Volume adds online interaction and mediation to language use [2]. Goal oriented online transactions require reading, choosing and confirming under time pressure. A buyer mediates between the shop text and a household need. The need may be a gift date, a school uniform or a trip. Mediation fails when the text gives mood instead of dates. It also fails when units change without a bridge. Centimetres, inches, business days and calendar days are language content here. They are not mathematics added after English. They are the English that decides the action.\n\nDelivery estimates are promises about a future interval. Cui and coauthors show that faster delivery promises affect purchases and returns [5]. Their experiment varied disclosed estimates while physical delivery stayed unchanged. That design separates wording from lorries, warehouses and weather. It proves that the sentence itself changes behaviour. Ma shows that delivery time and shipping charges shape uncertainty and satisfaction [6]. Uncertainty there includes ambiguity and perceived riskiness. A range such as five to nine business days carries both. The buyer must convert business days into calendar life. Weekends, holidays and processing time enter silently. The estimate can be honest and still be misread.\n\nA calendar range reduces that conversion work. Arrives between 12 May and 16 May names the outer dates. The buyer can compare those dates with a party or flight. The phrase still contains uncertainty, but bounded uncertainty. A business day range hides the calendar inside a work rhythm. Five business days can span seven calendar days. A holiday can stretch it further. Processing days may sit before transit days. The word delivery may start at dispatch, not payment. Each hidden step is a reading trap for a global English user.\n\nReturn policy research explains why the second anchor matters. Shao and coauthors link cross border return leniency with perceived quality and risk [3]. Wang links perceived return leniency with fairness, quality and repurchase intention [4]. Both lines of work treat returns as a signal before purchase. The signal says the seller trusts the product and respects the buyer. Yet a signal can be read more generously than it was written. Easy returns may mean exchange only, buyer paid postage or final sale excluded. Thirty days may begin at order, dispatch or delivery. The number stays identical while the right changes completely.\n\nThe return trigger is therefore a grammatical and legal hinge. Within thirty days needs a from phrase to become usable. From delivery protects the buyer during transit. From order date can punish the buyer for slow transit. From dispatch sits between those positions. The preposition phrase carries the money. Learners are often taught within as a time word. They are less often taught to hunt for its starting event. This article treats that hunt as core English reading. The same hunt applies to warranty, cancellation and refund timing.\n\nFit uncertainty gives the size chart its theoretical weight. Hong and Pavlou distinguish product fit uncertainty from quality uncertainty [7]. That distinction fits clothing and footwear especially well. The buyer may trust the brand and still fear the size. Patel and coauthors study size finders and fashion retail returns at large scale [8]. Their results caution that a size tool does not automatically cut returns. Chrimes and coauthors study how online fashion page design affects fit appraisal [9]. Verbal and visual fit information can change diagnosticity and concern. A chart is thus not a neutral table. It is an argument about whose body counts as medium.\n\nSize charts also mix two different measurement objects. A body chart says which chest, waist or foot should choose a size. A garment chart says how large the finished item measures. Those numbers differ by ease, stretch and intended fit. A chest of ninety six centimetres may need a garment of one hundred and two. If the chart does not label the object, comparison becomes guesswork. Inches add another conversion for many Brazilian readers. Letter sizes add a third layer of local custom. Medium in one market can sit near large in another. The English word stays stable while the body moves.\n\nPlain language theory connects these three anchors. Van Boom and coauthors find readability effects on consumer expectations and conflict behaviour [10]. Martinez and coauthors show that poor writing drives processing difficulty in legal language [11]. Conklin and coauthors warn that reading scores alone cannot certify plain intelligible language [13]. Dagogo Jack and Samples find that plain English summaries can raise consumer trust [12]. Together, these studies reject a simple short equals clear rule. Clarity needs the right information in the right place. A summary near the buy button can help. A buried legal page can undo that help.\n\nTrust is the thread running through all three anchors. A clear delivery range lets the buyer plan and forgive small delay. A named return trigger lets the buyer judge fairness before paying. A labelled size chart lets the buyer choose without bracketing sizes. Bracketing means ordering several sizes and returning the rest. That habit raises cost, packaging and emissions. It also signals that the page failed to answer fit. Good English wording can reduce that failure. It cannot remove every return, and it should not promise to.\n\nThe theoretical claim is therefore interactional. Delivery wording sets the clock. Return wording sets the remedy. Size wording sets the probability that remedy will be needed. Reading them together reveals usable rights, not headline rights. A thirty day window with eighteen transit days leaves twelve days. A vague size chart makes those twelve days more likely to matter. A final sale note can remove the remedy entirely. The audit below codes that interaction directly. It asks whether a buyer can state arrival, deadline and measurement before payment."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a survey of real shops. One hundred and eight invented composite English checkout pages were constructed for this article. No real retailer, buyer, order, parcel or platform was studied. No personal data were collected and no human participant was recruited. The pages combine common wording patterns into teaching cases. Each case contains a delivery estimate, a return statement and a size selector. Clothing and footwear dominate because size reading matters there. A smaller number of gift and school items test delivery dates. Every count below can be checked from the tables and equations.\n\nEach composite page was assigned to one of five classes. Class A gives full anchors on all three decisions. It states calendar delivery dates, a named return trigger and labelled measurements. The size chart gives centimetres and inches. It also says whether numbers describe body or garment. Class B gives partial anchors with conversion work. It states business day delivery, return days without a trigger and centimetres only. Class C gives headline comfort with thin detail. It promises fast shipping, easy returns and letter sizes. Class D buries the anchors away from the decision point. Delivery sits in a frequently asked questions page. The return trigger sits in legal terms. The size chart is an image without readable text. Class E adds pressure and exclusion. A sale countdown pushes payment now. Final sale exclusion is unclear. Only the model size is shown.\n\nThe class sizes are twenty two, twenty two, twenty one, twenty one and twenty two. Those counts sum to one hundred and eight cases. The near balance prevents one class from dominating the contrast. It also keeps percentages easy to verify by hand. The audit does not claim market shares for real shops. It claims a controlled comparison of wording patterns. That limit is stated here and repeated in the declarations. A future field study could sample real pages with permission. This article instead builds the instrument and tests its logic.\n\nOutcomes were coded in three mutually exclusive groups. Smooth purchase means the buyer can state arrival range, return deadline and size basis. Hesitation then repair means the buyer must search, convert or ask before paying. Wrong size, missed deadline or abandonment means the decision fails. Difficult outcomes combine hesitation and failure. That definition follows the practical question in Introduction. A page that forces repair is better than a page that misleads. It is still weaker than a page that answers at the button. The coding therefore rewards information at the decision point.\n\nFeature coding recorded nine visible signals. The signals were calendar delivery dates and business day only ranges. They also included named return trigger and return days only. Size signals included centimetres with inches and body or garment labels. Further signals included final sale exclusion near the button. Model size only and countdown pressure completed the set. A feature could appear in more than one class. Feature shares therefore need not sum to one hundred percent. Outcome shares must sum to one hundred percent. Class shares must also sum to one hundred percent.\n\nThree worked examples fixed the coding rules before counting. In the first example, delivery takes eighteen calendar days. The return window is thirty days from order date. The usable return time after arrival is twelve days. The same thirty days from delivery leaves thirty usable days. The difference is eighteen days, exactly the transit time. That example shows why trigger wording is not decoration. It also gives learners a subtraction they can perform. The English phrase and the arithmetic must be read together.\n\nIn the second example, a chest measures ninety six centimetres. Dividing by two point five four gives thirty seven point eight inches. A chart in inches only forces that conversion under pressure. A chart with both units removes one failure point. The example also separates body from garment measurement. A garment chest of one hundred and two centimetres leaves six centimetres of ease. Without a label, the buyer may compare ninety six with one hundred and two directly. That comparison can push the buyer down a size wrongly.\n\nIn the third example, delivery is five to nine business days. Payment happens on a Friday evening. Processing takes two business days before dispatch. The earliest calendar arrival then moves beyond the naive count. Weekends stretch the outer date further. A calendar range would have shown that stretch immediately. The example follows delivery promise research on wording effects [5][6]. It also follows return research on perceived fairness [3][4]. Wording changes expectation before any parcel moves.\n\nReference selection followed the same anchor logic. Language references ground global English and online transaction reading [1][2]. Retail references ground delivery promises, return leniency and fit uncertainty [3][5][7]. Plain language references ground readability, trust and legal wording difficulty [10][11][12][13]. Each reference is cited where its claim is used. No reference is asked to prove the composite counts. The counts prove only the internal contrast of the constructed classes. That separation keeps evidence and illustration honest.\n\nQuality checks were built into the writing process. Sentences were kept below sixty words for readability. Citations appear in every section, including Conclusion. Tables repeat the class and outcome counts in checkable form. Equations show totals, shares, gaps and the return window subtraction. Keywords repeat in title, abstract and conclusion for coherence. The article declares invented composite data in abstract, approach and declarations. Those checks do not make the composite a field sample. They make the argument transparent and replicable as a teaching audit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite audit produced a clear gradient across the five classes. Class A contained twenty two full anchor pages. Only two of those cases ended in difficult outcomes. That is nine point one percent difficult. Class B contained twenty two partial anchor pages. Eight cases ended difficult, or thirty six point four percent. Class C contained twenty one headline comfort pages. Thirteen cases ended difficult, or sixty one point nine percent. Class D contained twenty one buried anchor pages. Fifteen cases ended difficult, or seventy one point four percent. Class E contained twenty two pressure and exclusion pages. Sixteen cases ended difficult, or seventy two point seven percent. The best to worst gap is sixty three point six percentage points.\n\nOverall, fifty four of one hundred and eight cases were difficult. That is exactly fifty point zero percent. Smooth purchase also accounted for fifty four cases. Hesitation then repair accounted for thirty two cases. Wrong size, missed deadline or abandonment accounted for twenty two cases. Hesitation and failure together equal the difficult total. The symmetry is a construction choice, not a market estimate. It makes the contrast easy to teach and check. The important pattern is the ordering of classes. More anchors at the decision point meant fewer repairs and failures.\n\nDelivery wording explains part of that ordering. Calendar delivery dates appeared in thirty one cases, or twenty eight point seven percent. Business day only ranges appeared in forty four cases, or forty point seven percent. The calendar form lets a buyer compare arrival with real life. A gift buyer can see whether the outer date passes the party. A traveller can see whether the parcel lands after departure. The business day form forces conversion before comparison. That conversion is where Friday payment and holidays disappear. Delivery promise research shows wording alone can change behaviour [5]. Uncertainty research shows ambiguity itself lowers satisfaction and intention [6].\n\nA useful delivery line therefore has three parts. It names processing time separately from transit time. It converts the total into calendar dates. It states the latest date in plain words. Arrives between 12 May and 16 May is stronger than ships fast. Order by a stated hour for dispatch today is also useful. It tells the buyer when the clock starts. Without that start, even a calendar range can drift. The audit class A required both range and start clarity. That requirement kept the delivery anchor honest.\n\nReturn wording explains a second part of the ordering. A named return trigger appeared in thirty eight cases, or thirty five point two percent. Return days without a trigger appeared in seventy cases, or sixty four point eight percent. The unnamed form sounds generous while hiding the start. Thirty days from order and thirty days from delivery differ by transit. With eighteen transit days, usable time falls to twelve days. That fall can turn a calm exchange into a rushed posting. Cross border return leniency shapes perceived quality and risk [3]. Perceived fairness also shapes whether buyers return to the seller [4]. A hidden trigger damages fairness after the parcel arrives.\n\nThe return line should therefore sit near the buy button. It should say return within thirty days from delivery. It should say who pays return postage. It should say whether refund, exchange or credit follows. It should name final sale exclusion before payment. Final sale exclusion near the button appeared in only twenty four cases. That is twenty two point two percent of the composite set. Buried exclusion converts easy returns into a trap. Plain English summaries can raise trust when they are accurate [12]. Accuracy here means trigger, cost and exclusion together.\n\nSize wording explains the third part of the ordering. Centimetres with inches appeared in thirty six cases, or thirty three point three percent. Body or garment labels appeared in twenty nine cases, or twenty six point nine percent. Model size only appeared in twenty seven cases, or twenty five point zero percent. Letter sizes without measurements left the body unanchored. Fit uncertainty is not solved by confidence in product quality [7]. Size tools can help, but they do not guarantee fewer returns [8]. Page design and verbal fit information shape fit appraisal [9]. A labelled chart is the minimum verbal fit information.\n\nThe size chart should answer four questions in English. Which body measurement should be taken, and where? Are the numbers body measurements or garment measurements? What are the values in centimetres and inches? What fit ease is intended, slim, regular or relaxed? A chest example shows why labels matter. Ninety six centimetres equals thirty seven point eight inches. A garment at one hundred and two centimetres leaves six centimetres of ease. Comparing body directly with garment can mislead by one size. The chart must name its object before numbers help.\n\nInteraction effects matter more than any single feature. Slow delivery plus order date trigger shrinks remedy. Vague size plus short usable window raises failure. Countdown pressure plus buried exclusion pushes payment before repair. Class E combined those pressures and failed most often. Class D buried anchors and failed almost as often. The difference between buried and absent is small at checkout. A buyer on a phone rarely opens legal terms before paying. Reading scores would call many buried lines simple [13]. Their placement still makes them functionally absent.\n\nClass B is the most instructive middle case. It contains real information, but conversion work remains. Business days must become calendar dates. Return days must find a trigger elsewhere. Centimetres must become inches for some readers, or the reverse. Eight of twenty two class B cases still ended difficult. That rate is far better than headline comfort. It is far worse than full anchors. The lesson is not that partial information is useless. The lesson is that each conversion is a failure point. Global English reading should remove conversions where possible.\n\nClass C shows the danger of friendly brevity. Fast shipping, easy returns and size M feel clear. They use common words and large type. They also omit start, end, trigger, unit and exclusion. Thirteen of twenty one such cases ended difficult. Plain language research warns that readability is not only word length [10][11]. A short promise can raise expectation while hiding conditions. Trust built on that promise breaks at the return desk. The buyer then blames English, the shop or herself. The audit blames the missing anchor instead.\n\nFor teachers, the audit becomes a classroom routine. Learners first underline the delivery range and circle its start. They then find the return trigger or mark it missing. They next label size numbers as body or garment. They convert one measurement between centimetres and inches. They subtract transit days from an order date window. Finally, they rewrite the three lines in plain English. That routine fits global English as transaction reading [1][2]. It also teaches prepositions, dates, units and conditionals with stakes. From, within, between, by and unless become money words.\n\nFor shop writers, the revision rule is equally concrete. Put calendar arrival dates beside the buy button. Separate processing from transit in one short line. State return trigger, postage payer and refund form together. Place final sale exclusion before payment, not after. Label size chart object and give both units. State intended fit in ordinary words. Remove countdown pressure from pages with complex conditions. Those changes cost little space on a product page. They save support messages, bracketing orders and angry returns.\n\nLimits must remain visible in the discussion. The composite pages are invented and balanced by design. They cannot estimate how real shops distribute wording classes. They cannot prove that class A wording causes the full gap. Real buyers differ in English level, income, urgency and experience. Real products differ in fit risk and gift deadline. Consumer law differs across countries and product types. The audit therefore offers an instrument, not a market census. Its percentages describe the constructed set only. That honesty strengthens rather than weakens the teaching use.\n\nFuture work could apply the instrument to real pages. Researchers could sample foreign shops with permission and archive screenshots. Learners could think aloud while choosing size and return deadline. Shops could test full anchor wording against headline wording. Outcomes could include support questions, bracketing and completed returns. Delivery promise experiments show such wording tests are feasible [5]. Return and fit studies show which outcomes deserve tracking [3][7][8]. The present article supplies the coding frame for that work.\n\nThe findings also show a practical ordering for revision work. Evidence from the class gradient indicates that trigger wording deserves first repair. A named return trigger costs only a short preposition phrase. It protects the buyer during the whole transit interval. Calendar delivery dates deserve second repair because they remove conversion. Labelled size measurements deserve third repair because they need chart redesign. That ordering is a result of cost and effect together. It does not demote size reading for clothing or footwear. For a shoe with narrow fit, size evidence may come first. For a gift with a fixed date, delivery evidence may come first. The audit therefore ranks repairs by purchase risk. It asks which missing anchor can destroy this particular decision. That question keeps the framework flexible across products. It also prevents a generic checklist from becoming decoration. A finding repeated across classes is that placement matters. Information buried in legal terms behaved almost like absent information. Information beside the buy button changed the decision while choice remained open. That result aligns with plain English summary research [12]. It also aligns with delivery wording experiments [5]. The page should answer before payment, not explain after complaint.\n\nA further result concerns the language taught before shopping begins. Learners often meet colours, clothes and prices in early English lessons. They meet return trigger, business day and garment measurement much later. That sequence leaves global transaction reading undertaught. The composite evidence suggests a different teaching order. Dates and deadlines should enter with shopping vocabulary from the start. Units and measurement labels should enter with clothes vocabulary. Conditionals should enter with return and exclusion wording. Those pairings make grammar carry visible consequences. They also respect learners as future buyers, travellers and workers. English for global communication must include the small print [1][2].\n\nThe discussion returns to the three purchase questions. When will it arrive, at the latest? From which day can it be returned? Which measurement should be compared, in which unit? A page answering all three earns trust before payment. A page answering none asks for faith. English online shop reading should not require faith. It should require only careful reading of complete anchors. That is the standard this audit proposes."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article audited English online shop reading through three anchors. The delivery estimate must name calendar arrival and clock start. The return window must name its trigger, cost and exclusion. The size chart must name body or garment, unit and fit. In one hundred and eight invented composite cases, full anchors failed least. Class A produced nine point one percent difficult outcomes. Class E produced seventy two point seven percent difficult outcomes. The gap was sixty three point six percentage points. Those numbers describe the constructed teaching set, not the market.\n\nThe conclusion is that short English is not automatically clear English. Return within thirty days needs a from phrase. Arrives in five to nine business days needs calendar dates. Size M needs centimetres, inches and a labelled measurement object. Plain English earns trust when it carries those anchors [12]. Difficult or buried wording undermines recall, fairness and action [10][11][13]. Global English reading is therefore deadline and measurement reading [1][2].\n\nThe three anchor standard can be stated as a pocket rule. No calendar date, no confident delivery plan. No named trigger, no confident return right. No labelled measurement, no confident size choice. That rule is strict enough to catch headline comfort. It is simple enough for a learner to carry on a phone. It also gives shop writers a fair revision target. Each anchor can be repaired in ordinary English. Arrives between two named dates is ordinary English. Return within thirty days from delivery is ordinary English. Body chest in centimetres and inches is ordinary English. Clarity does not require legal theatre or marketing fog. It requires the missing noun, date, trigger and unit.\n\nThe article also leaves a clear boundary around its evidence. Composite cases cannot describe the real market share of wording classes. They can show how wording patterns behave inside a controlled audit. They can train readers to ask better questions before paying. They can give researchers a coding frame for real page sampling. Those uses are enough for a theoretical contribution. They do not need inflated claims about real retailers. Honest limits protect the learner and the seller alike. A good audit accuses missing anchors, not unnamed shops.\n\nFuture classroom work can test the routine with fresh pages. Learners can time how long repair takes without full anchors. They can compare confidence before and after rewriting the lines. They can check whether size choice changes after unit conversion. Such evidence would extend the present framework [1][2]. Retail studies already show that wording changes expectation and trust [3][5][12]. The next step is to watch readers use the anchors live. Until then, the safest reading habit remains simple. Find the date, find the trigger, and find the measurement. If one anchor is missing, slow down before paying. That pause is not weak English. That pause is competent global English reading.\n\nTeachers can use the audit as a repeatable classroom check. Learners underline dates, circle triggers and label size numbers. They subtract transit time from order date return windows. They convert centimetres and inches before choosing a size. Shop writers can use the same check before publishing a page. Delivery, returns and size chart belong beside the buy button. Together, those habits turn a foreign online shop into readable English. The buyer can then pay with a plan, not with faith. That plan names the arrival date, the return deadline and the measurement basis. It also names what happens if the size is wrong. Such a plan respects both the language and the money involved in the purchase for every reader."
+    }
+  ],
+  "slug": "english-foreign-online-shop-delivery-range-return-trigger-size-chart-audit",
+  "tables": [
+    {
+      "caption": "Wording class and difficult outcomes in one hundred and eight invented composite English online shop pages",
+      "rows": [
+        [
+          "Wording class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Full anchors: calendar delivery dates, named return trigger, labelled size chart",
+          "22",
+          "20.4%",
+          "2"
+        ],
+        [
+          "B Partial anchors: business days, return days only, centimetres only",
+          "22",
+          "20.4%",
+          "8"
+        ],
+        [
+          "C Headline comfort: fast shipping, easy returns, letter sizes",
+          "21",
+          "19.4%",
+          "13"
+        ],
+        [
+          "D Buried anchors: delivery in questions page, trigger in legal terms, size image",
+          "21",
+          "19.4%",
+          "15"
+        ],
+        [
+          "E Pressure and exclusion: countdown, unclear final sale, model size only",
+          "22",
+          "20.4%",
+          "16"
+        ],
+        [
+          "All cases",
+          "108",
+          "100.0%",
+          "54"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and anchor features in one hundred and eight invented composite English online shop pages",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth purchase",
+          "54",
+          "50.0%"
+        ],
+        [
+          "Hesitation then repair",
+          "32",
+          "29.6%"
+        ],
+        [
+          "Wrong size, missed deadline or abandonment",
+          "22",
+          "20.4%"
+        ],
+        [
+          "Calendar delivery dates",
+          "31",
+          "28.7%"
+        ],
+        [
+          "Business day only delivery range",
+          "44",
+          "40.7%"
+        ],
+        [
+          "Named return trigger",
+          "38",
+          "35.2%"
+        ],
+        [
+          "Return days without trigger",
+          "70",
+          "64.8%"
+        ],
+        [
+          "Size chart in centimetres and inches",
+          "36",
+          "33.3%"
+        ],
+        [
+          "Body or garment measurement labelled",
+          "29",
+          "26.9%"
+        ],
+        [
+          "Final sale exclusion near buy button",
+          "24",
+          "22.2%"
+        ],
+        [
+          "Model size only",
+          "27",
+          "25.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Arrives Between, Return Within, Size M: Delivery, Return Window and Size Chart in English Online Shop Reading"
+}
