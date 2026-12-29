@@ -1,246 +1,61 @@
 {
   "approved": [
     {
-      "slug": "be-done-homework-canadian-english-stative-passive",
-      "title": "Done my homework: stative passives in Canadian English",
+      "slug": "quotative-all-she-was-all-california-english",
+      "title": "She was all no way: quotative all in California English",
       "discipline": "English",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:47:00Z",
-      "published_long": "29 December 2026, 01:47 UTC (GMT)",
-      "abstract": "Objective: This study examines be done my homework in Canadian, Philadelphia and Vermont English, the construction in which done, finished or started precedes a bare noun phrase, asking how region, verb, noun frame, style and listener origin govern production, parsing and judgment. Method: A parameterised simulation crossed four speaker profiles, three verbs, three noun frames and three styles, generating 38880 simulated productions and judgments with seed 20270117. Result: Canadian core profiles produced the bare construction most with done and education nouns, outside listeners paused then recovered, and formal international settings suppressed the form despite its clarity. Acceptability exceeded formal production across Canadian ages. Pronoun objects, state readings, authenticity judgments and comparison with needs washed further separated construction grammar from national stereotype. Authenticity and parsing judgments completed the social picture of the construction. Conclusion: Be done noun phrase is a case-assigning stative passive with frame constraints, not a missing with. Teaching and transcription should gloss and preserve it accurately.",
+      "published_at": "2026-12-29T01:26:00Z",
+      "published_long": "29 December 2026, 01:26 UTC (GMT)",
+      "abstract": "Objective: This study examines quotative all in California and Southwestern English, the construction in she was all, no way, asking how cohort, region, content type, person, style and competitor quotatives governed its rise, peak and decline. Method: A parameterised simulation crossed four cohorts, three regions, four content types, three styles and two persons, generating 34560 simulated quotative choices and judgments with seed 20270114. Result: Peak California teenagers favoured all for gesture, sound and affective speech, successor cohorts switched to be like, and listeners dated the form to its decade with striking accuracy. Formal settings taxed it while peer narrative rewarded it. Gesture, sound effects and third-person performance formed its strongest niches, while stereotyping and the wider distribution of be like drove successor cohorts away from the form. Conclusion: Quotative all was a rule-governed construction whose fall was social, driven by stereotyping and competitor pressure. Description should preserve its stance and period identity accurately.",
       "keywords": [
-        "be done",
-        "Canadian English",
-        "stative passive",
-        "dialect syntax",
-        "construction grammar"
+        "quotative all",
+        "California English",
+        "reported speech",
+        "language change",
+        "salience"
       ],
-      "code": "RZOR6mL0fgQv"
-    },
-    {
-      "slug": "canadian-eh-confirmational-particle-english",
-      "title": "Cold out, eh: confirmational particles in Canadian English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:54:00Z",
-      "published_long": "29 December 2026, 01:54 UTC (GMT)",
-      "abstract": "Objective: This study examines Canadian eh, the invariant final particle used for confirmation, opinion, narrative engagement and repair, asking how region, function, host clause, style and listener origin govern production, recognition and judgment. Method: A parameterised simulation crossed four speaker profiles, four functions, three host clauses and three styles, generating 51840 simulated productions and judgments with seed 20270118. Result: Canadian core profiles produced eh most for confirmation after declaratives, outside listeners exaggerated its frequency then recalibrated, and formal international settings suppressed the particle despite its clarity. Acceptability exceeded formal production across Canadian ages. Prosody, shared-ground licensing, authenticity judgments and comparison with innit and be done my homework further separated pragmatic grammar from national caricature in the simulated margins. Authenticity, recognition and stereotype judgments completed the social picture of the particle. Conclusion: Eh is a function-differentiated confirmational particle licensed by shared ground, not verbal filler. Teaching and transcription should gloss and preserve it accurately.",
-      "keywords": [
-        "Canadian eh",
-        "discourse particle",
-        "confirmation",
-        "pragmatics",
-        "invariant tag"
-      ],
-      "code": "pNycW7PeO6qv"
-    },
-    {
-      "slug": "finna-fixin-to-imminent-future-english-modal",
-      "title": "I finna leave: imminent future and commitment in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:12:00Z",
-      "published_long": "29 December 2026, 01:12 UTC (GMT)",
-      "abstract": "Objective: This study examines finna and fixin to in African American and Southern English, markers of imminent future action, asking how speaker profile, event horizon, complement type, style and listener background govern choice, interpretation and judgment. Method: A parameterised simulation crossed four speaker profiles, three ages, three styles, four event horizons and three complement types, generating 51840 simulated productions and judgments with seed 20270112. Result: Finna marked the shortest horizons and strongest commitment, fixin to occupied a wider Southern niche, and gonna absorbed distant futures and formal settings. Formal contexts suppressed finna and penalised its speakers, while casual contexts revealed precision and warmth. Listener background, complement type and negation further shaped interpretation, while borrowed use outside the community kept imminence but weakened commitment and stance readings in systematic ways. Conclusion: Finna is a grammaticalised modal encoding imminence, intention and identity, not careless slang. Teaching and transcription should preserve and gloss it accurately.",
-      "keywords": [
-        "finna",
-        "fixin to",
-        "imminent future",
-        "African American English",
-        "grammaticalisation"
-      ],
-      "code": "XOBqKnfQuE6T"
-    },
-    {
-      "slug": "innit-invariant-tag-london-english-agreement",
-      "title": "Good for you, innit: invariant tags in London English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:33:00Z",
-      "published_long": "29 December 2026, 01:33 UTC (GMT)",
-      "abstract": "Objective: This study examines innit in Multicultural London English, the invariant tag in potato is good for you, innit, asking how speaker profile, anchor type, discourse function, style, prosody and listener background govern production, interpretation and judgment. Method: A parameterised simulation crossed four speaker profiles, four anchor types, three discourse functions and three styles, generating 51840 simulated tag choices and judgments with seed 20270115. Result: Young multiethnic-network Londoners led innit use across expanding anchors, polarity indifference confirmed full invariance, and prosody separated confirmation seeking from shared-ground assertion. Formal settings suppressed the tag and taxed its speakers despite its interactional efficiency. Friendship networks, media enregisterment and comparison with right and eh further separated grammatical invariance from social evaluation across London and receiving cities. Prosody, bundling and authenticity judgments completed the social picture of the tag. Conclusion: Innit is a grammaticalised discourse marker with systematic constraints, not broken is it not. Teaching and transcription should gloss and preserve it accurately.",
-      "keywords": [
-        "innit",
-        "invariant tag",
-        "Multicultural London English",
-        "grammaticalisation",
-        "discourse marker"
-      ],
-      "code": "RuXUrm6jZwuP"
-    },
-    {
-      "slug": "never-negative-preterite-british-english-negation",
-      "title": "I never did it: preterite never in British English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:01:00Z",
-      "published_long": "29 December 2026, 02:01 UTC (GMT)",
-      "abstract": "Objective: This study examines preterite never in British English, the use in which never negates a single past occasion as in I never did it yesterday, asking how region, predicate type, context, style and listener origin govern production, interpretation and judgment. Method: A parameterised simulation crossed four speaker profiles, three predicate types, three contexts and three styles, generating 38880 simulated productions and judgments with seed 20270119. Result: London vernacular profiles produced preterite never most with achievement predicates in accusation contexts, outside listeners misread it temporally then recalibrated, and formal examination settings suppressed the negator despite its clarity. Acceptability exceeded formal production across vernacular ages. Protest licensing, authenticity judgments, comparison with negative concord and innit, and grammaticalisation staging further separated renewing negation from careless tense error in the simulated margins. Conclusion: Preterite never is a grammaticalising sentential negator licensed by counter-expectation, not wrong tense. Teaching and transcription should gloss and preserve it accurately.",
-      "keywords": [
-        "never",
-        "negation",
-        "British English",
-        "grammaticalisation",
-        "negative preterite"
-      ],
-      "code": "T8BB5dtBF242"
-    },
-    {
-      "slug": "northern-subject-rule-verbal-s-english-agreement",
-      "title": "The birds sings: the Northern Subject Rule in English",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:22:00Z",
-      "published_long": "29 December 2026, 02:22 UTC (GMT)",
-      "abstract": "Objective: This study examines the Northern Subject Rule in Northern English, the pattern in which present-tense verbal -s appears except beside adjacent personal pronoun subjects, asking how region, subject type, adjacency, style and listener origin govern production, interpretation and judgment. Method: A parameterised simulation crossed four speaker profiles, three subject types, three adjacency contexts and three styles, generating 38880 simulated productions and judgments with seed 20270122. Result: Northern core profiles produced verbal -s most with full noun phrase subjects, outside listeners misread it as number error then recalibrated, and formal examination settings suppressed the suffix despite its clarity. Acceptability exceeded formal production across regional ages. Adjacency licensing, authenticity judgments, comparison with was-levelling and whenever, and medieval geography further separated agreement inheritance from careless concord in the simulated margins. Conclusion: Northern -s is default inflection conditioned by subject type and adjacency, not wrong concord. Teaching and transcription should gloss and preserve it accurately.",
-      "keywords": [
-        "Northern Subject Rule",
-        "agreement",
-        "verbal -s",
-        "Northern English",
-        "adjacency"
-      ],
-      "code": "wmKHHXUMPrZv"
-    },
-    {
-      "slug": "personal-name-pronunciation-respect-in-graduation-ceremony-name-reading",
-      "title": "Personal Name Pronunciation Respect in Graduation Ceremony Name Reading",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "For exam candidates, personal Name Pronunciation Respect in Graduation Ceremony Name Reading is both a linguistic problem and a social one, as this article on personal name pronunciation respect in graduation ceremony name reading demonstrates. The aim is to explain how listener intelligibility interacts with sound contrasts, stress patterns and intonation contours during ordinary communication. The review method compares teacher interviews with textbook analysis, prioritising transparent designs and authentic language data. Findings reveal that prosodic chunking underpins progress in professional development webinars, particularly when learners compare alternatives and explain their choices. A related result is that connected speech develops unevenly across genres, audiences and levels of formality. This synthesis contributes a novel, practice-facing model for teachers, assessors and materials writers. The conclusion recommends assessing listener intelligibility through purposeful tasks rather than isolated items alone. Therefore, sustained attention to personal Name Pronunciation Respect in Graduation Ceremony Name Reading can widen participation and support more precise professional language in English education. Attention to intonation contours, connected speech and listener response keeps the argument grounded in observable communication rather than in prescription or intuition alone.",
-      "keywords": [
-        "listener intelligibility",
-        "sound contrasts",
-        "stress patterns",
-        "intonation contours",
-        "connected speech"
-      ],
-      "code": "5wmYj6npirnh"
-    },
-    {
-      "slug": "petition-texts-demands-evidence-and-signatory-mobilisation-language-strategies",
-      "title": "Petition Texts Demands Evidence and Signatory Mobilisation Language Strategies",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "This article examines petition texts demands evidence and signatory mobilisation language strategies, asking how petition Texts Demands Evidence and Signatory Mobilisation Language Strategies influences faster recognition in listening among trainee teachers. Its objective is to connect audience design with rhetorical moves, stance and evaluation and text organisation in a single account. The approach reviews assessment scripts alongside writing drafts, giving weight to studies from workplace training rooms. Findings show that conventional phrasing matters more than exposure alone when learners must use genre conventions under real communicative pressure. The evidence further suggests that feedback, task design and audience expectations redirect attention towards audience design. A novel contribution lies in treating identity and register as part of learning rather than background variables. The conclusion therefore recommends short cycles of noticing, guided practice and reflection for rhetorical moves. Such cycles support faster recognition in listening while respecting the varieties that trainee teachers already command. Examples involving audience design and stance and evaluation illustrate how small linguistic choices redirect interpretation, social response and subsequent choices by speakers and writers.",
-      "keywords": [
-        "audience design",
-        "rhetorical moves",
-        "stance and evaluation",
-        "text organisation",
-        "genre conventions"
-      ],
-      "code": "Hh4FJu5EoBiz"
+      "code": "MaT7dqEI5x9o"
     }
   ],
   "rejected": [
     {
-      "file": "cheesemongers-english-ripening-rind-care-guided-tasting-retail.json",
+      "file": "chocolatiers-english-tempering-cocoa-origin-ganache-shelf-life.json",
       "reasons": [
-        "already published as Dragonfly-41gQHVVa4pF4; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "double-comparative-more-better-english-degree.json",
-      "reasons": [
-        "theme already published or too similar to published 'comparative-superlative-gradable-adjectives-english' title 'Comparatives and Superlatives in English: Gradability, Degree and Rhetoric' (title word overlap 50%/30%, must be under 40%; shared words: ['comparatives', 'degree', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'talking-with-a-chocolatier-about-tempering-heat-and-cocoa-origin-in-english' title 'Talking with a chocolatier about tempering heat and cocoa origin in English' (title word overlap 50%/33%, must be under 40%; shared words: ['cocoa', 'english', 'origin', 'tempering']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'cheesemongers-english-ripening-rind-care-guided-tasting-retail' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: double-comparative-more-better-english-degree | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'comparative-superlative-gradable-adjectives-english' title 'Comparatives and Superlatives in English: Gradability, Degree and Rhetoric' (title word overlap 50%/30%, must be under 40%; shared words: ['comparatives', 'degree', 'english']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chocolatiers-english-tempering-cocoa-origin-ganache-shelf-life | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'talking-with-a-chocolatier-about-tempering-heat-and-cocoa-origin-in-english' title 'Talking with a chocolatier about tempering heat and cocoa origin in English' (title word overlap 50%/33%, must be under 40%; shared words: ['cocoa', 'english', 'origin', 'tempering']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'cheesemongers-english-ripening-rind-care-guided-tasting-retail' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "keyword-selection-in-records-office-enquiries.json",
+      "file": "cooking-school-instructors-english-knife-skills-mise-en-place-timing.json",
       "reasons": [
-        "theme already published or too similar to published 'article-selection-before-abstract-nouns-in-job-interview-answers' title 'Article selection before abstract nouns in job interview answers: Processing Load and Comprehension Outcomes' (title word overlap 56%/31%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing', 'selection']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'autocomplete-suggestion-influence-in-social-worker-home-visits' title 'Autocomplete suggestion influence in social worker home visits: Processing Load and Comprehension Outcomes' (title word overlap 44%/25%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'api-reference-descriptions-in-box-office-telephone-calls' title 'Api reference descriptions in box office telephone calls: Processing Load and Comprehension Outcomes' (title word overlap 56%/33%, must be under 40%; shared words: ['comprehension', 'load', 'office', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'english-for-a-cooking-class-where-knives-and-timing-matter' title 'English for a cooking class where knives and timing matter' (title word overlap 57%/29%, must be under 40%; shared words: ['class', 'cooking', 'english', 'timing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'cheesemongers-english-ripening-rind-care-guided-tasting-retail' (abstract similarity 0.59, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: keyword-selection-in-records-office-enquiries | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'article-selection-before-abstract-nouns-in-job-interview-answers' title 'Article selection before abstract nouns in job interview answers: Processing Load and Comprehension Outcomes' (title word overlap 56%/31%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing', 'selection']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'autocomplete-suggestion-influence-in-social-worker-home-visits' title 'Autocomplete suggestion influence in social worker home visits: Processing Load and Comprehension Outcomes' (title word overlap 44%/25%, must be under 40%; shared words: ['comprehension', 'load', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'api-reference-descriptions-in-box-office-telephone-calls' title 'Api reference descriptions in box office telephone calls: Processing Load and Comprehension Outcomes' (title word overlap 56%/33%, must be under 40%; shared words: ['comprehension', 'load', 'office', 'outcomes', 'processing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cooking-school-instructors-english-knife-skills-mise-en-place-timing | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'english-for-a-cooking-class-where-knives-and-timing-matter' title 'English for a cooking class where knives and timing matter' (title word overlap 57%/29%, must be under 40%; shared words: ['class', 'cooking', 'english', 'timing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'cheesemongers-english-ripening-rind-care-guided-tasting-retail' (abstract similarity 0.59, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "liketa-near-miss-counterfactual-southern-english.json",
+      "file": "story-opening-formulae-in-running-club-briefings.json",
       "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+        "theme already published or too similar to published 'gaming-callout-brevity-in-estate-agent-viewing-talk' title 'Gaming callout brevity in estate agent viewing talk: Evidence Variation and Audience Design' (title word overlap 40%/24%, must be under 40%; shared words: ['audience', 'design', 'evidence', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'online-forum-moderation-notices-in-weather-forecast-bulletins' title 'Online forum moderation notices in weather forecast bulletins: Evidence Variation and Audience Design' (title word overlap 40%/24%, must be under 40%; shared words: ['audience', 'design', 'evidence', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'brand-name-pronunciation-in-elderly-care-home-activities' title 'Brand name pronunciation in elderly care home activities: Evidence Variation and Audience Design' (title word overlap 40%/24%, must be under 40%; shared words: ['audience', 'design', 'evidence', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: liketa-near-miss-counterfactual-southern-english | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "needs-washed-participle-midland-english-passive.json",
-      "reasons": [
-        "theme already published or too similar to published 'english-needs-washed-participle-complement-regional-grammar-variation' title 'The car needs washed: participle complements after need and want in regional English' (title word overlap 71%/42%, must be under 40%; shared words: ['car', 'english', 'needs', 'participle', 'washed']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: needs-washed-participle-midland-english-passive | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'english-needs-washed-participle-complement-regional-grammar-variation' title 'The car needs washed: participle complements after need and want in regional English' (title word overlap 71%/42%, must be under 40%; shared words: ['car', 'english', 'needs', 'participle', 'washed']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "offers-of-help-and-their-acceptance-in-elderly-care-visits.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: offers-of-help-and-their-acceptance-in-elderly-care-visits | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "orienteering-map-briefings-english-forest-navigation-events.json",
-      "reasons": [
-        "already published as Dragonfly-gRFjdQJEsFKw; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "past-continuous-backgrounds-interrupted-by-events-in-travel-anecdotes.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: past-continuous-backgrounds-interrupted-by-events-in-travel-anecdotes | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "story-closing-formulae-in-veterinary-consultation-advice.json",
-      "reasons": [
-        "theme already published or too similar to published 'subject-line-brevity-in-risk-workshop-facilitation' title 'Subject line brevity in risk workshop facilitation: Structure Meaning and Interactional Effect' (title word overlap 40%/25%, must be under 40%; shared words: ['effect', 'interactional', 'meaning', 'structure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: story-closing-formulae-in-veterinary-consultation-advice | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'subject-line-brevity-in-risk-workshop-facilitation' title 'Subject line brevity in risk workshop facilitation: Structure Meaning and Interactional Effect' (title word overlap 40%/25%, must be under 40%; shared words: ['effect', 'interactional', 'meaning', 'structure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: story-opening-formulae-in-running-club-briefings | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'gaming-callout-brevity-in-estate-agent-viewing-talk' title 'Gaming callout brevity in estate agent viewing talk: Evidence Variation and Audience Design' (title word overlap 40%/24%, must be under 40%; shared words: ['audience', 'design', 'evidence', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'online-forum-moderation-notices-in-weather-forecast-bulletins' title 'Online forum moderation notices in weather forecast bulletins: Evidence Variation and Audience Design' (title word overlap 40%/24%, must be under 40%; shared words: ['audience', 'design', 'evidence', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'brand-name-pronunciation-in-elderly-care-home-activities' title 'Brand name pronunciation in elderly care home activities: Evidence Variation and Audience Design' (title word overlap 40%/24%, must be under 40%; shared words: ['audience', 'design', 'evidence', 'variation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 781599,
+  "batch_inbox_bytes": 188214,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-RZOR6mL0fgQv",
-    "Dragonfly-pNycW7PeO6qv",
-    "Dragonfly-XOBqKnfQuE6T",
-    "Dragonfly-RuXUrm6jZwuP",
-    "Dragonfly-T8BB5dtBF242",
-    "Dragonfly-wmKHHXUMPrZv",
-    "Dragonfly-5wmYj6npirnh",
-    "Dragonfly-Hh4FJu5EoBiz"
+    "Dragonfly-MaT7dqEI5x9o"
   ]
 }
