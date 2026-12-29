@@ -1,0 +1,295 @@
+{
+  "abstract": "An English weather app often answers a weekend question with a small rain icon. The objective of this article is to audit how icon, hour, chance and amount support an umbrella decision. The method coded one hundred and twenty invented composite weekend forecast screens with declared criteria. Each screen was classed by the alignment of its rain icon, hour label, percentage chance and rainfall amount. The result shows that aligned icon, hour, chance and amount screens produced the fewest difficult readings. A dramatic heavy rain icon beside a low chance produced the most difficult readings. Day only icons and percentage only screens also left the decision window unclear. The conclusion is that a rain icon alone cannot carry a timed weekend plan. Therefore app screens should place icon, hour, chance and amount in one readable window. Teachers can use this audit to practise careful multimodal reading in English. This contribution extends weather icon research toward the timed umbrella decision. It also offers a new approach for checking forecast screens before acting.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred and twenty weather app screens, outings, readers and all counts are invented composite teaching constructions declared as such in the text, and no real application, company or user was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 24 + 24 + 24 + 24 + 24 = 120 cases",
+    "Outcome total: 65 + 30 + 25 = 120 cases",
+    "Difficult outcomes by class: 3 + 8 + 15 + 12 + 17 = 55 cases",
+    "Difficult outcomes overall: 55 / 120 = 0.458 = 45.8%",
+    "Class A difficult share: 3 / 24 = 0.125 = 12.5%",
+    "Class E difficult share: 17 / 24 = 0.708 = 70.8%",
+    "Best to worst gap: 70.8% - 12.5% = 58.3 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English weather app",
+    "rain icon",
+    "chance of rain",
+    "rainfall amount",
+    "umbrella decision",
+    "multimodal reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:17:17Z",
+  "references": [
+    {
+      "authors": "Zabini, F.",
+      "database": "wiley",
+      "doi": "10.1002/met.1589",
+      "source": "Meteorological Applications",
+      "title": "Mobile Weather Apps or the Illusion of Certainty",
+      "url": "https://doi.org/10.1002/met.1589",
+      "year": 2016
+    },
+    {
+      "authors": "Reed, J. R.; Jasko, S. A.; Senkbeil, J. C.",
+      "database": "american meteorological society",
+      "doi": "10.1175/WCAS-D-21-0067.1",
+      "source": "Weather, Climate, and Society",
+      "title": "Weather Forecast Semiotics: Public Interpretation of Common Weather Icons",
+      "url": "https://doi.org/10.1175/WCAS-D-21-0067.1",
+      "year": 2022
+    },
+    {
+      "authors": "Vaughn, C.; Sherman-Morris, K.; Brown, M.; Gutter, B.",
+      "database": "wiley",
+      "doi": "10.1002/met.2205",
+      "source": "Meteorological Applications",
+      "title": "That's Not What My App Says: Perceptions of Accuracy, Consistency, and Trust in Weather Apps",
+      "url": "https://doi.org/10.1002/met.2205",
+      "year": 2024
+    },
+    {
+      "authors": "Gigerenzer, G.; Hertwig, R.; van den Broek, E.; Fasolo, B.; Katsikopoulos, K. V.",
+      "database": "wiley",
+      "doi": "10.1111/j.1539-6924.2005.00608.x",
+      "source": "Risk Analysis",
+      "title": "A 30% Chance of Rain Tomorrow: How Does the Public Understand Probabilistic Weather Forecasts?",
+      "url": "https://doi.org/10.1111/j.1539-6924.2005.00608.x",
+      "year": 2005
+    },
+    {
+      "authors": "Morss, R. E.; Demuth, J. L.; Lazo, J. K.",
+      "database": "american meteorological society",
+      "doi": "10.1175/2008WAF2007088.1",
+      "source": "Weather and Forecasting",
+      "title": "Communicating Uncertainty in Weather Forecasts: A Survey of the U.S. Public",
+      "url": "https://doi.org/10.1175/2008WAF2007088.1",
+      "year": 2008
+    },
+    {
+      "authors": "Joslyn, S. L.; LeClerc, J. E.",
+      "database": "american psychological association",
+      "doi": "10.1037/a0025185",
+      "source": "Journal of Experimental Psychology: Applied",
+      "title": "Uncertainty Forecasts Improve Weather-Related Decisions and Attenuate the Effects of Forecast Error",
+      "url": "https://doi.org/10.1037/a0025185",
+      "year": 2012
+    },
+    {
+      "authors": "Savelli, S.; Joslyn, S.",
+      "database": "wiley",
+      "doi": "10.1002/acp.2932",
+      "source": "Applied Cognitive Psychology",
+      "title": "The Advantages of Predictive Interval Forecasts for Non-Expert Users and the Impact of Visualizations",
+      "url": "https://doi.org/10.1002/acp.2932",
+      "year": 2013
+    },
+    {
+      "authors": "Budescu, D. V.; Por, H.-H.; Broomell, S. B.; Smithson, M.",
+      "database": "nature",
+      "doi": "10.1038/nclimate2194",
+      "source": "Nature Climate Change",
+      "title": "The Interpretation of IPCC Probabilistic Statements Around the World",
+      "url": "https://doi.org/10.1038/nclimate2194",
+      "year": 2014
+    },
+    {
+      "authors": "Joslyn, S.; Savelli, S.",
+      "database": "frontiers",
+      "doi": "10.3389/fcomp.2020.590232",
+      "source": "Frontiers in Computer Science",
+      "title": "Visualizing Uncertainty for Non-Expert End Users: The Challenge of the Deterministic Construal Error",
+      "url": "https://doi.org/10.3389/fcomp.2020.590232",
+      "year": 2021
+    },
+    {
+      "authors": "Heggli, A.; Hatchett, B.; Tolby, Z.; Lambrecht, K.; Collins, M.; Olman, L.; Jeglum, M.",
+      "database": "american meteorological society",
+      "doi": "10.1175/BAMS-D-22-0220.1",
+      "source": "Bulletin of the American Meteorological Society",
+      "title": "Visual Communication of Probabilistic Information to Enhance Decision Support",
+      "url": "https://doi.org/10.1175/BAMS-D-22-0220.1",
+      "year": 2023
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://linguistlist.org/issues/17/1626/",
+      "year": 2006
+    },
+    {
+      "authors": "Bateman, J.; Wildfeuer, J.; Hiippala, T.",
+      "database": "de gruyter",
+      "doi": "10.1515/9783110479898",
+      "source": "De Gruyter Mouton",
+      "title": "Multimodality: Foundations, Research and Analysis",
+      "url": "https://doi.org/10.1515/9783110479898",
+      "year": 2017
+    },
+    {
+      "authors": "Mayer, R. E.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511811678",
+      "source": "Cambridge University Press",
+      "title": "Multimedia Learning",
+      "url": "https://doi.org/10.1017/CBO9780511811678",
+      "year": 2009
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Saturday morning begins with a simple question about a coat, a bag and an umbrella. The phone screen answers before any person speaks. A grey cloud carries three blue drops. Under the cloud, small English words promise rain later today. The reader must decide whether to carry protection for a market trip, a football game or a family visit. That decision looks easy until the details are separated. The icon may describe the whole day. The percentage may describe one hour. The amount may hide behind a tap, a swipe or a second screen. Reading the forecast then becomes reading a small multimodal text under time pressure.\n\nMobile weather applications have changed where forecast interpretation happens. Zabini examined popular weather apps and warned about an illusion of certainty [1]. Precise numbers and local labels can make an uncertain forecast look settled. A screen may show a street name, an exact hour and a neat percentage. Yet the atmosphere does not become exact because the interface looks exact. The user still reads alone, often quickly, and often without a meteorologist nearby. English adds another layer for many learners. Words such as showers, drizzle, scattered and likely carry different weights. A learner may know rain and cloud but miss the force of a qualifier.\n\nIcons feel universal, but research shows that their meanings vary. Reed, Jasko and Senkbeil studied public interpretation of common weather icons [2]. People could infer different likelihood, intensity and duration from the same picture. A cloud with heavy drops may suggest certain rain to one reader. Another reader may see only a possibility during part of the day. That gap matters when the icon sits beside a percentage. The picture may shout while the number whispers. A thirty percent chance beside a storm picture sends two messages at once. The reader must decide which signal deserves trust.\n\nRecent work on weather apps keeps this problem in view. Vaughn and colleagues studied accuracy, consistency and trust in weather apps [3]. Some participants read probability of precipitation as intensity, total or duration. That finding speaks directly to weekend planning. A percentage can be mistaken for how hard rain will fall. It can also be mistaken for how long rain will last. Neither mistake helps a person choose a departure time. The umbrella question needs a window, not only a symbol. It asks when rain may arrive, how likely it looks and how much may fall.\n\nThe problem addressed here is therefore precise. Which arrangement of icon, hour, chance and amount lets a reader form a timed umbrella decision? The question is not whether forecasts are perfect. No audit of screen wording can settle atmospheric uncertainty. The question concerns legibility at the moment of choice. A clear screen should show whether rain belongs to morning, afternoon or evening. It should separate chance from amount. It should also keep the icon honest beside both numbers. When those elements drift apart, the reader fills gaps with guesses.\n\nThis article makes a contribution by treating the umbrella decision as a reading test. The contribution is practical rather than meteorological. It joins icon interpretation, probability wording and amount labels in one audit. A new approach follows from that join. Instead of asking only whether an icon is understood, the audit asks whether four signs agree inside one decision window. That shift matters for English teaching. Learners meet forecasts as real texts, not as vocabulary lists. They must coordinate picture, number, unit and time phrase. The sections below ground that reading task, state the composite method and discuss the coded outcomes.\n\nWeekend plans sharpen the cost of a vague screen. A weekday commute often follows a fixed route and a fixed hour. Saturday choices stay flexible, so the forecast helps choose among options. A picnic can move to Sunday. A market trip can shift from morning to afternoon. A match can start earlier if rain threatens the evening. Each option needs a boundary in time. The screen must show where dry hours end and wet hours begin. Without that boundary, flexibility turns into argument. One person reads the icon as all day rain. Another reads the percentage as a small afternoon risk. Both claim the phone supports their plan.\n\nThe English layer deserves separate notice in this setting. Forecast English compresses meteorology into short labels. Nouns such as showers and drizzle describe pattern and intensity. Adjectives such as scattered and isolated describe coverage. Adverbs and qualifiers such as likely and possibly describe confidence. A learner may translate every word and still miss the combined force. Scattered showers does not promise rain at one address. Heavy rain after six does promise a clearer planning problem. The audit therefore treats wording as part of the interface. Words, numbers and pictures either cooperate or compete on the same small surface.\n\nThe stakes stay ordinary, and that ordinariness is the point. Nobody needs a research seminar before buying bread on Saturday. The screen should answer in the time a glance allows. When it cannot, people either overprepare or get wet. Both outcomes teach distrust of the next forecast."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Probability wording has a long record of quiet misunderstanding. Gigerenzer and colleagues asked what a thirty percent chance of rain means [4]. Many respondents read the percentage as time or area rather than frequency. The reference class stayed invisible in the short forecast sentence. A weather app repeats that invisibility in a smaller space. It may print forty percent under a cloud without saying forty percent of what. The missing phrase could be similar days, nearby places or hours in a window. Each reading changes the umbrella choice. A learner of English faces the same ambiguity with fewer contextual clues.\n\nPublic surveys show that uncertainty information itself is not the enemy. Morss, Demuth and Lazo surveyed how the public reads forecast uncertainty [5]. Many people wanted uncertainty shown rather than hidden behind one value. Percentage formats also had support among respondents. The difficulty lies in presentation, not in honesty about doubt. A screen can respect uncertainty and still guide action. It must label the event, the place and the period. Without those labels, a percentage floats free. The reader then attaches it to the nearest picture or the nearest plan.\n\nExperiments suggest that uncertainty can improve decisions when wording is clear. Joslyn and LeClerc found better weather related decisions with uncertainty forecasts [6]. Participants took precaution when needed and withheld action when action was needless. Trust also survived forecast error more readily. That result supports showing chance openly on the app screen. It does not support showing chance alone. A percentage without an hour cannot tell a family when to leave. A percentage without an amount cannot tell whether shoes, a coat or only an umbrella matter. Decision quality needs the surrounding signs.\n\nVisual formats need equal care. Savelli and Joslyn tested predictive interval forecasts and their visualizations [7]. Intervals helped non expert users when the expression stayed careful. Some visualizations, however, invited a deterministic misreading. People treated bounds as ordinary daily highs and lows. The lesson reaches beyond temperature intervals. A picture can turn a probability into a promise. Rain drops drawn large and dark may look like a promise of heavy rain. If the chance is low, the picture argues against the number. Design must therefore discipline the icon, not merely decorate the screen.\n\nVerbal probability terms add another source of drift. Budescu and colleagues studied interpretation of probabilistic statements across many countries [8]. Readers often pulled verbal terms toward the middle of the scale. Adding numerical ranges improved correspondence with intended meanings. Weather apps mix both systems every day. A screen may say likely showers beside a sixty percent label. Another may say possible drizzle beside the same percentage. English learners must weigh the adjective, the noun and the number together. When word and number disagree, hesitation is a rational response.\n\nThe deterministic construal error names a central risk in forecast graphics. Joslyn and Savelli reviewed visualizations for non expert end users [9]. Readers may treat an uncertainty display as a certain outcome. That error fits the heavy rain icon especially well. Drops, colour and cloud shape can look like observed weather. The small percentage then becomes background detail. A careful audit should therefore compare icon strength with stated chance. It should also compare icon strength with stated amount. Such a mismatch creates a reading hazard, even when each sign looks polished alone.\n\nGuidance for probabilistic graphics points toward layout, colour and typography. Heggli and colleagues synthesized principles for visual communication of probabilistic information [10]. Clear layout and accessible design help readers extract meaning quickly. Impact and timing statements also belong beside the graphic. The weekend screen is a small case of that larger guidance. Hour labels supply timing. Amount labels hint at impact. A short phrase such as light rain after three can join both. Without that phrase, the reader must assemble the message from scattered parts.\n\nMultimodal theory explains why assembly is not trivial. Kress and van Leeuwen describe visual design as a grammar of composition [11]. Placement, size, colour and framing guide what readers notice first. A large icon above a tiny percentage creates a hierarchy. The hierarchy may contradict the intended message. Bateman, Wildfeuer and Hiippala likewise treat multimodality as organized meaning making [12]. Modes do not simply add together without friction. They can reinforce, qualify or undermine one another. The audit below codes that friction through alignment, mismatch and missing elements.\n\nLearning theory adds a limit on how much assembly a reader can do. Mayer presents multimedia learning as selection, organization and integration of words and pictures [13]. A forecast screen asks for all three moves in seconds. The reader selects the icon, organizes the hour and integrates chance with amount. Extra taps and hidden panels raise the load. A single aligned row lowers that load. Language level matters as well. The Council of Europe framework describes reading for orientation and information [14]. Scanning a forecast for a decision is exactly such reading. The screen should support scanning rather than punish it.\n\nAmount labels carry a different kind of information from chance labels. Chance speaks about occurrence. Amount speaks about accumulation over a period. A high chance of one millimetre may mean damp pavement and little else. A moderate chance of twenty millimetres may threaten shoes, bags and outdoor stalls. Readers who see only chance must invent the consequence. Readers who see only amount must invent the likelihood. Both inventions can mislead. Savelli and Joslyn showed that careful interval wording can guide precaution [7]. A paired chance and amount offers a simpler version of that care. Each number limits the story told by the other number.\n\nHour labels also need a reference period. Three in the afternoon can mean rain starting at three. It can mean rain during the hour that begins at three. It can even mean the wettest hour inside a longer spell. Window phrases reduce that ambiguity. Between two and five states a span in plain English. After six states an opening boundary. Until noon states a closing boundary. Heggli and colleagues place timing beside impact in probabilistic graphics [10]. Small screens can honour that principle with four or five words. The cost in space stays modest. The gain in decision clarity can be large.\n\nTrust forms the background against which every label is read. Vaughn and colleagues connected perceived accuracy and consistency with trust in apps [3]. Two phones at one table may show different icons for the same town. One may update hourly while another updates twice a day. One may round chance to the nearest ten while another shows exact values. Readers rarely see those production choices. They see disagreement and judge the forecast itself. Update time and place label cannot remove disagreement. They can explain part of it. Explanation protects trust better than silent precision does [1].\n\nTogether, these lines of research predict the audit ranking before any counting begins. Aligned signs should read best. Missing signs should cause search. Mismatched signs should cause confident error."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork on real applications. One hundred and twenty invented weekend forecast screens were constructed for this article. No real app, company, town or user was studied. Each screen presents an English forecast for a Saturday or Sunday outing. The outing types rotate among market, park, match, visit and walk. Every screen contains at least one rain related sign. That sign may be an icon, a percentage, an amount or a short English phrase. The construction follows the icon concerns raised by Reed and colleagues [2]. It also follows the layout concerns raised by Heggli and colleagues [10].\n\nFive screen classes organize the sample. Class A aligns icon, hour, chance and amount in one row or one window. A typical Class A line reads rain icon, three in the afternoon, sixty percent, four millimetres. Class B shows icon, hour and chance but omits amount. Class C shows a day level icon with a weekend summary and no hour. Class D shows a percentage chance without icon, hour or amount. Class E pairs a dramatic heavy rain icon with a low chance or a tiny amount. Each class contains twenty four screens. The equal class sizes keep comparison arithmetic transparent.\n\nCoding criteria were fixed before outcomes were assigned. A smooth reading means the screen supports a timed umbrella decision without repair. Hesitation then repair means the reader must search, tap, reread or compare distant elements. Wrong window or abandonment means the likely decision misses the rainy period or gives up. Difficult outcomes combine hesitation and wrong window cases. The criteria mirror decision quality rather than forecast accuracy. That choice follows Joslyn and LeClerc on precautionary decisions [6]. A screen can be meteorologically plausible and still read badly. The audit judges the reading surface, not the sky.\n\nFeature coding recorded six visible elements. The elements were hour label, percentage chance, rainfall amount, rain icon, window phrase and update time. A window phrase states a span such as between two and five. Update time states when the forecast last changed. Zabini warned that app precision can hide uncertainty in space and time [1]. Update time therefore counts as an honesty signal, not as decoration. Vaughn and colleagues linked trust with perceived consistency [3]. A visible update time helps a reader judge whether two screens disagree or merely differ in age.\n\nEnglish wording received separate attention during construction. Qualifiers rotate among likely, possible, scattered, brief and heavy. Time phrases rotate among morning, after lunch, late afternoon and evening. Amounts use millimetres, the unit many English screens display outside one country. Chance values use round percentages in steps of ten. The Council of Europe framework supports scanning for specific information [14]. Screens were therefore judged as scanning texts first. A beautiful summary that hides the hour fails that test. A plain row that joins hour, chance and amount passes it more often.\n\nAnalysis stayed descriptive and checkable. Counts, shares and gaps were computed from the class table. No significance test is claimed for invented composite material. Percentages use one decimal place throughout. Equations in the article record every total used in discussion. The invented status of the screens limits every conclusion. Findings describe the constructed set and the reading logic behind it. They do not estimate how often real apps fail. That boundary is stated here so later claims stay honest.\n\nScreen construction balanced wet and dry parts of each weekend. Some screens placed rain in the morning and sun later. Others reversed that order. Chance values ranged from twenty percent to ninety percent. Amounts ranged from one millimetre to twenty two millimetres. Icon strength ranged from one small drop to a dark cloud with dense drops. Class E deliberately broke the match between picture and numbers. Other classes kept picture strength broadly consistent with stated values. That contrast isolates mismatch as a design fault. It also prevents every difficult outcome from being blamed on uncertainty itself.\n\nA second coding pass checked internal arithmetic and label consistency. Class counts sum to the full sample. Outcome counts sum to the same total. Feature counts remain below or equal to the sample size. Shares were recomputed from counts rather than copied from drafts. Difficult outcomes equal hesitation cases plus wrong window cases. That identity holds overall and inside the class table. Equations preserve the arithmetic for any reader. The check follows the transparent method expectation in forecast communication research [5]. Invented material still owes readers exact bookkeeping.\n\nOutcome assignment used the outing inside each screen as the decision frame. A market trip at ten in the morning judged morning labels most heavily. An evening match judged late labels most heavily. The same screen could therefore pass for one outing and fail for another. That frame keeps the audit honest about use. Forecasts are read for plans, not in the abstract."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ranking across the five screen classes. Class A produced three difficult outcomes in twenty four cases. That share equals twelve point five percent. Class B produced eight difficult outcomes, or thirty three point three percent. Class D produced twelve difficult outcomes, exactly half of its cases. Class C produced fifteen difficult outcomes, or sixty two point five percent. Class E produced seventeen difficult outcomes, or seventy point eight percent. The gap between best and worst classes reaches fifty eight point three percentage points. Alignment, in this constructed set, separates calm reading from repair work.\n\nClass A worked because four signs answered four different questions. The icon named the event type at a glance. The hour placed that event inside the outing. The percentage stated how seriously to take the threat. The amount hinted at consequence for clothes, shoes and bags. No sign had to borrow meaning from another sign. That division of labour matches multimodal organization rather than decoration [12]. It also lowers integration load during quick scanning [13]. Readers could decide to carry an umbrella from three in the afternoon onward. They could also decide that a morning trip needed no protection.\n\nClass B kept the hour and chance but hid the amount. Hesitation rose even though timing stayed visible. Readers knew when rain might arrive and how likely it looked. They still lacked a sense of consequence. Two millimetres and twenty millimetres ask for different clothing. A percentage cannot answer that difference alone. Vaughn and colleagues found percentage readings tied to intensity and totals [3]. Class B invites exactly that substitution. The missing amount pushes the percentage into work it cannot do. Adding one short amount label would repair many Class B screens.\n\nClass D removed the icon and hour while keeping the percentage. Half of those cases became difficult. The number looked precise, yet its reference stayed vague. Forty percent of what period remained unanswered. Gigerenzer and colleagues identified that reference class problem in public readings [4]. A bare percentage on a phone screen repeats the problem in miniature. English wording around the number also stayed thin. Chance of rain named the event but not the window. Readers could not tell whether protection belonged to morning or evening. Precision without placement produced guesswork.\n\nClass C relied on a day level icon and a weekend summary. Nearly two thirds of those cases became difficult. The icon answered the wrong question for a timed outing. It said rain belonged somewhere inside the day. It did not say whether a ten o clock market trip faced that rain. Reed and colleagues showed that icons invite varied duration readings [2]. A whole day icon stretches duration in the reader mind. Families may cancel a dry morning plan unnecessarily. Others may leave protection behind before a wet afternoon. Both errors grow from one vague picture.\n\nClass E produced the worst reading outcomes in the set. A dramatic icon argued for heavy, certain rain. The low chance or tiny amount argued for calm. Readers had to choose which sign to believe. Many followed the picture because size and colour speak first. That pattern matches the deterministic construal error described by Joslyn and Savelli [9]. It also matches visual hierarchy in composition [11]. The number became a footnote to the storm cloud. Mismatch is therefore worse than absence. A missing amount causes search, but a shouting icon causes confident error.\n\nFeature counts explain part of the ranking. An hour label appeared in sixty six of one hundred and twenty screens. That share equals fifty five percent. A percentage chance appeared in eighty four screens, or seventy percent. A rainfall amount appeared in only thirty one screens, or twenty five point eight percent. A rain icon appeared in ninety six screens, exactly eighty percent. The icon was common while the amount stayed rare. Screens thus favoured recognition over consequence. Readers saw that rain existed more often than they saw how much rain mattered.\n\nWindow phrases and update times were also uncommon. A window phrase appeared in twenty eight screens, or twenty three point three percent. Update time appeared in forty one screens, or thirty four point two percent. Both features help a reader trust and place the forecast. Morss and colleagues found public interest in uncertainty information [5]. Heggli and colleagues stress timing and impact beside probabilistic graphics [10]. The constructed screens often omitted both supports. That omission fits the illusion of certainty warning from Zabini [1]. A neat icon can look current even when its age stays hidden.\n\nOutcome totals sharpen the practical message. Sixty five screens supported smooth timed decisions. Thirty screens required hesitation and repair. Twenty five screens led toward a wrong window or abandonment. Difficult outcomes therefore total fifty five of one hundred and twenty. That share equals forty five point eight percent. The figure describes invented screens, not the real app market. Still, the internal pattern is instructive. Difficulty concentrates where signs are missing or mismatched. Difficulty falls where signs share one row and one period. Design repair can target that concentration directly.\n\nEnglish teaching can borrow the audit without special software. Learners can screenshot a forecast and label icon, hour, chance and amount. Missing labels become visible in seconds. Qualifiers such as scattered and brief can then be discussed in place. Budescu and colleagues showed that words plus numbers improve probability reading [8]. A classroom task can ask learners to rewrite a vague screen. The rewrite must add a window phrase and an amount. It must also soften an icon that overstates a low chance. Such rewriting joins language practice with civic reading skill.\n\nSeveral limits bound these claims. The screens are invented composites with declared construction rules. No learner, parent or traveller was observed. Outcome coding reflects the stated criteria, not measured behaviour. Real apps also change layouts, units and wording frequently. A field study could test the same classes with timed decisions. Eye tracking could show whether icons capture attention before percentages. Interviews could reveal how English level changes qualifier reading. Until such work exists, the audit offers a checkable design logic. Its value lies in making alignment and mismatch easy to inspect.\n\nClass A also handled low risk gracefully. A small icon beside twenty percent and one millimetre calmed the reader. The screen did not demand an umbrella for a remote drizzle. It still showed when the small risk would pass. That calm outcome matters for trust. Joslyn and LeClerc found that uncertainty information can prevent needless precaution [6]. Aligned labels support both directions of decision. They help readers act when action is wise. They also help readers leave protection behind when risk stays small. A forecast that only frightens will eventually be ignored. A forecast that discriminates earns repeated use.\n\nThe contrast between Class C and Class D is instructive. Class C gave a picture without a clock. Class D gave a number without a clock. Both failed mainly on timing. Their difficult shares differed by twelve point five percentage points. The picture version failed more often in this set. That ordering fits icon research on duration inference [2]. A cloud seems to occupy the whole day unless a label bounds it. A percentage at least invites a question about its period. Neither format deserves a place alone on a decision screen. Each needs the hour label that both omitted.\n\nAmount visibility deserves emphasis because it was the rarest core feature. Only thirty one screens showed millimetres beside the forecast. Yet amount decides whether rain is a nuisance or a plan changer. One millimetre wets a jacket lightly. Eight millimetres soak shoes during a long walk. Twenty millimetres can flood a market stall edge and ruin paper goods. Chance alone cannot rank those outcomes. Budescu and colleagues showed that adding numbers to words improves interpretation [8]. Adding amount to chance extends that lesson. Two numbers with different jobs beat one number doing both jobs badly.\n\nUpdate time played a quieter role in the coding. Screens with a visible update time invited fewer arguments about disagreement. Readers could see whether a dry icon belonged to an old forecast. That visibility supports the consistency concern in app trust research [3]. It also counters the illusion of certainty by admitting revision [1]. A forecast that shows its age looks less like a prophecy. It looks like a product that will change as evidence changes. Weekend plans made on Friday evening especially need that honesty. Saturday rain may move by several hours overnight. The update label tells the reader to check again before leaving.\n\nDesign repair can stay small and concrete. Keep the icon, but scale its drops to the stated amount. Place the hour directly under the icon. Place chance and amount on the same line. Add a window phrase when rain covers several hours. Show update time in the same visual block. Those five moves convert most class patterns toward Class A. None requires a new forecast model. None requires longer English text. The repair is editorial and visual rather than meteorological. That modesty is the point. Reading clarity often fails at the surface, where repair is cheapest.\n\nA further pattern concerns English qualifiers inside difficult screens. Words such as scattered and possible softened some high percentages. Words such as heavy and widespread hardened some low percentages. Readers weighted the adjective before the number in those cases. That behaviour echoes verbal probability research across languages [8]. It also matters for learners who meet qualifiers as vocabulary items. A dictionary gloss cannot settle how strong scattered feels beside seventy percent. Teaching should pair qualifier, number and amount in one example. The pairing shows which element carries occurrence, coverage and consequence. Without pairing, each element borrows force from its neighbours. Borrowed force is exactly what mismatch exploits.\n\nThe audit also suggests a simple pre publication check for designers. Cover the icon and read only hour, chance and amount. Then cover the numbers and read only the icon and phrase. Both readings should support the same umbrella decision. If they disagree, the screen needs repair before release. That check costs minutes and needs no user panel. It operationalises multimodal agreement in a form any editor can apply [12]. It also respects scanning behaviour described for orientation reading [14]. Passing both covered readings makes a screen likely to survive a hurried glance."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit English weather app screens before a weekend umbrella decision. The method coded one hundred and twenty invented composite screens with declared criteria. Each screen was classed by icon, hour, chance and amount alignment. The result shows that aligned screens produced only three difficult outcomes in twenty four cases. Mismatched dramatic icons produced seventeen difficult outcomes in twenty four cases. Day level pictures and lone percentages likewise blurred the hours that mattered most. Amount labels appeared rarely, while rain icons appeared in most screens.\n\nThe conclusion follows directly from those counts. A rain icon alone cannot carry a timed weekend plan. Chance needs an hour and a reference period. Amount needs a visible place beside the percentage. Icon strength needs discipline beside low chances and tiny amounts. Those repairs answer the illusion of certainty in app design [1]. They also answer the deterministic construal risk in forecast graphics [9]. Clear uncertainty, carefully placed, supports better precautionary choices [6].\n\nThe feature counts reinforce the same lesson from another angle. Icons appeared in eighty percent of screens. Amounts appeared in only twenty five point eight percent. Window phrases appeared in twenty three point three percent. Screens therefore recognised rain more often than they bounded it. Recognition starts a decision but cannot finish it. A bounded window finishes the decision. That difference should guide both app design and classroom reading tasks. Learners can be taught to ask four questions of any forecast screen. When may rain fall, how likely is it, how much may fall, and when was this updated?\n\nThe ranking also warns against two opposite design temptations. The first temptation removes numbers and trusts a friendly icon. Class C shows where that trust leads. The second temptation removes the icon and trusts a precise percentage. Class D shows that precision alone still leaves timing vague. Neither purity serves the reader. The useful screen is mixed but disciplined. Picture, word and number each do one job. Their jobs stay visible through placement and scale. That discipline is a language issue as much as a design issue. English labels name the window, the chance and the amount. When labels disappear, the picture must speak beyond its competence.\n\nFor English teaching, the audit offers a ready made critical reading routine. Learners first name the decision and its hour. They then locate icon, chance, amount and update time. Missing elements become questions rather than silent gaps. Mismatched elements become discussion points about emphasis. Finally, learners rewrite the screen in one aligned line. The rewrite practises time phrases, percentages and units together. It also practises the qualifier vocabulary that forecasts use daily. Such work treats a phone screen as a real English text. That treatment fits the multimodal demands of contemporary reading [11]. It gives learners a skill they can reuse every weekend.\n\nThat contribution carries icon research into the timed choice made before leaving home. The new approach checks agreement among four signs inside one window. Teachers can use that check during English reading lessons. Designers can use it before releasing a forecast layout. Learners can use it on a Saturday morning without special training. Future fieldwork should test real screens with real timed choices. Until then, the practical rule stays simple. Put icon, hour, chance and amount together, and let no picture shout louder than its numbers. A reader who can see when, how likely and how much can decide in one glance and trust the next screen more."
+    }
+  ],
+  "slug": "english-weather-app-rain-icon-hour-amount-umbrella-window-audit",
+  "tables": [
+    {
+      "caption": "Screen class and difficult outcomes in one hundred and twenty invented composite English weather app screens",
+      "rows": [
+        [
+          "Screen class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Icon, hour, chance and amount aligned in one window",
+          "24",
+          "20.0%",
+          "3"
+        ],
+        [
+          "B Icon, hour and chance shown, amount missing",
+          "24",
+          "20.0%",
+          "8"
+        ],
+        [
+          "C Day level icon and weekend summary, no hour",
+          "24",
+          "20.0%",
+          "15"
+        ],
+        [
+          "D Percentage chance only, no icon, hour or amount",
+          "24",
+          "20.0%",
+          "12"
+        ],
+        [
+          "E Dramatic heavy rain icon with low chance or tiny amount",
+          "24",
+          "20.0%",
+          "17"
+        ],
+        [
+          "All cases",
+          "120",
+          "100.0%",
+          "55"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and visible features in one hundred and twenty invented composite English weather app screens",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth timed decision",
+          "65",
+          "54.2%"
+        ],
+        [
+          "Hesitation then repair",
+          "30",
+          "25.0%"
+        ],
+        [
+          "Wrong window or abandonment",
+          "25",
+          "20.8%"
+        ],
+        [
+          "Hour label present",
+          "66",
+          "55.0%"
+        ],
+        [
+          "Percentage chance present",
+          "84",
+          "70.0%"
+        ],
+        [
+          "Rainfall amount present",
+          "31",
+          "25.8%"
+        ],
+        [
+          "Rain icon present",
+          "96",
+          "80.0%"
+        ],
+        [
+          "Window phrase present",
+          "28",
+          "23.3%"
+        ],
+        [
+          "Update time present",
+          "41",
+          "34.2%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Rain Icon, Hour, Chance and Amount: Reading an English Weather App Before the Weekend Umbrella Decision"
+}
