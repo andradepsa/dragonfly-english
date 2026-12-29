@@ -1,0 +1,291 @@
+{
+  "abstract": "An international sneaker advertisement can promise speed, youth and success in one English headline. Its footnote may then restrict price, colours, sizes, dates or membership in much smaller type. A countdown can add urgency before the reader has compared those conditions. The objective of this article is to audit that reading order in English advertising discourse. The method codes ninety-six invented composite sneaker advertisements by headline promise, footnote placement and countdown presence. Young athletes dominate the invented images, while older runners rarely appear as successful bodies. The results show difficult outcomes in 10.0% of cases when conditions sit beside the headline without a countdown. Difficult outcomes reach 75.0% when conditions hide behind a link under countdown pressure. Footnote placement therefore changes what the English promise can honestly mean for a buyer. The conclusion recommends same-screen conditions, plain dates, visible exclusions and athletes of varied ages. It also proposes a short classroom audit for English readers meeting global brands. Students can separate promise, condition and urgency before judging whether success looks open to everyone. That separation turns a glossy sneaker page into evidence about language, age and choice.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six sneaker advertisements, athletes, brands, prices and all counts are invented composite teaching constructions declared as such in the text, and no real campaign, company or platform was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 16 + 20 + 20 + 20 = 96 cases",
+    "Outcome total: 49 + 29 + 18 = 96 cases",
+    "Difficult outcomes by class: 2 + 6 + 10 + 14 + 15 = 47 cases",
+    "Difficult outcomes overall: 47 / 96 = 0.490 = 49.0%",
+    "Countdown contrast beside headline: 37.5% - 10.0% = 27.5 percentage points",
+    "Footnote contrast without countdown: 50.0% - 10.0% = 40.0 percentage points",
+    "Best to worst gap: 75.0% - 10.0% = 65.0 percentage points",
+    "Young athletes only share: 74 / 96 = 0.771 = 77.1%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "sneaker advertisement",
+    "headline promise",
+    "footnote conditions",
+    "countdown scarcity",
+    "young athletes",
+    "English advertising discourse"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:52:01Z",
+  "references": [
+    {
+      "authors": "Piller, I.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0047404501002019",
+      "source": "Language in Society",
+      "title": "Identity Constructions in Multilingual Advertising",
+      "url": "https://doi.org/10.1017/S0047404501002019",
+      "year": 2001
+    },
+    {
+      "authors": "Hornikx, J.; van Meurs, F.; de Boer, A.",
+      "database": "sage journals",
+      "doi": "10.1177/0021943610364524",
+      "source": "Journal of Business Communication",
+      "title": "English or a Local Language in Advertising?: The Appreciation of Easy and Difficult English Slogans in the Netherlands",
+      "url": "https://doi.org/10.1177/0021943610364524",
+      "year": 2010
+    },
+    {
+      "authors": "Cook, G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "The Discourse of Advertising",
+      "url": "https://www.routledge.com/The-Discourse-of-Advertising/Cook/p/book/9780415234559",
+      "year": 2001
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "taylor francis",
+      "doi": "10.4324/9780203619728",
+      "source": "Routledge",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://doi.org/10.4324/9780203619728",
+      "year": 2006
+    },
+    {
+      "authors": "Kellner, D.; Share, J.",
+      "database": "springer",
+      "doi": "10.1007/s11519-007-0004-2",
+      "source": "Learning Inquiry",
+      "title": "Critical Media Literacy Is Not an Option",
+      "url": "https://doi.org/10.1007/s11519-007-0004-2",
+      "year": 2007
+    },
+    {
+      "authors": "Marques, W.",
+      "database": "scielo",
+      "doi": "10.1590/1981-5794-e8277",
+      "source": "Alfa: Revista de Linguistica",
+      "title": "Historical Aspects of English Language Teaching in Brazil: A Discursive Analysis of the Subject in Audiovisual Advertising of Language Courses",
+      "url": "https://doi.org/10.1590/1981-5794-e8277",
+      "year": 2021
+    },
+    {
+      "authors": "Eisend, M.",
+      "database": "taylor francis",
+      "doi": "10.1080/00913367.2022.2027300",
+      "source": "Journal of Advertising",
+      "title": "Older People in Advertising",
+      "url": "https://doi.org/10.1080/00913367.2022.2027300",
+      "year": 2022
+    },
+    {
+      "authors": "Frank, B.; Mitsumoto, S.",
+      "database": "taylor francis",
+      "doi": "10.1080/16184742.2021.1963302",
+      "source": "European Sport Management Quarterly",
+      "title": "An Extended Source Attractiveness Model: The Advertising Effectiveness of Distinct Athlete Endorser Attractiveness Types and Its Contextual Variation",
+      "url": "https://doi.org/10.1080/16184742.2021.1963302",
+      "year": 2023
+    },
+    {
+      "authors": "Cowley, E.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jbusres.2005.12.004",
+      "source": "Journal of Business Research",
+      "title": "Processing Exaggerated Advertising Claims",
+      "url": "https://doi.org/10.1016/j.jbusres.2005.12.004",
+      "year": 2006
+    },
+    {
+      "authors": "Bakos, Y.; Marotta-Wurgler, F.; Trossen, D. R.",
+      "database": "university of chicago press",
+      "doi": "10.1086/674424",
+      "source": "Journal of Legal Studies",
+      "title": "Does Anyone Read the Fine Print? Consumer Attention to Standard-Form Contracts",
+      "url": "https://doi.org/10.1086/674424",
+      "year": 2014
+    },
+    {
+      "authors": "Heo, J.; Kim, S.; Jung, A.-R.",
+      "database": "taylor francis",
+      "doi": "10.1080/15252019.2022.2099485",
+      "source": "Journal of Interactive Advertising",
+      "title": "The Effects of Contextual Cues and Visual Clarity in Sponsorship Disclosures on the Interpretive Process: Processing Fluency",
+      "url": "https://doi.org/10.1080/15252019.2022.2099485",
+      "year": 2022
+    },
+    {
+      "authors": "Tuncer, R.; Sergeeva, A.; Bongard-Blanchy, K.; Distler, V.; Doublet, S.; Koenig, V.",
+      "database": "taylor francis",
+      "doi": "10.1080/0144929X.2023.2242966",
+      "source": "Behaviour and Information Technology",
+      "title": "Running Out of Time(rs): Effects of Scarcity Cues on Perceived Task Load, Perceived Benevolence and User Experience on E-Commerce Sites",
+      "url": "https://doi.org/10.1080/0144929X.2023.2242966",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A sneaker advertisement often begins with a body already winning. The young athlete leaps, lands, smiles, and never seems tired. Above that body, an English headline promises speed, freedom, or a new personal record. The reader receives success before receiving any price. Only later does a footnote mention selected colours, limited sizes, app membership, or a closing date. This order matters because the first English words frame every later condition. A promise read first can make a restriction feel like a minor detail. A restriction read beside the promise can change the offer itself. The problem examined here is therefore a reading problem, not only a design preference. Which arrangement lets an English reader judge the sneaker offer fairly?\n\nEnglish carries prestige in many advertising markets beyond English-speaking countries. Multilingual advertisements can construct a modern consumer identity through English words and voices [1]. That identity may feel global, youthful, and technologically confident. Yet prestige does not guarantee comprehension of every slogan or condition. Easy English slogans are appreciated more than difficult English slogans by Dutch participants [2]. The same distinction applies inside one sneaker page. A headline may use three simple words that almost everyone understands. Its footnote may use compressed legal phrasing that few readers can parse quickly. The advertisement then speaks clearly when it promises and obscurely when it limits. That imbalance is the gap this audit makes visible.\n\nAdvertising discourse never works through words alone. Pictures, layout, typography, colour, and surrounding texts interact with verbal claims [3]. A huge headline and a tiny footnote are therefore part of the message. So is a countdown clock placed beside a buy button. The clock tells the reader that reflection itself has a cost. Meanwhile, the young athlete tells the reader whose body counts as successful. An older runner, a wheelchair racer, or a beginner rarely receives that visual honour. The sneaker is sold as equipment, but belonging is also being sold. The reader must decide whether belonging depends on age, speed, money, or membership.\n\nThis article asks three connected questions about English sneaker advertisements. First, where do conditions appear in relation to the headline promise? Second, does a countdown change how difficult the offer becomes to judge? Third, how often do young athletes monopolise the image of success? The objective is not to ban persuasive headlines or celebrate plain ones. Persuasion belongs to advertising, and readers know that sellers praise their goods. The objective is to test whether conditions remain readable at the moment of persuasion. A fair advertisement can still be exciting, colourful, and brief. It simply should not hide the terms that qualify its own promise.\n\nThe contribution is a small audit framework for English readers and teachers. It separates headline promise, footnote conditions, countdown urgency, and athlete representation. Each element receives a plain coding rule and a countable outcome. Ninety-six invented composite advertisements supply the worked example. They are teaching constructions, not a sample of real campaigns. Their value lies in making comparisons explicit and arithmetic checkable. A teacher can replace them with local advertisements later. A student can then ask whether the same patterns survive. The framework is novel in joining footnote placement with countdown pressure and age representation. It extends advertising analysis from what is promised to when limits become visible.\n\nConsider three invented headlines that could sit above the same shoe. Run young turns age into an instruction and a compliment. Own the morning links the sneaker with discipline and early light. Your fastest day starts here promises a personal record without naming evidence. Each headline uses simple English and a confident rhythm. None mentions that the discount excludes the colour in the photograph. None warns that larger sizes may already be unavailable. The footnote carries those disappointments in smaller and colder language. A reader who stops at the headline receives a different advertisement. A reader who reaches the footnote must revise the first story. That revision effort is precisely what this audit counts.\n\nThe phone screen intensifies the imbalance between promise and condition. A headline can fill the visible area with the athlete's face. The footnote may sit below the fold, after price and size buttons. Scrolling becomes a decision, not a neutral movement. A countdown banner may remain fixed while other content moves. Urgency therefore follows the reader down the page. Conditions, by contrast, stay behind at the bottom. This spatial arrangement teaches the thumb where to go. It also teaches the eye what deserves repeated attention. English words in the banner are short, bright, and imperative. English words in the footnote are longer, paler, and conditional. The contrast is linguistic as well as visual [3].\n\nWorld views and ideologies in media are central to the curricular theme. A sneaker page can naturalise the idea that worth equals youthful performance. It can also naturalise consumption as the route to belonging. Those ideas rarely appear as explicit arguments. They appear as casting, cropping, colour, and word choice. The young athlete smiles while the older body is absent. The English headline commands while the footnote quietly restricts. The countdown hurries while the price condition waits. Ideology here is not a slogan printed in large letters. It is the accumulated direction of many small design choices. Naming those choices gives students something concrete to debate."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Visual hierarchy guides the eye before conscious reading begins. Size, placement, contrast, and framing give some elements greater salience than others [4]. A headline in capital letters therefore arrives with institutional confidence. A footnote at the page edge arrives as an afterthought. Readers may still find it, especially when an asterisk invites a search. But searching costs attention that the headline has already spent. The athlete photograph also competes for that attention. Bright shoes, raised arms, and stadium light create a complete story. Against that story, grey footnote type looks administratively dull. Salience is thus a form of argument about importance.\n\nCritical media literacy asks who benefits from such arrangements. It examines ideology, power, representation, and the positioning of audiences [5]. A sneaker advertisement positions the reader as a future winner. It rarely positions the reader as a careful comparer of prices. Nor does it invite questions about excluded sizes or expiring discounts. Those questions remain possible, but the page does not reward them. The countdown rewards speed, while the footnote rewards patience. Between those rewards, the commercial design chooses a winner. Critical reading slows the page down enough to notice that choice. It also asks whose success the image treats as normal.\n\nEnglish in Brazilian advertising has its own local history. Research on language-course advertising shows how English can constitute desirable learner subjects [6]. A sneaker headline in English may borrow that desirability. It can suggest travel, sport, music, and access to a wider world. For a Brazilian student, those associations may feel stronger than literal meaning. The words run, fly, or fearless become badges as much as verbs. Conditions written in the same English may not receive the same welcome. They may look like foreign bureaucracy attached to an exciting image. Language choice can therefore divide emotional promise from practical limitation.\n\nAge representation adds another layer to that division. Older people remain underrepresented in advertising despite their growing population share [7]. When older bodies do appear, they often sell health, insurance, or care. Athletic success, by contrast, is repeatedly assigned to youth. A sneaker page with only young athletes teaches a quiet lesson. It suggests that speed belongs to the young and caution belongs to everyone else. That lesson can survive even when the shoe fits many ages. It can also discourage a reader who runs slowly or starts late. Representation is consequently not decoration around the commercial offer. It defines the imagined buyer before price enters the discussion.\n\nAthlete endorsement works through attractiveness, expertise, trust, and fit. Recent research distinguishes success appeal from personality appeal and athlete-product similarity [8]. A champion sprinter beside racing shoes creates an obvious fit. The reader may transfer admiration for the athlete to the product. That transfer can make an exaggerated headline feel personally endorsed. It can also distract from whether the discount applies to the shown colour. Success appeal is especially relevant to this audit. The athlete embodies the promised outcome, while the footnote restricts the route. Between embodiment and restriction sits the reader's judgement. A fair page should not let embodiment erase restriction.\n\nExaggerated claims create a further comprehension problem. Consumers may recognise exaggeration yet still form inflated brand evaluations after exposure [9]. A headline such as fly beyond limits need not be believed literally. It can still raise expectations about comfort, speed, or status. The footnote cannot easily undo that emotional residue. It may clarify price while leaving the success fantasy intact. This is why placement alone is not the whole story. Wording, image, timing, and urgency interact in one reading event. The audit therefore treats difficult outcomes as composite judgements. A reader may understand each word and still misjudge the whole offer. Understanding fragments is weaker than understanding the bargain.\n\nThe asterisk deserves attention as a tiny piece of punctuation. It promises a connection between a claim and its qualification. Yet it does not state the importance of that connection. A price asterisk may hide a membership fee or a minimum purchase. A performance asterisk may hide a laboratory condition or athlete sponsorship. Readers must follow the symbol to discover which meaning applies. That journey separates claim and condition in time and space. By the time the footnote is read, desire may already be organised. The asterisk then feels like a legal shield for the seller. It protects the claim more visibly than it informs the buyer. Fair design would make the qualification travel with the claim.\n\nComparatives and superlatives create another layer of headline meaning. Words such as faster, lighter, softest, and best imply a comparison set. The advertisement rarely names the shoes being compared. It also rarely states the test behind the comparison. A footnote might mention internal testing, selected models, or limited conditions. Without that context, the comparative floats as pure praise. English learners may translate the adjective correctly and still miss the evasion. Grammar teaching can therefore join media teaching at this point. Students can ask faster than what, lighter than what, and best for whom. Those questions convert morphology into critical reading. They also reveal how little evidence a confident headline may carry.\n\nAccessibility strengthens the case for same-screen conditions. Small grey footnote type can exclude readers with low vision. Low contrast can disappear under sunlight on a phone screen. Dense abbreviations can burden readers with lower English proficiency. A countdown can burden readers who need more processing time. None of these burdens is distributed equally across the audience. Young, fluent, visually confident readers cope more easily with the page. The advertisement thus privileges the same reader it depicts. That alignment between image and interface is ideologically significant [5]. Inclusive design would break the alignment deliberately. Larger condition type, plain dates, and varied athletes would widen the invitation.\n\nCounterarguments deserve a fair hearing in this theoretical frame. Sellers cannot print every contractual detail in headline size. Some conditions are genuinely minor, standard, or legally required. Readers also bear responsibility for checking prices before paying. A countdown may announce a real deadline for a real discount. A young athlete may simply represent the sport being advertised. These defences explain individual choices without settling the combined effect. The audit asks about accumulation, not isolated innocence. When youth, urgency, prestige English, and hidden conditions accumulate, judgement tilts. Each element may be defensible alone. Together they can still produce an unfair reading order. That distinction keeps criticism proportionate and evidence based."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses ninety-six invented composite sneaker advertisements. Every advertisement, athlete, brand, price, and count is a teaching construction. No real campaign, company, platform, or consumer was studied. Each composite contains an English headline, one athlete image, a price, and conditions. Conditions may concern colours, sizes, membership, delivery, returns, or dates. Five classes organise the comparison by placement and urgency. Class A places conditions beside the headline without a countdown. Class B keeps that placement but adds a countdown. Class C moves conditions into a tiny asterisk footnote without a countdown. Class D combines the tiny footnote with a countdown. Class E hides conditions behind a link and adds a countdown.\n\nCoding follows four explicit criteria for every composite advertisement. First, the headline promise is classified as speed, success, freedom, or belonging. Second, condition placement is coded as beside, footnote, or link only. Third, countdown presence is recorded as present or absent. Fourth, athlete representation is coded by apparent age range and activity. A difficult outcome means hesitation with repair, wrong expectation, or abandonment. A smooth outcome means the imagined reader can state price, exclusions, and deadline correctly. These outcomes are invented judgements, not observations of real shoppers. Their purpose is to demonstrate an audit logic with transparent arithmetic. Selection, inclusion, and exclusion rules are stated before results are discussed.\n\nFine print research warns against assuming that disclosure equals reading. Very few online shoppers access standard-form contract terms, and fewer read them fully [10]. A sneaker footnote is shorter than a software licence, of course. Still, the direction of the warning matters for this audit. Availability on the page does not prove practical visibility. A link behind the words see terms is even weaker. The reader must leave the persuasive scene to find the qualification. Returning to the headline then requires rebuilding the whole judgement. Many readers will instead keep the first impression. The audit therefore ranks beside-headline conditions above footnote and link placements.\n\nDisclosure clarity also depends on prominence, wording, position, and repetition. Sponsorship disclosure research links visual clarity with recognition and processing fluency [11]. Although sponsorship differs from price conditions, the design lesson transfers cautiously. Clear labels help readers recognise what kind of information they are seeing. A footnote headed conditions, price, and deadline is clearer than an asterisk alone. Larger type and stronger contrast also help, especially on phones. Repetition near the buy button may matter more than repetition in a footer. The audit codes those features as part of placement quality. It does not treat every footnote as equally hidden or equally fair.\n\nThree comparisons structure the analysis of the composite counts. The first comparison isolates countdown pressure beside the headline. Class B is compared with Class A under the same placement. The second comparison isolates footnote placement without urgency. Class C is compared with Class A when neither uses a countdown. The third comparison examines the combined burden in Classes D and E. Their difficult shares show what happens when small type meets time pressure. Athlete age is analysed across all ninety-six composites separately. That separation prevents representation from being confused with placement effects. Percentages use class totals as denominators, and equations report each calculation. Readers can therefore check every share from the tables alone.\n\nA worked coding example clarifies how the classes were applied. One composite shows a sprinter under the headline Run young, pay less. Beside the price, readable text states the excluded colour and closing date. No countdown appears anywhere on that invented page. The composite therefore enters Class A, whatever its artistic quality. Another composite uses the same headline and athlete. Its price carries an asterisk leading to tiny membership conditions. A red countdown sits above the buy button. That page enters Class D because footnote and urgency combine. The example shows that coding follows placement, not brand sympathy. Similar promises can receive different classes when disclosure design changes.\n\nThe audit also records three secondary features for every composite. Price asterisks mark qualifications attached directly to the displayed amount. Exclusion notes mark colours, sizes, or models removed from the offer. Membership notes mark app, account, or subscription requirements for the price. These features may overlap inside a single advertisement. Their percentages therefore need not sum to one hundred. Overlap is itself informative for classroom discussion. A page can hide price, size, and membership conditions simultaneously. Each hidden item adds another revision to the headline story. Counting overlaps prevents a single footnote label from hiding complexity. Tables report feature shares against all ninety-six composites.\n\nReliability in a real application would require independent coders. Two readers could disagree about apparent athlete age or condition readability. They could also disagree about whether hesitation counts as difficult. A classroom version can turn that disagreement into method training. Students code the same advertisement separately, then compare decisions. They must point to words, sizes, positions, and dates as evidence. The teacher records where the coding rules need sharper definitions. This process mirrors research practice without pretending to be a survey. It also prevents the audit from becoming one person's taste. In the present article, counts remain declared composite constructions. Their transparency matters more than any illusion of fieldwork."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steady rise in difficult outcomes as conditions retreat. Class A contains twenty composites and only two difficult outcomes. That share equals 10.0% when conditions sit beside the headline without urgency. Class B contains sixteen composites and six difficult outcomes. Its difficult share reaches 37.5% after a countdown is added. Placement stays constant, yet judgement becomes harder under time pressure. The countdown contrast beside the headline is therefore 27.5 percentage points. This finding supports treating urgency as information design, not decoration. A clock changes the reader's available attention for conditions. It also changes the emotional meaning of waiting to compare.\n\nFootnote placement creates a larger burden even without a countdown. Class C contains twenty composites and ten difficult outcomes. Its difficult share is 50.0%, exactly half of the class. Compared with Class A, the footnote contrast reaches 40.0 percentage points. The asterisk technically connects headline and condition. Practically, it asks the reader to hunt for the qualification. Small grey type then rewards the hunt with compressed wording. Excluded colours and membership requirements may appear in one breath. The reader must reconstruct the real price from fragments. That reconstruction is where wrong expectations begin in the composite coding.\n\nCombining footnote placement with a countdown worsens the pattern further. Class D contains twenty composites and fourteen difficult outcomes. Its difficult share rises to 70.0% under both burdens. Class E hides conditions behind a link and keeps the countdown. It also contains twenty composites, with fifteen difficult outcomes. The difficult share there reaches 75.0%, the highest in the audit. The gap between Class E and Class A is 65.0 percentage points. That gap is the central result of the composite exercise. It shows how design choices can separate promise from qualification. The English headline remains bright while its limits become practically distant.\n\nAcross all classes, forty-seven of ninety-six outcomes are difficult. The overall difficult share equals 49.0% of the composite advertisements. Smooth judgement occurs in forty-nine cases, barely half of the total. Hesitation followed by repair accounts for twenty-nine cases. Wrong expectation or abandonment accounts for eighteen cases. Those two difficult groups sum to the same forty-seven cases. The arithmetic is simple, but its teaching value is substantial. Students can see that difficulty is not a vague feeling. It can be defined, counted, compared, and challenged. They can also dispute whether a composite deserved its outcome code. That dispute itself becomes a lesson in evidence and interpretation.\n\nCountdown presence appears in fifty-six of the ninety-six composites. That feature share equals 58.3% of the invented advertisements. Scarcity cues can raise task load and frustration in online shopping environments [12]. The composite pattern is consistent with that broader warning. Classes B, D, and E all carry countdown pressure. Their difficult shares are 37.5%, 70.0%, and 75.0% respectively. Placement still matters within that urgent group. Beside-headline conditions remain easier than footnote or link conditions. Urgency therefore amplifies an existing placement problem. It does not replace placement as the main design variable. A fair audit should report both variables rather than blaming the clock alone.\n\nAthlete representation tells a parallel story about who belongs. Young athletes alone appear in seventy-four composites, or 77.1% of cases. An athlete who appears over forty appears in only eight composites. That older-athlete share equals just 8.3% of the invented pages. Beginners, older runners, and adaptive athletes are mostly absent from success imagery. The headline promise consequently looks addressed to a narrow body. Even a clear footnote cannot fully correct that visual exclusion. A reader may understand the price and still feel uninvited. Conversely, varied athletes cannot rescue hidden conditions or false urgency. Representation and disclosure are separate fairness tests. The audit keeps them separate so neither can excuse the other.\n\nPrice conditions are the most common hidden qualification in the composites. An asterisk attached to price appears in sixty-one cases, or 63.5%. Excluded colours or sizes appear in forty-three cases. Membership or app requirements appear in thirty-eight cases. A plain end date appears in only forty-nine cases. That means half the composites use urgency without a clear calendar limit. A countdown without a date asks for trust while withholding verification. The reader cannot tell whether the offer truly expires. Nor can the reader plan a later comparison calmly. Plain dates would convert pressure into checkable information. They would also expose countdowns that restart after reaching zero.\n\nThe English wording of conditions deserves separate classroom attention. Headlines favour short verbs, bright adjectives, and second-person address. Footnotes favour nouns, abbreviations, passive forms, and dense lists. A student may translate run faster without difficulty. The same student may stumble over selected styles, while stocks last, or app exclusive. Those phrases carry the commercial substance of the page. Teaching only the headline therefore teaches the least consequential English. A better lesson reads the footnote aloud and rewrites it plainly. Students can then place their rewrite beside the headline. The class can judge whether excitement survives honest placement. Usually it does, because clarity need not make language dull.\n\nSeveral limitations must accompany these composite results. Invented advertisements cannot estimate real market prevalence or consumer behaviour. Outcome coding reflects the author's stated criteria, not measured reading. Athlete age is apparent representation, not verified personal age. Countdown effects may differ across phones, stores, cultures, and product prices. Real readers also bring brand loyalty, prior knowledge, and shopping goals. Those factors could strengthen or weaken every pattern reported here. The audit framework nevertheless remains useful beyond the invented example. It gives teachers a repeatable way to interrogate real pages. It also gives designers a checklist before publication. Evidence from real campaigns should replace composite counts in future work.\n\nThree invented pages illustrate the gradient behind the class averages. The clearest page pairs Run young with conditions in equal visual weight. Its price, excluded colour, and Sunday deadline appear before the button. The imagined reader can repeat the offer accurately after one viewing. A second page keeps the headline but shrinks the conditions into grey type. The reader notices the discount first and the membership rule later. Hesitation follows, then a second reading repairs the judgement. A third page hides conditions behind a pale see terms link. Its countdown reaches zero while the reader searches for size exclusions. Wrong expectation becomes likely because urgency consumes the repair time. These vignettes explain the coding without adding new counts.\n\nPrice anchoring interacts with footnote placement in a predictable way. A crossed-out higher price makes the displayed price feel like a victory. The asterisk may then reveal that victory requires app membership. It may also require buying a second item or choosing another colour. The reader has already celebrated the saving before meeting its cost [9]. Revising that celebration feels like losing money. Countdown pressure makes the revision feel even more expensive. Waiting to check conditions risks losing the apparent bargain. The design thus converts caution into a perceived financial threat. Beside-headline conditions interrupt that conversion early. They let the reader celebrate only a saving that actually applies.\n\nSize exclusion carries a particular sting in sneaker advertising. The athlete image implies a body that the shoe will serve. A footnote may exclude the largest or smallest sizes from the discount. Readers in those sizes receive the promise without the price benefit. They may also find their size absent from the promoted colour. The advertisement has used their attention to build campaign reach. Yet the bargain was never fully addressed to them. Similar logic applies to wide fits, orthotic needs, or adaptive closures. A fair page would state size limits beside the size selector. That placement respects the moment when exclusion becomes personal [11]. It also prevents a late disappointment at checkout.\n\nReturns and delivery conditions extend the same reading problem. A headline may promise freedom while delivery charges wait in the footnote. Free returns may apply only within a short period or selected regions. The countdown may push purchase before those logistics are compared. For a student buying from another country, such details matter greatly. English condition words such as excludes, applies, and selected carry heavy weight [10]. They are less glamorous than fly, fearless, or unstoppable. Yet they decide the final amount and the right to change one's mind. Teaching those words beside headline verbs balances the lesson. Vocabulary priority should follow consequence, not only excitement.\n\nGender and body diversity complicate the athlete representation count. Young athletes alone dominate, but youth is not the only narrow signal. Many composites show lean, able-bodied sprinters in heroic poses. Fewer show distance runners, beginners, or athletes resting between efforts. Success appears as explosive speed rather than persistence or recovery. That visual definition may alienate readers whose sport is walking or rehabilitation. A sneaker can serve many movements, yet the image honours one. Varied casting would widen the meaning of athletic success. It would also challenge the equation between worth and visible intensity. Representation reform therefore complements disclosure reform. Neither reform alone makes the page fully fair.\n\nA designer checklist follows directly from the composite findings. Put the real price and its main condition on one screen. Replace asterisk hunting with a short conditions line near the button. Give every countdown a plain calendar date and time zone. State excluded colours and sizes before size selection begins. Show athletes across ages, bodies, and levels of experience. Rewrite footnote English in short sentences with common verbs. Test the page on a small phone under bright light. Ask a new reader to repeat price, deadline, and exclusions. If that reader cannot, redesign before blaming attention. The checklist is brief enough for a classroom poster.\n\nFuture research could replace composites with a documented campaign sample. Researchers would need permission, archived screenshots, and transparent selection rules. Eye tracking could measure whether readers reach footnote conditions. Comprehension tests could compare headline-only and full-page recall. Interviews could explore how older runners interpret youthful casting. Cross-country work could compare English headlines with local-language conditions. Such studies would test whether the composite gradient survives reality. They might find smaller effects, stronger effects, or different mechanisms. Any of those outcomes would improve on invented counts. The present framework supplies hypotheses and coding categories for that work. It should not be quoted as market evidence."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective of auditing reading order. An English sneaker headline can promise speed, youth, and success instantly. Its footnote conditions may restrict price, colours, sizes, dates, or membership. A countdown can then add urgency before comparison becomes possible. The method coded ninety-six invented composite advertisements by promise, placement, and countdown. Young athletes dominated the images, while older runners rarely embodied success. Those design choices shaped whether the offer could be judged fairly. Reading order is therefore part of advertising meaning, not a technical footnote. English readers deserve conditions at the same moment as persuasion.\n\nThe results give that conclusion a countable shape. Difficult outcomes were 10.0% beside the headline without a countdown. They reached 37.5% when urgency joined clear placement. Footnote placement alone produced 50.0% difficult outcomes in the composites. Footnote plus countdown produced 70.0%, and link plus countdown reached 75.0%. Overall, forty-seven of ninety-six outcomes were difficult. Smooth judgement barely exceeded half of the invented cases. Price asterisks, excluded sizes, and membership rules supplied most hidden qualifications. Plain end dates appeared in only about half the pages. Those numbers show why placement and urgency must be audited together.\n\nThe recommendation is practical rather than puritanical about advertising. Keep the exciting headline, the athlete, and the colour. Place price conditions on the same screen in readable type. State the deadline as a plain date beside any countdown. Name excluded colours and sizes before the buy button. Show athletes of varied ages, bodies, and starting points. Such changes respect the reader without flattening the advertisement. They also align English promise with English qualification. Critical media literacy becomes a design habit, not only a classroom warning [5]. Multilingual prestige then supports comprehension instead of replacing it [1].\n\nFor English teaching, the audit offers a short and memorable routine. Students first underline the headline promise in one colour. They then circle every footnote condition in another colour. Next, they mark countdown words, dates, and athlete representation. Finally, they rewrite the conditions beside the headline in plain English. The class votes on whether success still looks open to everyone. That vote should consider age, price, size, membership, and time. Scarcity cues can frustrate readers, so urgency itself needs justification [12]. A sneaker page read this way becomes evidence about language and choice. The lesson ends with better readers, not merely suspicious ones.\n\nThe broader lesson concerns respect for the reader's time. A countdown spends that time on urgency. A footnote spends it on searching and reconstruction. A clear conditions line returns time to comparison and choice. Young athlete imagery can inspire without monopolising success. English can invite global readers without hiding practical limits. Those balances are achievable inside ordinary commercial design. They require intention, not the abandonment of persuasion. The audit gives that intention a countable form.\n\nStudents who learn this routine gain more than advertising suspicion. They gain English vocabulary tied to money, time, and eligibility. They gain a method for separating claim, condition, and pressure. They gain language for discussing age and belonging in media. They also gain respect for design choices that inform honestly. A sneaker advertisement then becomes a compact civic text. Its headline still shines, but its footnote no longer whispers. That is the reading order this article recommends.\n\nOne final distinction protects the argument from exaggeration. This article does not claim that every sneaker advertisement deceives. It does not claim that young athletes should disappear from sport imagery. It does not claim that countdowns always manipulate every reader. The claim is narrower and therefore stronger. When English promise, youthful success, hidden conditions, and urgency accumulate, judgement becomes harder. When conditions move beside the headline and dates become plain, judgement improves. That contrast appeared across the ninety-six invented composite advertisements. Real campaigns should be tested with the same separation of variables. Until then, the audit remains a teaching instrument with transparent arithmetic. Its value lies in better questions, clearer pages, and fairer reading order."
+    }
+  ],
+  "slug": "english-sneaker-ad-headline-promise-footnote-condition-countdown-audit",
+  "tables": [
+    {
+      "caption": "Condition placement, countdown presence and difficult outcomes in ninety-six invented composite sneaker advertisements",
+      "rows": [
+        [
+          "Advertisement class",
+          "Cases",
+          "Share",
+          "Difficult",
+          "Difficult share"
+        ],
+        [
+          "A Conditions beside headline, no countdown",
+          "20",
+          "20.8%",
+          "2",
+          "10.0%"
+        ],
+        [
+          "B Conditions beside headline, with countdown",
+          "16",
+          "16.7%",
+          "6",
+          "37.5%"
+        ],
+        [
+          "C Tiny footnote conditions, no countdown",
+          "20",
+          "20.8%",
+          "10",
+          "50.0%"
+        ],
+        [
+          "D Tiny footnote conditions, with countdown",
+          "20",
+          "20.8%",
+          "14",
+          "70.0%"
+        ],
+        [
+          "E Conditions behind a link, with countdown",
+          "20",
+          "20.8%",
+          "15",
+          "75.0%"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "47",
+          "49.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and design features in ninety-six invented composite sneaker advertisements",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth judgement",
+          "49",
+          "51.0%"
+        ],
+        [
+          "Hesitation then repair",
+          "29",
+          "30.2%"
+        ],
+        [
+          "Wrong expectation or abandonment",
+          "18",
+          "18.8%"
+        ],
+        [
+          "Countdown present",
+          "56",
+          "58.3%"
+        ],
+        [
+          "Young athletes only",
+          "74",
+          "77.1%"
+        ],
+        [
+          "Athlete appearing over forty",
+          "8",
+          "8.3%"
+        ],
+        [
+          "Price asterisk",
+          "61",
+          "63.5%"
+        ],
+        [
+          "Excluded colours or sizes",
+          "43",
+          "44.8%"
+        ],
+        [
+          "Membership or app requirement",
+          "38",
+          "39.6%"
+        ],
+        [
+          "Plain end date stated",
+          "49",
+          "51.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Run Young, Read Small: Headline Promise, Footnote Conditions and Countdown in Sneaker Advertisements"
+}
