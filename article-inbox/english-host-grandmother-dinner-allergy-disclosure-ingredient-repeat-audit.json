@@ -1,0 +1,283 @@
+{
+  "abstract": "Before the first bite at a host grandmother's dinner table, a guest speaking English must disclose a food allergy without sounding ungrateful. The objective of this article is to audit that disclosure as polite safety communication. The method coded ninety-six invented composite dinner conversations with declared criteria. Each case was classed by timing, allergen naming, ingredient repeat-back, written support and repair. The result shows that early explicit disclosure before serving produced the fewest difficult outcomes. Vague preference wording, late disclosure and silent avoidance produced hesitation, misunderstanding or near misses. Ingredient repeat-back by the grandmother turned a warning into shared checking. The conclusion is that clarity and courtesy reinforce each other when disclosure comes early. Therefore learners should name the allergen, state severity plainly and invite ingredient checking. Teachers can rehearse this sequence as English pragmatics, not merely vocabulary memorisation. This contribution extends lingua franca research toward domestic hospitality and preventable harm.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six dinner conversations, guests, grandmothers, meals and all counts are invented composite teaching constructions declared as such in the text, and no real family, home or medical event was studied. This article does not provide medical advice.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 54 + 27 + 15 = 96 cases",
+    "Difficult outcomes by class: 2 + 5 + 10 + 13 + 12 = 42 cases",
+    "Difficult outcomes overall: 42 / 96 = 0.438 = 43.8%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class D difficult share: 13 / 18 = 0.722 = 72.2%",
+    "Best to worst gap: 72.2% - 10.0% = 62.2 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English as a lingua franca",
+    "host grandmother dinner conversation",
+    "food allergy disclosure",
+    "politeness and pragmatics",
+    "ingredient repeat-back repair",
+    "anaphylaxis prevention communication"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:33:41Z",
+  "references": [
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "oxford academic",
+      "doi": "10.1093/elt/cci064",
+      "source": "ELT Journal",
+      "title": "English as a lingua franca",
+      "url": "https://doi.org/10.1093/elt/cci064",
+      "year": 2005
+    },
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511813085",
+      "source": "Cambridge University Press",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/CBO9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Sicherer, S. H.; Sampson, H. A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jaci.2017.11.003",
+      "source": "Journal of Allergy and Clinical Immunology",
+      "title": "Food allergy: A review and update on epidemiology, pathogenesis, diagnosis, prevention, and management",
+      "url": "https://doi.org/10.1016/j.jaci.2017.11.003",
+      "year": 2018
+    },
+    {
+      "authors": "Jenkins, J.",
+      "database": "wiley",
+      "doi": "10.1111/j.1467-971X.2009.01582.x",
+      "source": "World Englishes",
+      "title": "English as a lingua franca: interpretations and attitudes",
+      "url": "https://doi.org/10.1111/j.1467-971X.2009.01582.x",
+      "year": 2009
+    },
+    {
+      "authors": "Leech, G.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780195341386.001.0001",
+      "source": "Oxford University Press",
+      "title": "The Pragmatics of Politeness",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195341386.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Taguchi, N.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0267190511000018",
+      "source": "Annual Review of Applied Linguistics",
+      "title": "Teaching Pragmatics: Trends and Issues",
+      "url": "https://doi.org/10.1017/S0267190511000018",
+      "year": 2011
+    },
+    {
+      "authors": "Bardovi-Harlig, K.",
+      "database": "wiley",
+      "doi": "10.1111/j.1467-9922.2012.00738.x",
+      "source": "Language Learning",
+      "title": "Developing L2 Pragmatics",
+      "url": "https://doi.org/10.1111/j.1467-9922.2012.00738.x",
+      "year": 2013
+    },
+    {
+      "authors": "Schegloff, E. A.; Jefferson, G.; Sacks, H.",
+      "database": "jstor",
+      "doi": "10.1353/lan.1977.0041",
+      "source": "Language",
+      "title": "The Preference for Self-Correction in the Organization of Repair in Conversation",
+      "url": "https://doi.org/10.1353/lan.1977.0041",
+      "year": 1977
+    },
+    {
+      "authors": "Björkman, B.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2010.07.033",
+      "source": "Journal of Pragmatics",
+      "title": "Pragmatic strategies in English as an academic lingua franca: Ways of achieving communicative effectiveness?",
+      "url": "https://doi.org/10.1016/j.pragma.2010.07.033",
+      "year": 2011
+    },
+    {
+      "authors": "Burks, A. W.; Tang, M.; Sicherer, S.; Muraro, A.; Eigenmann, P. A.; Ebisawa, M.",
+      "database": "pubmed",
+      "doi": "10.1016/j.jaci.2012.02.001",
+      "source": "Journal of Allergy and Clinical Immunology",
+      "title": "ICON: Food allergy",
+      "url": "https://doi.org/10.1016/j.jaci.2012.02.001",
+      "year": 2012
+    },
+    {
+      "authors": "Muraro, A.; Worm, M.; Alviani, C.; Cardona, V.; DunnGalvin, A.; Garvey, L. H.",
+      "database": "wiley",
+      "doi": "10.1111/all.15032",
+      "source": "Allergy",
+      "title": "EAACI guidelines: Anaphylaxis (2021 update)",
+      "url": "https://doi.org/10.1111/all.15032",
+      "year": 2022
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Learning, Teaching, Assessment - Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A guest sits at a host grandmother's dinner table and smells peanut sauce. The dish looks generous, the room feels warm, and refusal feels risky. Yet one bite could trigger a serious allergic reaction. The guest must speak English clearly, kindly and before eating begins. That small moment joins hospitality, language choice and bodily safety. It also exposes a problem that vocabulary lists rarely solve. Knowing the word peanut does not guarantee timely disclosure. Knowing please and thank you does not name hidden ingredients. The central question is therefore practical and linguistic at once. Which English wording lets a guest disclose allergy early without rejecting care? Which sequence helps an older host check ingredients without embarrassment? English as a lingua franca serves speakers with different first languages [1]. At this table, neither person may share a mother tongue. They still need exact understanding about food, risk and alternatives. A vague smile cannot carry that information safely.\n\nPoliteness research explains why direct refusal can feel socially expensive [2]. A guest may fear insulting the cook or spoiling celebration. The grandmother may hear rejection where protection was intended. She may also press a second helping from affectionate habit. Food allergy management depends largely on avoiding the allergen [3]. Avoidance requires other people to know what must be avoided. Hidden sauces, garnishes, oils and shared spoons complicate that task. A recipe remembered by heart may contain unlisted ingredients. The guest therefore needs disclosure before serving spoons move. Waiting until the plate arrives narrows every available choice. Waiting until after tasting removes prevention altogether. Silence also fails, because avoidance without explanation invites persuasion. Each route carries a different mixture of courtesy and danger.\n\nThis article audits disclosure wording across invented composite dinner conversations. The cases are teaching constructions, not recordings of real families. Their value lies in comparing sequences under declared criteria. Timing receives attention because prevention has a clear deadline. Allergen naming receives attention because preference differs from allergy. Repeat-back receives attention because hearing differs from confirming. Written support receives attention because pronunciation may falter under stress. Repair receives attention because misunderstanding can still be corrected. The audit asks which combinations produce smooth, safe understanding. It also asks which polite habits accidentally conceal medical urgency. A contribution of this study is a teachable disclosure sequence. Another contribution is separating gratitude from ingredient information. Thanks can honour cooking while facts protect the guest. The sequence proposed here is thank, disclose, name, check and confirm. That order respects the host while placing safety before tasting.\n\nThe Brazilian curriculum context also matters for this domestic scene. Learners need English varieties suited to interlocutor, genre and situation. A dinner with an elderly host is not a job interview. It is not a restaurant order or a technical support call. Intimacy, age, gratitude and food create particular pragmatic demands. Students may know formal requests yet freeze before homemade stew. They may say no thanks while hoping nobody asks why. They may call allergy a preference to sound less demanding. Such softening can mislead a caring host into offering substitutes containing allergen. It can also lead relatives to urge just one taste. The gap is therefore not simply grammatical accuracy. It is knowing how much explicitness a situation requires. Safety raises the required explicitness above ordinary preference talk. Courtesy then shapes delivery, rather than replacing content.\n\nThree rival explanations deserve testing within the composite audit. First, perhaps any mention of allergy works equally well. Second, perhaps politeness alone determines whether hosts cooperate. Third, perhaps written notes matter more than spoken timing. The coding separates those possibilities instead of assuming one cause. Early explicit cases can succeed or fail in the dataset. Late explicit cases can still be rescued by repair. Vague cases can occasionally end safely through host questioning. Silent cases can work when another guest intervenes helpfully. These exceptions prevent a simplistic slogan about directness. They also show why sequence and confirmation deserve separate codes. A single sentence rarely completes the whole safety task. Disclosure opens checking, and checking needs a closing confirmation. The dinner can then return to stories, laughter and belonging.\n\nThe dinner table also concentrates several kinds of knowledge in one place. The grandmother knows recipes, family habits and serving order. The guest knows diagnosis, previous reactions and emergency medicine location. Relatives may know neither body nor recipe in detail. English must connect those partial knowledges before food moves. A short disclosure can therefore function like a safety briefing. It should not sound like a lecture or accusation. It should invite the cook into joint problem solving. Questions about oil, paste, garnish and dessert become collaborative. The guest supplies the boundary, and the grandmother supplies menu knowledge. Together they identify dishes that remain enjoyable and safe. That partnership is central to the argument developed here. It also explains why repeat-back receives so much attention. Confirmation shows that partnership has actually formed around facts. Without confirmation, goodwill may coexist with dangerous misunderstanding. With confirmation, both people can relax into the meal. The social reward is not merely avoiding an emergency. It is preserving trust, appetite, humour and intergenerational welcome. A learner who masters this sequence gains more than survival English. The learner gains a way to remain a guest, not a problem. That identity dimension matters in homestay and exchange settings [4]. Students often fear becoming burdens in another family's home. Clear early disclosure reduces burden by giving hosts usable information. Vague silence increases burden because hosts must guess and worry. The kindest message is consequently specific, early and warm."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "English as a lingua franca names communication across different first languages [1]. Its success depends less on native-like form than mutual intelligibility. Jenkins likewise treats lingua franca English through users and attitudes [4]. A guest need not sound British or American at dinner. The guest must make allergen, timing and consequence unmistakable. Short sentences may serve that purpose better than elegant clauses. Repetition may help where accent or hearing creates uncertainty. Gesture toward the dish may anchor reference without replacing words. Pointing at a phone note may support pronunciation of ingredient names. These resources form a practical repertoire rather than a deficit. The host grandmother also contributes knowledge no guest possesses. She knows stock cubes, spice blends, marinades and serving utensils. Effective disclosure therefore invites her expertise instead of issuing commands. It asks what entered the pot and what touched the spoon.\n\nBrown and Levinson framed politeness through face and social risk [2]. Positive face concerns approval, belonging and being appreciated by others. Negative face concerns freedom from imposition and unwanted obligation. Allergy disclosure can threaten both faces simultaneously at dinner. The guest risks seeming picky, anxious or ungrateful before relatives. The grandmother risks feeling accused of endangering someone she welcomed. Mitigation can reduce those threats without deleting medical facts. Gratitude recognises labour before the warning interrupts serving. A brief apology acknowledges inconvenience without accepting blame. An explanation separates body reaction from dislike of cooking. An alternative request gives the host a helpful next action. Leech later developed politeness as communicative altruism in English [5]. That view helps explain why clear warning can be considerate. Protecting a guest also protects the host from causing harm. Explicitness, delivered gently, may therefore be the kindest option.\n\nPragmatics teaching research distinguishes linguistic resources from social judgement [6]. Learners need forms for warning, requesting, clarifying and thanking. They also need judgement about when each form becomes necessary. Bardovi-Harlig describes second language pragmatics as knowing how to say what [7]. The fuller challenge includes whom, when and under what stakes. A peanut allergy changes stakes beyond ordinary food preference. Saying I prefer rice leaves peanut sauce apparently acceptable. Saying I cannot eat peanut closes that dangerous interpretation. Adding allergy explains why even a little remains unsafe. Adding hospital or medicine may convey severity without dramatising. Yet excessive detail can embarrass or frighten an elderly host. Calibration means enough severity to prevent persuasion, not graphic narration. The guest can mention carrying emergency medicine calmly if relevant. That detail signals preparedness rather than distrust of the kitchen.\n\nConversation repair offers a mechanism when first wording fails [8]. Speakers and listeners initiate correction for hearing or understanding problems. A grandmother may repeat peanut with rising intonation for confirmation. A guest may answer yes, peanut, including peanut oil. She may ask whether sesame, soy or chilli also matters. He may clarify that only peanut causes his allergy. Such exchanges look repetitive only outside their safety function. Each repeat narrows ambiguity about ingredient, dish and portion. Björkman found pragmatic strategies supporting effectiveness in lingua franca interaction [9]. Clarification, explicitness and comprehension checks belong to that strategic repertoire. At dinner, repeat-back is both comprehension check and shared record. It lets the host display understanding before choosing an alternative. It also lets the guest correct a mistaken ingredient substitution. Repair after serving remains useful, although prevention becomes harder.\n\nMedical sources explain why ambiguity deserves this linguistic seriousness. Food allergy reviews describe avoidance as central to everyday management [3]. International consensus work likewise addresses diagnosis, avoidance and emergency readiness [10]. Anaphylaxis guidelines stress recognition and prompt adrenaline for severe reactions [11]. This article does not teach diagnosis or replace medical advice. It examines words that help avoidance happen before exposure. Emergency language still matters if symptoms begin despite precautions. A guest may need to say call an ambulance now. Another sentence may identify medicine location inside a bag. Those phrases should be rehearsed before any crisis occurs. Nevertheless, prevention language remains the focus of this audit. Early disclosure gives the kitchen time to separate utensils. It also prevents allergen from reaching the guest's plate. Later disclosure may require discarding food and calming relatives. The linguistic deadline follows the material path of the dish.\n\nThe Common European Framework treats learners as social agents using language [12]. Its descriptors value interaction, mediation and plurilingual resources across contexts. A learner can combine speech, writing, gesture and translation applications. That combination is especially useful for ingredient names across languages. Peanut, groundnut and local equivalents may not align immediately. A written allergen card can stabilise the key noun. A photograph of packaging can identify oils and spice mixtures. Mediation also includes explaining one person's needs to another. A bilingual grandchild might relay disclosure to the grandmother. Relay introduces another chance for softening or omission, however. Direct repeat-back between guest and cook remains valuable. The framework therefore supports repertoire, not dependence on one channel. Assessment should reward safe outcome and respectful interaction together. Perfect accent without allergen naming would miss the task.\n\nHospitality itself can be analysed as a sequence of offers. The host offers food, seat, story and belonging. The guest offers gratitude, attention, help and appetite. Allergy interrupts the expected exchange of eating for thanks. A substitute exchange must be negotiated without rejecting belonging. The guest can praise cooking, help serve safe dishes and wash plates. The grandmother can offer alternative food and protect separate utensils. These reciprocal moves restore balance after the warning. Politeness theory helps name the face work involved [2]. Pragmatics research helps teach the forms that perform it [6]. Developing judgement means choosing timing and explicitness for each relationship [7]. A close grandmother may appreciate a private kitchen conversation. A formal host may prefer a brief note before arrival. A noisy family dinner may require written support beside speech. None of these adaptations removes the allergen noun. They adjust privacy, channel and amount of explanation. Repair remains available when the first attempt misfires [8]. A listener can ask for repetition, spelling or ingredient clarification. A speaker can reformulate preference wording into explicit allergy language. Such reformulation should be taught as success, not failure. Learners often abandon a message after one confused look. Dinner safety requires persistence through a second, clearer formulation. Persistence can remain gentle through thanks and calm repetition. The host's repeat-back then closes the repair sequence. Closure matters because serving decisions depend on shared facts."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork with families. Ninety-six invented dinner conversations were constructed for this article. Each case involves a guest with peanut allergy visiting a host grandmother. Peanut was selected because sauces and garnishes can hide it. The same basic menu skeleton appears across all cases. It includes soup, rice, stew, salad, sauce and dessert. Only disclosure timing, wording and checking sequence vary systematically. That control makes contrasts interpretable within the teaching dataset. No real grandmother, guest, home or meal was studied. No medical outcome was observed or simulated beyond near-miss coding. Counts describe invented cases and cannot estimate real-world frequency. Their purpose is to test sequence logic against explicit criteria. Readers can reproduce the coding from definitions given below.\n\nFive disclosure classes organise the ninety-six composite cases. Class A contains early explicit disclosure before cooking ends or serving begins. The guest names peanut allergy, thanks the host and requests ingredient checking. The grandmother repeats the allergen and confirms a safe alternative. Class B contains explicit disclosure at the table before first bite. Allergen naming occurs, but repeat-back or alternative confirmation remains absent. Class C contains vague preference wording without the word allergy. Examples include not eating much peanut or preferring plain rice. Class D contains late disclosure after serving or attempted tasting. Someone stops exposure, but prevention has already become urgent. Class E contains silent avoidance without explanation to the host. The guest pushes food aside, eats only rice or leaves sauce untouched. Class sizes are twenty, twenty, eighteen, eighteen and twenty. Those counts sum to ninety-six cases exactly.\n\nOutcome coding uses three mutually exclusive categories for every case. Smooth means safe food, shared understanding and relaxed continuation of dinner. Hesitation then repair means confusion, persuasion or delay before safe understanding. Unsafe or abandoned means near miss, discarded plate or guest leaving table. Difficult combines hesitation and unsafe outcomes for class comparison. Feature coding separately records allergen naming and disclosure timing. It also records repeat-back, written support and alternative dish offers. Emergency medicine mention and grandmother ingredient questioning receive separate codes. Features can overlap, so feature counts need not sum to ninety-six. This distinction prevents a common table-reading error in audits. Class rows partition cases, whereas feature rows describe attributes. Percentages use ninety-six as denominator unless a class is specified. Rounding follows one decimal place throughout the article.\n\nCoding criteria were fixed before class outcomes were tallied. Explicit required allergy or allergic plus the allergen noun peanut. Preference wording lacked allergy even when peanut was mentioned. Early meant before the allergen dish reached the guest's plate. Late meant after serving, spoon contact or attempted tasting. Repeat-back required the grandmother to restate allergen or safe dish. A nod alone did not count as repeat-back. Written support required a card, phone note or package label. Alternative offer required food plausibly free from peanut ingredients. Emergency mention required medicine, ambulance or hospital wording. These rules echo pragmatics research on form and context [6]. They also reflect developing pragmatic judgement across situations [7]. The framework perspective supports counting speech, writing and gesture together [12]. Repair coding follows the organisation of correction in conversation [8].\n\nSeveral safeguards limit overclaiming from invented composite material. First, percentages are descriptive shares, not population estimates or probabilities. Second, no statistical significance test is reported for fabricated counts. Third, peanut allergy cannot represent every dietary restriction or culture. Fourth, grandmother is a role in the catalogue scene, not an age stereotype. Older hosts may hear perfectly and cook with meticulous separation. Younger hosts may misunderstand or persuade just as readily. Fifth, gratitude wording was not randomised independently from timing. The audit therefore compares bundles of sequence features, not isolated causes. Sixth, safe alternative coding assumes ingredient information supplied in each vignette. Real kitchens require labels, utensil checks and medical guidance beyond language. These limits keep conclusions at the level of teachable sequence. They do not erase the contrast between explicit and vague wording.\n\nTwo worked examples illustrate how coding rules were applied. In the first, a guest speaks in the kitchen before dinner. She thanks the grandmother and names peanut allergy immediately. The grandmother repeats peanut and lists sauce, oil and dessert. She reserves rice and salad before adding peanut garnish. This case enters class A and receives a smooth outcome. In the second, a guest says peanut is not his favourite. The grandmother offers a smaller portion of peanut stew. He then explains allergy after the plate reaches him. She removes the plate, but relatives become anxious and quiet. This case begins as vague wording and ends with repair. It enters class C because initial disclosure lacked allergy language. Its outcome is hesitation then repair, not smooth understanding. The distinction rewards prevention rather than eventual rescue alone. Another borderline case involved a written card shown silently. The grandmother read peanut allergy and repeated the words aloud. She then confirmed safe dishes before serving began. That case counted as early explicit disclosure with repeat-back. Channel did not matter because content, timing and confirmation aligned. A silent card without host confirmation would not qualify. These examples make the audit reproducible for classroom adaptation. Teachers can create new vignettes and ask learners to code them. Disagreement about borderline cases becomes useful pragmatic discussion. Learners must justify timing, explicitness and confirmation from textual evidence."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ranking across the five disclosure classes. Class A produced two difficult outcomes in twenty cases. That difficult share equals ten percent. Class B produced five difficult outcomes in twenty cases. Its difficult share equals twenty-five percent. Class C produced ten difficult outcomes in eighteen cases. Its share reaches fifty-five point six percent. Class D produced thirteen difficult outcomes in eighteen cases. Its share reaches seventy-two point two percent. Class E produced twelve difficult outcomes in twenty cases. Its difficult share equals sixty percent. Difficult outcomes total forty-two among ninety-six composite cases. The overall difficult share is forty-three point eight percent. Smooth outcomes account for fifty-four cases, or fifty-six point three percent. Hesitation then repair accounts for twenty-seven cases. Unsafe or abandoned outcomes account for fifteen cases. The gap between class D and class A is sixty-two point two points. That contrast supports early explicit disclosure with repeat-back [1]. It also fits politeness as protection rather than concealment [2].\n\nClass A succeeded because several safeguards arrived before material exposure. Disclosure occurred while alternative portions could still be separated. The grandmother could reserve rice before sauce touched the serving spoon. She could choose salad dressing without peanut oil for everyone. Repeat-back exposed two misunderstandings before plates reached the table. In one composite case, she initially repeated sesame instead of peanut. The guest corrected her gently and showed a written allergen card. In another, she believed refined peanut oil was automatically safe. The guest avoided debating chemistry and requested no peanut products. That boundary simplified checking for the whole meal. Gratitude preceded warning in most smooth class A cases. Thanks recognised cooking labour and reduced defensive interpretation. The alternative request then gave the grandmother a positive role. She became protector and problem solver, not accused cook. This sequence illustrates communicative altruism in practical form [5]. Clarity served both guest safety and host dignity.\n\nClass B shows that explicit naming alone leaves unfinished work. Disclosure at the table still prevented most unsafe outcomes. Yet five difficult cases involved persuasion, delay or mistaken alternatives. A grandmother might remove visible peanuts from sauce already served. Another might offer dessert containing peanut brittle as compensation. Without repeat-back, each person assumes a shared understanding exists. The guest hears concern and may stop checking ingredients. The host hears allergy and may focus only on obvious nuts. Hidden oil, paste and garnish remain outside their common ground. Repair eventually solved several class B misunderstandings [8]. Those repairs cost time and raised embarrassment around the table. Earlier checking would have moved questions into the kitchen. Privacy also matters when relatives watch every exchange. A quiet word before sitting down can protect dignity. Timing therefore changes social cost as well as physical risk. Explicitness needs confirmation to complete its safety function.\n\nClass C reveals the danger of softening allergy into preference. Ten of eighteen vague cases became difficult. Hosts reasonably treated preference as flexible and negotiable. They urged a small taste or promised only a little peanut. Some offered sauce on the side without recognising cross-contact. Others replaced stew with dessert containing peanut flour. The guest then had to escalate wording after initial politeness. Escalation felt abrupt because the first message understated severity. Saying actually, it is an allergy can sound corrective. The host may wonder why the guest hid important information. Pragmatics instruction should therefore distinguish preference, intolerance and allergy clearly [6]. Learners need permission to be explicit about medical restrictions. Teachers should not reward indirectness when safety requires direct naming. Indirect gratitude can surround a direct central warning. The sentence I am allergic to peanut is not rude. Its social effect depends on tone, timing and surrounding thanks.\n\nClass D produced the highest difficult share in the audit. Thirteen of eighteen late disclosures involved hesitation or near misses. Plates had to be removed after sauce touched rice. Serving spoons had already travelled between dishes. Relatives stopped eating and watched the guest anxiously. One composite guest lifted a spoon before remembering the sauce. Another noticed peanut garnish only under bright table light. A third disclosed after the grandmother proudly described her recipe. Late repair still prevented ingestion in most constructed cases. That rescue should not be mistaken for a reliable strategy. It depended on visibility, memory and another person's quick intervention. Medical guidance treats avoidance as preferable to emergency response [3]. Anaphylaxis readiness remains essential, but prevention begins earlier [11]. Late disclosure also damages the celebratory mood more than early warning. The host may feel guilt despite having received no chance. Early information gives her agency before harm becomes possible.\n\nClass E demonstrates that silence is also a communicative act. Twelve of twenty silent avoidance cases became difficult. Grandmothers noticed untouched sauce and asked whether seasoning displeased guest. Relatives offered to serve more stew onto the empty space. One guest ate only plain rice and appeared ill or unhappy. Another hid sauce under salad, creating confusion during clearing. Silence protected nobody from social interpretation. It merely surrendered control over which interpretation others constructed. A third party rescued some silent cases by explaining allergy. That rescue sometimes softened allergy into dislike during relay. Direct disclosure would have preserved severity and ingredient detail. Lingua franca interaction benefits from explicit checking strategies [9]. Avoidance without words provides no strategy for host cooperation. It also prevents alternative food from being prepared safely. The guest may leave hungry while everyone feels uncertain. Respectful speech is therefore more hospitable than anxious silence.\n\nFeature counts help explain the class ranking without proving isolated causation. Allergen naming appeared in fifty-eight of ninety-six cases. Disclosure before serving appeared in forty cases. Repeat-back appeared in only twenty-four cases. Written support appeared in seventeen cases. Alternative dishes were offered in thirty-three cases. Emergency medicine was mentioned in twenty-one cases. Grandmother ingredient questioning appeared in twenty-nine cases. Repeat-back was concentrated in class A by design. Its association with smooth outcomes cannot be separated fully from timing. Written support helped most when pronunciation or ingredient equivalence faltered. A card did not rescue late disclosure by itself. Emergency mention increased seriousness but sometimes frightened hosts. It worked best after allergen naming and before alternative selection. Ingredient questioning by the grandmother signalled active partnership. She might list stock, oil, paste, garnish and dessert ingredients. That list allowed guest and host to inspect the whole menu. Shared inspection is stronger than a single yes-or-no answer.\n\nThe proposed sequence can be taught as five memorable moves. First, thank the host for cooking and welcoming you. Second, disclose before serving with allergy and allergen named. Third, state that even a little peanut is unsafe. Fourth, ask her to repeat ingredients or confirm safe dishes. Fifth, agree an alternative and thank her again warmly. Example wording might be thank you for this beautiful dinner. I need to tell you before serving, please. I am allergic to peanut, including peanut sauce and oil. Could we check which dishes have no peanut? The grandmother might answer rice and salad are safe. She might add stew sauce contains peanut paste. The guest can confirm rice and salad, no stew. That closing repeat turns information into a shared plan. Learners can practise substitutions for milk, egg, sesame or shellfish. They should learn local ingredient names and written cards too. Framework descriptors support such situated interaction and mediation [12].\n\nSeveral objections refine rather than overturn the recommendation. Some hosts may react defensively even to gentle early disclosure. The sequence cannot guarantee cooperation in every family culture. Some guests may not wish to reveal medical information publicly. Private disclosure to the cook before dinner respects that preference. Some allergies involve uncertain thresholds or multiple ingredients. Medical advice, not classroom wording, must define safe boundaries. Some grandmothers may not control cooking or ingredient purchasing. Disclosure should then reach whoever prepares and serves food. Some learners may lack vocabulary for every hidden ingredient. Written allergen cards and package labels can supplement speech. Some situations require immediate emergency language rather than negotiation. Symptoms change the task from prevention to urgent assistance [11]. These exceptions show why sequence includes checking and confirmation. They do not justify vague preference wording for known allergy. Adaptation should alter channel and privacy, not delete allergen facts.\n\nThe audit also separates gratitude from agreement to eat everything. Thanking a host does not promise tasting every dish. Praising aroma, table setting or family stories remains sincere. A guest can admire stew while explaining why tasting is unsafe. That distinction protects positive face without misleading the cook [2]. It also counters a common learner fear about refusal. Refusal becomes narrower when alternative participation remains enthusiastic. The guest can serve salad, pour drinks or clear plates. Contribution to dinner need not involve eating allergen. Grandmother and guest can still exchange recipes for safe dishes. They can discuss childhood meals, markets and seasoning traditions. Allergy disclosure then becomes one episode within belonging. It need not define the guest as difficult or fragile. Early clarity makes that broader participation easier to sustain. Late crisis, by contrast, monopolises attention and memory. The social argument and safety argument point in same direction.\n\nClassroom rehearsal should progress from recognition to pressured interaction. Learners first sort disclosure sentences by timing and explicitness. They identify which sentences name allergy and which imply preference. Next, they practise the five-move sequence with a partner. Partners then introduce confusion, persuasion or hidden ingredient surprises. One grandmother may offer peanut oil as a safe substitute. Another may insist that a tiny taste cannot hurt. Another may forget dessert while confirming the main course. Learners must repair each problem without abandoning gratitude. Assessment can score allergen naming, timing, checking and confirmation. It can also score warmth, clarity and appropriate privacy. Accent should not outweigh whether the host understood danger. Written cards can be prepared for each learner's real restrictions. Those cards should use plain language and local ingredient names. Teachers must avoid requiring disclosure of private medical details publicly. Fictional allergies can protect privacy during classroom practice. The composite cases supply fictional material for exactly that purpose. Learners can also translate the sequence into their first language. Comparison reveals where English directness feels unusually blunt. Discussion can then separate sentence content from tone. A direct warning can carry soft voice, smile and thanks. An indirect hint can sound sweet while failing medically. That contrast is the central pragmatic lesson of the audit [5]. It prepares learners for restaurants, homestays, school meals and travel. Each setting changes interlocutor and timing, but explicitness remains."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit food allergy disclosure in English. The scene was dinner with a host grandmother before the first bite. The method coded ninety-six invented composite conversations with declared criteria. Cases varied by timing, allergen naming, ingredient repeat-back and repair. The result shows early explicit disclosure produced fewest difficult outcomes. Class A reached ten percent difficult, while late disclosure reached seventy-two point two percent. Vague preference wording and silent avoidance also created frequent misunderstanding. Ingredient repeat-back turned warning into shared checking with the grandmother. Written support helped when pronunciation or ingredient equivalence became uncertain. Gratitude protected hospitality without concealing medical urgency from the host.\n\nThe conclusion is that clarity and courtesy reinforce each other. Therefore learners should thank, disclose, name, check and confirm. That sequence respects English as a lingua franca interaction [1]. It also treats politeness as protection for guest and host [5]. Food allergy avoidance needs information before serving spoons move [3]. Teachers can rehearse disclosure privately, at table and through written cards. They can vary allergen, dish, host reaction and repair moves. Assessment should reward safe understanding, respectful tone and confirmed alternatives. Future work could examine real learner role plays with consent. Such work should protect privacy and avoid staging actual allergen exposure. For this composite audit, early explicit disclosure remains the strongest sequence. It lets grandmother and guest enjoy dinner without gambling on silence.\n\nSeveral practical recommendations follow for learners, teachers and hosts. Learners should disclose before arrival when a channel exists. A message to the host can prevent menu planning around allergen. When advance contact is impossible, kitchen disclosure beats table disclosure. Table disclosure before tasting still beats silence or vague preference. Written allergen cards should travel with emergency medicine and identification. Ingredient names should include oils, pastes, flours and garnishes. Hosts should repeat the allergen and list safe dishes aloud. They should avoid urging a taste after allergy is named. They should check dessert and drinks, not only main course. Teachers should rehearse persuasion and misunderstanding, not only ideal dialogues. They should praise repair persistence as communicative competence [8]. They should distinguish preference, intolerance and allergy in vocabulary work. They should let fictional cases protect learners' medical privacy. These recommendations remain linguistic and educational, not medical guidance. Individual allergy plans must come from qualified health professionals [3]. Emergency symptoms require urgent assistance rather than continued negotiation [11]. Within those boundaries, language teaching can prevent avoidable confusion. It can give guests words that protect both body and belonging. It can give grandmothers information needed to express care safely. The dinner table then remains a place of welcome. Early explicit disclosure, confirmed by repeat-back, makes that welcome durable.\n\nThe wider lesson extends beyond peanut, grandmothers and one dinner. Any shared meal can hide ingredients inside sauces, stocks and desserts. Any guest can fear seeming difficult before a generous host. Any host can misunderstand preference language as flexible choice. The sequence answers those recurring risks with timing and confirmation. It begins before serving, while alternatives remain easy to arrange. It names allergy plainly, so persuasion loses its apparent justification. It invites ingredient checking, so host knowledge enters the decision. It closes with repeat-back, so both people share one plan. It surrounds warning with gratitude, so care remains visible throughout. Those moves can adapt to school cafeterias, workplace lunches and celebrations. They can adapt to milk, egg, sesame, shellfish or tree nuts. They can move between speech, writing, gesture and translation support. Adaptation should preserve explicit allergen naming in every setting. Privacy can change, channel can change and wording can soften. The safety fact itself should not disappear into politeness. That principle gives learners a durable rule for unfamiliar tables. Say it early, say it kindly and confirm it together. The grandmother in this audit represents every cook who deserves warning. The guest represents every learner who deserves safe participation. English succeeds here when both people understand before anyone eats."
+    }
+  ],
+  "slug": "english-host-grandmother-dinner-allergy-disclosure-ingredient-repeat-audit",
+  "tables": [
+    {
+      "caption": "Disclosure class and difficult outcomes in ninety-six invented composite host grandmother dinner conversations",
+      "rows": [
+        [
+          "Disclosure class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Early explicit disclosure, allergen named, ingredient repeat-back",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Explicit disclosure at table before first bite, no repeat-back",
+          "20",
+          "20.8%",
+          "5"
+        ],
+        [
+          "C Vague preference wording without allergy",
+          "18",
+          "18.8%",
+          "10"
+        ],
+        [
+          "D Late disclosure after serving or attempted tasting",
+          "18",
+          "18.8%",
+          "13"
+        ],
+        [
+          "E Silent avoidance without explanation",
+          "20",
+          "20.8%",
+          "12"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "42"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and disclosure features in ninety-six invented composite host grandmother dinner conversations",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth safe understanding",
+          "54",
+          "56.3%"
+        ],
+        [
+          "Hesitation then repair",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Unsafe near miss or abandoned plate",
+          "15",
+          "15.6%"
+        ],
+        [
+          "Allergen named",
+          "58",
+          "60.4%"
+        ],
+        [
+          "Disclosure before serving",
+          "40",
+          "41.7%"
+        ],
+        [
+          "Ingredient repeat-back by grandmother",
+          "24",
+          "25.0%"
+        ],
+        [
+          "Written card or phone note",
+          "17",
+          "17.7%"
+        ],
+        [
+          "Safe alternative dish offered",
+          "33",
+          "34.4%"
+        ],
+        [
+          "Emergency medicine mentioned",
+          "21",
+          "21.9%"
+        ],
+        [
+          "Grandmother ingredient questioning",
+          "29",
+          "30.2%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Before the First Bite: Food Allergy Disclosure in English at the Host Grandmother Dinner Table"
+}

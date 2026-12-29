@@ -1,0 +1,285 @@
+{
+  "abstract": "A foreign cooking video can hide dough rest time inside an edit. The objective of this article is to audit English comments asking about that missing rest time. It asks which comment wording makes a polite question easy to answer. The method coded one hundred eight invented composite cooking-video comments in five classes. Classes varied timestamp, specific thanks, viewer context, modal question, vagueness, and blame. The result shows the full architecture produced fewest difficult outcomes. Timestamp, thanks, context, and modal question together reached twelve point five percent difficulty. Vague and accusatory comments reached seventy-five and eighty percent difficulty. The conclusion is that clarity and courtesy form one design problem. Therefore learners should locate the moment, thank specifically, state context, and ask kindly. This contribution extends politeness research toward answerable online interaction for English learners. It offers teachers a transparent coding frame for prediction, rewriting, peer review, and discussion. It also reminds creators that pinned rest times and readiness signs can prevent repeated confusion. The composite design keeps every count declared, checkable, and separate from real platform evidence.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred eight cooking-video comments, creators, viewers, recipes and all counts are invented composite teaching constructions declared as such in the text, and no real video, channel, creator or platform thread was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 24 + 24 + 20 + 20 + 20 = 108 cases",
+    "Outcome total: 57 + 30 + 21 = 108 cases",
+    "Difficult outcomes by class: 3 + 8 + 9 + 15 + 16 = 51 cases",
+    "Difficult outcomes overall: 51 / 108 = 0.472 = 47.2%",
+    "Class A difficult rate: 3 / 24 = 0.125 = 12.5%",
+    "Class E difficult rate: 16 / 20 = 0.800 = 80.0%",
+    "Best to worst gap: 80.0% - 12.5% = 67.5 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "cooking video comment",
+    "timestamp polite question",
+    "missing rest time",
+    "English pragmatics",
+    "politeness requests",
+    "online interaction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:26:06Z",
+  "references": [
+    {
+      "authors": "Dynel, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2014.04.001",
+      "source": "Journal of Pragmatics",
+      "title": "Participation Framework Underlying YouTube Interaction",
+      "url": "https://doi.org/10.1016/j.pragma.2014.04.001",
+      "year": 2014
+    },
+    {
+      "authors": "Wardoyo, C.",
+      "database": "paradigm journal",
+      "doi": "10.18860/prdg.v2i2.7752",
+      "source": "Paradigm: Journal of Language and Literary Studies",
+      "title": "Contagiousness of Politeness on YouTube",
+      "url": "https://doi.org/10.18860/prdg.v2i2.7752",
+      "year": 2019
+    },
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "doi": "10.1017/cbo9780511813085",
+      "source": "Cambridge University Press",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/cbo9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Blum-Kulka, S.; Olshtain, E.",
+      "database": "oxford academic",
+      "doi": "10.1093/applin/5.3.196",
+      "source": "Applied Linguistics",
+      "title": "Requests and Apologies: A Cross-Cultural Study of Speech Act Realization Patterns",
+      "url": "https://doi.org/10.1093/applin/5.3.196",
+      "year": 1984
+    },
+    {
+      "authors": "Locher, M. A.; Watts, R. J.",
+      "database": "de gruyter",
+      "doi": "10.1515/jplr.2005.1.1.9",
+      "source": "Journal of Politeness Research",
+      "title": "Politeness Theory and Relational Work",
+      "url": "https://doi.org/10.1515/jplr.2005.1.1.9",
+      "year": 2005
+    },
+    {
+      "authors": "Herring, S. C.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511805080.016",
+      "source": "Designing for Virtual Communities in the Service of Learning",
+      "title": "Computer-Mediated Discourse Analysis: An Approach to Researching Online Behavior",
+      "url": "https://doi.org/10.1017/CBO9780511805080.016",
+      "year": 2004
+    },
+    {
+      "authors": "Thelwall, M.; Sud, P.; Vis, F.",
+      "database": "wiley",
+      "doi": "10.1002/asi.21679",
+      "source": "Journal of the American Society for Information Science and Technology",
+      "title": "Commenting on YouTube Videos: From Guatemalan Rock to El Big Bang",
+      "url": "https://doi.org/10.1002/asi.21679",
+      "year": 2012
+    },
+    {
+      "authors": "Sztencel, M.",
+      "database": "beyond philology",
+      "doi": "10.26881/bp.2020.3.01",
+      "source": "Beyond Philology",
+      "title": "Intercultural Pragmatics in the Global Englishes Context: Some Implications for Developing Intercultural Communicative Competence",
+      "url": "https://doi.org/10.26881/bp.2020.3.01",
+      "year": 2020
+    },
+    {
+      "authors": "Karpava, S.",
+      "database": "mdpi",
+      "doi": "10.3390/languages10050112",
+      "source": "Languages",
+      "title": "The Effect of L1 Linguistic and Cultural Background on L2 Pragmatic Competence",
+      "url": "https://doi.org/10.3390/languages10050112",
+      "year": 2025
+    },
+    {
+      "authors": "Taguchi, N.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0267190511000018",
+      "source": "Annual Review of Applied Linguistics",
+      "title": "Teaching Pragmatics: Trends and Issues",
+      "url": "https://doi.org/10.1017/S0267190511000018",
+      "year": 2011
+    },
+    {
+      "authors": "Kasper, G.",
+      "database": "oxford academic",
+      "doi": "10.1093/applin/22.4.502",
+      "source": "Applied Linguistics",
+      "title": "Four Perspectives on L2 Pragmatic Development",
+      "url": "https://doi.org/10.1093/applin/22.4.502",
+      "year": 2001
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cooking video from another country can look simple until one quiet step disappears. The hands mix, cover the bowl, cut to a risen dough, and continue. A viewer at home then faces a practical gap in the recipe sequence. How long did that covered dough rest before the next scene began? The missing rest time may decide whether bread rises, spreads, or stays dense. Asking about it in English is therefore both a cooking problem and a language problem. The comment must locate the exact moment, name the uncertain step, and invite an answer. It must also avoid sounding like an accusation against the creator. This article audits that small comment as a complete communicative act. Its objective is to identify which wording helps a creator answer clearly. The question is not whether viewers should ask questions at all. The sharper question is which comment design makes the answer easy to give.\n\nA timestamp alone points to a second in the video. A polite phrase alone signals goodwill without locating the doubt. A personal detail alone explains urgency without naming the missing duration. The strongest comment may need all three resources in a careful order. YouTube interaction is layered, because comments address creators, other viewers, and later readers [1]. That layered audience makes a private doubt become public instructional text. A clear question can help hundreds of silent viewers with the same uncertainty. A vague question can also multiply confusion under an otherwise useful video. Politeness in comment threads can spread through replies and imitation [2]. The tone of one question may therefore shape the tone of later answers. This audit treats tone and information as partners rather than rivals. Gratitude without a timestamp still leaves the creator searching the timeline. Precision without courtesy can make a reasonable request sound like blame.\n\nThe article asks how those forces combine in invented composite examples. No real channel, creator, viewer, or comment thread was studied here. Every case is a declared teaching construction built for comparison. That declaration matters because the counts must not masquerade as platform evidence. They are an audit instrument, not a survey of actual behaviour. The contribution is a transparent coding frame for classroom and creator use. It extends comment research from general politeness toward answerable recipe questions. It also gives English learners a model smaller than an essay. A learner can practise timestamp, thanks, context, and modal question in four moves. Those moves fit the catalogue theme of commenting on a foreign cooking video. They also fit the wider skill of choosing style for situation and interlocutor. Register here means respect for a stranger who shared skilled work freely. It also means clarity for readers whose first language may differ.\n\nThe audit therefore values kindness that carries information, not decoration. It values directness that names a step, not directness that assigns fault. Resting dough is a useful test because time is invisible on screen. A cut can hide ten minutes or two hours with equal ease. Similar invisible waits occur with marinades, chilling custard, and soaking beans. The same comment pattern could serve those recipes after small noun changes. Still, this article keeps one dish family in focus for comparability. Bread and flatbread doughs make resting visible through texture and volume. Too little rest can tear the dough during shaping. Too much rest can weaken structure and flatten the final loaf. The viewer needs a duration, a temperature clue, or a readiness sign. A good answer might give minutes plus a visual test. A weak answer might say only that experience will teach the viewer. The comment should make the first kind of answer more likely.\n\nIt should ask one bounded question rather than five competing questions. It should also separate observation from interpretation. Saying that the bowl disappears is an observation. Saying that the creator forgot the step is an interpretation. The second wording risks defensiveness before any answer begins. The first wording leaves room for editing choices and cultural assumptions. Some creators assume resting is obvious from family practice. Some viewers come from kitchens where dough rests uncovered near heat. Neither side needs to be careless for misunderstanding to occur. English becomes the bridge between those kitchen histories. The bridge works best when each plank is labelled. Timestamp labels place, thanks labels relationship, and context labels need. The modal question then carries the actual request across. This introduction states the problem, the objective, and the intended contribution. The next section grounds those moves in pragmatics and online discourse research. The approach section defines five comment classes and their coding rules.\n\nThe discussion compares outcomes, counterexamples, limits, and classroom uses. The conclusion returns to the objective with a compact recommendation. Throughout, citations support concepts while composite counts support only the audit logic. That separation keeps evidence claims honest and checkable. A concrete invented example clarifies the stakes without claiming real data. At minute four, a creator covers a bowl with a cloth. At minute five, the same bowl contains visibly expanded dough. The viewer writes that the kneading explanation helped greatly. The viewer then mentions a warm kitchen and fresh yeast. The question asks whether resting lasted forty minutes or until doubling. That comment gives the creator three easy ways to reply. A duration answer helps viewers with similar kitchens. A doubling answer helps viewers with colder rooms. A cloth or covering answer helps viewers worried about drying. None of those replies requires defending the edit. The question also helps readers who never post anything.\n\nThey can match their bowl, cloth, and room to the scene. Silent readers are often the largest audience for a comment. Serving them is part of public writing in English. The audit therefore treats answerability as a public good. It also treats respect as a condition for that good. A hostile thread may still contain a correct duration somewhere. Readers must then dig through conflict to find it. Many will leave before reaching the useful reply. Tone thus affects information access, not only feelings. That link justifies studying politeness beside timestamps. It also justifies teaching comment writing in English classes. Learners already watch food videos across borders every week. School can turn that habit into deliberate intercultural practice. The practice is small, authentic, and assessable without public posting. Students can draft, compare, and revise before anyone sends anything. Safety and consent remain protected during that rehearsal."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Politeness theory begins with face, the public self-image people claim in interaction [3]. A request can threaten face by imposing work on another person. Asking a creator to explain a missing rest time imposes modest work. The imposition grows when the wording implies incompetence or deliberate omission. Brown and Levinson distinguish strategies that soften such face-threatening acts [3]. Positive politeness stresses approval, gratitude, and shared interest in the dish. Negative politeness stresses freedom, apology, and reduced obligation to reply. A comment can combine both without becoming long or theatrical. Thanks for the clear kneading scene shows approval of specific work. A phrase such as whenever you have time reduces pressure. Neither phrase answers the recipe question by itself. They prepare the social ground for the question that follows. Cross-cultural request research shows that directness is patterned, not random [4]. Blum-Kulka and Olshtain compared request realisation across languages and situations [4].\n\nTheir work warns against treating one direct form as universally rude. It also warns against treating indirectness as automatically clear. A hint may protect face while failing to request the needed minutes. Conventional indirectness, such as could you tell me, often balances both aims. That balance is central to the audit classes defined later. Relational work broadens the lens beyond polite formulas alone [5]. Locher and Watts argue that appropriateness is negotiated in interaction [5]. A comment judged warm in one thread may seem excessive in another. A short question may seem efficient among expert bakers. The same short question may seem abrupt under a family recipe video. Context includes channel habits, prior replies, and visible community norms. Learners therefore need judgement, not a single magic sentence. The audit nevertheless compares forms under controlled composite conditions. Controlled comparison reveals which ingredients tend to help answerability. It does not freeze those ingredients into universal law.\n\nComputer-mediated discourse analysis studies language shaped by platform affordances [6]. Herring treats online discourse as behaviour worthy of systematic description [6]. Timestamps are one such affordance with unusual instructional power. A timestamp turns a comment into a pointer inside the video timeline. Readers can click, watch the cut, and see the covered bowl. That shared viewing reduces disagreement about which step is meant. The pointer also helps later readers find the relevant scene quickly. Without it, words such as after that depend on fragile memory. Deictic expressions need a visible anchor in asynchronous comments. The creator may read the comment days after uploading the video. Other viewers may read it months later beside a changed description. A timestamp survives those delays better than a vague sequence word. Large comment studies show that replies form a substantial share of discussion [7]. Thelwall, Sud, and Vis found patterned audience engagement across YouTube comments [7].\n\nPositive comments often attracted fewer replies than contentious ones in their samples. That finding matters because a polite question may need informational hooks. Pure praise can close interaction by leaving nothing to answer. A precise doubt gives the creator a reason to return. It also gives other bakers a reason to share local experience. The thread can become a small supplementary recipe note. Such notes are especially valuable when editing removes waiting time. Video time and kitchen time are different clocks. A thirty-second montage may represent an afternoon of fermentation. Viewers need translation between those clocks before they cook. Rest time is thus a temporal translation problem. Temperature adds another layer because warm kitchens shorten many rests. Flour strength, yeast amount, and hydration also change readiness. A responsible question may ask for minutes and a readiness sign. That pairing respects variation instead of demanding false precision. It also shows that the viewer understands cooking as conditional.\n\nSuch understanding can increase the creator willingness to explain. Intercultural pragmatics adds the risk of transferred expectations from home norms. Learners may transfer apology habits, greeting length, or directness from home norms. Those transfers are not errors in character or intelligence. They are hypotheses about appropriateness carried into a new setting. Teaching should make those hypotheses visible and revisable. A comment audit gives learners concrete alternatives to compare. It asks what each version requests, implies, and leaves ambiguous. It also asks who must do extra work to repair ambiguity. Repair work is the hidden cost in many online exchanges. The creator searches, guesses, asks back, or ignores the thread. Other viewers speculate and may spread a wrong duration. The original viewer waits with dough already mixed. Time-sensitive cooking makes delayed repair more than an inconvenience. A question posted before cooking can tolerate slower repair. A question posted during cooking needs immediate clarity.\n\nContext stating that timing can therefore matter. Yet urgency should not become pressure or entitlement. The audit codes urgency as information, not as a demand. Theoretical background thus supports a four-part comment architecture. First, locate the scene with a timestamp or unmistakable step name. Second, acknowledge the creator work with specific thanks. Third, state the viewer situation briefly and honestly. Fourth, ask one modal question about duration or readiness. The order can vary when community norms favour brevity. The functions, however, should remain recognisable to readers. Missing functions predict different kinds of difficulty. Missing location predicts search and guessing. Missing acknowledgement predicts defensiveness or silence. Missing context predicts generic answers that may not fit. Missing modal softening predicts a command-like reading. Accusatory wording predicts dispute about intention rather than duration. These predictions structure the composite coding in the next section. They are hypotheses for audit, not laws of human behaviour.\n\nCounterexamples remain possible in every class. A beloved creator may answer even a rude question generously. A busy creator may ignore even a perfect question. Platform ranking may hide a clear comment below jokes. Language proficiency may limit both question and answer. The audit holds those factors aside to compare wording design. That limitation is declared rather than hidden. It allows teachers to isolate choices learners can control. Learners cannot control ranking, creator workload, or editing style. They can control timestamp, thanks, context, and question form. Those controllable choices are the proper object of instruction. The theory also cautions against over-politeness that buries the request. Three apologies and two compliments can hide the missing minutes. Readers may finish the comment unsure what answer is wanted. Brevity is therefore a courtesy when it protects clarity. The best comment is neither maximally soft nor maximally short. It is sufficiently warm, precisely located, and easy to answer.\n\nThat standard guides the classes and outcomes below. Speech act theory also separates locution from illocutionary force. The words how long ask for duration on the surface. Their force may be request, complaint, challenge, or genuine uncertainty. Surrounding moves help readers choose among those forces. Thanks tilts the reading toward genuine uncertainty. Blame tilts the reading toward complaint or challenge. Context tilts the reading toward practical need. Timestamp tilts the reading toward a bounded information request. No single move guarantees the intended reading. Together, they narrow interpretation enough for cooperation. That narrowing is especially valuable across first languages. Readers may not share idioms, humour, or apology conventions. Explicit function markers travel better than subtle irony. A learner should therefore prefer transparent moves over clever hints. Transparency is not the opposite of politeness here. It is the form politeness takes when strangers share a task. The task is to reproduce a dish without wasting food.\n\nShared purpose gives direct questions a legitimate place. Excessive hedging can obscure that shared purpose. Balanced wording keeps purpose visible and pressure low."
+    },
+    {
+      "title": "Approach",
+      "text": "The method coded one hundred eight invented composite cooking-video comments. Each comment concerned a missing dough rest time after a covered bowl scene. No real comment, channel, creator, viewer, recipe, or platform data was used. The cases were constructed to vary wording while holding the doubt constant. That design isolates comment architecture from recipe difficulty. It also prevents invented counts from pretending to describe actual YouTube behaviour. Intercultural pragmatics research supports teaching politeness strategies for lingua-franca interaction [8]. Sztencel links those strategies to intercultural communicative competence in Global Englishes [8]. Recent request research likewise shows background shaping indirectness and modification [9]. Karpava found conventionally indirect requests preferred by many second-language users [9]. Those findings justify coding modal questions and external softeners separately. They do not supply the composite outcomes reported here. Five classes organised the one hundred eight cases. Class A combined timestamp, specific thanks, viewer context, and modal question.\n\nAn example asked whether the dough rested thirty minutes or until doubled. Class B kept timestamp and direct question but omitted thanks and context. Its typical form asked how long the dough rested at that point. Class C kept thanks and modal question but omitted the timestamp. It referred only to the covered bowl before shaping began. Class D used a vague question without timestamp, step name, or context. Its typical form asked simply how long it should wait. Class E accused the creator of forgetting or hiding the rest step. It sometimes included a timestamp, but blame dominated the wording. Class sizes were twenty-four, twenty-four, twenty, twenty, and twenty cases. The total is therefore one hundred eight composite comments. Outcomes used three mutually exclusive categories. Clear answer path meant the creator could answer duration or readiness directly. Repair needed meant a clarifying exchange was required before answering. Conflict or abandonment meant dispute, silence, or an unusable thread followed.\n\nDifficult outcomes combined repair needed with conflict or abandonment. That definition keeps arithmetic transparent across tables and equations. Coding criteria were applied in a fixed step sequence. First, the coder checked whether a timestamp or exact step anchor appeared. Second, the coder checked specific thanks rather than generic praise. Third, the coder checked viewer context such as kitchen temperature. Fourth, the coder checked modal softening in the question itself. Fifth, the coder flagged accusatory verbs and vague pronouns. Selection of examples followed inclusion and exclusion rules. Included cases asked about one missing rest duration only. Excluded cases asked about substitutions, oven temperature, or ingredient brands. Those excluded topics belong to neighbouring audits with different risks. The protocol also excluded comments about creator appearance or nationality. Such comments would introduce prejudice variables outside the research question. Analysis compared difficult outcomes within each class. Percentages used class size as the denominator for class rates.\n\nOverall percentages used one hundred eight as the denominator. Feature counts could overlap because one comment carried several features. Timestamp appeared in forty-eight cases across classes A and B. Specific thanks appeared in forty-four cases across classes A and C. Viewer context appeared in thirty-eight constructed cases. Modal question form appeared in fifty-two constructed cases. Accusatory wording defined all twenty class E cases. Vague reference defined all twenty class D cases. These feature counts describe construction choices, not observed frequencies. The distinction is repeated because composite data can mislead when labels fade. Tables therefore carry source notes naming the invented composite coding. Equations show every total needed to verify the percentages. A reader can recompute each share from the stated counts. No statistical significance test is claimed for invented cases. Such a test would dress construction choices as sampling evidence. Instead, the audit uses descriptive contrasts and qualitative counterexamples. The contrast between best and worst classes is intentionally stark.\n\nStarkness helps learners see the cost of blame and vagueness. It should not be read as a measured platform effect size. Sensitivity checks asked whether small recodings would erase the ordering. Moving two difficult cases into class A would still leave it lowest. Moving two difficult cases out of class E would still leave it highest. The ordering is therefore robust within the constructed set. Robustness inside a construction is not external validity. External validity would require consented real data and ethical review. It would also require language background and channel norm controls. Those requirements exceed the declared theoretical scope of this article. The approach is replicable as a classroom coding exercise. Teachers can replace dough with marinade, custard, or soaked beans. They should keep one missing wait and five wording classes. They should also declare invented cases before counting outcomes. Learners can predict outcomes before seeing the audit table.\n\nPrediction exposes assumptions about directness, gratitude, and blame. Discussion can then compare predictions with the constructed results. That sequence turns pragmatics into observable decision-making. It also avoids mocking real learners or creators online. The method thus serves instruction while respecting its evidence limits. Source selection for theory favoured pragmatics, online discourse, and comment studies. Inclusion required a clear link to requests, politeness, or YouTube interaction. Exclusion removed general cooking science from the reference list. Dough behaviour is context here, not the object of measurement. The object is English wording under a public comment genre. That boundary keeps the article inside English rather than food chemistry. It also matches the catalogue variant about commenting across countries. The next section reports results and discusses their meaning. It separates arithmetic findings from pedagogical recommendations. It also names cases where the preferred architecture could fail. Worked coding examples were fixed before outcomes were assigned.\n\nA class A example named minute four, thanked the kneading scene, and mentioned warmth. It asked whether dough rested forty minutes or until doubled. A class B example named minute four and asked the duration directly. It offered no thanks, context, or alternative readiness sign. A class C example thanked the creator and asked about the covered bowl. It never said which covered bowl among several scenes. A class D example asked how long it should wait. It named neither dough nor bowl nor scene. A class E example said the creator forgot the resting step. It demanded the missing time as if omission were proven. Those examples anchored borderline decisions during construction. If thanks was generic, it did not count as specific thanks. If context was only a country name, it did not count as kitchen context. If a modal appeared inside an accusation, class E still applied. That rule prevented soft grammar from hiding blame.\n\nIf a timestamp pointed to the wrong scene, repair was required. Accuracy of the pointer mattered as much as its presence. These rules make the exercise reproducible for teachers. They also reveal judgement points for classroom debate. Debate about borderline cases is pedagogically useful. It shows that pragmatics involves interpretation, not mechanical labels."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ordering across the five composite classes. Class A produced three difficult outcomes in twenty-four cases. That rate equals twelve point five percent within the construction. Class B produced eight difficult outcomes in twenty-four cases. Its difficult rate equals thirty-three point three percent. Class C produced nine difficult outcomes in twenty cases. Its difficult rate equals forty-five point zero percent. Class D produced fifteen difficult outcomes in twenty cases. Its difficult rate equals seventy-five point zero percent. Class E produced sixteen difficult outcomes in twenty cases. Its difficult rate equals eighty point zero percent. Difficult outcomes totalled fifty-one of one hundred eight cases. The overall difficult share equals forty-seven point two percent. Clear answer paths totalled fifty-seven cases. Repair-needed outcomes totalled thirty cases. Conflict or abandonment totalled twenty-one cases. Those three outcome counts sum to one hundred eight. Repair plus conflict equals the fifty-one difficult outcomes.\n\nThe arithmetic is internally consistent by design. The finding is not that politeness magically creates answers. The finding is that location, acknowledgement, context, and modal form reduce repair. Each missing function created a different obstacle. Class B kept location but removed relational warmth. Its questions were answerable, yet easier to read as demands. Creators in the construction sometimes answered briefly or not at all. Other viewers sometimes corrected the tone instead of the duration. That diversion shows how thread energy can leave the recipe. Class C kept warmth but removed the timestamp anchor. Its questions sounded kind, yet creators had to search the video. Search cost matters when several covered bowls appear. It matters more when the comment arrives long after upload. Kindness did not compensate for missing location. Class D removed both location and a named step. Its pronoun reference forced readers to guess the waiting object. Guesses included dough, sauce, filling, and the finished loaf.\n\nEach guess invited a different duration and readiness test. Vagueness therefore multiplied answers instead of merely delaying one. Class E turned uncertainty into an accusation of omission. Replies defended the creator, disputed editing, or mocked the questioner. Few replies supplied the missing minutes. Blame changed the topic from dough to character. That topic change is the central pragmatic failure. Class A avoided those traps by assigning each phrase a job. The timestamp located the cut after the covered bowl. Specific thanks recognised the visible kneading instruction. Viewer context explained a warm kitchen and active yeast. The modal question asked for minutes or a doubling sign. A creator could answer in one short sentence. A fellow viewer could also answer from experience. Later readers could find the scene and reuse the answer. The comment thus became a durable recipe supplement. Teaching pragmatics research supports explicit attention to such choices [10]. Taguchi reviews trends and issues in teaching second-language pragmatics [10].\n\nExplicit comparison can make hidden appropriateness rules discussable. Learners see that could you is not decorative grammar. It changes the social force of the request. They also see that thanks must be specific to build goodwill. Generic praise may flatter without proving attention. Specific thanks proves the viewer watched the relevant scene. That proof can motivate a creator to reciprocate with detail. Pragmatic development involves more than memorising polite formulas [11]. Kasper describes multiple perspectives on second-language pragmatic development [11]. Learners need input, noticing, practice, and feedback across contexts. A comment audit supplies noticing and controlled practice. It should not replace interaction with real communities. It prepares learners to enter those communities respectfully. Counterexamples qualify the ordering in instructive ways. A famous creator with moderators might answer class E calmly. A small creator might ignore class A during a busy week. A community of expert bakers might prefer class B brevity.\n\nA family channel might reward longer gratitude than class A allows. Those possibilities reflect relational norms rather than coding errors. They warn teachers against presenting class A as etiquette law. The architecture is a default for strangers across cultures. Defaults can be adjusted when channel norms are visible. Reading pinned comments before posting is one adjustment step. Checking the description for rest time is another. Searching existing comments prevents duplicate questions. Those behaviours show respect before wording begins. They also reduce the imposition that politeness must soften. A learner who checks first may ask a narrower question. Narrowness is itself a courtesy to busy creators. The audit did not code description checking as a separate class. Future classroom versions could add that preparatory move. They should keep invented data clearly labelled if they do. Another limitation concerns language proficiency and translation tools. A learner may write a clear timestamp but a confusing modal.\n\nMachine translation may produce formal wording that sounds distant. Emoji may soften tone for some readers and trivialise it for others. The composite classes held those variables aside. Real teaching should discuss them without stereotyping cultures. Directness norms vary within countries as well as between them. Age, expertise, fandom, and platform history also shape expectations. The article therefore avoids ranking national communication styles. It ranks wording functions under one declared scenario. That narrower claim is stronger because it is honest. Evidence from comment research supports attention to thread dynamics [1]. Dynel shows that YouTube participation has several audience levels [1]. A question addressed to a creator is also read by peers. Peer readers may answer, joke, correct, or escalate. Wording that invites peer help expands the answer pool. Wording that accuses the creator invites peer defence. The public nature of comments thus amplifies small choices. Politeness contagion research points in the same direction [2].\n\nWardoyo found politeness strategies spreading through YouTube discussion [2]. A respectful question can model respectful correction for later viewers. A hostile question can license hostile replies. Teachers can use that modelling effect as motivation. Learners are not only seeking minutes for dough. They are helping set the norm for the next stranger. That responsibility should be framed gently, not as guilt. Most learners already want to be kind and clear. They need forms that make kindness operational. Four moves give them a portable starting pattern. Locate the moment before asking about it. Thank the creator for a named helpful detail. State one relevant condition from your kitchen. Ask one modal question with an answerable alternative. The alternative might be minutes or a visual readiness sign. Offering alternatives reduces the burden of exact recall. It also acknowledges temperature and flour variation. A creator who forgot exact minutes may remember doubling. A viewer in a cold kitchen may need the sign more.\n\nThe question therefore respects cooking knowledge as embodied. It does not demand laboratory precision from a home video. That respect is part of intercultural competence. Recipes carry family habits that may not be verbalised. Asking about tacit knowledge requires humility. The viewer admits a gap without declaring the recipe defective. That stance protects creator face and viewer dignity. It also keeps the door open for cultural explanation. A creator might explain that dough rests while tea is prepared. Such an answer teaches rhythm, not only duration. The comment architecture makes that richer answer possible. Class D vagueness rarely elicits cultural rhythm. Class E blame actively discourages it. The discussion therefore links arithmetic to meaning. Percentages show ordering, while examples show mechanism. Neither alone would be sufficient for teaching. Together they form a transparent theoretical audit. The contribution extends beyond bread dough. Marinade comments need location, thanks, context, and modal question.\n\nCustard chilling comments need the same four functions. Bean soaking comments need them with different readiness signs. The nouns change, but the pragmatic architecture travels. That portability is the article practical claim. It remains a claim to test in classrooms, not a proven intervention. Teachers can test it with prediction, rewriting, and peer review. They should assess clarity and respect separately. A rewrite can be respectful yet still unanswerable. Another can be answerable yet needlessly accusatory. Separate scores reveal which function needs repair. That diagnostic value may exceed the composite percentages. It turns one comment into a complete pragmatics lesson. Classroom use should begin with prediction rather than memorisation. Students read five invented comments about the same covered bowl. They rank which comment they would answer first as creators. They then justify rankings with location, warmth, context, and force. Only after that discussion should the audit percentages appear. Percentages then confirm, challenge, or refine student intuitions.\n\nStudents next rewrite the weakest comment in four moves. Peer reviewers check each move separately before judging tone. One reviewer verifies the timestamp against the scene description. Another checks whether thanks names a specific helpful detail. A third checks whether context changes the needed answer. A fourth checks whether the modal question offers an alternative. That division of labour mirrors the coding protocol. It also prevents vague feedback such as be more polite. Specific feedback tells the writer what to repair. Assessment can reward repair rather than native-like idiom. That reward structure respects multilingual learners. It values communicative design over accent or cultural imitation. Learners keep their voice while making requests answerable. That balance matters for identity in English as a lingua franca. The goal is not to sound like one national stereotype. The goal is to be understood, respectful, and easy to help. Creator education can use the same audit from the other side.\n\nCreators can pin rest times when comments repeat the question. They can add chapters for resting, shaping, and baking. They can answer with minutes plus a readiness sign. Those responses convert repeated confusion into durable guidance. They also reduce future imposition on the creator. Good comment design and good channel design reinforce each other. The audit thus speaks to viewers, learners, teachers, and creators. Each audience controls a different part of the exchange. Shared responsibility is fairer than blaming learners alone. It also matches the layered participation of video platforms [1]. A better thread is a collective achievement. Small wording choices help that achievement begin."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective stated at the beginning. This article audited English comments asking about a missing dough rest time. The method coded one hundred eight invented composite comments in five classes. The result favoured timestamp, specific thanks, viewer context, and modal question. That architecture produced the fewest difficult outcomes in the construction. Vague questions and accusatory questions produced the most difficulty. Therefore, clarity and courtesy should be taught as one design problem. A timestamp without thanks can sound like a demand. Thanks without a timestamp can leave the creator searching. Context without a bounded question can become a story. A modal question without location can float above the video. Together, the four moves make an answer easy to give. They also protect creator face and later reader time. The contribution is a transparent audit frame for English learners. It extends politeness research toward answerable cooking-video comments. It does not claim measured behaviour from real platform threads.\n\nThat limit is essential to the article honesty. Composite counts illustrate mechanisms and support classroom comparison. Real-world testing would require consented data and careful controls. Online interaction descriptors recognise posting and responding as language activities [12]. The Council of Europe companion volume includes online interaction scales [12]. A short comment can therefore count as meaningful English use. Learners should practise it with the same care as an email. They should locate, thank, contextualise, and ask. They should check descriptions and existing comments first. They should adjust brevity and warmth to visible channel norms. They should avoid blame when editing hides waiting time. Those habits respect the creator, the community, and the recipe. They also increase the chance of learning the missing minutes. The final recommendation is compact enough to remember while dough waits. Point to the moment, name the help, state your kitchen, and ask kindly. That sentence summarises the objective, method, result, and conclusion.\n\nIt gives learners a pattern without turning politeness into a script. Used thoughtfully, one comment can improve a recipe for many strangers. Several qualifications should accompany classroom use of the pattern. Channel norms may favour shorter comments than the full architecture. Expert communities may not need kitchen context from peers. Family channels may welcome warmer greetings than strangers expect. Learners should read the room before posting. Reading the room is itself an English skill. It involves noticing pinned comments, creator replies, and repeated phrases. It also involves respecting when questions are closed. Some creators disable comments or direct questions elsewhere. Respecting that boundary matters more than perfect wording. No comment pattern creates an obligation to answer. Creators give labour, and viewers receive it as a gift. Gratitude recognises that gift without demanding more. Context explains need without turning need into entitlement. A modal question leaves the creator free to decline.\n\nThat freedom is part of negative politeness in practice [3]. Positive politeness adds appreciation for the shared dish. The balance between freedom and appreciation is the lesson. Students can carry that balance into emails, forums, and meetings. They can locate the issue, thank specifically, contextualise briefly, and ask. The cooking comment is therefore a small model of larger conduct. It teaches English as action among strangers. It also teaches patience with tacit cultural knowledge. A missing rest time is not automatically a mistake. It may be a rhythm too familiar for the creator to name. Asking humbly can reveal that rhythm to everyone. The answer may enrich the recipe beyond minutes. It may explain cloth, warmth, touch, smell, or doubling. Those details help viewers judge readiness in their own kitchens. They also honour the embodied knowledge behind the video. For those reasons, the four moves deserve practice. They make curiosity visible without making accusation.\n\nThey make respect operational without hiding the question. They make English useful at the exact moment dough waits."
+    }
+  ],
+  "slug": "english-cooking-video-comment-timestamp-missing-rest-time-polite-question-audit",
+  "tables": [
+    {
+      "caption": "Comment class and difficult outcomes in one hundred eight invented composite cooking-video comments",
+      "rows": [
+        [
+          "Comment class",
+          "Cases",
+          "Share",
+          "Difficult",
+          "Difficult rate"
+        ],
+        [
+          "A Timestamp, thanks, context, modal question",
+          "24",
+          "22.2%",
+          "3",
+          "12.5%"
+        ],
+        [
+          "B Timestamp and direct question only",
+          "24",
+          "22.2%",
+          "8",
+          "33.3%"
+        ],
+        [
+          "C Thanks and modal question, no timestamp",
+          "20",
+          "18.5%",
+          "9",
+          "45.0%"
+        ],
+        [
+          "D Vague question, no anchor",
+          "20",
+          "18.5%",
+          "15",
+          "75.0%"
+        ],
+        [
+          "E Accusatory missing-step comment",
+          "20",
+          "18.5%",
+          "16",
+          "80.0%"
+        ],
+        [
+          "All cases",
+          "108",
+          "100.0%",
+          "51",
+          "47.2%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and comment features in one hundred eight invented composite cooking-video comments",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Clear answer path",
+          "57",
+          "52.8%"
+        ],
+        [
+          "Repair needed",
+          "30",
+          "27.8%"
+        ],
+        [
+          "Conflict or abandonment",
+          "21",
+          "19.4%"
+        ],
+        [
+          "Timestamp present",
+          "48",
+          "44.4%"
+        ],
+        [
+          "Specific thanks present",
+          "44",
+          "40.7%"
+        ],
+        [
+          "Viewer context present",
+          "38",
+          "35.2%"
+        ],
+        [
+          "Modal question present",
+          "52",
+          "48.1%"
+        ],
+        [
+          "Accusatory wording",
+          "20",
+          "18.5%"
+        ],
+        [
+          "Vague reference",
+          "20",
+          "18.5%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Point, Thank, State, Ask: Timestamped Polite Questions About Missing Dough Rest Time in English Cooking-Video Comments"
+}
