@@ -1,62 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "learning-science-fair-english-with-poster-talks-peer-feedback-and-pronunciation-clinics",
-      "title": "Learning science fair English with poster talks peer feedback and pronunciation clinics",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:14:00Z",
-      "published_long": "21 December 2026, 18:14 UTC (GMT)",
-      "abstract": "The objective of this synthesis is to examine formation science fair english with poster talks peer feedback and pronunciation clinics as an interdisciplinary boundary routine. It asks how poster talk routine in science fairs can join English with Physics without reducing community knowledge to decoration. The approach is a structured synthesis and comparative analysis of citizen science, situated formation, museum and library routine, and open science guidance. The method compares protocols, artifacts, measures, risks, and governance choices across school and community settings. The outcomes show that poster talk scripts and feedback uptake files become trustworthy when collaborators calibrate concepts, document decisions, invite correction, and preserve proof in visible. Proof also shows that inclusion, consent, maintenance, and plain language decide whether participation survives after novelty fades. The conclusion is that poster talk routine contributes a novel and original framework for boundary work between disciplines and neighborhoods. This contribution extends classroom inquiry into science fairs while keeping claims modest, replicable, and open to scrutiny by partners. Collaborators suffer listening, fabricate current, and pound detail before they judge the shaded pier, especially when youth pound detail with a woven flagstone. For poster talk routine, friction is not decoration but a repairable tool that helps translators shock poster talk scripts.",
-      "keywords": [
-        "poster talk practice",
-        "science fairs",
-        "english",
-        "physics",
-        "citizen science"
-      ],
-      "code": "IObY4jW5gWok",
-      "republished": true
-    }
-  ],
-  "rejected": [
-    {
-      "file": "consulate-assistance-english-lost-passport-emergency-document.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/12 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "duplicate slug 'consulate-assistance-english-lost-passport-emergency-document' (already published or in this batch as 'Consulate Assistance in English: Lost Passports and Emergency Travel Documents'); use a different slug/topic or controlled republish with republish=true and the same code",
-        "theme already published or too similar to published 'consulate-assistance-english-lost-passport-emergency-document' title 'Consulate Assistance in English: Lost Passports and Emergency Travel Documents' (title word overlap 100%/100%, must be under 40%; shared words: ['assistance', 'consulate', 'documents', 'emergency', 'english', 'lost', 'passports', 'travel']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'consulate-assistance-english-lost-passport-emergency-document' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: consulate-assistance-english-lost-passport-emergency-document | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/12 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. duplicate slug 'consulate-assistance-english-lost-passport-emergency-document' (already published or in this batch as 'Consulate Assistance in English: Lost Passports and Emergency Travel Documents'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'consulate-assistance-english-lost-passport-emergency-document' title 'Consulate Assistance in English: Lost Passports and Emergency Travel Documents' (title word overlap 100%/100%, must be under 40%; shared words: ['assistance', 'consulate', 'documents', 'emergency', 'english', 'lost', 'passports', 'travel']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'consulate-assistance-english-lost-passport-emergency-document' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "role-play-shopping-dialogues-in-beginner-adult-courses.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'storytelling-with-props-and-repetition-in-preschool-english-sessions' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: role-play-shopping-dialogues-in-beginner-adult-courses | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'storytelling-with-props-and-repetition-in-preschool-english-sessions' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "speed-changes-storytelling-suspense-in-campfire-tale-performances.json",
-      "reasons": [
-        "abstract too similar to published 'breathiness-and-voice-quality-in-meditation-app-narration-recordings' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: speed-changes-storytelling-suspense-in-campfire-tale-performances | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'breathiness-and-voice-quality-in-meditation-app-narration-recordings' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 188563,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-IObY4jW5gWok"
-  ]
+  "code_check": []
 }
