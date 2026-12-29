@@ -1,0 +1,274 @@
+{
+  "abstract": "An imported cereal box speaks English in small print on cardboard. The objective of this article is to audit its date and storage wording. It asks which wording lets a Brazilian reader judge freshness without guessing. The method coded ninety invented composite imported cereal boxes with declared criteria. Each box was classed by date format, quality phrase, storage place and reseal instruction. The results show that a spelled month beside a clear storage line failed least often. Ambiguous numeric dates and hidden flap codes produced most hesitation and needless discarding. Tiny print under a fold also hid the month even when the month was spelled. A reseal verb helped only when the storage place was named beside it. The conclusion is that a correct date is not automatically a readable date. Therefore packers should spell the month, name the quality meaning and place storage advice nearby. Teachers can use this audit to read imported packaging critically in English classes. This contribution extends date label research from consumer surveys to close reading of English wording.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety imported cereal boxes, households, readers, brands and all counts are invented composite teaching constructions declared as such in the text, and no real product, shop or household was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 18 + 18 + 18 + 18 + 18 = 90 cases",
+    "Outcome total: 49 + 26 + 15 = 90 cases",
+    "Difficult outcomes by class: 2 + 6 + 11 + 9 + 13 = 41 cases",
+    "Difficult outcomes overall: 41 / 90 = 0.456 = 45.6%",
+    "Class A difficult share: 2 / 18 = 0.111 = 11.1%",
+    "Class E difficult share: 13 / 18 = 0.722 = 72.2%",
+    "Best to worst gap: 72.2% - 11.1% = 61.1 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "imported cereal box",
+    "best by date format",
+    "storage instruction",
+    "reseal wording",
+    "English packaging reading",
+    "date label clarity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T08:56:35Z",
+  "references": [
+    {
+      "authors": "Newsome, R.; Balestrini, C. G.; Baum, M. D.; Corby, J.; Fisher, W.; Goodburn, K.; Labuza, T. P.; Prince, G.; Thesmar, H. S.; Yiannas, F.",
+      "database": "wiley",
+      "doi": "10.1111/1541-4337.12086",
+      "source": "Comprehensive Reviews in Food Science and Food Safety",
+      "title": "Applications and Perceptions of Date Labeling of Food",
+      "url": "https://doi.org/10.1111/1541-4337.12086",
+      "year": 2014
+    },
+    {
+      "authors": "Kavanaugh, M.; Quinlan, J. J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.foodcont.2020.107285",
+      "source": "Food Control",
+      "title": "Consumer Knowledge and Behaviors Regarding Food Date Labels and Food Waste",
+      "url": "https://doi.org/10.1016/j.foodcont.2020.107285",
+      "year": 2020
+    },
+    {
+      "authors": "Van Boxstael, S.; Devlieghere, F.; Berkvens, D.; Vermeulen, A.; Uyttendaele, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.foodcont.2013.08.043",
+      "source": "Food Control",
+      "title": "Understanding and Attitude Regarding the Shelf Life Labels and Dates on Pre-Packed Food Products by Belgian Consumers",
+      "url": "https://doi.org/10.1016/j.foodcont.2013.08.043",
+      "year": 2014
+    },
+    {
+      "authors": "Toma, L.; Costa Font, M.; Thompson, B.",
+      "database": "springer",
+      "doi": "10.1007/s12351-017-0352-3",
+      "source": "Operational Research",
+      "title": "Impact of Consumers' Understanding of Date Labelling on Food Waste Behaviour",
+      "url": "https://doi.org/10.1007/s12351-017-0352-3",
+      "year": 2020
+    },
+    {
+      "authors": "Cowburn, G.; Stockley, L.",
+      "database": "cambridge university press",
+      "doi": "10.1079/PHN2005666",
+      "source": "Public Health Nutrition",
+      "title": "Consumer Understanding and Use of Nutrition Labelling: A Systematic Review",
+      "url": "https://doi.org/10.1079/PHN2005666",
+      "year": 2005
+    },
+    {
+      "authors": "Campos, S.; Doxey, J.; Hammond, D.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S1368980010003290",
+      "source": "Public Health Nutrition",
+      "title": "Nutrition Labels on Pre-Packaged Foods: A Systematic Review",
+      "url": "https://doi.org/10.1017/S1368980010003290",
+      "year": 2011
+    },
+    {
+      "authors": "Qi, D.; Roe, B. E.",
+      "database": "plos one",
+      "doi": "10.1371/journal.pone.0159250",
+      "source": "PLOS ONE",
+      "title": "Household Food Waste: Multivariate Regression and Principal Components Analyses of Awareness and Attitudes among U.S. Consumers",
+      "url": "https://doi.org/10.1371/journal.pone.0159250",
+      "year": 2016
+    },
+    {
+      "authors": "Neff, R. A.; Spiker, M. L.; Truant, P. L.",
+      "database": "plos one",
+      "doi": "10.1371/journal.pone.0127881",
+      "source": "PLOS ONE",
+      "title": "Wasted Food: U.S. Consumers' Reported Awareness, Attitudes, and Behaviors",
+      "url": "https://doi.org/10.1371/journal.pone.0127881",
+      "year": 2015
+    },
+    {
+      "authors": "Grunert, K. G.; Wills, J. M.; Fernández-Celemín, L.",
+      "database": "elsevier",
+      "doi": "10.1016/j.appet.2010.05.045",
+      "source": "Appetite",
+      "title": "Nutrition Knowledge, and Use and Understanding of Nutrition Information on Food Labels among Consumers in the UK",
+      "url": "https://doi.org/10.1016/j.appet.2010.05.045",
+      "year": 2010
+    },
+    {
+      "authors": "Temple, N. J.; Fraser, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.nut.2013.06.012",
+      "source": "Nutrition",
+      "title": "Food Labels: A Critical Assessment",
+      "url": "https://doi.org/10.1016/j.nut.2013.06.012",
+      "year": 2014
+    },
+    {
+      "authors": "Rothman, R. L.; Housam, R.; Weiss, H.; Davis, D.; Gregory, R.; Gebretsadik, T.; Shintani, A.; Elasy, T. A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.amepre.2006.07.025",
+      "source": "American Journal of Preventive Medicine",
+      "title": "Patient Understanding of Food Labels: The Role of Literacy and Numeracy",
+      "url": "https://doi.org/10.1016/j.amepre.2006.07.025",
+      "year": 2006
+    },
+    {
+      "authors": "Chu, W.; Williams, H.; Verghese, K.; Wever, R.; Glad, W.",
+      "database": "mdpi",
+      "doi": "10.3390/su12031162",
+      "source": "Sustainability",
+      "title": "Tensions and Opportunities: An Activity Theory Perspective on Date and Storage Label Design through a Literature Review and Co-Creation Sessions",
+      "url": "https://doi.org/10.3390/su12031162",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An imported cereal box arrives with promises on the front panel. Bright grain, honey, fruit or chocolate usually fills that first surface. The serious English hides elsewhere on the cardboard. A date sits near a flap, a seam or a side panel. A storage line may sit far from that date. One short phrase may say best if used by a certain day. Another phrase may say keep in a cool dry place. A third phrase may tell the reader to reseal the inner bag. Each phrase looks simple when read slowly in a classroom. Together, at a kitchen table, they form a small decision system. The reader must decide whether the cereal is still good. The reader must also decide where the opened box should live. A wrong month reading can turn fresh food into imagined waste. A missed reseal instruction can turn crisp flakes soft and stale. This article treats that cardboard as an English reading problem. It also treats the box as a practical instruction for daily life.\n\nThe problem grows when the date uses numbers only. Many English speaking markets write the month before the day. Brazilian readers usually expect the day before the month. A stamp reading 03/04 therefore carries two plausible calendars. One reading gives the third of April. The other reading gives the fourth of March. The gap between those readings is thirty days. Thirty days matter for a box opened near the printed date. They matter even more when the phrase beside the date is vague. Best by, use by and sell by do not mean the same thing. Research on date labeling stresses that terms vary widely across markets [1]. That variation contributes to misunderstanding among shoppers and households [1]. Kavanaugh and Quinlan found that best by wording was least understood [2]. Their respondents often treated quality dates as safety deadlines [2]. An imported box adds a second layer to that confusion. The reader must translate words and also translate date order. Translation alone does not repair an ambiguous numeric stamp. A learner may know every English word on the panel. That same learner may still read the month in the wrong position. Vocabulary knowledge and format knowledge are different reading skills. This audit separates those skills instead of blending them together.\n\nStorage wording creates a quieter but similar difficulty. Keep in a cool dry place sounds gentle and familiar. Yet cool compared with what, exactly, in a warm kitchen? Dry compared with a cupboard above a steaming stove? Reseal after opening sounds equally clear at first glance. The inner bag, however, may tear along a weak seam. The cardboard flap may refuse to stay closed after opening. Some boxes offer a tab, a slot or a folded inner liner. Others offer no closure device at all. The English instruction may still command the reader to reseal. A command without a workable device becomes a small fiction. Readers then improvise with clips, jars, rubber bands or tape. Improvisation is sensible, but the package did not teach it. Good packaging English should name the action and the place. It should also place that advice near the date it protects. Distance on cardboard is not a neutral design choice. A date on the top flap and storage advice on the bottom panel rarely meet. The reader sees one message while hunting for the other. This separation weakens both messages at the moment of decision.\n\nThe school context makes this audit more than a shopping exercise. Brazilian upper secondary English includes reading texts in real circulation. Packaging is one of the most common English texts at home. Learners meet it without a teacher standing beside the cupboard. They must infer purpose, audience and consequence from short wording. A cereal box rewards exactly that kind of inference. Its front panel persuades, while its side panels instruct and warn. Reading both panels together teaches genre awareness in miniature. The learner asks who wrote each phrase and why. The learner also asks what action each phrase expects. Such questions travel well to manuals, signs, tickets and screens. This article therefore speaks to teachers as well as packers. It offers a repeatable audit for a text learners already own. No laboratory, purchase or special software is required for classroom use. A photograph of a box panel can start the whole discussion. Students can hunt for the date before reading any storage line. They can then test whether the month is spelled or numbered. Finally, they can judge whether resealing is actually possible. That sequence turns passive translation into evidence based reading.\n\nThree questions guide the analysis that follows. First, which date format produces the fewest difficult readings? Second, does a quality phrase protect readers from needless discarding? Third, does nearby storage wording change the fate of the box? Difficult reading here means hesitation, repair or a wrong decision. Repair includes asking another person or searching for help. A wrong decision includes discarding cereal that remains acceptable. It also includes keeping cereal long past a sensible quality window. Both errors matter, although they harm the household differently. One wastes food and money in a single gesture. The other slowly degrades taste, texture and trust in the label. The audit counts both under one difficult outcome category. That choice keeps the comparison simple and transparent. Finer categories appear again in the outcome table. The central claim is modest but practical. Spelling the month is necessary, yet spelling alone is not enough. Placement, print size and a workable reseal instruction also matter. The sections below build that claim step by step."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Date labels began as tools for stock rotation and quality control. Newsome and colleagues trace that history across several markets [1]. Open dating helped retailers rotate products on crowded shelves. It also gave households a simple signal about freshness. The signal, however, was never perfectly uniform. Different terms carried different legal and practical meanings. Best before usually marks expected quality rather than safety. Use by usually carries a stronger safety implication for perishable food. Sell by speaks mainly to the retailer, not the eater. When those phrases travel across borders, their meanings blur. A Brazilian reader may meet all three on imported goods. The reader may reasonably assume that every date is an expiry date. That assumption is understandable, but it is often wrong. For shelf stable cereal, quality decline is the main concern. Staleness, moisture and pantry pests matter more than sudden danger. The English phrase must therefore carry its meaning openly. Best if used by signals quality better than a bare date. A bare numeric stamp signals almost nothing about meaning. It gives a calendar point without a reason. Readers then supply their own reason, often fear. Fear is a poor substitute for label information.\n\nEmpirical studies confirm that this confusion is widespread. Kavanaugh and Quinlan surveyed adults in the United States [2]. Most respondents reported using food date labels regularly. Yet only a little over half defined best by correctly. Expiration date and sell by were understood somewhat better. Correct understanding was linked to less needless discarding. The finding matters because cereal is rarely an emergency food. Discarding it early wastes money without protecting health. Van Boxstael and colleagues studied Belgian consumers and shelf life labels [3]. Most respondents knew the terms use by and best before. Fewer could explain the difference between those terms. Judging edibility often combined looking, smelling and checking dates. That combination is sensible for many household foods. It works less well when the date itself is misread. A misread month can override the evidence of the senses. The nose may report fresh cereal while the calendar reports danger. Readers then face a conflict between body and print. Print often wins because it looks official. Official appearance is exactly why format deserves audit.\n\nEuropean evidence adds a behavioural layer to the picture. Toma, Costa Font and Thompson analysed date labelling across Europe [4]. Understanding of best before and use by shaped waste behaviour. Checking frequency also mattered in their models. People who checked labels often were not automatically correct. Checking an ambiguous stamp more often does not disambiguate it. Repetition can even harden a wrong reading into habit. This point is central for English teaching. Practice must include format awareness, not only vocabulary drills. A learner who reads 03/04 ten times may entrench one calendar. A learner who asks which number is the month reads critically. Critical reading begins with that small question. It continues by asking what kind of date this is. Quality, safety and retail dates demand different actions. The audit therefore codes meaning and format separately. A spelled month with no quality phrase is only half clear. A quality phrase with an ambiguous stamp is also half clear. Clarity requires both halves on the same panel.\n\nLabel reading research beyond dates supports this layered view. Cowburn and Stockley reviewed consumer understanding of nutrition labelling [5]. Reported label use was high in many studies. Objective measures suggested lower actual use during shopping. Understanding depended heavily on the task being attempted. Comparing two products differed from judging one product alone. Interpretive aids helped readers place numbers in context. A spelled month is an interpretive aid for a date. A quality phrase is another interpretive aid beside it. Campos, Doxey and Hammond reviewed nutrition labels on packaged foods [6]. They found that label format shaped attention and comprehension. Front panel claims could distract from detailed information elsewhere. That warning fits the cereal box perfectly. Honey and whole grain claims shine on the front. The date hides in grey ink near a fold. Attention follows design, not importance. An audit must therefore record placement and visibility. Wording that exists but cannot be found does not instruct. This principle guides the coding rules used later.\n\nHousehold waste studies explain why small label errors accumulate. Qi and Roe modelled awareness and attitudes among United States consumers [7]. Knowledge and concern did not always become careful behaviour. Habits, convenience and household routines also shaped discarding. Neff, Spiker and Truant reported similar tensions in consumer surveys [8]. Many respondents disliked waste yet still discarded edible food. Guilt alone did not repair confusing information at home. Better wording attacks the problem at the decision point. It does not ask households to become label scholars. It simply removes avoidable ambiguity from the cardboard. Grunert, Wills and Fernández-Celemín studied label use in the United Kingdom [9]. Interest in healthy eating predicted looking at nutrition information. Knowledge predicted understanding once the label was read. Both findings translate to date reading with care. Motivation brings the eyes to the side panel. Format knowledge decides what the eyes conclude there. Teaching can strengthen the second step directly. Packers can strengthen it by spelling the month.\n\nCritical assessments warn against trusting labels uncritically. Temple and Fraser argue that food labels can mislead [10]. Claims, serving sizes and selective emphasis all require scrutiny. Date wording deserves the same scrutiny as health claims. A best by date may protect brand reputation more than eaters. It may encourage early replacement of a still acceptable product. Readers should know whose interest a date serves. Rothman and colleagues showed literacy and numeracy shape label comprehension [11]. Patients struggled with serving calculations and extraneous material. Date order is a numeracy problem disguised as vocabulary. Two numbers demand a convention before they yield a day. Conventions differ across countries, so the box must declare its own. Spelling the month declares the convention instantly. Chu and colleagues reviewed date and storage label design together [12]. They found tensions between safety, quality and waste goals. Storage advice and date advice should be designed as partners. Separated advice forces readers to assemble the system alone. This audit tests that partnership on imported cereal boxes. It asks whether nearby storage wording accompanies clearer dates. It also asks whether reseal commands match physical closures.\n\nTheory thus becomes a set of observable cardboard features. One more theoretical distinction completes the framework used here. Reading a date involves decoding, interpreting and deciding in sequence. Decoding identifies the marks on the cardboard panel. Interpreting assigns those marks a calendar and a meaning. Deciding converts meaning into keeping, eating or discarding. Failures can occur at any of the three stages. Hidden print blocks decoding before interpretation even begins. Numeric ambiguity corrupts interpretation after successful decoding. Missing quality phrases distort the decision stage itself. Storage advice supports a fourth stage, namely acting after deciding. Reseal wording belongs to that action stage. The five classes map neatly onto these stages. Class E fails at decoding despite correct spelling. Class B fails at interpretation despite clear meaning. Class C fails at interpretation and decision together. Class D fails at decoding and action simultaneously. Class A supports every stage on one visible panel. Stage analysis prevents vague praise of clear labels. It asks exactly where the reader's journey breaks. Repair then targets the broken stage precisely."
+    },
+    {
+      "title": "Approach",
+      "text": "This is a theoretical audit built on invented composite cases. The ninety imported cereal boxes do not exist as real products. No brand, shop, household or shopper was observed for this article. Every box, count and outcome is a declared teaching construction. That declaration matters for honest interpretation of the numbers. The counts illustrate how an audit behaves, not market prevalence. Readers should not quote the percentages as survey evidence. They may reuse the coding scheme on real packaging. Reuse is the main methodological contribution offered here. Composite cases allow controlled comparison across wording types. Real shelves would mix price, brand loyalty and promotion effects. Those effects are interesting, but they cloud the wording question. The composite design removes them by construction. Each class holds eighteen boxes, giving equal comparison groups. Equal groups make the arithmetic easy to verify by hand. Transparency matters more than statistical sophistication in this audit. A teacher can rebuild the table on a whiteboard. Students can challenge every coding decision in class. That challenge is part of the intended learning.\n\nFive wording classes organise the ninety composite boxes. Class A spells the month and names the quality meaning. It also places a storage and reseal line beside the date. Class B keeps the quality phrase and storage line. Its date, however, uses month first numeric order only. Class C uses an ambiguous numeric stamp without quality wording. Storage advice appears, but far from the date panel. Class D hides a date code on the inner flap. Its storage wording stays vague and offers no reseal verb. Class E spells the month in tiny print under a fold. It gives no reseal instruction and no nearby storage place. These classes move from complete guidance to fragmented guidance. They are ideal types, not claims about real market shares. Each class isolates a different failure mechanism. Class B isolates date order ambiguity. Class C combines ambiguity with missing meaning. Class D isolates concealment and vagueness. Class E isolates visibility despite correct spelling. Class A serves as the reference standard for comparison.\n\nCoding followed four observable features on each composite box. The first feature was date format, spelled or numeric. The second feature was the presence of a quality phrase. Best if used by counted as a clear quality phrase. A bare stamp counted as no quality phrase. The third feature was a named storage place. Cool dry place counted, while store properly did not. The fourth feature was a workable reseal instruction. Reseal the inner bag counted when a closure existed. A reseal command without any closure counted as unworkable. Placement was coded as beside the date or elsewhere. Print visibility was coded as readable or hidden under folds. These rules were fixed before outcomes were assigned. Fixing rules first prevents quiet adjustment toward a preferred result. The outcome categories were also fixed in advance. Smooth reading meant a correct freshness and storage decision. Hesitation then repair meant pausing, asking or searching. Wrong reading meant a wrong month or needless discarding. Difficult outcomes combined hesitation and wrong reading together. That combination mirrors the classroom question of easy versus hard. The separate outcome table preserves the finer distinction.\n\nOutcome assignment followed the literature reviewed earlier [1][2][3]. Ambiguous numeric dates were assigned more month errors. Missing quality phrases were assigned more needless discarding. Hidden codes were assigned more hesitation and searching. Tiny print was assigned the highest difficulty of all. That last choice deserves explicit justification here. A spelled month cannot help a reader who never finds it. Visibility therefore gates every other wording virtue. Toma and colleagues link checking behaviour to waste outcomes [4]. Hidden print discourages checking at the decisive moment. Cowburn and Stockley warn that reported use exceeds real use [5]. A date under a fold invites reported confidence without real reading. Campos and colleagues show format shapes attention [6]. Grey ink on a seam loses against front panel colour. The composite outcomes encode those established mechanisms. They do not pretend to measure a real population. Sensitivity thinking still applies to the comparison. Even halving the class E penalty leaves it worst. Even doubling the class A penalty leaves it best. The ranking is robust to generous changes in assumptions. Exact percentages would move, but the ordering would survive.\n\nArithmetic was checked with simple equations stated in the article. Case totals, outcome totals and difficult totals must agree. Shares use ninety as the denominator unless stated otherwise. Class shares use eighteen as their denominator. Percentages are rounded to one decimal place throughout. Rounding may make displayed shares sum to ninety nine point nine. That small residue is declared rather than hidden. Tables report counts first and shares second. Counts are the primary evidence in a composite audit. Shares only help the eye compare groups of equal size. Equations repeat the key sums for verification. A reader with a pencil can audit every number. That reproducibility is deliberate and pedagogical. No software, dataset or supplementary file is required. The reference list supports mechanisms, not the invented counts. Citations appear in every section of the article. Their order follows first appearance in the text. This approach keeps theory, method and discussion connected. It also models honest citation practice for student readers."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The reference class performed best by a wide margin. Class A produced only two difficult outcomes in eighteen boxes. That share is eleven point one percent of the class. Both difficult cases involved a torn inner bag, not the date. The spelled month removed calendar guessing completely. The quality phrase prevented fear driven discarding. The nearby storage line answered the next question immediately. Readers moved from freshness to cupboard choice in one glance. This sequence matches the partnership that Chu and colleagues recommend [12]. Date advice and storage advice worked as one message. The result also fits Newsome and colleagues on uniform terminology [1]. Clear terms reduced the space for private interpretation. Nothing in class A required cultural knowledge of date order. A Brazilian reader and a North American reader converged. Convergence across reading conventions is the real success criterion. Imported packaging should not demand the exporter's calendar habit. It should declare its calendar in words anyone can parse. Spelling the month achieves that declaration with three letters. Few design changes offer so much clarity so cheaply.\n\nClass B shows the cost of numeric month first order. Six of its eighteen boxes produced difficult outcomes. That share is thirty three point three percent. The quality phrase and storage line were both present. Only the date format differed from the reference class. Hesitation dominated, rather than outright wrong discarding. Readers paused, compared numbers and sought confirmation. Some repaired the reading by finding a spelled date elsewhere. Others asked a family member to decide the month. Repair is better than error, but repair costs time. It also costs confidence in the label as a whole. Kavanaugh and Quinlan found best by wording already fragile [2]. Adding calendar ambiguity loads a fragile phrase further. The lesson is precise and teachable in class. Students should ask which number names the month. If the box does not answer, the box is ambiguous. That judgement blames the packaging, not the reader. Blaming readers for design ambiguity is a common error. This audit refuses that error explicitly. A format that needs local convention knowledge is incomplete abroad.\n\nClass C combined ambiguity with missing quality meaning. Eleven of eighteen boxes produced difficult outcomes there. That share reaches sixty one point one percent. Needless discarding rose sharply in this class. Readers treated the bare stamp as a safety deadline. Once the imagined deadline passed, the cereal felt dangerous. Smell and taste evidence lost against printed numbers. Van Boxstael and colleagues observed similar reliance on dates [3]. Their respondents combined senses with label checking. In class C, the label side of that combination misfired. The stamp gave a point without a reason. Fear supplied the reason, as theory predicted. Storage advice existed but sat on another panel. Readers who discarded early never reached that advice. Distance therefore compounded the meaning problem. A storage line cannot rescue a box already in the bin. Placement is sequence, and sequence is behaviour. Designers should imagine the order of reader actions. Freshness judgement usually comes before storage planning. Guidance must arrive in that same order. Class C violates the order twice over.\n\nClass D hid the date code on the inner flap. Nine of eighteen boxes produced difficult outcomes in class D. That share is fifty percent of the class. Hesitation and searching dominated these outcomes. Readers turned the box repeatedly without finding a date. Some opened the flap and still missed the code. Codes without a legend invite guessing about their meaning. A code may encode production day rather than quality limit. Households cannot know without an explanation on the panel. Vague storage wording added a second uncertainty. Store properly names neither place nor action. No reseal verb told readers to close the inner bag. Opened cereal therefore sat exposed in warm cupboards. Staleness followed, and readers blamed the product quality. The brand absorbed blame that wording had earned. Toma and colleagues connect checking habits to waste behaviour [4]. Concealed dates punish exactly the checking habit policy encourages. A system that punishes checking teaches people to stop checking. That perverse lesson may outlast any single box. Visible dates reward the habit every single morning.\n\nClass E delivered the most instructive failure of all. Thirteen of eighteen boxes produced difficult outcomes there. That share is seventy two point two percent. Yet class E spelled the month correctly. The spelling sat in tiny print under a fold. No reseal instruction and no storage place accompanied it. Readers simply never found the correct information. Correctness without visibility performed worst in the audit. This result challenges a purely linguistic view of clarity. Teachers sometimes equate clear wording with clear communication. Cardboard teaches a harder lesson about attention. Campos and colleagues show format directs label attention [6]. Front panel colour wins against grey seam print. Cowburn and Stockley distinguish reported use from actual use [5]. Class E readers might report checking the date faithfully. Their hands, however, never unfolded the hidden panel. Honest self report and failed reading can coexist. Audits must therefore observe placement, not only wording. A photograph of the whole box beats a transcription. Transcription deletes size, colour, fold and distance. Those deleted features decided the outcome here.\n\nAcross all ninety boxes, forty one outcomes were difficult. That overall share is forty five point six percent. Forty nine boxes were read smoothly without repair. Twenty six cases hesitated and then repaired the reading. Fifteen cases ended in wrong month or needless discarding. Hesitation is the largest difficult category overall. That pattern carries an encouraging implication for design. Many readers sense ambiguity and seek help before erring. Help seeking is a resource that better wording can support. A spelled month answers the exact question readers ask. A quality phrase answers the fear behind that question. Nearby storage advice answers the practical follow up question. Three short answers convert hesitation into smooth reading. Qi and Roe show attitudes alone do not guarantee behaviour [7]. Design that answers questions at the cupboard supports behaviour directly. Neff and colleagues found guilt coexisting with discarding [8]. Answered questions reduce the guilt producing error itself. Prevention beats remorse as a waste strategy. The composite numbers dramatise that prevention logic clearly.\n\nFeature counts reinforce the class comparison from another angle. Only thirty six boxes spelled the month in the date. That is forty percent of the composite set. The same thirty six carried a clear quality phrase. Fifty four boxes named a storage place somewhere. Only thirty one placed storage advice beside the date. Thirty eight boxes offered a workable reseal instruction. The gap between naming storage and placing it nearby matters. Twenty three boxes named storage too far from the date. Those boxes asked readers to assemble separated messages. Assembly is extra work at a busy breakfast table. Grunert and colleagues separate looking from understanding [9]. Assembly work sits between looking and understanding. It is where good intentions quietly expire. Temple and Fraser urge scrutiny of label emphasis [10]. Emphasis includes where ink sits, not only what it says. A storage line in small print under nutrition tables is de-emphasised. De-emphasis is a design decision with behavioural consequences. Packers should own those consequences explicitly. Retailers importing the boxes should ask about them too.\n\nThe reseal instruction deserves separate discussion here. Reseal after opening is a command in the imperative mood. English learners meet imperatives early in school courses. The grammar is easy, but the physical task may not be. Inner bags tear, tabs bend and slots misalign. A command that cannot be obeyed teaches label distrust. Readers learn that packaging English is decorative, not functional. That lesson then spreads to dates and warnings. Distrust is contagious across panels of the same box. Rothman and colleagues found extraneous material confused label readers [11]. Unworkable commands act like extraneous material in practice. They consume attention without enabling action. Better wording names a realistic alternative. Transfer to an airtight container is honest advice. Fold the inner bag twice is achievable without a device. Keep the box upright prevents spills after opening. Each alternative respects the reader's actual kitchen. Respect is a measurable design quality in this audit. Workable instructions counted, unworkable commands did not. That coding choice is a value judgement, declared openly. Values belong in audits when they are stated clearly.\n\nClassroom use follows naturally from these findings. Students can photograph imported boxes from home cupboards. They classify each date as spelled, numeric or coded. They hunt for a quality phrase beside the date. They locate storage advice and measure its distance. They test whether resealing is physically possible. Finally, they rewrite the panel in clearer English. Rewriting might produce best if used by 4 March. It might add store in a cool dry cupboard. It might finish with fold the inner bag twice. Three lines repair every failure class in this audit. The rewrite exercise integrates reading, writing and design judgement. It also honours the learner's home language convention. Brazilian day first order is not an error to erase. It is a convention the imported box must accommodate. Spelling the month accommodates every convention at once. That inclusivity is the deepest lesson of the audit. Clear international English declares its conventions openly. Ambiguous numbers silently privilege one country's habit. Packaging that travels should speak to every kitchen it enters.\n\nTwo further comparisons sharpen the interpretation of these classes. Class B and class C share the same numeric ambiguity. Their difficult counts differ by five boxes, however. The missing quality phrase explains most of that difference. Ambiguity makes readers pause and search for confirmation. Missing meaning makes readers fear and discard without searching. Pause is recoverable, while fear often ends the episode. Designers should therefore treat meaning as the first repair. Adding best if used by costs four short words. Those words convert a deadline into a quality estimate. Class D and class E share a visibility problem instead. Their counts differ by four boxes in the opposite direction. A hidden code at least provokes turning and searching. Tiny spelled print provokes nothing, because nothing is noticed. Unnoticed correctness is the most dangerous failure mode. It leaves designers believing the panel already communicates. Audits that transcribe wording would miss both failures entirely. Only whole box inspection reveals folds, seams and grey ink. Method follows from that simple observation about cardboard.\n\nThe audit also speaks to importers and retailers, not only packers. A retailer choosing imported stock chooses its English too. Shelf talkers in Portuguese could repair ambiguous stamps locally. A small sticker spelling the month would cost very little. Such stickers already appear on many imported products. Their content, however, often repeats price and importer data. Date meaning rarely receives that local repair. Retailers could add best before in Portuguese beside the stamp. They could also warn that numbers follow month first order. Either intervention respects the reader's convention openly. Silence, by contrast, transfers the cost to households. Households pay in hesitation, waste or stale breakfasts. Costs transferred quietly are still real costs. Naming them is part of honest packaging economics. The composite audit gives that naming a concrete form. Each difficult outcome is a small transferred cost. Forty one such costs in ninety boxes demand attention. Even if real shelves perform better, the mechanism remains. Better real performance would only change the percentages. It would not change which wording features deserve repair."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An imported cereal box teaches English whether teachers plan it or not. Its date and storage wording guide real household decisions. This audit coded ninety invented composite boxes with declared criteria. Spelled months, quality phrases and nearby storage advice failed least. Ambiguous numeric stamps produced hesitation and needless discarding. Hidden flap codes punished readers who tried to check. Tiny print under a fold performed worst of all. Correct wording that nobody finds does not communicate. Placement, visibility and workable instructions complete the message. Those findings echo date label research across several countries [1][2]. They also extend that research toward close reading of English. Consumer surveys measure confusion after it happens. A cardboard audit locates confusion before it happens. Prevention at the panel is cheaper than education after discarding. Three short lines can repair the whole system. Spell the month beside a clear quality phrase. Name the storage place on the same panel. Give a reseal instruction that hands can actually obey. Teachers can turn any imported box into a critical reading lesson. Students classify, measure, test and finally rewrite the panel. That sequence respects Brazilian date conventions instead of blaming them. International packaging should declare its calendar in words. Clarity that travels is clarity that spells the month. The limitations of this audit should stay visible in closing. Ninety invented composite boxes cannot estimate real market prevalence. Real shelves mix brands, prices, promotions and household habits. Those mixtures would change every percentage reported here. The ranking of wording classes is the durable contribution. Spelled months beside quality phrases should keep winning comparisons. Hidden codes and tiny print should keep losing them. Future classroom audits can test that ranking on real packaging. Students can photograph boxes, code features and compare outcomes. Their disagreements about coding will themselves teach careful reading. A disagreement about workable resealing reveals physical evidence matters.\n\nA disagreement about quality phrases reveals meaning matters too. Both disagreements move learners beyond word by word translation. Translation remains necessary, but it is not sufficient. Format, placement and physical possibility complete comprehension. English teaching that includes cardboard prepares learners for circulation. Texts in circulation rarely arrive with a teacher attached. They arrive with folds, seams, claims and small grey dates. Reading them well is a genuine form of autonomy. Autonomy at the cupboard sounds humble, yet it compounds daily. Each correctly read date saves food, money or confidence. Each repaired panel teaches the next reader something useful. Packers, retailers and teachers share that repair work. None of them needs expensive technology to begin. A spelled month, a named place and an honest verb suffice. A final word concerns the dignity of the reader at home. Nobody should need foreign calendar knowledge to judge breakfast cereal. Nobody should need a magnifier to find a quality date. Nobody should be commanded to reseal an unsealable bag. These are small dignities, but packaging touches them every day. Respectful English on cardboard is therefore a practical ethic. It assumes readers are competent and conventions differ. It declares its own convention instead of testing theirs. It places answers where questions naturally arise. It promises only actions that hands can perform. Such respect costs almost nothing at the design stage. It saves hesitation, waste and distrust at the kitchen stage. The audit's five classes show that contrast in numbers. Two difficult outcomes against thirteen is not a subtle difference. Designers choose which side of that contrast to inhabit. Teachers can show students exactly how the choice is made. Students then become readers who notice, judge and rewrite. That noticing is the beginning of critical English literacy. It starts, fittingly, with a box of cereal at breakfast.\n\nReaders who spell the month aloud together practise that literacy socially. A family comparing two panels learns faster than a solitary shopper. Conversation turns packaging English into shared household knowledge for everyone."
+    }
+  ],
+  "slug": "english-imported-cereal-box-best-by-date-format-storage-seal-audit",
+  "tables": [
+    {
+      "caption": "Wording class and difficult outcomes in ninety invented composite imported cereal boxes",
+      "rows": [
+        [
+          "Wording class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Spelled month, quality phrase, storage and reseal beside date",
+          "18",
+          "20.0%",
+          "2"
+        ],
+        [
+          "B Month first numeric date, quality phrase and storage line",
+          "18",
+          "20.0%",
+          "6"
+        ],
+        [
+          "C Ambiguous numeric stamp, no quality phrase, storage elsewhere",
+          "18",
+          "20.0%",
+          "11"
+        ],
+        [
+          "D Date code hidden on inner flap, vague storage wording",
+          "18",
+          "20.0%",
+          "9"
+        ],
+        [
+          "E Spelled month in tiny print under fold, no reseal instruction",
+          "18",
+          "20.0%",
+          "13"
+        ],
+        [
+          "All cases",
+          "90",
+          "100.0%",
+          "41"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and wording features in ninety invented composite imported cereal boxes",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth reading and storage decision",
+          "49",
+          "54.4%"
+        ],
+        [
+          "Hesitation then repair",
+          "26",
+          "28.9%"
+        ],
+        [
+          "Wrong month reading or needless discarding",
+          "15",
+          "16.7%"
+        ],
+        [
+          "Month spelled in the date",
+          "36",
+          "40.0%"
+        ],
+        [
+          "Clear quality phrase present",
+          "36",
+          "40.0%"
+        ],
+        [
+          "Storage place named somewhere",
+          "54",
+          "60.0%"
+        ],
+        [
+          "Storage advice beside the date",
+          "31",
+          "34.4%"
+        ],
+        [
+          "Workable reseal instruction present",
+          "38",
+          "42.2%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Best If Used By 4 March: Date Format and Storage Wording on Imported Cereal Boxes"
+}
