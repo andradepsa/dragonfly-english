@@ -1,21 +1,43 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "show-and-tell-object-descriptions-in-primary-english-speaking-lessons",
+      "title": "Show and Tell Object Descriptions in Primary English Speaking Lessons",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "For trainee teachers, show and Tell Object Descriptions in Primary English Speaking Lessons is both a linguistic problem and a social one, as this article on show and tell object descriptions in primary english speaking lessons demonstrates. The aim is to explain how task design interacts with learner participation, feedback routines and scaffolding support during ordinary communication. The review method compares corpus frequency counts with learner diaries, prioritising transparent designs and authentic language data. Findings reveal that scaffolded participation underpins progress in online discussion boards, particularly when learners compare alternatives and explain their choices. A related result is that classroom interaction develops unevenly across genres, audiences and levels of formality. This synthesis contributes a novel, practice-facing model for teachers, assessors and materials writers. The conclusion recommends assessing task design through purposeful tasks rather than isolated items alone. Therefore, sustained attention to show and Tell Object Descriptions in Primary English Speaking Lessons can widen participation and support higher confidence in speaking in English education. Attention to scaffolding support, classroom interaction and listener response keeps the argument grounded in observable communication rather than in prescription or intuition alone.",
+      "keywords": [
+        "task design",
+        "learner participation",
+        "feedback routines",
+        "scaffolding support",
+        "classroom interaction"
+      ],
+      "code": "fEedPepX0nPW"
+    }
+  ],
   "rejected": [
     {
-      "file": "malaysian-english-manglish-particles-and-humour-in-everyday-conversation.json",
+      "file": "mock-job-interviews-and-feedback-rubrics-in-vocational-english-courses.json",
       "reasons": [
-        "theme already published or too similar to published 'garden-fence-small-talk-neighbours-abroad-english-review' title 'Garden fence small talk with neighbours abroad and everyday English conversation' (title word overlap 43%/23%, must be under 40%; shared words: ['conversation', 'english', 'everyday']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'argentinian-english-private-institutes-and-british-examination-traditions-persisting' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "abstract too similar to published 'picture-dictation-and-drawing-from-descriptions-in-beginner-listening-lessons' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: malaysian-english-manglish-particles-and-humour-in-everyday-conversation | discipline: English | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'garden-fence-small-talk-neighbours-abroad-english-review' title 'Garden fence small talk with neighbours abroad and everyday English conversation' (title word overlap 43%/23%, must be under 40%; shared words: ['conversation', 'english', 'everyday']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'argentinian-english-private-institutes-and-british-examination-traditions-persisting' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mock-job-interviews-and-feedback-rubrics-in-vocational-english-courses | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'picture-dictation-and-drawing-from-descriptions-in-beginner-listening-lessons' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46983,
+  "batch_inbox_bytes": 91970,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-fEedPepX0nPW"
+  ]
 }
