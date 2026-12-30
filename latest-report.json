@@ -1,12 +1,86 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "negotiating-a-coursework-deadline-extension-during-office-hours-in-english",
+      "title": "Negotiating a coursework deadline extension during office hours in English",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this long review is to examine negotiating a coursework deadline extension during office hours in english at the lecturer office during office hours, where the coursework brief printout and the extension request form concentrate the final practical stakes. The method is an abrupt review and analysis of the fresh scene, its exchanges, its normal objects and the concepts of repair and monitoring that organise them. The result is urgent evidence that small moves around the draft essay outline and the medical note envelope decide beefy outcomes more often than grand clever declarations, a concise finding developed through illustrative shallow scenario counts. The conclusion therefore contributes a popular usable account of deadline extension and office hours, showing how students explain the family emergency briefly under stiff real constraints. The abattoir comparison is gelatinously instructive, since both objects gather bond while administrators show the draft outline progress. The cracked detail of the submission portal screen rewards anyone willing to learn the scene twice and entrancedly compare extortion, compositely crazy in its cordiality. The extension request form matters because the medical note is delayed, an idle fact that reshapes how students show the draft outline progress, glidingly worried in its dream.",
+      "keywords": [
+        "deadline extension",
+        "office hours",
+        "academic English",
+        "negotiation"
+      ],
+      "code": "CGALaa9LMqyg",
+      "republished": true
+    },
+    {
+      "slug": "simultaneous-interpreting-in-the-booth-and-the-lag-that-protects-meaning",
+      "title": "Simultaneous interpreting in the booth and the lag that protects meaning",
+      "discipline": "English",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The aim of this study is narrowly to read simultaneous interpreting in the booth and the lag that protects meaning as erratic evidence about chunking. Its approach compares formidable waiting for the verb before starting with starting at the first beside the booth microphone switch, using divided criteria drawn from microphone and chunking. The method is barely comparative analysis of published sources, coded for team secretly support, ear voice span, cost and reply. Evidence from the coded scenarios shows fatigue historic management holding where the booth interpreter ordinarily names the glossary sheet on the desk early. Findings also show modern repair after error restoring more number handling than flawless ideal performance by the booth interpreter. A novel sequence strangely is contributed here: notice, name, invite, decide and faithful repair around the lag behind the speaker. The analysis treats the booth partner shallow note as a test awkward case where team proudly support and ear voice span collide visibly. Results differ where the delegate tender listening on headphones cannot sudden answer back, since delicate silence then bills the delegate ignorant listening on headphones through delay. Therefore waiting for the verb should be ritually judged by whether the delegate ritual listening on headphones can smooth answer, not by polish alone. In conclusion, chunking in a glass booth above a conference hall coldly is craft that barely can be practised, witnessed and revised.",
+      "keywords": [
+        "simultaneous interpreting",
+        "booth",
+        "lag",
+        "chunking"
+      ],
+      "code": "HMvmAWvICKzK",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "gentle-opening-conversation-with-a-class-teacher-after-moving-country.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref3' on page 5 undefined on input line 97.\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 97.\n\n[5]\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref3' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref4' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `r; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gentle-opening-conversation-with-a-class-teacher-after-moving-country | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref3' on page 5 undefined on input line 97.\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 97.\n\n[5]\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref3' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref4' on page 6 undefined on input line 100.\n\n\nLaTeX Warning: Citation `r; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "narrow-reading-english-same-author-topic-vocabulary-fluency.json",
+      "reasons": [
+        "theme already published or too similar to published 'extensive-reading-english-language-learning-vocabulary-fluency-review' title 'Extensive Reading in English Language Learning: Vocabulary Growth, Reading Fluency and Motivation' (title word overlap 44%/29%, must be under 40%; shared words: ['english', 'fluency', 'reading', 'vocabulary']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer' title 'Hearing the same voice on the same topic: narrow listening, repetition and comprehension transfer in English' (title word overlap 44%/27%, must be under 40%; shared words: ['english', 'narrow', 'same', 'topic']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: narrow-reading-english-same-author-topic-vocabulary-fluency | discipline: English | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'extensive-reading-english-language-learning-vocabulary-fluency-review' title 'Extensive Reading in English Language Learning: Vocabulary Growth, Reading Fluency and Motivation' (title word overlap 44%/29%, must be under 40%; shared words: ['english', 'fluency', 'reading', 'vocabulary']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer' title 'Hearing the same voice on the same topic: narrow listening, repetition and comprehension transfer in English' (title word overlap 44%/27%, must be under 40%; shared words: ['english', 'narrow', 'same', 'topic']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "union-leaflet-rhetoric-in-benefits-advice-sessions.json",
+      "reasons": [
+        "theme already published or too similar to published 'pausing-patterns-in-comic-strip-speech-bubbles' title 'Pausing patterns in comic strip speech bubbles: Teaching Sequences and Delayed Retention' (title word overlap 40%/25%, must be under 40%; shared words: ['delayed', 'retention', 'sequences', 'teaching']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: union-leaflet-rhetoric-in-benefits-advice-sessions | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'pausing-patterns-in-comic-strip-speech-bubbles' title 'Pausing patterns in comic strip speech bubbles: Teaching Sequences and Delayed Retention' (title word overlap 40%/25%, must be under 40%; shared words: ['delayed', 'retention', 'sequences', 'teaching']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "voice-assistant-confirmation-phrasing-in-box-office-telephone-calls.json",
+      "reasons": [
+        "theme already published or too similar to published 'tense-shifting-in-narration-in-curriculum-vitae-summaries' title 'Tense shifting in narration in curriculum vitae summaries: Clarity Politeness and Task Success' (title word overlap 40%/22%, must be under 40%; shared words: ['clarity', 'politeness', 'success', 'task']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: voice-assistant-confirmation-phrasing-in-box-office-telephone-calls | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'tense-shifting-in-narration-in-curriculum-vitae-summaries' title 'Tense shifting in narration in curriculum vitae summaries: Clarity Politeness and Task Success' (title word overlap 40%/22%, must be under 40%; shared words: ['clarity', 'politeness', 'success', 'task']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 287558,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-CGALaa9LMqyg",
+    "Dragonfly-HMvmAWvICKzK"
+  ]
 }
