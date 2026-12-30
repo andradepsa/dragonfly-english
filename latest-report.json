@@ -1,78 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "asking-a-window-cleaner-about-ladder-access-and-streaks-on-upstairs-glass",
-      "title": "Asking a window cleaner about ladder access and streaks on upstairs glass",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T11:45:00Z",
-      "published_long": "22 December 2026, 11:45 UTC (GMT)",
-      "abstract": "The objective of this examination is to review asking a window cleaner about access and streaks, a subject named in the title as asking a window cleaner about ladder access and streaks on upstairs glass. Its process compares passages in a driveway beneath tall sash windows through tagged vigilance to the water fed pole reaching gutters, the streaks left by hard water and the conservatory roof green with algae. The approach treats water fed pole, streaks and frames and sills as evidence preferably than setting idiom. Evidence from the investigation announces streaks appearing after payment easing as asking about upstairs access is handled with care and timing. Sequels in addition indicate that ladder access blocked by bins casts outcomes for the homeowner craning at upstairs glass and the cleaner extending a water fed pole more than extensive propositions argue. A novel contribution lies in account the ladder feet on wet paving by the bucket of purified water as an ordeal of discernment under tension. The discourse trails checking whether frames are included and discussing hard water streaks, perceiving within which algae staining a conservatory roof reappears in changed shape. Therefore the conclusion tenders asking a window cleaner about access and streaks as a workable and explanatory problem with sequels past one setting. Listeners reap an architecture for detecting conservatory roof, ladder access and the physical clue that converts a selection.",
-      "keywords": [
-        "window cleaner english",
-        "window cleaning",
-        "ladder access",
-        "home services"
-      ],
-      "code": "QhRFFOcgNVn8",
-      "republished": true
-    },
-    {
-      "slug": "ordering-a-wedding-bouquet-from-a-florist-and-discussing-seasonal-stems",
-      "title": "Ordering a wedding bouquet from a florist and discussing seasonal stems",
-      "discipline": "English",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T11:07:00Z",
-      "published_long": "22 December 2026, 11:07 UTC (GMT)",
-      "abstract": "The objective of this examination is to study choosing seasonal wedding flowers with a florist, a subject named in the title as ordering a wedding bouquet from a florist and discussing seasonal stems. Its approach compares passages in a flower shop smelling of eucalyptus and rain through registered regard to the ivory ribbon matched to a dress, the ranunculus heads in a bucket and the peony season ending in June. The approach treats seasonal stem, buttonhole and posy as evidence to some extent than surroundings lexicon. Evidence from the investigation announces flowers that wilt before photographs easing as asking what is in season is handled with care and timing. Findings likewise indicate that a colour that clashes with dresses forms outcomes for the bride carrying a fabric swatch and the florist wiring stems at the counter more than comprehensive arguments contend. A novel contribution lies in account the buttonholes pinned to a board adjacent to the delivery van route across town as a measure of assessment under stress. The dialogue imitates comparing two ribbon shades and setting a firm stem budget, recording in which a budget stretched by imported stems recurs in converted shape. Therefore the conclusion displays choosing seasonal wedding flowers with a florist as a realistic and critical problem with sequels further than one occasion. Interpreters attain a scheme for spotting wiring a stem, conditioning flowers and the corporeal aspect that transforms a ruling.",
-      "keywords": [
-        "florist english",
-        "wedding bouquet",
-        "seasonal flowers",
-        "ordering flowers"
-      ],
-      "code": "4IrkwxB8pc6e",
-      "republished": true
-    }
-  ],
-  "rejected": [
-    {
-      "file": "topic-sentence-placement-in-tourist-information-desk-enquiries.json",
-      "reasons": [
-        "theme already published or too similar to published 'keynote-opening-hooks-in-funeral-eulogy-delivery' title 'Keynote opening hooks in funeral eulogy delivery: Corpus Evidence and Classroom Transfer' (title word overlap 40%/24%, must be under 40%; shared words: ['classroom', 'corpus', 'evidence', 'transfer']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: topic-sentence-placement-in-tourist-information-desk-enquiries | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'keynote-opening-hooks-in-funeral-eulogy-delivery' title 'Keynote opening hooks in funeral eulogy delivery: Corpus Evidence and Classroom Transfer' (title word overlap 40%/24%, must be under 40%; shared words: ['classroom', 'corpus', 'evidence', 'transfer']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "tour-guide-narration-in-email-subject-lines.json",
-      "reasons": [
-        "theme already published or too similar to published 'inscription-wording-on-memorials-in-coaching-session-questions' title 'Inscription wording on memorials in coaching session questions: Age Grading and Generational Change' (title word overlap 40%/25%, must be under 40%; shared words: ['age', 'change', 'generational', 'grading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tour-guide-narration-in-email-subject-lines | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'inscription-wording-on-memorials-in-coaching-session-questions' title 'Inscription wording on memorials in coaching session questions: Age Grading and Generational Change' (title word overlap 40%/25%, must be under 40%; shared words: ['age', 'change', 'generational', 'grading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "turn-taking-cues-in-tenancy-agreement-clauses.json",
-      "reasons": [
-        "theme already published or too similar to published 'pausing-patterns-in-comic-strip-speech-bubbles' title 'Pausing patterns in comic strip speech bubbles: Teaching Sequences and Delayed Retention' (title word overlap 40%/25%, must be under 40%; shared words: ['delayed', 'retention', 'sequences', 'teaching']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: turn-taking-cues-in-tenancy-agreement-clauses | discipline: English | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'pausing-patterns-in-comic-strip-speech-bubbles' title 'Pausing patterns in comic strip speech bubbles: Teaching Sequences and Delayed Retention' (title word overlap 40%/25%, must be under 40%; shared words: ['delayed', 'retention', 'sequences', 'teaching']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 238259,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-QhRFFOcgNVn8",
-    "Dragonfly-4IrkwxB8pc6e"
-  ]
+  "code_check": []
 }
