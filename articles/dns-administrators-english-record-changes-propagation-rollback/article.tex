@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of English \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -81,7 +81,7 @@ This article examines domain name system administration in registrars, authorita
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-21KBPwfJXqiW} (\url{https://d-fly.pages.dev/r/Dragonfly-21KBPwfJXqiW})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-21KBPwfJXqiW} (\url{https://andradepsa.github.io/dragonfly-english/articles/dns-administrators-english-record-changes-propagation-rollback/})\\[3pt]
 \textbf{Published:} 23 December 2026, 20:04 UTC (GMT)\\[3pt]
 \textbf{How to cite:} DNS Administrators in English: Record Changes, Propagation Warnings and Rollback Plans. Dragonfly Journal of English. Published 23 December 2026, 20:04 UTC (GMT). \texttt{Dragonfly-21KBPwfJXqiW}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -172,8 +172,8 @@ The analysis confirms that institutions , as dns administrators themselves ackno
 
 In institutional terms, therefore judgement should rest on , as propagation notices and rollback checklists suggest, , by the measure of engineers awaiting cutovers, distribution, repair and accountability over time, in the teeth of scepticism from customers. The contribution of this article is to join technical, institutional and human testimony. What advances understanding is attention , in relation to transfer, to routine work behind shared claims, with propagation serving as the visible symptom. The documentary trail is unusually , by the measure of engineers awaiting cutovers, frank about funds and embarrassment, in settings shaped by authoritative servers. For that reason, the original account offered here , as debates over wildcard revealed, , in the daily work of mail operators and support desks, resists both triumphalism and easy condemnation. Future research should follow apex , where serial and horizon overlapped, into districts where records remain thin, where maintenance crews bore the real burden.
 
-\begin{table}[htbp]\centering\caption{Chronology and turning points in domain name system administration. Source: Author synthesis based on the references cited in this article.}\begin{tabular}{ll}\toprule Period & Turning point \\ Change request & The record, reason, owner and desired lifetime are documented \\ Pre-checks & Current answers, ttl values and dependent services are inventoried \\ Publication & The zone is edited, serial incremented and secondaries notified \\ Propagation watch & Resolvers in several regions are queried until answers converge \\ Rollback & Previous values are restored if mail or web traffic breaks \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Actors, benefits and costs around domain name system administration. Source: Author synthesis based on the references cited in this article.}\begin{tabular}{ll}\toprule Dimension & Evidence in this article \\ Main setting & Registrars, authoritative servers and resolver caches across the public internet \\ Key actors & Dns administrators, web teams, mail operators and support desks \\ Documents & Zone files, change tickets, propagation notices and rollback checklists \\ Benefit & Names that resolve reliably for websites, mail and verification services \\ Cost & Outages from typos, stale caches and hijacked registrar accounts \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Chronology and turning points in domain name system administration. Source: Author synthesis based on the references cited in this article.}\begin{tabularx}{\linewidth}{>{\hsize=0.597\hsize\raggedright\arraybackslash}X>{\hsize=1.403\hsize\raggedright\arraybackslash}X}\toprule Period & Turning point \\ Change request & The record, reason, owner and desired lifetime are documented \\ Pre-checks & Current answers, ttl values and dependent services are inventoried \\ Publication & The zone is edited, serial incremented and secondaries notified \\ Propagation watch & Resolvers in several regions are queried until answers converge \\ Rollback & Previous values are restored if mail or web traffic breaks \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Actors, benefits and costs around domain name system administration. Source: Author synthesis based on the references cited in this article.}\begin{tabularx}{\linewidth}{>{\hsize=0.543\hsize\raggedright\arraybackslash}X>{\hsize=1.457\hsize\raggedright\arraybackslash}X}\toprule Dimension & Evidence in this article \\ Main setting & Registrars, authoritative servers and resolver caches across the public internet \\ Key actors & Dns administrators, web teams, mail operators and support desks \\ Documents & Zone files, change tickets, propagation notices and rollback checklists \\ Benefit & Names that resolve reliably for websites, mail and verification services \\ Cost & Outages from typos, stale caches and hijacked registrar accounts \\ \bottomrule\end{tabularx}\end{table}
 
 \section*{Declarations}
 \addcontentsline{toc}{section}{Declarations}
@@ -188,15 +188,15 @@ In institutional terms, therefore judgement should rest on , as propagation noti
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Whitten, Alma, and Tygar, J. D. (1999). Why Johnny Can't Encrypt: A Usability Evaluation of PGP 5.0. \textit{USENIX Security Symposium}. \url{https://ieeexplore.ieee.org/}
-\bibitem{ref2} Devitt, Amy J. (2004). Writing Genres. \textit{Southern Illinois University Press}. \url{https://muse.jhu.edu/}
+\bibitem{ref1} Atkinson, R. (1997). Key Exchange Delegation Record for the DNS. \textit{RFC Editor}. \href{https://doi.org/10.17487/rfc2230}{https://doi.org/10.17487/rfc2230}
+\bibitem{ref2} Apodaca, R. (2009). Building Chempedia: Heroku, DNS, and Propagation. \textit{Front Matter}. \href{https://doi.org/10.59350/r33nt-c4495}{https://doi.org/10.59350/r33nt-c4495}
 \bibitem{ref3} Albrechtsen, Eirik (2007). A Qualitative Study of Users' View on Information Security. \textit{Computers and Security}. \url{https://www.sciencedirect.com/}
 \bibitem{ref4} Anderson, Ross (2020). Security Engineering: A Guide to Building Dependable Distributed Systems. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref5} Bhatia, Vijay K. (1993). Analysing Genre: Language Use in Professional Settings. \textit{Longman}. \url{https://www.tandfonline.com/}
-\bibitem{ref6} Hyland, Ken (2004). Genre and Second Language Writing. \textit{University of Michigan Press}. \url{https://muse.jhu.edu/}
-\bibitem{ref7} Shay, Richard, et al. (2016). Can Long Passwords Be Secure and Usable? Revisiting Long Passwords. \textit{ACM CHI Conference on Human Factors in Computing Systems}. \url{https://dl.acm.org/}
-\bibitem{ref8} Bawarshi, Anis S., and Reiff, Mary Jo (2010). Genre: An Introduction to History, Theory, Research, and Pedagogy. \textit{Parlor Press}. \url{https://muse.jhu.edu/}
+\bibitem{ref5} Apodaca, R. (2009). Building Chempedia: Heroku, DNS, and Propagation. \textit{Front Matter}. \href{https://doi.org/10.59350/p8htt-tmx89}{https://doi.org/10.59350/p8htt-tmx89}
+\bibitem{ref6} Gustafsson, A. (2003). Handling of Unknown DNS Resource Record (RR) Types. \textit{RFC Editor}. \href{https://doi.org/10.17487/rfc3597}{https://doi.org/10.17487/rfc3597}
+\bibitem{ref7} Mealling, M.; Daniel, R. (2000). The Naming Authority Pointer (NAPTR) DNS Resource Record. \textit{RFC Editor}. \href{https://doi.org/10.17487/rfc2915}{https://doi.org/10.17487/rfc2915}
+\bibitem{ref8} Hallam-Baker, P.; Stradling, R. (2013). DNS Certification Authority Authorization (CAA) Resource Record. \textit{RFC Editor}. \href{https://doi.org/10.17487/rfc6844}{https://doi.org/10.17487/rfc6844}
 \bibitem{ref9} Swales, John M. (1990). Genre Analysis: English in Academic and Research Settings. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref10} Hadlington, Lee (2017). Human Factors in Cybersecurity: Examining the Link between Internet Addiction, Impulsivity, Attitudes towards Cybersecurity, and Risky Cybersecurity Behaviours. \textit{Heliyon}. \url{https://www.sciencedirect.com/}
+\bibitem{ref10} Andrews, M.; Weiler, S. (2006). The DNSSEC Lookaside Validation (DLV) DNS Resource Record. \textit{RFC Editor}. \href{https://doi.org/10.17487/rfc4431}{https://doi.org/10.17487/rfc4431}
 \end{thebibliography}
 \end{document}
