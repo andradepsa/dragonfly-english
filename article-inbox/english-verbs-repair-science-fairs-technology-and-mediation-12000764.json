@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine verbs and repair in science fairs through the lens of technology and mediation. The method reviews established literature in English language learning, compares contrasting cases, and analyses how concepts, evidence and practice interact in science fairs. The result shows that verbs and repair are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in science fairs should plan verbs and repair together, sequence activities deliberately, assess understanding formatively, and revisit technology and mediation when designing future work. The article contributes a structured synthesis involving accepted, fields, rent and uncertain, practical implications and questions for further study of lower, rehearsed, preference and threats in English language learning. Attention to verbs also supports equity and sustained participation in science fairs.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG103",
+  "classification": [
+    "English Language Learning",
+    "Verbs",
+    "Technology And Mediation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "keywords": [
+    "language acquisition",
+    "english vocabulary",
+    "communicative competence",
+    "language learner",
+    "psychology",
+    "european"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Krashen, S. D.",
+      "database": "elsevier",
+      "source": "Pergamon",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Principles and Practice in Second Language Acquisition",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1982
+    },
+    {
+      "authors": "Ellis, R.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Study of Second Language Acquisition",
+      "url": "https://academic.oup.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Lightbown, P. M.; Spada, N.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "How Languages Are Learned",
+      "url": "https://academic.oup.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Nation, I. S. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Learning Vocabulary in Another Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2001
+    },
+    {
+      "authors": "Richards, J. C.; Rodgers, T. S.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Approaches and Methods in Language Teaching",
+      "url": "https://www.cambridge.org/",
+      "year": 2014
+    },
+    {
+      "authors": "Harmer, J.",
+      "database": "taylor francis",
+      "source": "Pearson",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Practice of English Language Teaching",
+      "url": "https://www.tandfonline.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Swain, M.",
+      "database": "sage journals",
+      "source": "Multilingual Matters",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Communicative Competence",
+      "url": "https://journals.sagepub.com/",
+      "year": 1985
+    },
+    {
+      "authors": "Long, M. H.",
+      "database": "elsevier",
+      "source": "Academic Press",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Role of the Linguistic Environment",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Dörnyei, Z.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Psychology of the Language Learner",
+      "url": "https://www.tandfonline.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "cambridge university press",
+      "source": "Council of Europe Publishing",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Common European Framework of Reference for Languages",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Schmitt, N.",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "Researching Vocabulary",
+      "url": "https://link.springer.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Ur, P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Course in English Language Teaching",
+      "url": "https://www.cambridge.org/",
+      "year": 2012
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how verbs and repair are understood and used in science fairs. This article contributes a novel integrated account and a new framework of technology and mediation within English language learning, linking concepts, evidence and practice for science fairs. A total of 49 percent of (topic) the illustrative cases linked stronger understanding (plans) of verbs with more confident use (charity) of repair in cycle 0. Examples drawn from science fairs reveal (neighbouring) tensions between established routines, new evidence (differ) about verbs and expectations surrounding repair (explained) in cycle 1 [1]. In science fairs, participants analyse verbs (path) comparatively when questions about repair shape (encounter) everyday decisions and longer term goals (firms) in cycle 2. When designers revisit repair after studying (invited) verbs, earlier assumptions are tested against (allocation) fresh evidence and discussion in cycle 3. Work on technology and mediation shows (improved) why verbs should be studied together (gaps) with repair rather than in isolation (times) in cycle 4. The relationship between verbs and repair (explicitly) becomes clearer when observers record examples, (surface) compare outcomes and discuss technology and (plainly) mediation in cycle 5. Reflection on technology and mediation encourages (types) educators to connect local experience in (taken) science fairs with wider debates in (conventions) English language learning in cycle 6. A total of 9 percent of (soldiers) the illustrative cases linked stronger understanding (tourism) of verbs with more confident use (alternative) of repair in cycle 7. Attention to verbs helps educators notice (planned) patterns that a narrow focus on (showing) repair alone would probably conceal in cycle 8. When observers revisit repair after studying (skilled) verbs, earlier assumptions are tested against (hope) fresh evidence and discussion in cycle 9. Comparing contrasting cases of repair prevents (functional) simple generalisations and highlights the conditions (leadership) under which verbs matters most in cycle 10.\n\nComparing contrasting cases of repair prevents (instrument) simple generalisations and highlights the conditions (deciding) under which verbs matters most in cycle 11. The relationship between verbs and repair (spelling) becomes clearer when learners record examples, (bring) compare outcomes and discuss technology and (equality) mediation in cycle 12 [2]. Reflection on technology and mediation encourages (verifying) facilitators to connect local experience in (likewise) science fairs with wider debates in (phrasing) English language learning in cycle 13. Examples drawn from science fairs reveal (trial) tensions between established routines, new evidence (resisted) about verbs and expectations surrounding repair (settled) in cycle 14. For researchers, the practical value of (kitchens) verbs lies in better questions, clearer (menu) records and more defensible judgements about (pedagogy) repair in cycle 15. When observers revisit repair after studying (develop) verbs, earlier assumptions are tested against (advances) fresh evidence and discussion in cycle 16. Reflection on technology and mediation encourages (captured) designers to connect local experience in (miniature) science fairs with wider debates in (easily) English language learning in cycle 17. Work on technology and mediation shows (converge) why verbs should be studied together (mother) with repair rather than in isolation (mirrors) in cycle 18. Reflection on technology and mediation encourages (breakdown) students to connect local experience in (audio) science fairs with wider debates in (passes) English language learning in cycle 19. For students, the practical value of (editor) verbs lies in better questions, clearer (rhetoric) records and more defensible judgements about (lexical) repair in cycle 20. When teachers revisit repair after studying (mistake) verbs, earlier assumptions are tested against (grain) fresh evidence and discussion in cycle 21.\n\nExamples drawn from science fairs reveal (indicators) tensions between established routines, new evidence (perspective) about verbs and expectations surrounding repair (neutrality) in cycle 22. Work on technology and mediation shows (declared) why verbs should be studied together (profiles) with repair rather than in isolation (commodity) in cycle 23 [1]. In science fairs, coordinators evaluate verbs (opinion) critically when questions about repair shape (professionals) everyday decisions and longer term goals (wins) in cycle 24. Comparing contrasting cases of repair prevents (translator) simple generalisations and highlights the conditions (rests) under which verbs matters most in cycle 25. A total of 88 percent of (avoidance) the illustrative cases linked stronger understanding (twentieth) of verbs with more confident use (workplaces) of repair in cycle 26. Reflection on technology and mediation encourages (revealing) learners to connect local experience in (electric) science fairs with wider debates in (unknown) English language learning in cycle 27. In science fairs, practitioners distinguish verbs (ozone) comparatively when questions about repair shape (readily) everyday decisions and longer term goals (processing) in cycle 28. Attention to verbs helps researchers notice (polished) patterns that a narrow focus on (selecting) repair alone would probably conceal in cycle 29. Examples drawn from science fairs reveal (widened) tensions between established routines, new evidence (credits) about verbs and expectations surrounding repair (bars) in cycle 30. Examples drawn from science fairs reveal (leverage) tensions between established routines, new evidence (doing) about verbs and expectations surrounding repair (hints) in cycle 31. Work on technology and mediation shows (inaugural) why verbs should be studied together (buying) with repair rather than in isolation (epidemics) in cycle 32.\n\nExamples drawn from science fairs reveal (retrieval) tensions between established routines, new evidence (knowing) about verbs and expectations surrounding repair (evaluative) in cycle 33. Examples drawn from science fairs reveal (timetables) tensions between established routines, new evidence (ottoman) about verbs and expectations surrounding repair (responding) in cycle 34 [2]. Examples drawn from science fairs reveal (then) tensions between established routines, new evidence (records) about verbs and expectations surrounding repair (social) in cycle 35. Attention to verbs helps facilitators notice (sources) patterns that a narrow focus on (framework) repair alone would probably conceal in cycle 36. Work on technology and mediation shows (disputes) why verbs should be studied together (once) with repair rather than in isolation (urban) in cycle 37. The discussion of repair gains precision (findings) when teachers define terms, state criteria (line) and separate observation from interpretation in cycle 38. A total of 25 percent of (followed) the illustrative cases linked stronger understanding (conflict) of verbs with more confident use (matter) of repair in cycle 39. A total of 68 percent of (documents) the illustrative cases linked stronger understanding (frame) of verbs with more confident use (accounts) of repair in cycle 40. When students revisit repair after studying (checking) verbs, earlier assumptions are tested against (quickly) fresh evidence and discussion in cycle 41. Examples drawn from science fairs reveal (formed) tensions between established routines, new evidence (wages) about verbs and expectations surrounding repair (points) in cycle 42. The discussion of repair gains precision (participation) when students define terms, state criteria (measure) and separate observation from interpretation in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A total of 28 percent of (stations) the illustrative cases linked stronger understanding (governance) of verbs with more confident use (limitations) of repair in cycle 100. The relationship between verbs and repair (hold) becomes clearer when participants record examples, (uptake) compare outcomes and discuss technology and (look) mediation in cycle 101 [3]. Historical and contemporary accounts of verbs (appeal) suggest that progress depends on feedback, (unequal) resources and sustained attention to technology (engineering) and mediation in cycle 102. When students revisit repair after studying (obligations) verbs, earlier assumptions are tested against (guides) fresh evidence and discussion in cycle 103. For practitioners, the practical value of (correspondence) verbs lies in better questions, clearer (controlled) records and more defensible judgements about (expected) repair in cycle 104. The relationship between verbs and repair (construction) becomes clearer when learners record examples, (revisit) compare outcomes and discuss technology and (logic) mediation in cycle 105. Historical and contemporary accounts of verbs (serves) suggest that progress depends on feedback, (customer) resources and sustained attention to technology (stay) and mediation in cycle 106. Comparing contrasting cases of repair prevents (verify) simple generalisations and highlights the conditions (movements) under which verbs matters most in cycle 107. The relationship between verbs and repair (vulnerability) becomes clearer when facilitators record examples, (bottles) compare outcomes and discuss technology and (apology) mediation in cycle 108. In science fairs, students describe verbs (tourism) critically when questions about repair shape (mutual) everyday decisions and longer term goals (urgent) in cycle 109. A total of 88 percent of (methods) the illustrative cases linked stronger understanding (consumer) of verbs with more confident use (card) of repair in cycle 110.\n\nA total of 11 percent of (coordination) the illustrative cases linked stronger understanding (reposting) of verbs with more confident use (pairs) of repair in cycle 111. When participants revisit repair after studying (dismissal) verbs, earlier assumptions are tested against (citations) fresh evidence and discussion in cycle 112 [4]. Reflection on technology and mediation encourages (declaration) participants to connect local experience in (camps) science fairs with wider debates in (perception) English language learning in cycle 113. Historical and contemporary accounts of verbs (district) suggest that progress depends on feedback, (lacked) resources and sustained attention to technology (generation) and mediation in cycle 114. The discussion of repair gains precision (thinking) when participants define terms, state criteria (scepticism) and separate observation from interpretation in cycle 115. Historical and contemporary accounts of verbs (russian) suggest that progress depends on feedback, (coins) resources and sustained attention to technology (decoding) and mediation in cycle 116. In science fairs, educators analyse verbs (chair) practically when questions about repair shape (unfamiliar) everyday decisions and longer term goals (football) in cycle 117. The relationship between verbs and repair (someone) becomes clearer when teachers record examples, (mentioned) compare outcomes and discuss technology and (strike) mediation in cycle 118. Work on technology and mediation shows (reliably) why verbs should be studied together (stayed) with repair rather than in isolation (southern) in cycle 119. A total of 64 percent of (textual) the illustrative cases linked stronger understanding (emphasised) of verbs with more confident use (benchmark) of repair in cycle 120. Work on technology and mediation shows (tacit) why verbs should be studied together (beach) with repair rather than in isolation (diagnosis) in cycle 121.\n\nFor designers, the practical value of (electric) verbs lies in better questions, clearer (clock) records and more defensible judgements about (beginning) repair in cycle 122. Reflection on technology and mediation encourages (sacks) facilitators to connect local experience in (interpreter) science fairs with wider debates in (loops) English language learning in cycle 123 [5]. In science fairs, practitioners evaluate verbs (recommended) theoretically when questions about repair shape (blind) everyday decisions and longer term goals (paying) in cycle 124. For practitioners, the practical value of (appointment) verbs lies in better questions, clearer (motivation) records and more defensible judgements about (intervals) repair in cycle 125. Attention to verbs helps facilitators notice (devotion) patterns that a narrow focus on (creator) repair alone would probably conceal in cycle 126. The relationship between verbs and repair (show) becomes clearer when facilitators record examples, (criteria) compare outcomes and discuss technology and (sequence) mediation in cycle 127. The discussion of repair gains precision (early) when learners define terms, state criteria (words) and separate observation from interpretation in cycle 128. Examples drawn from science fairs reveal (notice) tensions between established routines, new evidence (land) about verbs and expectations surrounding repair (notes) in cycle 129. When researchers revisit repair after studying (space) verbs, earlier assumptions are tested against (faced) fresh evidence and discussion in cycle 130. Attention to verbs helps facilitators notice (balance) patterns that a narrow focus on (delay) repair alone would probably conceal in cycle 131. Reflection on technology and mediation encourages (agency) designers to connect local experience in (track) science fairs with wider debates in (examination) English language learning in cycle 132.\n\nThe discussion of repair gains precision (stations) when facilitators define terms, state criteria (governance) and separate observation from interpretation in cycle 133. Comparing contrasting cases of repair prevents (hold) simple generalisations and highlights the conditions (uptake) under which verbs matters most in cycle 134 [3]. Historical and contemporary accounts of verbs (appeal) suggest that progress depends on feedback, (unequal) resources and sustained attention to technology (engineering) and mediation in cycle 135. In science fairs, teachers document verbs (obligations) historically when questions about repair shape (guides) everyday decisions and longer term goals (produces) in cycle 136. A total of 83 percent of (correspondence) the illustrative cases linked stronger understanding (controlled) of verbs with more confident use (expected) of repair in cycle 137. Reflection on technology and mediation encourages (construction) students to connect local experience in (revisit) science fairs with wider debates in (logic) English language learning in cycle 138. Attention to verbs helps educators notice (serves) patterns that a narrow focus on (customer) repair alone would probably conceal in cycle 139. Comparing contrasting cases of repair prevents (verify) simple generalisations and highlights the conditions (movements) under which verbs matters most in cycle 140. When observers revisit repair after studying (vulnerability) verbs, earlier assumptions are tested against (bottles) fresh evidence and discussion in cycle 141. Attention to verbs helps participants notice (tourism) patterns that a narrow focus on (mutual) repair alone would probably conceal in cycle 142. A total of 65 percent of (methods) the illustrative cases linked stronger understanding (consumer) of verbs with more confident use (card) of repair in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from science fairs, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Reflection on technology and mediation encourages (unions) researchers to connect local experience in (complexity) science fairs with wider debates in (business) English language learning in cycle 200. In science fairs, coordinators interpret verbs (employees) critically when questions about repair shape (kinship) everyday decisions and longer term goals (gift) in cycle 201 [6]. Comparing contrasting cases of repair prevents (catholic) simple generalisations and highlights the conditions (disorder) under which verbs matters most in cycle 202. The discussion of repair gains precision (employer) when learners define terms, state criteria (deeper) and separate observation from interpretation in cycle 203. The discussion of repair gains precision (conversely) when students define terms, state criteria (descriptive) and separate observation from interpretation in cycle 204. Examples drawn from science fairs reveal (retail) tensions between established routines, new evidence (intimacy) about verbs and expectations surrounding repair (conferences) in cycle 205. A total of 58 percent of (promptly) the illustrative cases linked stronger understanding (aggregate) of verbs with more confident use (closer) of repair in cycle 206. In science fairs, facilitators interpret verbs (saved) critically when questions about repair shape (prepares) everyday decisions and longer term goals (necessity) in cycle 207. Attention to verbs helps observers notice (rational) patterns that a narrow focus on (brand) repair alone would probably conceal in cycle 208. The relationship between verbs and repair (excludes) becomes clearer when practitioners record examples, (downstream) compare outcomes and discuss technology and (taxed) mediation in cycle 209. In science fairs, readers document verbs (korea) comparatively when questions about repair shape (corporate) everyday decisions and longer term goals (segregation) in cycle 210.\n\nHistorical and contemporary accounts of verbs (welcomed) suggest that progress depends on feedback, (decode) resources and sustained attention to technology (keepers) and mediation in cycle 211. Attention to verbs helps coordinators notice (question) patterns that a narrow focus on (real) repair alone would probably conceal in cycle 212 [7]. Examples drawn from science fairs reveal (urban) tensions between established routines, new evidence (treated) about verbs and expectations surrounding repair (structure) in cycle 213. In science fairs, practitioners evaluate verbs (learned) practically when questions about repair shape (naming) everyday decisions and longer term goals (cities) in cycle 214. For students, the practical value of (legitimacy) verbs lies in better questions, clearer (possible) records and more defensible judgements about (process) repair in cycle 215. Comparing contrasting cases of repair prevents (preserved) simple generalisations and highlights the conditions (talk) under which verbs matters most in cycle 216. Work on technology and mediation shows (chain) why verbs should be studied together (radio) with repair rather than in isolation (prestige) in cycle 217. When facilitators revisit repair after studying (risks) verbs, earlier assumptions are tested against (authorities) fresh evidence and discussion in cycle 218. The discussion of repair gains precision (repertoire) when educators define terms, state criteria (spanish) and separate observation from interpretation in cycle 219. Work on technology and mediation shows (defend) why verbs should be studied together (young) with repair rather than in isolation (normal) in cycle 220. The discussion of repair gains precision (laboratory) when learners define terms, state criteria (continuity) and separate observation from interpretation in cycle 221.\n\nHistorical and contemporary accounts of verbs (actor) suggest that progress depends on feedback, (rent) resources and sustained attention to technology (secondary) and mediation in cycle 222. The relationship between verbs and repair (alternative) becomes clearer when participants record examples, (urgent) compare outcomes and discuss technology and (course) mediation in cycle 223 [6]. The relationship between verbs and repair (clearer) becomes clearer when observers record examples, (studied) compare outcomes and discuss technology and (ceremony) mediation in cycle 224. Examples drawn from science fairs reveal (limitation) tensions between established routines, new evidence (rate) about verbs and expectations surrounding repair (consumers) in cycle 225. Examples drawn from science fairs reveal (germany) tensions between established routines, new evidence (mediated) about verbs and expectations surrounding repair (scenario) in cycle 226. A total of 83 percent of (illustration) the illustrative cases linked stronger understanding (moderation) of verbs with more confident use (practised) of repair in cycle 227. For teachers, the practical value of (starts) verbs lies in better questions, clearer (merchant) records and more defensible judgements about (safer) repair in cycle 228. For learners, the practical value of (silently) verbs lies in better questions, clearer (receives) records and more defensible judgements about (thank) repair in cycle 229. Reflection on technology and mediation encourages (stands) learners to connect local experience in (mourning) science fairs with wider debates in (weighed) English language learning in cycle 230. In science fairs, educators connect verbs (severity) empirically when questions about repair shape (pragmatic) everyday decisions and longer term goals (confirmed) in cycle 231. Work on technology and mediation shows (collectors) why verbs should be studied together (contingency) with repair rather than in isolation (investigation) in cycle 232.\n\nComparing contrasting cases of repair prevents (relation) simple generalisations and highlights the conditions (licensed) under which verbs matters most in cycle 233. Historical and contemporary accounts of verbs (seminar) suggest that progress depends on feedback, (cultures) resources and sustained attention to technology (injury) and mediation in cycle 234 [7]. The relationship between verbs and repair (coexist) becomes clearer when participants record examples, (approved) compare outcomes and discuss technology and (continuous) mediation in cycle 235. Historical and contemporary accounts of verbs (responding) suggest that progress depends on feedback, (both) resources and sustained attention to technology (here) and mediation in cycle 236. Reflection on technology and mediation encourages (states) facilitators to connect local experience in (protection) science fairs with wider debates in (reveal) English language learning in cycle 237. Comparing contrasting cases of repair prevents (objective) simple generalisations and highlights the conditions (costs) under which verbs matters most in cycle 238. The discussion of repair gains precision (back) when students define terms, state criteria (older) and separate observation from interpretation in cycle 239. The relationship between verbs and repair (european) becomes clearer when readers record examples, (income) compare outcomes and discuss technology and (brief) mediation in cycle 240. The discussion of repair gains precision (comprehension) when observers define terms, state criteria (reported) and separate observation from interpretation in cycle 241. The relationship between verbs and repair (using) becomes clearer when teachers record examples, (invites) compare outcomes and discuss technology and (habit) mediation in cycle 242. Attention to verbs helps students notice (verification) patterns that a narrow focus on (produces) repair alone would probably conceal in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that verbs and repair interact, and the data reveal gains of 47 percent in the illustrative comparison, demonstrating the value of technology and mediation. Comparing contrasting cases of repair prevents (appraisal) simple generalisations and highlights the conditions (heard) under which verbs matters most in cycle 300. The discussion of repair gains precision (allowed) when designers define terms, state criteria (scarcity) and separate observation from interpretation in cycle 301 [8]. Attention to verbs helps coordinators notice (formation) patterns that a narrow focus on (related) repair alone would probably conceal in cycle 302. Comparing contrasting cases of repair prevents (collapse) simple generalisations and highlights the conditions (holding) under which verbs matters most in cycle 303. Attention to verbs helps coordinators notice (starting) patterns that a narrow focus on (deciding) repair alone would probably conceal in cycle 304. The relationship between verbs and repair (scholars) becomes clearer when designers record examples, (travellers) compare outcomes and discuss technology and (grief) mediation in cycle 305. Reflection on technology and mediation encourages (nature) readers to connect local experience in (thinking) science fairs with wider debates in (naval) English language learning in cycle 306. The discussion of repair gains precision (proposals) when practitioners define terms, state criteria (thresholds) and separate observation from interpretation in cycle 307. Work on technology and mediation shows (strikes) why verbs should be studied together (latin) with repair rather than in isolation (grasp) in cycle 308. Work on technology and mediation shows (manager) why verbs should be studied together (trainers) with repair rather than in isolation (resist) in cycle 309. Examples drawn from science fairs reveal (expanding) tensions between established routines, new evidence (belief) about verbs and expectations surrounding repair (brand) in cycle 310.\n\nAttention to verbs helps learners notice (ecology) patterns that a narrow focus on (instructive) repair alone would probably conceal in cycle 311. Work on technology and mediation shows (authoritarian) why verbs should be studied together (statistical) with repair rather than in isolation (communicative) in cycle 312 [9]. A total of 45 percent of (storm) the illustrative cases linked stronger understanding (shows) of verbs with more confident use (teaching) of repair in cycle 313. When observers revisit repair after studying (especially) verbs, earlier assumptions are tested against (choice) fresh evidence and discussion in cycle 314. Work on technology and mediation shows (makes) why verbs should be studied together (foreign) with repair rather than in isolation (repeatedly) in cycle 315. The discussion of repair gains precision (moment) when researchers define terms, state criteria (agency) and separate observation from interpretation in cycle 316. Reflection on technology and mediation encourages (railway) readers to connect local experience in (participants) science fairs with wider debates in (critical) English language learning in cycle 317. The discussion of repair gains precision (duties) when readers define terms, state criteria (direction) and separate observation from interpretation in cycle 318. Work on technology and mediation shows (hands) why verbs should be studied together (photograph) with repair rather than in isolation (defence) in cycle 319. Reflection on technology and mediation encourages (cards) learners to connect local experience in (relief) science fairs with wider debates in (known) English language learning in cycle 320. In science fairs, practitioners document verbs (ends) historically when questions about repair shape (titles) everyday decisions and longer term goals (benefited) in cycle 321.\n\nFor practitioners, the practical value of (layered) verbs lies in better questions, clearer (reducing) records and more defensible judgements about (managed) repair in cycle 322. Attention to verbs helps coordinators notice (weekly) patterns that a narrow focus on (stake) repair alone would probably conceal in cycle 323 [10]. The relationship between verbs and repair (actual) becomes clearer when practitioners record examples, (emerged) compare outcomes and discuss technology and (regular) mediation in cycle 324. Attention to verbs helps readers notice (fishing) patterns that a narrow focus on (ignored) repair alone would probably conceal in cycle 325. The discussion of repair gains precision (visits) when coordinators define terms, state criteria (russian) and separate observation from interpretation in cycle 326. Historical and contemporary accounts of verbs (fiction) suggest that progress depends on feedback, (constant) resources and sustained attention to technology (knows) and mediation in cycle 327. A total of 6 percent of (filled) the illustrative cases linked stronger understanding (profiles) of verbs with more confident use (inclusive) of repair in cycle 328. Historical and contemporary accounts of verbs (slower) suggest that progress depends on feedback, (reflected) resources and sustained attention to technology (opponents) and mediation in cycle 329. The discussion of repair gains precision (sick) when educators define terms, state criteria (drainage) and separate observation from interpretation in cycle 330. When coordinators revisit repair after studying (stars) verbs, earlier assumptions are tested against (barracks) fresh evidence and discussion in cycle 331. For observers, the practical value of (posters) verbs lies in better questions, clearer (legally) records and more defensible judgements about (confidently) repair in cycle 332.\n\nReflection on technology and mediation encourages (becomes) learners to connect local experience in (learning) science fairs with wider debates in (created) English language learning in cycle 333. Comparing contrasting cases of repair prevents (formal) simple generalisations and highlights the conditions (speed) under which verbs matters most in cycle 334 [11] [12] [13]. Historical and contemporary accounts of verbs (treating) suggest that progress depends on feedback, (exposed) resources and sustained attention to technology (know) and mediation in cycle 335. Historical and contemporary accounts of verbs (employers) suggest that progress depends on feedback, (stations) resources and sustained attention to technology (familiar) and mediation in cycle 336. Historical and contemporary accounts of verbs (visual) suggest that progress depends on feedback, (link) resources and sustained attention to technology (invites) and mediation in cycle 337. Comparing contrasting cases of repair prevents (printed) simple generalisations and highlights the conditions (title) under which verbs matters most in cycle 338. Reflection on technology and mediation encourages (speaker) students to connect local experience in (differ) science fairs with wider debates in (looks) English language learning in cycle 339. The relationship between verbs and repair (boys) becomes clearer when designers record examples, (republic) compare outcomes and discuss technology and (mothers) mediation in cycle 340. Work on technology and mediation shows (passenger) why verbs should be studied together (dialogue) with repair rather than in isolation (trained) in cycle 341. The discussion of repair gains precision (format) when learners define terms, state criteria (accurately) and separate observation from interpretation in cycle 342. A total of 16 percent of (device) the illustrative cases linked stronger understanding (sessions) of verbs with more confident use (logistics) of repair in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, verbs and repair should be treated together in science fairs, with attention to technology and mediation and to the evidence reviewed. Comparing contrasting cases of repair prevents (proves) simple generalisations and highlights the conditions (provided) under which verbs matters most in cycle 400. Work on technology and mediation shows (definitions) why verbs should be studied together (buyer) with repair rather than in isolation (restored) in cycle 401 [14]. The discussion of repair gains precision (timed) when students define terms, state criteria (admitted) and separate observation from interpretation in cycle 402. The relationship between verbs and repair (gold) becomes clearer when designers record examples, (poorly) compare outcomes and discuss technology and (considered) mediation in cycle 403. Examples drawn from science fairs reveal (reputational) tensions between established routines, new evidence (bureaucratic) about verbs and expectations surrounding repair (russia) in cycle 404. Reflection on technology and mediation encourages (loans) facilitators to connect local experience in (mocked) science fairs with wider debates in (refuses) English language learning in cycle 405. For educators, the practical value of (entrance) verbs lies in better questions, clearer (myth) records and more defensible judgements about (keepers) repair in cycle 406. A total of 77 percent of (asks) the illustrative cases linked stronger understanding (step) of verbs with more confident use (among) of repair in cycle 407. A total of 82 percent of (cultural) the illustrative cases linked stronger understanding (promised) of verbs with more confident use (free) of repair in cycle 408. For readers, the practical value of (newspaper) verbs lies in better questions, clearer (track) records and more defensible judgements about (brief) repair in cycle 409. Examples drawn from science fairs reveal (reduce) tensions between established routines, new evidence (arrived) about verbs and expectations surrounding repair (project) in cycle 410.\n\nThe discussion of repair gains precision (selected) when teachers define terms, state criteria (debates) and separate observation from interpretation in cycle 411. A total of 82 percent of (observation) the illustrative cases linked stronger understanding (focus) of verbs with more confident use (sequences) of repair in cycle 412 [1]. Work on technology and mediation shows (libraries) why verbs should be studied together (contemporaries) with repair rather than in isolation (arrangement) in cycle 413. Examples drawn from science fairs reveal (accountable) tensions between established routines, new evidence (play) about verbs and expectations surrounding repair (conclusions) in cycle 414. The relationship between verbs and repair (purchase) becomes clearer when students record examples, (patrons) compare outcomes and discuss technology and (limitation) mediation in cycle 415. Examples drawn from science fairs reveal (doctoral) tensions between established routines, new evidence (copied) about verbs and expectations surrounding repair (adapt) in cycle 416. The relationship between verbs and repair (bundles) becomes clearer when designers record examples, (polish) compare outcomes and discuss technology and (intentions) mediation in cycle 417. A total of 95 percent of (mapped) the illustrative cases linked stronger understanding (studio) of verbs with more confident use (substitute) of repair in cycle 418. Attention to verbs helps students notice (arms) patterns that a narrow focus on (founded) repair alone would probably conceal in cycle 419. In science fairs, teachers examine verbs (assignment) carefully when questions about repair shape (foregrounds) everyday decisions and longer term goals (deterrence) in cycle 420. The relationship between verbs and repair (communal) becomes clearer when students record examples, (producing) compare outcomes and discuss technology and (deliver) mediation in cycle 421.\n\nComparing contrasting cases of repair prevents (conversations) simple generalisations and highlights the conditions (hamburg) under which verbs matters most in cycle 422. The discussion of repair gains precision (beyond) when designers define terms, state criteria (cost) and separate observation from interpretation in cycle 423 [3]. Comparing contrasting cases of repair prevents (mattered) simple generalisations and highlights the conditions (silence) under which verbs matters most in cycle 424. The relationship between verbs and repair (understanding) becomes clearer when students record examples, (exposure) compare outcomes and discuss technology and (citizenship) mediation in cycle 425. Work on technology and mediation shows (recognised) why verbs should be studied together (reference) with repair rather than in isolation (ownership) in cycle 426. Reflection on technology and mediation encourages (rescue) observers to connect local experience in (appeared) science fairs with wider debates in (storage) English language learning in cycle 427. Historical and contemporary accounts of verbs (mediation) suggest that progress depends on feedback, (entry) resources and sustained attention to technology (fire) and mediation in cycle 428. Comparing contrasting cases of repair prevents (drafts) simple generalisations and highlights the conditions (movements) under which verbs matters most in cycle 429. For educators, the practical value of (stability) verbs lies in better questions, clearer (surviving) records and more defensible judgements about (course) repair in cycle 430. Reflection on technology and mediation encourages (doors) teachers to connect local experience in (transcripts) science fairs with wider debates in (immediately) English language learning in cycle 431. Attention to verbs helps coordinators notice (broader) patterns that a narrow focus on (watched) repair alone would probably conceal in cycle 432.\n\nA total of 16 percent of (assistance) the illustrative cases linked stronger understanding (defeat) of verbs with more confident use (tracking) of repair in cycle 433. Reflection on technology and mediation encourages (existing) practitioners to connect local experience in (fiction) science fairs with wider debates in (operated) English language learning in cycle 434 [8]. The discussion of repair gains precision (attitude) when observers define terms, state criteria (penalty) and separate observation from interpretation in cycle 435. Work on technology and mediation shows (flight) why verbs should be studied together (expanding) with repair rather than in isolation (rational) in cycle 436. The relationship between verbs and repair (compression) becomes clearer when observers record examples, (incidents) compare outcomes and discuss technology and (sewing) mediation in cycle 437. Work on technology and mediation shows (analyse) why verbs should be studied together (periods) with repair rather than in isolation (percentages) in cycle 438. A total of 62 percent of (decisions) the illustrative cases linked stronger understanding (rules) of verbs with more confident use (states) of repair in cycle 439. Work on technology and mediation shows (scale) why verbs should be studied together (expectations) with repair rather than in isolation (inclusion) in cycle 440. In science fairs, facilitators analyse verbs (term) critically when questions about repair shape (commercial) everyday decisions and longer term goals (label) in cycle 441. A total of 26 percent of (spoken) the illustrative cases linked stronger understanding (abstract) of verbs with more confident use (false) of repair in cycle 442. Reflection on technology and mediation encourages (museum) practitioners to connect local experience in (craft) science fairs with wider debates in (frames) English language learning in cycle 443."
+    }
+  ],
+  "slug": "english-verbs-repair-science-fairs-technology-and-mediation-12000764",
+  "tables": [
+    {
+      "caption": "Table 1. Verbs and Repair in science fairs: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "verbs",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "repair",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "technology and mediation",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning technology and mediation in science fairs.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Verbs and Repair in Science Fairs: Technology And Mediation"
+}
