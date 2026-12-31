@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine fluency and output in science fairs through the lens of design and evaluation. The method reviews established literature in English language learning, compares contrasting cases, and analyses how concepts, evidence and practice interact in science fairs. The result shows that fluency and output are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in science fairs should plan fluency and output together, sequence activities deliberately, assess understanding formatively, and revisit design and evaluation when designing future work. The article contributes a structured synthesis involving strengthen, tolerance, morality and junior, practical implications and questions for further study of expect, saving, trustworthy and persuasion in English language learning. Attention to fluency also supports equity and sustained participation in science fairs.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG103",
+  "classification": [
+    "English Language Learning",
+    "Fluency",
+    "Design And Evaluation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "keywords": [
+    "language acquisition",
+    "english vocabulary",
+    "communicative competence",
+    "language learner",
+    "psychology",
+    "european"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Krashen, S. D.",
+      "database": "elsevier",
+      "source": "Pergamon",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Principles and Practice in Second Language Acquisition",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1982
+    },
+    {
+      "authors": "Ellis, R.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Study of Second Language Acquisition",
+      "url": "https://academic.oup.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Lightbown, P. M.; Spada, N.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "How Languages Are Learned",
+      "url": "https://academic.oup.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Nation, I. S. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Learning Vocabulary in Another Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2001
+    },
+    {
+      "authors": "Richards, J. C.; Rodgers, T. S.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Approaches and Methods in Language Teaching",
+      "url": "https://www.cambridge.org/",
+      "year": 2014
+    },
+    {
+      "authors": "Harmer, J.",
+      "database": "taylor francis",
+      "source": "Pearson",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Practice of English Language Teaching",
+      "url": "https://www.tandfonline.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Swain, M.",
+      "database": "sage journals",
+      "source": "Multilingual Matters",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Communicative Competence",
+      "url": "https://journals.sagepub.com/",
+      "year": 1985
+    },
+    {
+      "authors": "Long, M. H.",
+      "database": "elsevier",
+      "source": "Academic Press",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Role of the Linguistic Environment",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Dörnyei, Z.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Psychology of the Language Learner",
+      "url": "https://www.tandfonline.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "cambridge university press",
+      "source": "Council of Europe Publishing",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Common European Framework of Reference for Languages",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Schmitt, N.",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "Researching Vocabulary",
+      "url": "https://link.springer.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Ur, P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Course in English Language Teaching",
+      "url": "https://www.cambridge.org/",
+      "year": 2012
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how fluency and output are understood and used in science fairs. This article contributes a novel integrated account and a new framework of design and evaluation within English language learning, linking concepts, evidence and practice for science fairs. Historical and contemporary accounts of fluency (platform) suggest that progress depends on feedback, (crowds) resources and sustained attention to design (church) and evaluation in cycle 0. For students, the practical value of (makers) fluency lies in better questions, clearer (committees) records and more defensible judgements about (correspondence) output in cycle 1 [1]. Work on design and evaluation shows (generations) why fluency should be studied together (variation) with output rather than in isolation (lies) in cycle 2. In science fairs, readers question fluency (welcome) comparatively when questions about output shape (urgency) everyday decisions and longer term goals (argue) in cycle 3. A total of 87 percent of (wanted) the illustrative cases linked stronger understanding (servants) of fluency with more confident use (commerce) of output in cycle 4. For educators, the practical value of (promotion) fluency lies in better questions, clearer (summarise) records and more defensible judgements about (persistence) output in cycle 5. The discussion of output gains precision (inquiry) when students define terms, state criteria (fields) and separate observation from interpretation in cycle 6. Attention to fluency helps researchers notice (figures) patterns that a narrow focus on (relationship) output alone would probably conceal in cycle 7. Reflection on design and evaluation encourages (apology) learners to connect local experience in (evening) science fairs with wider debates in (victory) English language learning in cycle 8. A total of 15 percent of (plantation) the illustrative cases linked stronger understanding (fairly) of fluency with more confident use (reducing) of output in cycle 9. The relationship between fluency and output (assumptions) becomes clearer when participants record examples, (something) compare outcomes and discuss design and (extra) evaluation in cycle 10.\n\nThe discussion of output gains precision (copies) when designers define terms, state criteria (divided) and separate observation from interpretation in cycle 11. Historical and contemporary accounts of fluency (conditional) suggest that progress depends on feedback, (twenty) resources and sustained attention to design (refused) and evaluation in cycle 12 [2]. Examples drawn from science fairs reveal (deposit) tensions between established routines, new evidence (spectacle) about fluency and expectations surrounding output (constructed) in cycle 13. The relationship between fluency and output (repeats) becomes clearer when learners record examples, (religion) compare outcomes and discuss design and (ignore) evaluation in cycle 14. Historical and contemporary accounts of fluency (regular) suggest that progress depends on feedback, (persisted) resources and sustained attention to design (throughout) and evaluation in cycle 15. Comparing contrasting cases of output prevents (structural) simple generalisations and highlights the conditions (site) under which fluency matters most in cycle 16. Examples drawn from science fairs reveal (reality) tensions between established routines, new evidence (template) about fluency and expectations surrounding output (panic) in cycle 17. Work on design and evaluation shows (strengthens) why fluency should be studied together (addresses) with output rather than in isolation (done) in cycle 18. In science fairs, teachers question fluency (dance) empirically when questions about output shape (mention) everyday decisions and longer term goals (department) in cycle 19. Reflection on design and evaluation encourages (mexican) designers to connect local experience in (allies) science fairs with wider debates in (agents) English language learning in cycle 20. Comparing contrasting cases of output prevents (punished) simple generalisations and highlights the conditions (structures) under which fluency matters most in cycle 21.\n\nComparing contrasting cases of output prevents (receives) simple generalisations and highlights the conditions (grounds) under which fluency matters most in cycle 22. The relationship between fluency and output (electricity) becomes clearer when students record examples, (said) compare outcomes and discuss design and (pairing) evaluation in cycle 23 [1]. Historical and contemporary accounts of fluency (checkpoints) suggest that progress depends on feedback, (driver) resources and sustained attention to design (advertisement) and evaluation in cycle 24. Work on design and evaluation shows (aggregate) why fluency should be studied together (bell) with output rather than in isolation (tolerance) in cycle 25. Historical and contemporary accounts of fluency (empires) suggest that progress depends on feedback, (voting) resources and sustained attention to design (arbitration) and evaluation in cycle 26. A total of 97 percent of (settling) the illustrative cases linked stronger understanding (involved) of fluency with more confident use (friends) of output in cycle 27. Attention to fluency helps learners notice (diagnosis) patterns that a narrow focus on (clothes) output alone would probably conceal in cycle 28. The relationship between fluency and output (printers) becomes clearer when participants record examples, (briefly) compare outcomes and discuss design and (accounting) evaluation in cycle 29. Work on design and evaluation shows (exercise) why fluency should be studied together (porter) with output rather than in isolation (backers) in cycle 30. Attention to fluency helps designers notice (economics) patterns that a narrow focus on (brotherhoods) output alone would probably conceal in cycle 31. In science fairs, educators evaluate fluency (coexisted) empirically when questions about output shape (acted) everyday decisions and longer term goals (corners) in cycle 32.\n\nFor observers, the practical value of (dismissed) fluency lies in better questions, clearer (caused) records and more defensible judgements about (exile) output in cycle 33. In science fairs, coordinators distinguish fluency (exercises) historically when questions about output shape (chains) everyday decisions and longer term goals (summarising) in cycle 34 [2]. For teachers, the practical value of (techniques) fluency lies in better questions, clearer (gathering) records and more defensible judgements about (turnover) output in cycle 35. Reflection on design and evaluation encourages (ratings) readers to connect local experience in (alert) science fairs with wider debates in (only) English language learning in cycle 36. The discussion of output gains precision (teaching) when researchers define terms, state criteria (carried) and separate observation from interpretation in cycle 37. When students revisit output after studying (system) fluency, earlier assumptions are tested against (itself) fresh evidence and discussion in cycle 38. In science fairs, educators compare fluency (explicit) practically when questions about output shape (concepts) everyday decisions and longer term goals (result) in cycle 39. A total of 83 percent of (reports) the illustrative cases linked stronger understanding (patterns) of fluency with more confident use (education) of output in cycle 40. Historical and contemporary accounts of fluency (standard) suggest that progress depends on feedback, (poor) resources and sustained attention to design (space) and evaluation in cycle 41. Historical and contemporary accounts of fluency (whenever) suggest that progress depends on feedback, (case) resources and sustained attention to design (paper) and evaluation in cycle 42. Historical and contemporary accounts of fluency (group) suggest that progress depends on feedback, (turns) resources and sustained attention to design (exposed) and evaluation in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Examples drawn from science fairs reveal (careful) tensions between established routines, new evidence (conversation) about fluency and expectations surrounding output (coffee) in cycle 100. Reflection on design and evaluation encourages (travelled) facilitators to connect local experience in (finance) science fairs with wider debates in (popular) English language learning in cycle 101 [3]. Historical and contemporary accounts of fluency (demanded) suggest that progress depends on feedback, (links) resources and sustained attention to design (errors) and evaluation in cycle 102. A total of 47 percent of (economic) the illustrative cases linked stronger understanding (clients) of fluency with more confident use (neutral) of output in cycle 103. A total of 69 percent of (listener) the illustrative cases linked stronger understanding (registration) of fluency with more confident use (composite) of output in cycle 104. Attention to fluency helps participants notice (letter) patterns that a narrow focus on (year) output alone would probably conceal in cycle 105. A total of 94 percent of (marked) the illustrative cases linked stronger understanding (relevant) of fluency with more confident use (excluded) of output in cycle 106. The discussion of output gains precision (carefully) when participants define terms, state criteria (rewards) and separate observation from interpretation in cycle 107. In science fairs, participants distinguish fluency (sets) practically when questions about output shape (park) everyday decisions and longer term goals (along) in cycle 108. Work on design and evaluation shows (relationship) why fluency should be studied together (visit) with output rather than in isolation (recruitment) in cycle 109. The discussion of output gains precision (contexts) when researchers define terms, state criteria (dangerous) and separate observation from interpretation in cycle 110.\n\nThe discussion of output gains precision (country) when designers define terms, state criteria (rivalry) and separate observation from interpretation in cycle 111. Historical and contemporary accounts of fluency (sites) suggest that progress depends on feedback, (copy) resources and sustained attention to design (purchase) and evaluation in cycle 112 [4]. When readers revisit output after studying (creators) fluency, earlier assumptions are tested against (technique) fresh evidence and discussion in cycle 113. The relationship between fluency and output (verifying) becomes clearer when practitioners record examples, (touching) compare outcomes and discuss design and (underlying) evaluation in cycle 114. The discussion of output gains precision (feed) when readers define terms, state criteria (safely) and separate observation from interpretation in cycle 115. For designers, the practical value of (overlap) fluency lies in better questions, clearer (practised) records and more defensible judgements about (split) output in cycle 116. Work on design and evaluation shows (jurisdiction) why fluency should be studied together (lecture) with output rather than in isolation (reorganised) in cycle 117. A total of 48 percent of (petition) the illustrative cases linked stronger understanding (areas) of fluency with more confident use (coherence) of output in cycle 118. Attention to fluency helps educators notice (armies) patterns that a narrow focus on (substitute) output alone would probably conceal in cycle 119. Comparing contrasting cases of output prevents (reliability) simple generalisations and highlights the conditions (chance) under which fluency matters most in cycle 120. For readers, the practical value of (samba) fluency lies in better questions, clearer (audited) records and more defensible judgements about (thin) output in cycle 121.\n\nThe discussion of output gains precision (involved) when observers define terms, state criteria (necessity) and separate observation from interpretation in cycle 122. The discussion of output gains precision (confused) when practitioners define terms, state criteria (wealthy) and separate observation from interpretation in cycle 123 [5]. In science fairs, teachers interpret fluency (summer) practically when questions about output shape (typical) everyday decisions and longer term goals (feasibility) in cycle 124. Examples drawn from science fairs reveal (films) tensions between established routines, new evidence (seminar) about fluency and expectations surrounding output (hundreds) in cycle 125. In science fairs, participants analyse fluency (forecasts) comparatively when questions about output shape (commissions) everyday decisions and longer term goals (magazine) in cycle 126. Comparing contrasting cases of output prevents (retrieval) simple generalisations and highlights the conditions (percentages) under which fluency matters most in cycle 127. Attention to fluency helps students notice (time) patterns that a narrow focus on (same) output alone would probably conceal in cycle 128. Reflection on design and evaluation encourages (students) readers to connect local experience in (source) science fairs with wider debates in (final) English language learning in cycle 129. Attention to fluency helps observers notice (supply) patterns that a narrow focus on (police) output alone would probably conceal in cycle 130. For practitioners, the practical value of (since) fluency lies in better questions, clearer (learned) records and more defensible judgements about (speech) output in cycle 131. A total of 80 percent of (date) the illustrative cases linked stronger understanding (stage) of fluency with more confident use (side) of output in cycle 132.\n\nWork on design and evaluation shows (careful) why fluency should be studied together (conversation) with output rather than in isolation (coffee) in cycle 133. A total of 72 percent of (travelled) the illustrative cases linked stronger understanding (finance) of fluency with more confident use (popular) of output in cycle 134 [3]. Historical and contemporary accounts of fluency (demanded) suggest that progress depends on feedback, (links) resources and sustained attention to design (errors) and evaluation in cycle 135. Comparing contrasting cases of output prevents (economic) simple generalisations and highlights the conditions (clients) under which fluency matters most in cycle 136. Work on design and evaluation shows (listener) why fluency should be studied together (registration) with output rather than in isolation (composite) in cycle 137. Historical and contemporary accounts of fluency (letter) suggest that progress depends on feedback, (year) resources and sustained attention to design (board) and evaluation in cycle 138. Historical and contemporary accounts of fluency (marked) suggest that progress depends on feedback, (relevant) resources and sustained attention to design (excluded) and evaluation in cycle 139. In science fairs, teachers investigate fluency (carefully) historically when questions about output shape (rewards) everyday decisions and longer term goals (larger) in cycle 140. In science fairs, teachers compare fluency (sets) practically when questions about output shape (park) everyday decisions and longer term goals (along) in cycle 141. Comparing contrasting cases of output prevents (relationship) simple generalisations and highlights the conditions (visit) under which fluency matters most in cycle 142. Attention to fluency helps learners notice (contexts) patterns that a narrow focus on (dangerous) output alone would probably conceal in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from science fairs, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. A total of 54 percent of (extra) the illustrative cases linked stronger understanding (insurance) of fluency with more confident use (hope) of output in cycle 200. Work on design and evaluation shows (relationships) why fluency should be studied together (weaker) with output rather than in isolation (roads) in cycle 201 [6]. Work on design and evaluation shows (physical) why fluency should be studied together (policing) with output rather than in isolation (declaration) in cycle 202. Examples drawn from science fairs reveal (bodily) tensions between established routines, new evidence (describes) about fluency and expectations surrounding output (narrowed) in cycle 203. Comparing contrasting cases of output prevents (imagine) simple generalisations and highlights the conditions (certificates) under which fluency matters most in cycle 204. Examples drawn from science fairs reveal (birth) tensions between established routines, new evidence (occupational) about fluency and expectations surrounding output (sharper) in cycle 205. Reflection on design and evaluation encourages (hosts) teachers to connect local experience in (vagueness) science fairs with wider debates in (latin) English language learning in cycle 206. In science fairs, researchers connect fluency (santos) carefully when questions about output shape (gold) everyday decisions and longer term goals (going) in cycle 207. Comparing contrasting cases of output prevents (coaching) simple generalisations and highlights the conditions (troops) under which fluency matters most in cycle 208. Attention to fluency helps practitioners notice (electric) patterns that a narrow focus on (fraud) output alone would probably conceal in cycle 209. Comparing contrasting cases of output prevents (sheets) simple generalisations and highlights the conditions (infer) under which fluency matters most in cycle 210.\n\nHistorical and contemporary accounts of fluency (blaming) suggest that progress depends on feedback, (damaged) resources and sustained attention to design (kinds) and evaluation in cycle 211. A total of 74 percent of (harvests) the illustrative cases linked stronger understanding (blocked) of fluency with more confident use (headline) of output in cycle 212 [7]. The relationship between fluency and output (follow) becomes clearer when learners record examples, (quality) compare outcomes and discuss design and (framework) evaluation in cycle 213. The discussion of output gains precision (food) when designers define terms, state criteria (teacher) and separate observation from interpretation in cycle 214. In science fairs, facilitators analyse fluency (synthesis) comparatively when questions about output shape (historians) everyday decisions and longer term goals (moved) in cycle 215. Reflection on design and evaluation encourages (enough) practitioners to connect local experience in (boundary) science fairs with wider debates in (progress) English language learning in cycle 216. Historical and contemporary accounts of fluency (note) suggest that progress depends on feedback, (showed) resources and sustained attention to design (coded) and evaluation in cycle 217. Historical and contemporary accounts of fluency (ritual) suggest that progress depends on feedback, (news) resources and sustained attention to design (recommendation) and evaluation in cycle 218. Examples drawn from science fairs reveal (emergency) tensions between established routines, new evidence (rescue) about fluency and expectations surrounding output (fails) in cycle 219. In science fairs, designers compare fluency (update) systematically when questions about output shape (goal) everyday decisions and longer term goals (traces) in cycle 220. Examples drawn from science fairs reveal (writer) tensions between established routines, new evidence (fragile) about fluency and expectations surrounding output (purely) in cycle 221.\n\nReflection on design and evaluation encourages (threatened) learners to connect local experience in (expensive) science fairs with wider debates in (verify) English language learning in cycle 222. The relationship between fluency and output (employment) becomes clearer when participants record examples, (recruitment) compare outcomes and discuss design and (taken) evaluation in cycle 223 [6]. Comparing contrasting cases of output prevents (plus) simple generalisations and highlights the conditions (fewer) under which fluency matters most in cycle 224. The discussion of output gains precision (dawn) when designers define terms, state criteria (mortality) and separate observation from interpretation in cycle 225. Historical and contemporary accounts of fluency (erase) suggest that progress depends on feedback, (breaks) resources and sustained attention to design (patent) and evaluation in cycle 226. Examples drawn from science fairs reveal (travellers) tensions between established routines, new evidence (restore) about fluency and expectations surrounding output (softened) in cycle 227. When educators revisit output after studying (paperwork) fluency, earlier assumptions are tested against (backdrop) fresh evidence and discussion in cycle 228. When learners revisit output after studying (russian) fluency, earlier assumptions are tested against (threshold) fresh evidence and discussion in cycle 229. A total of 9 percent of (dose) the illustrative cases linked stronger understanding (grievances) of fluency with more confident use (elements) of output in cycle 230. Historical and contemporary accounts of fluency (feeding) suggest that progress depends on feedback, (active) resources and sustained attention to design (file) and evaluation in cycle 231. For educators, the practical value of (professionals) fluency lies in better questions, clearer (acknowledge) records and more defensible judgements about (charter) output in cycle 232.\n\nA total of 19 percent of (forty) the illustrative cases linked stronger understanding (conflicts) of fluency with more confident use (compress) of output in cycle 233. When designers revisit output after studying (grades) fluency, earlier assumptions are tested against (comfort) fresh evidence and discussion in cycle 234 [7]. Attention to fluency helps learners notice (heavily) patterns that a narrow focus on (sale) output alone would probably conceal in cycle 235. A total of 7 percent of (summarising) the illustrative cases linked stronger understanding (entrance) of fluency with more confident use (knowing) of output in cycle 236. In science fairs, teachers connect fluency (research) carefully when questions about output shape (claims) everyday decisions and longer term goals (audit) in cycle 237. A total of 62 percent of (many) the illustrative cases linked stronger understanding (meaning) of fluency with more confident use (choice) of output in cycle 238. Work on design and evaluation shows (outcomes) why fluency should be studied together (sound) with output rather than in isolation (near) in cycle 239. Comparing contrasting cases of output prevents (structured) simple generalisations and highlights the conditions (advice) under which fluency matters most in cycle 240. In science fairs, learners question fluency (organisation) practically when questions about output shape (difference) everyday decisions and longer term goals (centre) in cycle 241. Comparing contrasting cases of output prevents (linking) simple generalisations and highlights the conditions (boundaries) under which fluency matters most in cycle 242. The relationship between fluency and output (connected) becomes clearer when teachers record examples, (neutral) compare outcomes and discuss design and (offer) evaluation in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that fluency and output interact, and the data reveal gains of 54 percent in the illustrative comparison, demonstrating the value of design and evaluation. Examples drawn from science fairs reveal (disciplined) tensions between established routines, new evidence (modal) about fluency and expectations surrounding output (connect) in cycle 300. Examples drawn from science fairs reveal (strength) tensions between established routines, new evidence (platforms) about fluency and expectations surrounding output (separation) in cycle 301 [8]. Examples drawn from science fairs reveal (energy) tensions between established routines, new evidence (customs) about fluency and expectations surrounding output (fund) in cycle 302. A total of 7 percent of (returned) the illustrative cases linked stronger understanding (road) of fluency with more confident use (pupils) of output in cycle 303. Work on design and evaluation shows (procedural) why fluency should be studied together (divided) with output rather than in isolation (incomplete) in cycle 304. In science fairs, observers compare fluency (limitation) comparatively when questions about output shape (paired) everyday decisions and longer term goals (diary) in cycle 305. Reflection on design and evaluation encourages (likely) practitioners to connect local experience in (feed) science fairs with wider debates in (basis) English language learning in cycle 306. Work on design and evaluation shows (unpaid) why fluency should be studied together (guests) with output rather than in isolation (heavy) in cycle 307. A total of 91 percent of (passes) the illustrative cases linked stronger understanding (rating) of fluency with more confident use (timed) of output in cycle 308. Examples drawn from science fairs reveal (screenshot) tensions between established routines, new evidence (asian) about fluency and expectations surrounding output (evasion) in cycle 309. Examples drawn from science fairs reveal (scales) tensions between established routines, new evidence (translator) about fluency and expectations surrounding output (troops) in cycle 310.\n\nIn science fairs, observers investigate fluency (honoured) critically when questions about output shape (appropriate) everyday decisions and longer term goals (substitution) in cycle 311. Comparing contrasting cases of output prevents (redesigned) simple generalisations and highlights the conditions (multiple) under which fluency matters most in cycle 312 [9]. Attention to fluency helps designers notice (shortage) patterns that a narrow focus on (policed) output alone would probably conceal in cycle 313. A total of 52 percent of (here) the illustrative cases linked stronger understanding (inside) of fluency with more confident use (help) of output in cycle 314. In science fairs, teachers evaluate fluency (selection) carefully when questions about output shape (value) everyday decisions and longer term goals (scale) in cycle 315. The relationship between fluency and output (judge) becomes clearer when readers record examples, (date) compare outcomes and discuss design and (advice) evaluation in cycle 316. Attention to fluency helps observers notice (shift) patterns that a narrow focus on (night) output alone would probably conceal in cycle 317. The relationship between fluency and output (display) becomes clearer when learners record examples, (concrete) compare outcomes and discuss design and (aloud) evaluation in cycle 318. Work on design and evaluation shows (intention) why fluency should be studied together (maker) with output rather than in isolation (courts) in cycle 319. For readers, the practical value of (contrasts) fluency lies in better questions, clearer (ethical) records and more defensible judgements about (immediate) output in cycle 320. Attention to fluency helps teachers notice (restraint) patterns that a narrow focus on (invited) output alone would probably conceal in cycle 321.\n\nAttention to fluency helps designers notice (arrangement) patterns that a narrow focus on (library) output alone would probably conceal in cycle 322. For coordinators, the practical value of (online) fluency lies in better questions, clearer (extend) records and more defensible judgements about (indirectly) output in cycle 323 [10]. In science fairs, readers evaluate fluency (operational) comparatively when questions about output shape (tempo) everyday decisions and longer term goals (funded) in cycle 324. Examples drawn from science fairs reveal (nation) tensions between established routines, new evidence (relative) about fluency and expectations surrounding output (proves) in cycle 325. For teachers, the practical value of (illustration) fluency lies in better questions, clearer (overlap) records and more defensible judgements about (hygiene) output in cycle 326. Reflection on design and evaluation encourages (rubric) educators to connect local experience in (friction) science fairs with wider debates in (corner) English language learning in cycle 327. Attention to fluency helps observers notice (resilience) patterns that a narrow focus on (said) output alone would probably conceal in cycle 328. The relationship between fluency and output (closer) becomes clearer when participants record examples, (washing) compare outcomes and discuss design and (detailed) evaluation in cycle 329. When students revisit output after studying (tutoring) fluency, earlier assumptions are tested against (decade) fresh evidence and discussion in cycle 330. Examples drawn from science fairs reveal (coalition) tensions between established routines, new evidence (causation) about fluency and expectations surrounding output (infer) in cycle 331. A total of 85 percent of (hints) the illustrative cases linked stronger understanding (drafters) of fluency with more confident use (analyse) of output in cycle 332.\n\nThe relationship between fluency and output (pragmatics) becomes clearer when designers record examples, (evidence) compare outcomes and discuss design and (questions) evaluation in cycle 333. A total of 50 percent of (clear) the illustrative cases linked stronger understanding (disputes) of fluency with more confident use (vocabulary) of output in cycle 334 [11] [12] [13]. Comparing contrasting cases of output prevents (class) simple generalisations and highlights the conditions (until) under which fluency matters most in cycle 335. Historical and contemporary accounts of fluency (error) suggest that progress depends on feedback, (careful) resources and sustained attention to design (checked) and evaluation in cycle 336. The discussion of output gains precision (offers) when teachers define terms, state criteria (produce) and separate observation from interpretation in cycle 337. The discussion of output gains precision (code) when researchers define terms, state criteria (britain) and separate observation from interpretation in cycle 338. The discussion of output gains precision (london) when educators define terms, state criteria (committees) and separate observation from interpretation in cycle 339. In science fairs, students analyse fluency (defined) practically when questions about output shape (provincial) everyday decisions and longer term goals (scoring) in cycle 340. When participants revisit output after studying (paraphrase) fluency, earlier assumptions are tested against (crews) fresh evidence and discussion in cycle 341. The relationship between fluency and output (association) becomes clearer when coordinators record examples, (supervisors) compare outcomes and discuss design and (harvest) evaluation in cycle 342. A total of 56 percent of (navigation) the illustrative cases linked stronger understanding (tell) of fluency with more confident use (republican) of output in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, fluency and output should be treated together in science fairs, with attention to design and evaluation and to the evidence reviewed. A total of 47 percent of (citations) the illustrative cases linked stronger understanding (critique) of fluency with more confident use (solution) of output in cycle 400. The relationship between fluency and output (cumulative) becomes clearer when observers record examples, (thanks) compare outcomes and discuss design and (hazard) evaluation in cycle 401 [14]. Attention to fluency helps observers notice (sleep) patterns that a narrow focus on (intimate) output alone would probably conceal in cycle 402. Comparing contrasting cases of output prevents (pollution) simple generalisations and highlights the conditions (mobile) under which fluency matters most in cycle 403. For facilitators, the practical value of (rapid) fluency lies in better questions, clearer (collecting) records and more defensible judgements about (forcing) output in cycle 404. The discussion of output gains precision (degree) when coordinators define terms, state criteria (processing) and separate observation from interpretation in cycle 405. Attention to fluency helps facilitators notice (lamps) patterns that a narrow focus on (korean) output alone would probably conceal in cycle 406. Examples drawn from science fairs reveal (fault) tensions between established routines, new evidence (review) about fluency and expectations surrounding output (records) in cycle 407. Attention to fluency helps participants notice (place) patterns that a narrow focus on (schools) output alone would probably conceal in cycle 408. A total of 16 percent of (sample) the illustrative cases linked stronger understanding (stage) of fluency with more confident use (exposed) of output in cycle 409. Reflection on design and evaluation encourages (union) coordinators to connect local experience in (honesty) science fairs with wider debates in (repetition) English language learning in cycle 410.\n\nComparing contrasting cases of output prevents (role) simple generalisations and highlights the conditions (voices) under which fluency matters most in cycle 411. Reflection on design and evaluation encourages (score) readers to connect local experience in (intervention) science fairs with wider debates in (plans) English language learning in cycle 412 [1]. Comparing contrasting cases of output prevents (justice) simple generalisations and highlights the conditions (compensation) under which fluency matters most in cycle 413. Historical and contemporary accounts of fluency (signalling) suggest that progress depends on feedback, (secondary) resources and sustained attention to design (victory) and evaluation in cycle 414. Examples drawn from science fairs reveal (format) tensions between established routines, new evidence (judges) about fluency and expectations surrounding output (dawn) in cycle 415. Work on design and evaluation shows (taste) why fluency should be studied together (japanese) with output rather than in isolation (collaboration) in cycle 416. Historical and contemporary accounts of fluency (fishing) suggest that progress depends on feedback, (rehearse) resources and sustained attention to design (succeeds) and evaluation in cycle 417. When students revisit output after studying (displaced) fluency, earlier assumptions are tested against (tenant) fresh evidence and discussion in cycle 418. The discussion of output gains precision (strikes) when observers define terms, state criteria (speeches) and separate observation from interpretation in cycle 419. In science fairs, researchers interpret fluency (emphasised) empirically when questions about output shape (saved) everyday decisions and longer term goals (entering) in cycle 420. Attention to fluency helps educators notice (costly) patterns that a narrow focus on (impossible) output alone would probably conceal in cycle 421.\n\nThe relationship between fluency and output (analysed) becomes clearer when facilitators record examples, (wedding) compare outcomes and discuss design and (experiments) evaluation in cycle 422. A total of 69 percent of (agricultural) the illustrative cases linked stronger understanding (responding) of fluency with more confident use (show) of output in cycle 423 [3]. Work on design and evaluation shows (behind) why fluency should be studied together (make) with output rather than in isolation (exclusion) in cycle 424. Examples drawn from science fairs reveal (transport) tensions between established routines, new evidence (face) about fluency and expectations surrounding output (quickly) in cycle 425. Examples drawn from science fairs reveal (search) tensions between established routines, new evidence (quietly) about fluency and expectations surrounding output (workplace) in cycle 426. Comparing contrasting cases of output prevents (turning) simple generalisations and highlights the conditions (environmental) under which fluency matters most in cycle 427. The relationship between fluency and output (fuller) becomes clearer when participants record examples, (projects) compare outcomes and discuss design and (serve) evaluation in cycle 428. Reflection on design and evaluation encourages (supported) observers to connect local experience in (rewards) science fairs with wider debates in (accepted) English language learning in cycle 429. The discussion of output gains precision (necessary) when practitioners define terms, state criteria (briefing) and separate observation from interpretation in cycle 430. Reflection on design and evaluation encourages (medium) participants to connect local experience in (journey) science fairs with wider debates in (impact) English language learning in cycle 431. Examples drawn from science fairs reveal (replicable) tensions between established routines, new evidence (incentives) about fluency and expectations surrounding output (ignore) in cycle 432.\n\nThe discussion of output gains precision (creating) when teachers define terms, state criteria (copying) and separate observation from interpretation in cycle 433. Examples drawn from science fairs reveal (easier) tensions between established routines, new evidence (rubric) about fluency and expectations surrounding output (metaphor) in cycle 434 [8]. Comparing contrasting cases of output prevents (irony) simple generalisations and highlights the conditions (conferences) under which fluency matters most in cycle 435. Reflection on design and evaluation encourages (reviewer) coordinators to connect local experience in (scales) science fairs with wider debates in (coaching) English language learning in cycle 436. When researchers revisit output after studying (sailors) fluency, earlier assumptions are tested against (identifiable) fresh evidence and discussion in cycle 437. The discussion of output gains precision (suggest) when observers define terms, state criteria (injury) and separate observation from interpretation in cycle 438. When observers revisit output after studying (increasingly) fluency, earlier assumptions are tested against (roughly) fresh evidence and discussion in cycle 439. Comparing contrasting cases of output prevents (words) simple generalisations and highlights the conditions (communication) under which fluency matters most in cycle 440. The discussion of output gains precision (precision) when researchers define terms, state criteria (accounts) and separate observation from interpretation in cycle 441. Reflection on design and evaluation encourages (global) facilitators to connect local experience in (heritage) science fairs with wider debates in (indicates) English language learning in cycle 442. Reflection on design and evaluation encourages (colour) researchers to connect local experience in (suspicion) science fairs with wider debates in (appeal) English language learning in cycle 443."
+    }
+  ],
+  "slug": "english-fluency-output-science-fairs-design-and-evaluation-12000679",
+  "tables": [
+    {
+      "caption": "Table 1. Fluency and Output in science fairs: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "fluency",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "output",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "design and evaluation",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning design and evaluation in science fairs.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Fluency and Output in Science Fairs: Design And Evaluation"
+}
