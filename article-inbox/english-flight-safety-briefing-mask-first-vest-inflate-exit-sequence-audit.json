@@ -1,0 +1,319 @@
+{
+  "abstract": "A passenger may recognise every noun in an English flight safety briefing and still reverse the procedure, helping a child before securing an oxygen mask or inflating a life vest inside the cabin. The objective of this article is to audit how timing gates in briefing language protect sequence. The method is a declared composite audit of one hundred invented briefing entries, coded by completeness class, outcome and eight sequence anchors. The result is a steep gradient: fifty eight entries were answerable without another question, while difficult outcomes rose from two of twenty two complete entries to twelve of fourteen reassurance only entries. The conclusion is that first, before, after, only when and leave everything are safety words, and briefing writers and English teachers should check every verb for its gate, actor, location and reason. The audit also offers a twenty word repair exercise for English lessons and a short pre publication checklist for briefing writers who must keep sequence visible under noise, haste and stress.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred flight safety briefing entries, passengers, airlines and all counts are invented composite teaching constructions declared as such in the text, and no real airline or passenger was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 22 + 24 + 22 + 18 + 14 = 100 cases",
+    "Outcome total: 58 + 26 + 16 = 100 cases",
+    "Difficult outcomes by class: 2 + 5 + 10 + 13 + 12 = 42 cases",
+    "Difficult outcomes overall: 42 / 100 = 0.420 = 42.0%",
+    "Class A difficult share: 2 / 22 = 0.091 = 9.1%",
+    "Class E difficult share: 12 / 14 = 0.857 = 85.7%",
+    "Best to worst gap: 85.7% - 9.1% = 76.6 percentage points",
+    "Timing gate stated: 52 / 100 = 0.520 = 52.0%",
+    "Vest inflation timing stated: 44 / 100 = 0.440 = 44.0%",
+    "Baggage instruction stated: 57 / 100 = 0.570 = 57.0%",
+    "Answerable share: 58 / 100 = 0.580 = 58.0%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "english flight safety briefing",
+    "oxygen mask first child",
+    "life vest inflate timing",
+    "leave baggage evacuation",
+    "safety card pictograms",
+    "passenger recall sequence"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:53:29Z",
+  "references": [
+    {
+      "authors": "Molesworth, B. R. C.; Pagan, J.; Wilcock, C.",
+      "database": "taylor francis",
+      "doi": "10.1080/24721840.2018.1479639",
+      "source": "International Journal of Aerospace Psychology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Preflight safety briefings: Understanding the relationship between mode of delivery, recall of key safety messages, and mood",
+      "url": "https://doi.org/10.1080/24721840.2018.1479639",
+      "year": 2018
+    },
+    {
+      "authors": "Corbett, C. L.; McLean, G. A.; Cosper, D. K.",
+      "database": "faa",
+      "source": "Federal Aviation Administration Office of Aerospace Medicine",
+      "source_site": "https://www.faa.gov/",
+      "title": "Effective presentation media for passenger safety I: Comprehension of briefing card pictorials and pictograms",
+      "url": "https://www.faa.gov/data_research/research/med_humanfacs/oamtechreports/2000s/2008/200820",
+      "year": 2008
+    },
+    {
+      "authors": "Seneviratne, D.; Molesworth, B. R. C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ssci.2015.01.006",
+      "source": "Safety Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Employing humour and celebrities to manipulate passengers' attention to pre-flight safety briefing videos in commercial aviation",
+      "url": "https://doi.org/10.1016/j.ssci.2015.01.006",
+      "year": 2015
+    },
+    {
+      "authors": "Boonchutima, S.; Noonpakdee, P.",
+      "database": "thai journal online",
+      "source": "Journal of Public Health and Development",
+      "source_site": "https://he01.tci-thaijo.org/",
+      "title": "Effectiveness of slow-paced safety instruction videos in conveying flight safety information to young first-time flyers",
+      "url": "https://he01.tci-thaijo.org/index.php/AIHD-MU/article/view/251894",
+      "year": 2021
+    },
+    {
+      "authors": "Chittaro, L.",
+      "database": "elsevier",
+      "doi": "10.1016/j.trc.2017.10.007",
+      "source": "Transportation Research Part C: Emerging Technologies",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A comparative study of aviation safety briefing media: Card, video, and video with interactive controls",
+      "url": "https://doi.org/10.1016/j.trc.2017.10.007",
+      "year": 2017
+    },
+    {
+      "authors": "Hsu, Y. L.; Li, W. C.; Tang, C. H.",
+      "database": "springer",
+      "doi": "10.1007/978-3-642-39354-9_15",
+      "source": "Engineering Psychology and Cognitive Ergonomics",
+      "source_site": "https://link.springer.com/",
+      "title": "The use of eye tracking in the study of airline cabin safety communication",
+      "url": "https://doi.org/10.1007/978-3-642-39354-9_15",
+      "year": 2013
+    },
+    {
+      "authors": "Lee, C. C.; Wang, S. W.; Hsu, M. K.; Jan, S. M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jairtraman.2018.07.004",
+      "source": "Journal of Air Transport Management",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Air passenger's perception toward pre-flight safety briefing videos: Does it matter?",
+      "url": "https://doi.org/10.1016/j.jairtraman.2018.07.004",
+      "year": 2018
+    },
+    {
+      "authors": "Molesworth, B. R. C.; Seneviratne, D.; Wilcock, C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.apergo.2019.102899",
+      "source": "Applied Ergonomics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Communicating safety information: Investigating how distractors affect the recall of key safety information in pre-flight safety briefings",
+      "url": "https://doi.org/10.1016/j.apergo.2019.102899",
+      "year": 2019
+    },
+    {
+      "authors": "Tehrani, M.; Molesworth, B. R. C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.apergo.2015.06.015",
+      "source": "Applied Ergonomics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Pre-flight safety briefings, mood and information retention",
+      "url": "https://doi.org/10.1016/j.apergo.2015.06.015",
+      "year": 2015
+    },
+    {
+      "authors": "Molesworth, B. R. C.; Seneviratne, D.; Burgess, M.",
+      "database": "taylor francis",
+      "doi": "10.1080/00140139.2015.1109712",
+      "source": "Ergonomics",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Selling safety: The use of celebrities in improving awareness of safety in commercial aviation",
+      "url": "https://doi.org/10.1080/00140139.2015.1109712",
+      "year": 2016
+    },
+    {
+      "authors": "Beben, M. S.; Weed, D. B.; Breeding, L. L.",
+      "database": "rosap",
+      "doi": "10.21949/1529678",
+      "source": "Federal Aviation Administration Office of Aerospace Medicine",
+      "source_site": "https://rosap.ntl.bts.gov/",
+      "title": "Cabin safety information: Passenger baggage retrieval during aircraft emergency evacuations",
+      "url": "https://doi.org/10.21949/1529678",
+      "year": 2024
+    },
+    {
+      "authors": "Hodgson, D.; Tonge, C.; Amos, M.",
+      "database": "arxiv",
+      "doi": "10.48550/arXiv.2303.03264",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "Impact of baggage collection behaviour on aircraft evacuation",
+      "url": "https://doi.org/10.48550/arXiv.2303.03264",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Before an international flight leaves the ground, a calm voice in English asks passengers to rehearse actions they hope never to perform. Fasten the belt low and tight. Pull the mask toward you, cover nose and mouth, and secure your own mask before helping a child. Put the life vest on, but inflate it only when leaving the aircraft. Leave every bag behind, move to the nearest usable exit, and follow crew commands. Each sentence sounds simple in a quiet classroom. Inside a cabin, however, the passenger hears the words through engine noise, rolling suitcases, a neighbour's conversation and the private wish that the demonstration would end so the journey could begin. The difficulty is not mainly vocabulary. Most travellers can recognise mask, vest, exit and bag. The difficulty is sequence under pressure: which action comes first, which action must wait, who acts before whom, and which familiar instinct must be refused.\n\nThat distinction matters because several safety actions are correct only inside a timing gate. Helping a child is generous, but helping before securing one's own oxygen can leave both people unable to act. Inflating a vest is eventually necessary over water, but inflating it inside a flooding cabin can trap the wearer against the ceiling. Taking a passport from the seat pocket feels prudent, but stopping for baggage can block an aisle and damage a slide. Opening an exit is useful only when the outside is safe and the crew command or the emergency makes that exit the right one. A briefing therefore teaches more than a list of objects. It teaches an order, a set of prohibitions and a small number of moments at which waiting is itself the safe action. When English wording names the objects but hides the gates, a passenger may remember every noun and still reverse the procedure.\n\nResearch on preflight briefings shows why this risk cannot be dismissed as inattention alone. Delivery mode and language background affect recall of key safety messages, and native English speakers have recalled more than non-native speakers after comparable briefings [1]. The safety card is meant to support the spoken message with pictures that cross language boundaries, yet comprehension of briefing card pictorials has averaged far below the level designers might assume, with wide variation between images [2]. A passenger can therefore receive the same instruction twice, once by ear and once by eye, and still carry away a confident but incomplete version. The gap is especially important for English used as a global language, where many listeners are competent travellers but are processing a second or third language at speed, in noise, and without the chance to ask the recording to repeat a clause.\n\nThe problem addressed in this article is the invisibility of timing gates in short English safety briefings. A gate is the word or picture that tells the passenger when an action becomes permitted, required or forbidden: first, before, after, only when, until, do not yet, leave behind, nearest usable. Without those markers, the briefing becomes a catalogue of equipment. With them, it becomes a procedure that can survive stress. The contribution of this article is an audit framework that separates equipment naming from sequence control, so that teachers, briefing writers and learners can see exactly which small words carry the safety load. The framework is deliberately narrow. It does not judge aircraft design, crew training or evacuation engineering. It asks whether an English text gives a listener enough anchors to answer five questions without guessing: who acts, in what order, at what moment, where, and what must not be done yet.\n\nThe article uses one hundred invented composite briefing entries, declared as teaching constructions rather than records of real airlines. Each entry combines a spoken script fragment, a safety card panel and a short subtitle or second language line, because passengers meet those channels together. The entries were coded for completeness and for whether a careful reader could answer sequence questions or would be invited into a confident wrong answer. This design keeps the claim modest and checkable. It cannot say how any real passenger would behave in smoke or water. It can show, inside a transparent invented set, how quickly answerability falls when timing words disappear, and it can name the repairs that cost only a few words. For a learner of English, those repairs are also a lesson in listening: in safety English, the smallest words often carry the largest consequence.\n\nA further reason to isolate timing gates is that they are easy to lose in translation between channels. The spoken script may say only after leaving, the subtitle may shorten the line to inflate your vest, and the card may show a smiling passenger already wearing an inflated vest beside the aircraft door. Each channel is defensible alone, yet together they teach three different moments for the same action. Passengers do not average channels like statisticians. They remember the most vivid picture, the last clear verb, or the version that matches what they already expected to do. An audit that reads voice, subtitle and panel as one entry can catch that drift before it becomes a habit. It also gives English teachers a realistic text type in which listening, reading and image interpretation must agree, rather than three separate exercises that never meet.\n\nThe stakes of that agreement are unevenly distributed. A frequent flyer may fill gaps from memory of other aircraft, while a first time flyer, an older passenger, or a parent travelling alone with two children must build the procedure from the message itself. Designing for the passenger with the least spare attention is therefore not a lowering of standards. It is the only design that honestly matches the cabin as it is."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background joins four lines of research that meet in the cabin even though they are usually shelved apart: attention to briefings, pace and language load, media comparison between card and video, and the behaviour that briefings try to prevent. Attention comes first because an unheard gate cannot protect anyone. Eye tracking work on safety briefing videos found that humour could hold attention and improve recall of key messages, while average recall across conditions remained near one half [3]. That result cuts in two directions. It warns against treating boredom as a passenger fault when the material itself invites tuning out, and it also warns against assuming that a lively video has solved the problem. A joke may keep eyes on the screen during the mask demonstration and still leave the vest inflation gate unheard thirty seconds later. Attention is a gatekeeper, not a guarantee.\n\nPace is the second line. A study of slow paced safety instruction videos for young first time flyers treated speed as a variable worth testing rather than a fixed habit of airline production [4]. For language learning, pace interacts with clause structure. A sentence such as inflate the vest only after leaving the aircraft contains a prohibition inside an instruction, and the listener must hold the action in memory while waiting for the condition that releases it. If the condition arrives quickly, at low volume, or after a visual cut to smiling passengers on a beach, the stored memory may keep the verb inflate and lose the restraint only after. The same risk applies to secure your own mask before assisting others, where the moral instinct to help a child competes with the procedure. Slow delivery helps only when the pause falls at the gate, giving the condition time to attach to the verb. A uniformly slow voice that still buries before and after inside long clauses may merely make the catalogue longer.\n\nMedia comparison forms the third line. A controlled comparison of safety briefing card, video and video with interactive controls found the video media more effective than the card, with interactive controls improving a larger number of measures [5]. The lesson for sequence is that movement shows order naturally: a hand pulls the mask, then the strap tightens, then the adult turns to the child. A static card must borrow that order from numbering, arrows, panel layout and captions. When panels are read right to left by a passenger whose first language reads in another direction, or when numbering is small, the card can present all the right pictures in the wrong story. Eye tracking research on cabin safety communication likewise links comprehension of safety card pictorials to where the eye actually goes, including long fixation on emergency door operation images [6]. Looking longer is not the same as understanding the gate, but it shows which panels demand work. A good audit therefore asks not only whether a panel exists, but whether its position in the visual path matches its position in time.\n\nThe fourth line concerns the difference between knowing a rule and performing it when the rule conflicts with habit. Baggage is the clearest case, but the same conflict appears with the vest and the child. Everyday scripts say grab your documents, inflate the flotation device as soon as you wear it, and put the child first. Safety procedure reverses each script for a reason that must be stated, not merely implied. A prohibition without a reason invites negotiation under stress, because the passenger can invent a reason to break it. A prohibition with a short reason, such as inflating inside can trap you or bags can block the exit and tear the slide, gives memory a hook. The reason does not need a lecture on buoyancy or crowd flow. It needs one clause that makes waiting intelligible. In English teaching terms, because is a safety word.\n\nThese lines converge on a simple model of a briefing entry. The entry must name the actor, because you, crew and parents do different things at the same moment. It must order the actions, because sequence is the procedure. It must mark the timing gate, because some actions are delayed on purpose. It must locate the action, because the nearest exit may be behind the passenger and the vest may be under the seat or between seats depending on the aircraft. It must state the prohibition with its reason, because the dangerous action is usually the intuitive one. Finally, it must repeat the gate in a second channel, subtitle, card caption or crew gesture, because one hearing in noise is fragile. The audit that follows turns that model into countable anchors and tests how invented entries perform when anchors are present, partial or absent.\n\nLanguage load deserves separate emphasis because safety English is often judged by vocabulary lists. A learner may know mask, strap, vest, buckle, exit and aisle, and still miss the conditional architecture that binds them. Before and after reverse easily when heard once, especially for speakers whose first language marks sequence differently or places the subordinate clause in another position. Negation is similarly fragile: do not inflate inside can be stored as inflate inside when the negative is unstressed or masked by a cough in the next row. Plain sequencing therefore needs redundancy at exactly the fragile points. The gate should be spoken, subtitled and pictured, and the picture should show the waiting state as well as the completed action. A panel that only shows the vest inflated teaches the end state. A pair of panels, vest worn flat inside and vest inflated outside the door, teaches the gate.\n\nStress completes the model. Under threat, people fall back on rehearsed scripts and on the actions of neighbours. If the neighbour reaches for a bag, the bag script strengthens. If the crew command repeats leave everything and move, the procedure script has a voice to follow. Briefing design cannot control the emergency, but it can decide which script is easiest to retrieve. Short imperatives, consistent order across flights where possible, and reasons attached to prohibitions all lower retrieval cost. Variation between aircraft types remains real, so the briefing must also teach passengers to locate this aircraft's vest and exits rather than recite a generic memory. The audit anchors reflect that balance between stable sequence and local location."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit. One hundred invented English briefing entries were constructed for this article as teaching material. No real airline, aircraft, passenger, crew member or incident was studied, and no entry reproduces a real company script. Each entry contains three parts that a passenger might meet together: a spoken fragment of two to four sentences, a description of one safety card panel, and a subtitle or second language line. The entries vary in completeness by design, from full sequence scripts with explicit gates to reassurance slogans that name equipment without ordering it. Constructing the set in this way allows the coding rules to be inspected and repeated by a teacher with a new set of invented or classroom collected examples, while avoiding any claim about a named carrier.\n\nEntries were grouped into five classes. Class A contains complete sequence entries: actor, order, timing gate, location, prohibition and reason are all present, and the card panel order matches the spoken order. Class B contains entries whose actions are complete but one timing gate is vague, for example inflate the vest at the right time without saying when. Class C names the actions but detaches order or prohibition from the verb, placing do not inflate inside in a footnote or showing the child helped before the adult mask is secured. Class D relies on icons and isolated verbs such as mask, vest, exit, with no usable timing language. Class E offers reassurance only, along the lines of your safety is our priority, with equipment pictured but no procedure stated. The classes describe the text, not the worth of any airline, and a real briefing could contain panels from several classes in one demonstration.\n\nEach entry was then judged by outcome. An entry was answerable without another question when a careful reader, using only the entry, could state who acts first, when the vest is inflated, what happens to baggage, and which exit logic applies. An entry needed a clarification question when the reader could see that something was missing and would have to ask crew or search the card. An entry invited a confident wrong answer when its wording or panel order made a reversed sequence feel natural, such as inflating immediately, helping the child first with no adult mask, or taking a small bag because only large bags were mentioned. Difficult outcomes combine the clarification and confident wrong categories, because both mean the entry alone did not carry the procedure. This judgement follows the spirit of research on passenger perception of briefing videos, where perceived clarity and actual intention to attend are related but not identical [7]. A text can feel clear while teaching the wrong order, which is precisely the failure this audit tries to catch.\n\nEight anchors were coded separately. The anchors are actor named, order explicit, timing gate stated, prohibition with reason, location or exit direction, child or companion rule, vest inflation timing, and baggage instruction. Three supporting anchors were also recorded: crew command repetition, match between voice and card, and subtitle or second language support. Distractors were noted in the construction of weaker entries, because research on distractors in preflight briefings shows that competing stimuli affect recall of key safety information [8]. Mood was treated as a design variable rather than decoration, since briefing style can influence mood and information retention in different directions [9]. A cheerful entry was therefore not credited as clear unless its gates survived the cheerfulness. Numbers in the tables are counts inside the invented set. Percentages are shares of one hundred unless a class denominator is stated, and every equation can be checked from the table rows.\n\nThe method has clear limits. Invented entries cannot estimate real world frequencies, and a single coder's judgement of confident wrong answers is a teaching device, not a behavioural experiment. The set also simplifies aircraft variation: vest location, exit operation and brace guidance differ by type, and passengers must always follow crew instructions for the aircraft they are on. Those limits are acceptable for the article's purpose, which is to make sequence language visible and countable. The claim is comparative inside the set: entries with explicit gates were answerable far more often than entries that named equipment alone. A teacher can replicate the coding with local materials in one lesson, and a briefing writer can use the anchor list as a pre publication checklist without waiting for a large study.\n\nCoding decisions were kept deliberately conservative. An anchor counted as present only when a reader could point to the words or panel that carried it. Implied order from a familiar routine did not count, because the audit tests what the entry teaches, not what an experienced flyer already knows. A timing gate counted only when the release moment was named, so at the right time and when necessary were coded as vague. A prohibition counted as reasoned only when the consequence was stated in the entry, not when the coder could supply it from general knowledge. These rules make the invented set harder than a generous reading would, and that hardness is intentional. A briefing heard once in noise deserves to be judged by what survives explicit statement, not by what a calm analyst can reconstruct afterwards with unlimited time.\n\nTwo worked contrasts show the rule in practice. The sentence put on your life vest and inflate it by pulling the red toggle was coded as action complete but gate missing, because the toggle instruction arrives with no restraint. The sentence put on your life vest, but pull the red toggle only when you are leaving the aircraft was coded as gate present, because only and when release the action at a named moment. Likewise, a panel sequence showing adult mask, child mask and exit arrow counted as order explicit, while the same three images arranged around a smiling crew member with no numbers counted as icons only. The difference is not artistic quality. It is whether time has been made visible."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep completeness gradient. Of the one hundred invented entries, fifty eight were answerable without another question, twenty six needed a clarification question and sixteen invited a confident wrong answer. Difficult outcomes therefore totalled forty two entries. The gradient by class is sharper than the overall figure suggests. Class A, the complete sequence entries, produced only two difficult outcomes in twenty two cases. Class E, the reassurance only entries, produced twelve difficult outcomes in fourteen cases. Between those poles, each missing anchor moved entries from answerable to uncertain, and the move from uncertainty to confident error happened most often when panel order contradicted the safe sequence. A reader who knows that information is missing can ask. A reader whose picture story feels complete has no reason to ask, and that is why class C entries, which look informative, are more dangerous than their surface suggests.\n\nThe mask rule illustrates the value of an explicit actor and order. Entries that said secure your own mask first, then help your child were coded answerable on that point even when other anchors were weak, because the moral conflict was named and resolved in one breath. Entries that showed an adult fitting a child's mask while the adult mask hung unused invited the reversed answer, however warm the image felt. The wording matters in English because the possessive your own does quiet work: it separates two masks that a hurried listener might merge into one task called help with masks. Adding the reason, so you can keep helping, protected the rule from sounding selfish. In classroom terms, this is a compact lesson in pronoun reference and sequencing adverbs. First and then are not decorative connectors here. They are the difference between a procedure and a sentiment.\n\nThe vest rule shows a different failure, the detached prohibition. Many invented entries correctly told passengers where the vest was and how to fasten the strap, then added do not inflate inside the aircraft in small card text or after a scene change. Readers coded those entries as uncertain or wrong because the main verb inflate had already been stored as an immediate action. The stronger entries kept the gate inside the same sentence: put the vest on, but inflate it only when you are leaving the aircraft. The word only carried the restraint, and the when clause gave the release moment. Where the reason was added, inflating inside can trap you, the prohibition became easier to defend against the everyday script that flotation should be inflated at once. This pattern matches the broader finding that subtitles can support recall when cabin noise competes with the voice, because the written gate remains visible after the spoken clause has passed [10]. A subtitle that repeats only after leaving is worth more than a subtitle that repeats the whole sentence too fast to read.\n\nBaggage entries reveal how a partial prohibition creates a loophole. Leave large bags behind invited the confident answer that a small handbag or laptop could be taken, while leave everything, including small bags and duty free, closed the negotiation. The reason clause again mattered. Entries that added bags block the aisle and can damage the slide were judged more answerable than entries that appealed only to rules. That judgement aligns with official cabin safety work reviewing passenger baggage retrieval during emergency evacuations, which stresses clear instruction to leave carry on baggage behind and explains the risks to other passengers [11]. Simulation research on baggage collection behaviour likewise shows that even relatively low levels of bag collection can significantly delay evacuation of a full wide body aircraft [12]. The language point is precise: everything is a safety word, and including small bags is not pedantry. It is the clause that stops a stressed passenger from bargaining with the instruction.\n\nExit guidance failed in a quieter way. Entries often said nearest exit without adding that it may be behind you, or showed a glowing exit sign without the usable condition. A passenger who walks forward by habit may pass a closer rear exit, and a passenger who treats every exit as available may move toward fire or water on the wrong side. The complete entries used three short anchors together: count the rows to the nearest exit, it may be behind you, and use another exit if crew or conditions block the first. Counting rows is a physical memory that survives darkness better than a map remembered from a bright screen. The card panel helped when it showed the passenger's own seat position rather than a generic aircraft outline. Location language in English, behind, ahead, rows away, nearest usable, therefore belongs in the same lesson as mask and vest vocabulary. A learner who can name the exit but cannot say behind me has only half the instruction.\n\nAcross anchors, actor naming was the most common support and check back questions the least. Most entries told passengers what to do, but few invited a silent rehearsal such as point to your nearest exit now or touch the vest pouch so your hand knows the place. That absence matters because a briefing is heard while seated, belted and distracted, and a tiny physical action converts listening into location memory. The supporting anchors also separated classes clearly. Voice and card matched in complete entries, while weaker entries often spoke about the vest while showing the mask, or subtitled a reassurance slogan while the gate was spoken once and lost. Second language support helped when it translated the gate rather than the slogan. A translation of your safety is our priority adds warmth and no procedure, whereas a translation of inflate only after leaving carries the exact restraint a non native listener may have missed in English. The audit therefore treats translation quality as sequence fidelity, not word count.\n\nFor teaching, the results suggest a short protocol that fits an English lesson without turning it into aviation training. Learners first listen to a briefing fragment and underline only the timing words. They then reorder shuffled panel descriptions and defend the order with first, before, after and only when. Next they repair a weak entry by adding one actor, one gate and one reason, keeping the repair under twenty words so brevity is practised as a safety skill. Finally they answer the five audit questions from the repaired text alone: who acts, in what order, at what moment, where, and what must not be done yet. If a question cannot be answered, the text, not the learner, is revised. That reversal is the pedagogical heart of the article. It protects learners from being blamed for gaps in the material and gives them a transferable listening habit for medical, workplace and transport instructions in English.\n\nFor briefing writers, the checklist is equally short. Put the gate in the same sentence as the verb it restrains. Name the actor when two people could act. State the prohibition with its reason before the intuitive action is pictured. Match panel order to time order and number the panels visibly. Subtitle the gate, not only the greeting. Translate the restraint, not only the reassurance. Invite one physical check, pointing or touching, while passengers are still seated. None of these repairs requires a longer briefing by more than a few seconds. They require deciding that sequence words are content, not style. The invented set cannot prove that such repairs would change behaviour in a real emergency, and the article does not claim that proof. It shows that answerability inside a transparent set rises when gates are explicit, and it gives writers and teachers a common language for finding the missing gate before a passenger has to discover it under stress.\n\nThe anchor counts explain where repair effort should go first. Actor naming and location were comparatively strong, present in seventy one and sixty eight entries, because scripts naturally say you and point toward exits. Timing gates and vest inflation timing were weaker, at fifty two and forty four, even though they govern the actions most likely to be reversed. Prohibition with reason appeared in fewer than half the entries. That ordering is instructive. Writers appear to trust passengers to infer when and why, while carefully naming who and where. The audit suggests the opposite priority for sequence safety: when and why are the fragile parts, because intuition supplies a confident wrong answer for both. A revision pass that checks only nouns and locations will polish the strongest part of the text and leave the weakest part untouched.\n\nClass B entries deserve special attention because they are the easiest to repair. Their actions were complete and only one gate was vague, so a single clause could move many of them into class A. Replacing at the right time with only when leaving the aircraft costs four extra words. Replacing help children with their masks with secure your own mask first, then help your child costs a similar handful. These are not arguments for longer briefings in general. They are arguments for spending the existing seconds on gates instead of reassurance. A slogan about safety being a priority can be shortened without loss, because it carries no procedure. The seconds saved can fund the because clause that makes a prohibition believable. Brevity and completeness are allies when the editor knows which words are load bearing.\n\nThe confident wrong answers clustered around three reversals: child before adult mask, vest inflated inside, and small bag taken. Each reversal is socially or practically attractive, which is why a bare prohibition may not defeat it. The parent who helps a child first is acting from love, the passenger who inflates early is acting from a wish to float, and the traveller who keeps a small bag is protecting documents and medicine. Effective wording respects those motives while redirecting them. Secure your own mask first so you can keep helping speaks to love. Inflate outside so the vest does not trap you speaks to the wish to survive. Keep medicine and documents on your person before take off, and leave every bag in an evacuation, speaks to the traveller's real concern by moving the solution earlier, to preparation rather than retrieval. That last move is a language lesson as well as a safety one: some instructions belong to the calm phase before departure, and teaching passengers to prepare pockets and seat areas is part of teaching the evacuation sentence.\n\nThere is also a fairness point for multilingual cabins. When English is the shared language but not every passenger's strongest language, the burden of clarity sits with the message design, not with the listener's worth. Subtitles, a second language gate line, numbered panels and crew gesture are not concessions to weak passengers. They are redundant channels for a message that must survive noise for everyone, including native speakers who are tired, frightened or hard of hearing. Research comparing delivery modes and language background supports that design stance, because recall differences appear even when the same briefing is offered [1]. The audit's supporting anchors therefore belong in the main checklist, not in an accessibility appendix. A gate that exists only in fast spoken English exists for fewer passengers than the manifest suggests.\n\nA final discussion point concerns what this audit cannot do. It cannot rank real airlines, because no real scripts were sampled. It cannot estimate survival benefit, because answerability in a reading task is not behaviour in smoke, darkness or water. It cannot replace crew commands, which remain the authority in an actual emergency and may adapt procedure to conditions no briefing can foresee. Those limits protect the article from overclaiming, but they do not weaken its narrower finding. Inside a fully declared invented set, explicit gates separated answerable entries from difficult ones with a wide margin, and the repairs that closed the gap were short, teachable and easy to check. That is enough to justify using the anchor list in classrooms and in editorial review, while leaving operational decisions to the professionals who own them.\n\nThe same restraint applies to humour and celebrity presentation. The audit does not argue for dull briefings. It argues that entertainment must be audited by the same gate test as a plain script, because attention bought by a joke is wasted if the joke occupies the seconds where a condition should land. A memorable character who repeats only after leaving at the exact panel change may serve safety better than a solemn voice that rushes the clause. Style is welcome when it carries sequence. Style becomes a risk only when it replaces sequence, and the anchor list gives reviewers a way to tell the difference without arguing about taste."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An English safety briefing succeeds when a passenger who understood only part of the vocabulary still carries away the order of actions and the moments at which waiting is required. The invented audit reported here found fifty eight answerable entries in one hundred, with difficult outcomes concentrated where timing gates were vague, detached or absent. Complete sequence entries rarely failed, while reassurance only entries almost always did. The pattern supports a modest but useful conclusion: equipment naming is not procedure teaching, and the small words first, before, after, only when and leave everything carry a safety load out of proportion to their size.\n\nThe same conclusion serves learners and writers. Learners of English as a global language can be taught to listen for gates before nouns, to ask who acts and what must wait, and to repair a weak instruction by adding an actor, a gate and a reason. Writers can check each verb for its restraint, each panel for its place in time, and each subtitle or translation for fidelity to the gate rather than the slogan. Research on delivery, pictograms and briefing media shows that attention and comprehension cannot be assumed [1][2][5], so redundancy must be designed rather than hoped for. A briefing that respects the listener's language load will say the sequence plainly, show it in order, write the gate where it can be seen, and repeat the prohibition with its reason. Then the calm voice before take off has done more than fill a regulatory minute. It has given every passenger, including the one listening in a second language, a procedure that can be remembered in the order in which it must be lived.\n\nThe practical test proposed here can be applied in under a minute. Read the briefing entry once, cover it, and answer who acts first, when the vest is inflated, what happens to every bag, and where the nearest usable exit logic points. Then uncover the entry and mark which answers came from the text and which came from prior habit. Answers supplied by habit are the audit's warning lights, because habit is exactly what an emergency will amplify. If the text cannot defend its own sequence, revise the text. That discipline, repeated by teachers in lessons and by writers before publication, turns a familiar announcement into a procedure that more passengers can actually carry with them.\n\nPassengers will still hope never to use the procedure. The aim is that, if they must, the order they remember is the order that keeps them able to help, able to move and able to leave. That order begins with small words, spoken clearly and shown in time."
+    }
+  ],
+  "slug": "english-flight-safety-briefing-mask-first-vest-inflate-exit-sequence-audit",
+  "tables": [
+    {
+      "caption": "Briefing entry class and difficult outcomes in one hundred invented composite English flight safety briefing entries",
+      "rows": [
+        [
+          "Entry class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Complete sequence with timing gates",
+          "22",
+          "22.0%",
+          "2"
+        ],
+        [
+          "B Actions complete, one gate vague",
+          "24",
+          "24.0%",
+          "5"
+        ],
+        [
+          "C Order or prohibition detached",
+          "22",
+          "22.0%",
+          "10"
+        ],
+        [
+          "D Icons and verbs only",
+          "18",
+          "18.0%",
+          "13"
+        ],
+        [
+          "E Reassurance slogan only",
+          "14",
+          "14.0%",
+          "12"
+        ],
+        [
+          "All cases",
+          "100",
+          "100.0%",
+          "42"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and stated anchors in one hundred invented composite English flight safety briefing entries",
+      "rows": [
+        [
+          "Anchor or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Answerable without another question",
+          "58",
+          "58.0%"
+        ],
+        [
+          "Clarification question needed",
+          "26",
+          "26.0%"
+        ],
+        [
+          "Confident wrong answer invited",
+          "16",
+          "16.0%"
+        ],
+        [
+          "Actor named",
+          "71",
+          "71.0%"
+        ],
+        [
+          "Order explicit",
+          "64",
+          "64.0%"
+        ],
+        [
+          "Timing gate stated",
+          "52",
+          "52.0%"
+        ],
+        [
+          "Prohibition with reason",
+          "47",
+          "47.0%"
+        ],
+        [
+          "Location or exit direction",
+          "68",
+          "68.0%"
+        ],
+        [
+          "Child or companion rule",
+          "49",
+          "49.0%"
+        ],
+        [
+          "Vest inflation timing",
+          "44",
+          "44.0%"
+        ],
+        [
+          "Baggage instruction",
+          "57",
+          "57.0%"
+        ],
+        [
+          "Crew command repetition",
+          "38",
+          "38.0%"
+        ],
+        [
+          "Voice and card match",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Subtitle or second language gate",
+          "36",
+          "36.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "First Your Mask, Then the Child: English Flight Safety Briefings and the Timing Gates Passengers Must Not Reverse"
+}
