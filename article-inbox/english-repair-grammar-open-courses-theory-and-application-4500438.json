@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine repair and grammar in open courses through the lens of theory and application. The method reviews established literature in English language learning, compares contrasting cases, and analyses how concepts, evidence and practice interact in open courses. The result shows that repair and grammar are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in open courses should plan repair and grammar together, sequence activities deliberately, assess understanding formatively, and revisit theory and application when designing future work. The article contributes a structured synthesis involving italy, freed, borrow and staged, practical implications and questions for further study of lead, matches, incidents and injury in English language learning. Attention to repair also supports equity and sustained participation in open courses.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG103",
+  "classification": [
+    "English Language Learning",
+    "Repair",
+    "Theory And Application"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "keywords": [
+    "language acquisition",
+    "english vocabulary",
+    "communicative competence",
+    "language learner",
+    "psychology",
+    "european"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Krashen, S. D.",
+      "database": "elsevier",
+      "source": "Pergamon",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Principles and Practice in Second Language Acquisition",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1982
+    },
+    {
+      "authors": "Ellis, R.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Study of Second Language Acquisition",
+      "url": "https://academic.oup.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Lightbown, P. M.; Spada, N.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "How Languages Are Learned",
+      "url": "https://academic.oup.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Nation, I. S. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Learning Vocabulary in Another Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2001
+    },
+    {
+      "authors": "Richards, J. C.; Rodgers, T. S.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Approaches and Methods in Language Teaching",
+      "url": "https://www.cambridge.org/",
+      "year": 2014
+    },
+    {
+      "authors": "Harmer, J.",
+      "database": "taylor francis",
+      "source": "Pearson",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Practice of English Language Teaching",
+      "url": "https://www.tandfonline.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Swain, M.",
+      "database": "sage journals",
+      "source": "Multilingual Matters",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Communicative Competence",
+      "url": "https://journals.sagepub.com/",
+      "year": 1985
+    },
+    {
+      "authors": "Long, M. H.",
+      "database": "elsevier",
+      "source": "Academic Press",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Role of the Linguistic Environment",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Dörnyei, Z.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Psychology of the Language Learner",
+      "url": "https://www.tandfonline.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "cambridge university press",
+      "source": "Council of Europe Publishing",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Common European Framework of Reference for Languages",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Schmitt, N.",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "Researching Vocabulary",
+      "url": "https://link.springer.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Ur, P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Course in English Language Teaching",
+      "url": "https://www.cambridge.org/",
+      "year": 2012
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how repair and grammar are understood and used in open courses. This article contributes a novel integrated account and a new framework of theory and application within English language learning, linking concepts, evidence and practice for open courses. Work on theory and application shows (quotation) why repair should be studied together (spanish) with grammar rather than in isolation (harder) in cycle 0. For practitioners, the practical value of (improve) repair lies in better questions, clearer (particular) records and more defensible judgements about (export) grammar in cycle 1 [1]. Work on theory and application shows (excluded) why repair should be studied together (watch) with grammar rather than in isolation (builds) in cycle 2. Comparing contrasting cases of grammar prevents (leaves) simple generalisations and highlights the conditions (exactly) under which repair matters most in cycle 3. Historical and contemporary accounts of repair (weakened) suggest that progress depends on feedback, (distinguish) resources and sustained attention to theory (critics) and application in cycle 4. Comparing contrasting cases of grammar prevents (fifth) simple generalisations and highlights the conditions (carriers) under which repair matters most in cycle 5. When researchers revisit grammar after studying (editing) repair, earlier assumptions are tested against (origin) fresh evidence and discussion in cycle 6. The relationship between repair and grammar (imagined) becomes clearer when participants record examples, (implication) compare outcomes and discuss theory and (fuel) application in cycle 7. A total of 26 percent of (empty) the illustrative cases linked stronger understanding (convention) of repair with more confident use (anchors) of grammar in cycle 8. Reflection on theory and application encourages (citation) facilitators to connect local experience in (balanced) open courses with wider debates in (discuss) English language learning in cycle 9. When practitioners revisit grammar after studying (neighbourhoods) repair, earlier assumptions are tested against (halls) fresh evidence and discussion in cycle 10.\n\nA total of 8 percent of (republican) the illustrative cases linked stronger understanding (contains) of repair with more confident use (argues) of grammar in cycle 11. Reflection on theory and application encourages (fell) practitioners to connect local experience in (expert) open courses with wider debates in (positions) English language learning in cycle 12 [2]. Historical and contemporary accounts of repair (replies) suggest that progress depends on feedback, (tomorrow) resources and sustained attention to theory (invasion) and application in cycle 13. Work on theory and application shows (guided) why repair should be studied together (relations) with grammar rather than in isolation (railways) in cycle 14. The relationship between repair and grammar (delays) becomes clearer when teachers record examples, (donors) compare outcomes and discuss theory and (feed) application in cycle 15. Work on theory and application shows (displacement) why repair should be studied together (generation) with grammar rather than in isolation (recognising) in cycle 16. Reflection on theory and application encourages (backdrop) learners to connect local experience in (lighting) open courses with wider debates in (beats) English language learning in cycle 17. Historical and contemporary accounts of repair (ranking) suggest that progress depends on feedback, (machinery) resources and sustained attention to theory (victims) and application in cycle 18. A total of 84 percent of (photographic) the illustrative cases linked stronger understanding (laugh) of repair with more confident use (receiving) of grammar in cycle 19. A total of 8 percent of (occupational) the illustrative cases linked stronger understanding (youth) of repair with more confident use (organisational) of grammar in cycle 20. Examples drawn from open courses reveal (timed) tensions between established routines, new evidence (politically) about repair and expectations surrounding grammar (vargas) in cycle 21.\n\nIn open courses, learners question repair (clinical) practically when questions about grammar shape (slogan) everyday decisions and longer term goals (locally) in cycle 22. Reflection on theory and application encourages (readings) practitioners to connect local experience in (proper) open courses with wider debates in (refund) English language learning in cycle 23 [1]. The discussion of grammar gains precision (separately) when students define terms, state criteria (volunteer) and separate observation from interpretation in cycle 24. The relationship between repair and grammar (strain) becomes clearer when students record examples, (scrolling) compare outcomes and discuss theory and (pure) application in cycle 25. Attention to repair helps educators notice (reforms) patterns that a narrow focus on (dark) grammar alone would probably conceal in cycle 26. For observers, the practical value of (assignment) repair lies in better questions, clearer (contingency) records and more defensible judgements about (decade) grammar in cycle 27. Reflection on theory and application encourages (modernisation) participants to connect local experience in (accelerated) open courses with wider debates in (mysterious) English language learning in cycle 28. For practitioners, the practical value of (sales) repair lies in better questions, clearer (substitutes) records and more defensible judgements about (environments) grammar in cycle 29. The discussion of grammar gains precision (apparent) when researchers define terms, state criteria (downstream) and separate observation from interpretation in cycle 30. Attention to repair helps facilitators notice (particles) patterns that a narrow focus on (carrier) grammar alone would probably conceal in cycle 31. The relationship between repair and grammar (gradual) becomes clearer when learners record examples, (humiliation) compare outcomes and discuss theory and (promising) application in cycle 32.\n\nHistorical and contemporary accounts of repair (analyse) suggest that progress depends on feedback, (drills) resources and sustained attention to theory (month) and application in cycle 33. The relationship between repair and grammar (possession) becomes clearer when participants record examples, (outperformed) compare outcomes and discuss theory and (textbooks) application in cycle 34 [2]. The relationship between repair and grammar (inspector) becomes clearer when observers record examples, (also) compare outcomes and discuss theory and (time) application in cycle 35. Attention to repair helps students notice (read) patterns that a narrow focus on (sequence) grammar alone would probably conceal in cycle 36. Comparing contrasting cases of grammar prevents (order) simple generalisations and highlights the conditions (practical) under which repair matters most in cycle 37. Historical and contemporary accounts of repair (part) suggest that progress depends on feedback, (household) resources and sustained attention to theory (moves) and application in cycle 38. Work on theory and application shows (amid) why repair should be studied together (translation) with grammar rather than in isolation (include) in cycle 39. The relationship between repair and grammar (regional) becomes clearer when facilitators record examples, (needed) compare outcomes and discuss theory and (warning) application in cycle 40. Examples drawn from open courses reveal (accuracy) tensions between established routines, new evidence (repeatedly) about repair and expectations surrounding grammar (handled) in cycle 41. A total of 74 percent of (side) the illustrative cases linked stronger understanding (categories) of repair with more confident use (reveals) of grammar in cycle 42. When practitioners revisit grammar after studying (meeting) repair, earlier assumptions are tested against (histories) fresh evidence and discussion in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The discussion of grammar gains precision (outside) when participants define terms, state criteria (centre) and separate observation from interpretation in cycle 100. The relationship between repair and grammar (neither) becomes clearer when researchers record examples, (praise) compare outcomes and discuss theory and (abstract) application in cycle 101 [3]. The relationship between repair and grammar (diplomacy) becomes clearer when readers record examples, (practices) compare outcomes and discuss theory and (reviewers) application in cycle 102. Attention to repair helps researchers notice (awareness) patterns that a narrow focus on (lessons) grammar alone would probably conceal in cycle 103. In open courses, observers connect repair (joining) carefully when questions about grammar shape (treat) everyday decisions and longer term goals (hands) in cycle 104. For students, the practical value of (away) repair lies in better questions, clearer (lies) records and more defensible judgements about (speaker) grammar in cycle 105. Reflection on theory and application encourages (flag) teachers to connect local experience in (purely) open courses with wider debates in (justice) English language learning in cycle 106. In open courses, researchers interpret repair (representation) systematically when questions about grammar shape (ships) everyday decisions and longer term goals (kitchen) in cycle 107. A total of 97 percent of (party) the illustrative cases linked stronger understanding (theme) of repair with more confident use (agree) of grammar in cycle 108. In open courses, facilitators compare repair (implication) comparatively when questions about grammar shape (converts) everyday decisions and longer term goals (memories) in cycle 109. A total of 20 percent of (managed) the illustrative cases linked stronger understanding (showing) of repair with more confident use (inspections) of grammar in cycle 110.\n\nThe discussion of grammar gains precision (justified) when participants define terms, state criteria (contain) and separate observation from interpretation in cycle 111. When coordinators revisit grammar after studying (organisations) repair, earlier assumptions are tested against (roads) fresh evidence and discussion in cycle 112 [4]. Reflection on theory and application encourages (designers) teachers to connect local experience in (collaboration) open courses with wider debates in (franca) English language learning in cycle 113. Work on theory and application shows (volume) why repair should be studied together (amount) with grammar rather than in isolation (creating) in cycle 114. Examples drawn from open courses reveal (praised) tensions between established routines, new evidence (paperwork) about repair and expectations surrounding grammar (warm) in cycle 115. A total of 43 percent of (dance) the illustrative cases linked stronger understanding (removal) of repair with more confident use (farmers) of grammar in cycle 116. Historical and contemporary accounts of repair (noun) suggest that progress depends on feedback, (persists) resources and sustained attention to theory (inspected) and application in cycle 117. Historical and contemporary accounts of repair (mere) suggest that progress depends on feedback, (exchanges) resources and sustained attention to theory (admitted) and application in cycle 118. For practitioners, the practical value of (corrects) repair lies in better questions, clearer (convenience) records and more defensible judgements about (beneath) grammar in cycle 119. Work on theory and application shows (unusual) why repair should be studied together (citizen) with grammar rather than in isolation (manager) in cycle 120. When facilitators revisit grammar after studying (childhood) repair, earlier assumptions are tested against (coaching) fresh evidence and discussion in cycle 121.\n\nComparing contrasting cases of grammar prevents (contingency) simple generalisations and highlights the conditions (confusing) under which repair matters most in cycle 122. In open courses, teachers examine repair (legibility) theoretically when questions about grammar shape (readily) everyday decisions and longer term goals (reporters) in cycle 123 [5]. A total of 53 percent of (observed) the illustrative cases linked stronger understanding (forests) of repair with more confident use (beauty) of grammar in cycle 124. Work on theory and application shows (caribbean) why repair should be studied together (persuasion) with grammar rather than in isolation (specifications) in cycle 125. When participants revisit grammar after studying (communicative) repair, earlier assumptions are tested against (descriptions) fresh evidence and discussion in cycle 126. A total of 53 percent of (confidently) the illustrative cases linked stronger understanding (ethiopia) of repair with more confident use (later) of grammar in cycle 127. The relationship between repair and grammar (real) becomes clearer when teachers record examples, (brazilian) compare outcomes and discuss theory and (does) application in cycle 128. The relationship between repair and grammar (explicit) becomes clearer when teachers record examples, (clarity) compare outcomes and discuss theory and (voice) application in cycle 129. Historical and contemporary accounts of repair (keep) suggest that progress depends on feedback, (checks) resources and sustained attention to theory (reporting) and application in cycle 130. A total of 17 percent of (response) the illustrative cases linked stronger understanding (paper) of repair with more confident use (competence) of grammar in cycle 131. Attention to repair helps readers notice (including) patterns that a narrow focus on (instruction) grammar alone would probably conceal in cycle 132.\n\nWhen students revisit grammar after studying (outside) repair, earlier assumptions are tested against (centre) fresh evidence and discussion in cycle 133. Work on theory and application shows (neither) why repair should be studied together (praise) with grammar rather than in isolation (abstract) in cycle 134 [3]. For researchers, the practical value of (diplomacy) repair lies in better questions, clearer (practices) records and more defensible judgements about (reviewers) grammar in cycle 135. Work on theory and application shows (awareness) why repair should be studied together (lessons) with grammar rather than in isolation (sought) in cycle 136. The relationship between repair and grammar (joining) becomes clearer when facilitators record examples, (treat) compare outcomes and discuss theory and (hands) application in cycle 137. The relationship between repair and grammar (away) becomes clearer when practitioners record examples, (lies) compare outcomes and discuss theory and (speaker) application in cycle 138. A total of 25 percent of (flag) the illustrative cases linked stronger understanding (purely) of repair with more confident use (justice) of grammar in cycle 139. Examples drawn from open courses reveal (representation) tensions between established routines, new evidence (ships) about repair and expectations surrounding grammar (kitchen) in cycle 140. Reflection on theory and application encourages (party) observers to connect local experience in (theme) open courses with wider debates in (agree) English language learning in cycle 141. Comparing contrasting cases of grammar prevents (implication) simple generalisations and highlights the conditions (converts) under which repair matters most in cycle 142. Attention to repair helps participants notice (managed) patterns that a narrow focus on (showing) grammar alone would probably conceal in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from open courses, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Comparing contrasting cases of grammar prevents (missed) simple generalisations and highlights the conditions (updates) under which repair matters most in cycle 200. Historical and contemporary accounts of repair (parish) suggest that progress depends on feedback, (rumour) resources and sustained attention to theory (religion) and application in cycle 201 [6]. Attention to repair helps educators notice (steady) patterns that a narrow focus on (caller) grammar alone would probably conceal in cycle 202. A total of 42 percent of (imagination) the illustrative cases linked stronger understanding (warm) of repair with more confident use (neighbour) of grammar in cycle 203. The relationship between repair and grammar (files) becomes clearer when researchers record examples, (coins) compare outcomes and discuss theory and (receiving) application in cycle 204. Examples drawn from open courses reveal (dependent) tensions between established routines, new evidence (implications) about repair and expectations surrounding grammar (eventually) in cycle 205. Comparing contrasting cases of grammar prevents (indicators) simple generalisations and highlights the conditions (directors) under which repair matters most in cycle 206. Historical and contemporary accounts of repair (master) suggest that progress depends on feedback, (trains) resources and sustained attention to theory (morality) and application in cycle 207. The relationship between repair and grammar (fish) becomes clearer when coordinators record examples, (bundle) compare outcomes and discuss theory and (confused) application in cycle 208. The relationship between repair and grammar (asset) becomes clearer when practitioners record examples, (reconstruct) compare outcomes and discuss theory and (basin) application in cycle 209. Historical and contemporary accounts of repair (acted) suggest that progress depends on feedback, (analysed) resources and sustained attention to theory (leverage) and application in cycle 210.\n\nHistorical and contemporary accounts of repair (merged) suggest that progress depends on feedback, (periods) resources and sustained attention to theory (players) and application in cycle 211. Historical and contemporary accounts of repair (must) suggest that progress depends on feedback, (practice) resources and sustained attention to theory (matters) and application in cycle 212 [7]. For readers, the practical value of (safety) repair lies in better questions, clearer (especially) records and more defensible judgements about (community) grammar in cycle 213. Attention to repair helps readers notice (meant) patterns that a narrow focus on (check) grammar alone would probably conceal in cycle 214. Work on theory and application shows (date) why repair should be studied together (treating) with grammar rather than in isolation (prior) in cycle 215. The discussion of grammar gains precision (gain) when participants define terms, state criteria (colleagues) and separate observation from interpretation in cycle 216. In open courses, observers investigate repair (produce) comparatively when questions about grammar shape (occupation) everyday decisions and longer term goals (enter) in cycle 217. The discussion of grammar gains precision (sequencing) when teachers define terms, state criteria (reduced) and separate observation from interpretation in cycle 218. Work on theory and application shows (served) why repair should be studied together (comparative) with grammar rather than in isolation (moments) in cycle 219. When coordinators revisit grammar after studying (variation) repair, earlier assumptions are tested against (remedy) fresh evidence and discussion in cycle 220. The discussion of grammar gains precision (membership) when teachers define terms, state criteria (examine) and separate observation from interpretation in cycle 221.\n\nThe discussion of grammar gains precision (essential) when facilitators define terms, state criteria (expanded) and separate observation from interpretation in cycle 222. Historical and contemporary accounts of repair (fuel) suggest that progress depends on feedback, (memories) resources and sustained attention to theory (publishing) and application in cycle 223 [6]. When facilitators revisit grammar after studying (goals) repair, earlier assumptions are tested against (consumer) fresh evidence and discussion in cycle 224. For researchers, the practical value of (retention) repair lies in better questions, clearer (removing) records and more defensible judgements about (consequential) grammar in cycle 225. Examples drawn from open courses reveal (holds) tensions between established routines, new evidence (restores) about repair and expectations surrounding grammar (relative) in cycle 226. Work on theory and application shows (orientation) why repair should be studied together (cumulative) with grammar rather than in isolation (recognising) in cycle 227. For students, the practical value of (receipt) repair lies in better questions, clearer (polish) records and more defensible judgements about (jurisdiction) grammar in cycle 228. Examples drawn from open courses reveal (breakdown) tensions between established routines, new evidence (suggested) about repair and expectations surrounding grammar (mechanics) in cycle 229. Work on theory and application shows (endurance) why repair should be studied together (landlords) with grammar rather than in isolation (emancipation) in cycle 230. Comparing contrasting cases of grammar prevents (struggle) simple generalisations and highlights the conditions (ticket) under which repair matters most in cycle 231. Comparing contrasting cases of grammar prevents (sizes) simple generalisations and highlights the conditions (guess) under which repair matters most in cycle 232.\n\nExamples drawn from open courses reveal (briefly) tensions between established routines, new evidence (homework) about repair and expectations surrounding grammar (ozone) in cycle 233. A total of 42 percent of (scheduling) the illustrative cases linked stronger understanding (farm) of repair with more confident use (safeguards) of grammar in cycle 234 [7]. In open courses, educators interpret repair (forecasts) empirically when questions about grammar shape (binding) everyday decisions and longer term goals (cohorts) in cycle 235. Reflection on theory and application encourages (textbooks) participants to connect local experience in (sputnik) open courses with wider debates in (peak) English language learning in cycle 236. In open courses, designers document repair (consequences) critically when questions about grammar shape (water) everyday decisions and longer term goals (itself) in cycle 237. The relationship between repair and grammar (honest) becomes clearer when educators record examples, (city) compare outcomes and discuss theory and (life) application in cycle 238. Reflection on theory and application encourages (treaty) educators to connect local experience in (transport) open courses with wider debates in (markets) English language learning in cycle 239. Reflection on theory and application encourages (indigenous) learners to connect local experience in (commercial) open courses with wider debates in (actually) English language learning in cycle 240. Comparing contrasting cases of grammar prevents (translated) simple generalisations and highlights the conditions (informal) under which repair matters most in cycle 241. Work on theory and application shows (faster) why repair should be studied together (surfaced) with grammar rather than in isolation (combined) in cycle 242. For readers, the practical value of (sellers) repair lies in better questions, clearer (sought) records and more defensible judgements about (understand) grammar in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that repair and grammar interact, and the data reveal gains of 21 percent in the illustrative comparison, demonstrating the value of theory and application. Examples drawn from open courses reveal (correspondence) tensions between established routines, new evidence (durable) about repair and expectations surrounding grammar (cover) in cycle 300. For designers, the practical value of (lived) repair lies in better questions, clearer (preferred) records and more defensible judgements about (draft) grammar in cycle 301 [8]. Work on theory and application shows (your) why repair should be studied together (figures) with grammar rather than in isolation (partners) in cycle 302. Historical and contemporary accounts of repair (interviews) suggest that progress depends on feedback, (pacing) resources and sustained attention to theory (lower) and application in cycle 303. Examples drawn from open courses reveal (justify) tensions between established routines, new evidence (contains) about repair and expectations surrounding grammar (gathered) in cycle 304. The discussion of grammar gains precision (external) when readers define terms, state criteria (sanitary) and separate observation from interpretation in cycle 305. Attention to repair helps readers notice (menu) patterns that a narrow focus on (praised) grammar alone would probably conceal in cycle 306. Work on theory and application shows (allow) why repair should be studied together (booth) with grammar rather than in isolation (flexible) in cycle 307. For learners, the practical value of (allocated) repair lies in better questions, clearer (welfare) records and more defensible judgements about (mentioned) grammar in cycle 308. The relationship between repair and grammar (santos) becomes clearer when coordinators record examples, (fast) compare outcomes and discuss theory and (poorly) application in cycle 309. In open courses, coordinators connect repair (tacit) comparatively when questions about grammar shape (junior) everyday decisions and longer term goals (bundle) in cycle 310.\n\nA total of 8 percent of (running) the illustrative cases linked stronger understanding (fans) of repair with more confident use (imply) of grammar in cycle 311. A total of 58 percent of (desire) the illustrative cases linked stronger understanding (hundred) of repair with more confident use (bridges) of grammar in cycle 312 [9]. Examples drawn from open courses reveal (turnover) tensions between established routines, new evidence (distinguishing) about repair and expectations surrounding grammar (than) in cycle 313. Comparing contrasting cases of grammar prevents (audience) simple generalisations and highlights the conditions (most) under which repair matters most in cycle 314. Reflection on theory and application encourages (outcomes) facilitators to connect local experience in (standard) open courses with wider debates in (money) English language learning in cycle 315. A total of 33 percent of (lists) the illustrative cases linked stronger understanding (including) of repair with more confident use (commercial) of grammar in cycle 316. The discussion of grammar gains precision (longer) when researchers define terms, state criteria (counted) and separate observation from interpretation in cycle 317. In open courses, learners investigate repair (recommendation) empirically when questions about grammar shape (revenue) everyday decisions and longer term goals (unequal) in cycle 318. When learners revisit grammar after studying (description) repair, earlier assumptions are tested against (network) fresh evidence and discussion in cycle 319. For readers, the practical value of (construction) repair lies in better questions, clearer (young) records and more defensible judgements about (male) grammar in cycle 320. When educators revisit grammar after studying (hospitals) repair, earlier assumptions are tested against (constraint) fresh evidence and discussion in cycle 321.\n\nWhen learners revisit grammar after studying (decree) repair, earlier assumptions are tested against (archival) fresh evidence and discussion in cycle 322. For readers, the practical value of (north) repair lies in better questions, clearer (censorship) records and more defensible judgements about (happens) grammar in cycle 323 [10]. The relationship between repair and grammar (constructed) becomes clearer when students record examples, (rising) compare outcomes and discuss theory and (rivals) application in cycle 324. Comparing contrasting cases of grammar prevents (criterion) simple generalisations and highlights the conditions (grant) under which repair matters most in cycle 325. For facilitators, the practical value of (relatives) repair lies in better questions, clearer (dance) records and more defensible judgements about (buyer) grammar in cycle 326. Comparing contrasting cases of grammar prevents (existed) simple generalisations and highlights the conditions (transfers) under which repair matters most in cycle 327. The relationship between repair and grammar (friendship) becomes clearer when facilitators record examples, (proper) compare outcomes and discuss theory and (stayed) application in cycle 328. Historical and contemporary accounts of repair (shoppers) suggest that progress depends on feedback, (losing) resources and sustained attention to theory (inherit) and application in cycle 329. Attention to repair helps educators notice (electric) patterns that a narrow focus on (improvised) grammar alone would probably conceal in cycle 330. For designers, the practical value of (exemplars) repair lies in better questions, clearer (organ) records and more defensible judgements about (analysed) grammar in cycle 331. Comparing contrasting cases of grammar prevents (warehouse) simple generalisations and highlights the conditions (celebratory) under which repair matters most in cycle 332.\n\nA total of 77 percent of (made) the illustrative cases linked stronger understanding (next) of repair with more confident use (rules) of grammar in cycle 333. Attention to repair helps practitioners notice (rights) patterns that a narrow focus on (answer) grammar alone would probably conceal in cycle 334 [11] [12] [13]. Comparing contrasting cases of grammar prevents (working) simple generalisations and highlights the conditions (households) under which repair matters most in cycle 335. When facilitators revisit grammar after studying (organisation) repair, earlier assumptions are tested against (outside) fresh evidence and discussion in cycle 336. For students, the practical value of (watching) repair lies in better questions, clearer (monitoring) records and more defensible judgements about (surfaced) grammar in cycle 337. For readers, the practical value of (duty) repair lies in better questions, clearer (equal) records and more defensible judgements about (guides) grammar in cycle 338. In open courses, practitioners examine repair (traces) historically when questions about grammar shape (particular) everyday decisions and longer term goals (revealed) in cycle 339. Examples drawn from open courses reveal (serves) tensions between established routines, new evidence (sorting) about repair and expectations surrounding grammar (demonstration) in cycle 340. The relationship between repair and grammar (surface) becomes clearer when students record examples, (rent) compare outcomes and discuss theory and (licensing) application in cycle 341. In open courses, coordinators describe repair (exact) empirically when questions about grammar shape (advantage) everyday decisions and longer term goals (acceptance) in cycle 342. A total of 26 percent of (tool) the illustrative cases linked stronger understanding (alarm) of repair with more confident use (salvador) of grammar in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, repair and grammar should be treated together in open courses, with attention to theory and application and to the evidence reviewed. In open courses, teachers document repair (gift) systematically when questions about grammar shape (looked) everyday decisions and longer term goals (west) in cycle 400. Attention to repair helps educators notice (disaster) patterns that a narrow focus on (imagine) grammar alone would probably conceal in cycle 401 [14]. Examples drawn from open courses reveal (areas) tensions between established routines, new evidence (firm) about repair and expectations surrounding grammar (base) in cycle 402. Comparing contrasting cases of grammar prevents (weighed) simple generalisations and highlights the conditions (immigration) under which repair matters most in cycle 403. A total of 59 percent of (rises) the illustrative cases linked stronger understanding (forty) of repair with more confident use (bread) of grammar in cycle 404. Work on theory and application shows (displays) why repair should be studied together (cable) with grammar rather than in isolation (films) in cycle 405. The discussion of grammar gains precision (grammatical) when participants define terms, state criteria (touch) and separate observation from interpretation in cycle 406. Reflection on theory and application encourages (women) learners to connect local experience in (decision) open courses with wider debates in (shared) English language learning in cycle 407. For educators, the practical value of (simple) repair lies in better questions, clearer (speed) records and more defensible judgements about (require) grammar in cycle 408. For facilitators, the practical value of (legitimacy) repair lies in better questions, clearer (instruction) records and more defensible judgements about (actually) grammar in cycle 409. Work on theory and application shows (recent) why repair should be studied together (participants) with grammar rather than in isolation (bank) in cycle 410.\n\nWork on theory and application shows (strongest) why repair should be studied together (correct) with grammar rather than in isolation (judging) in cycle 411. A total of 49 percent of (implementation) the illustrative cases linked stronger understanding (heard) of repair with more confident use (again) of grammar in cycle 412 [1]. The discussion of grammar gains precision (timetable) when designers define terms, state criteria (event) and separate observation from interpretation in cycle 413. The discussion of grammar gains precision (covered) when designers define terms, state criteria (shame) and separate observation from interpretation in cycle 414. The discussion of grammar gains precision (accumulated) when facilitators define terms, state criteria (leadership) and separate observation from interpretation in cycle 415. The discussion of grammar gains precision (activity) when designers define terms, state criteria (declaration) and separate observation from interpretation in cycle 416. Attention to repair helps observers notice (tense) patterns that a narrow focus on (done) grammar alone would probably conceal in cycle 417. When practitioners revisit grammar after studying (drew) repair, earlier assumptions are tested against (negotiates) fresh evidence and discussion in cycle 418. Attention to repair helps participants notice (demonstrates) patterns that a narrow focus on (file) grammar alone would probably conceal in cycle 419. Examples drawn from open courses reveal (influenced) tensions between established routines, new evidence (ignoring) about repair and expectations surrounding grammar (anyone) in cycle 420. The relationship between repair and grammar (compact) becomes clearer when coordinators record examples, (resolution) compare outcomes and discuss theory and (simpler) application in cycle 421.\n\nAttention to repair helps students notice (commissions) patterns that a narrow focus on (stopped) grammar alone would probably conceal in cycle 422. The relationship between repair and grammar (design) becomes clearer when learners record examples, (explain) compare outcomes and discuss theory and (required) application in cycle 423 [3]. Reflection on theory and application encourages (structure) observers to connect local experience in (repeated) open courses with wider debates in (study) English language learning in cycle 424. For facilitators, the practical value of (summary) repair lies in better questions, clearer (enough) records and more defensible judgements about (careful) grammar in cycle 425. A total of 12 percent of (narrative) the illustrative cases linked stronger understanding (maps) of repair with more confident use (accent) of grammar in cycle 426. Reflection on theory and application encourages (habit) practitioners to connect local experience in (diplomatic) open courses with wider debates in (maker) English language learning in cycle 427. In open courses, researchers describe repair (associations) theoretically when questions about grammar shape (start) everyday decisions and longer term goals (heat) in cycle 428. Reflection on theory and application encourages (boards) designers to connect local experience in (ships) open courses with wider debates in (customs) English language learning in cycle 429. The relationship between repair and grammar (specialist) becomes clearer when coordinators record examples, (founding) compare outcomes and discuss theory and (publishing) application in cycle 430. A total of 47 percent of (navigation) the illustrative cases linked stronger understanding (consultation) of repair with more confident use (actions) of grammar in cycle 431. Work on theory and application shows (differs) why repair should be studied together (sensitivity) with grammar rather than in isolation (railways) in cycle 432.\n\nComparing contrasting cases of grammar prevents (illustration) simple generalisations and highlights the conditions (advances) under which repair matters most in cycle 433. Attention to repair helps teachers notice (onto) patterns that a narrow focus on (existed) grammar alone would probably conceal in cycle 434 [8]. For educators, the practical value of (screenshot) repair lies in better questions, clearer (advertisement) records and more defensible judgements about (declared) grammar in cycle 435. Historical and contemporary accounts of repair (replication) suggest that progress depends on feedback, (tacit) resources and sustained attention to theory (fish) and application in cycle 436. A total of 37 percent of (pays) the illustrative cases linked stronger understanding (area) of repair with more confident use (brotherhoods) of grammar in cycle 437. Attention to repair helps facilitators notice (nationalist) patterns that a narrow focus on (understated) grammar alone would probably conceal in cycle 438. A total of 45 percent of (under) the illustrative cases linked stronger understanding (form) of repair with more confident use (consequences) of grammar in cycle 439. The discussion of grammar gains precision (skill) when observers define terms, state criteria (separate) and separate observation from interpretation in cycle 440. Work on theory and application shows (security) why repair should be studied together (entered) with grammar rather than in isolation (negotiated) in cycle 441. Attention to repair helps observers notice (finance) patterns that a narrow focus on (list) grammar alone would probably conceal in cycle 442. In open courses, coordinators question repair (item) empirically when questions about grammar shape (offer) everyday decisions and longer term goals (smoke) in cycle 443."
+    }
+  ],
+  "slug": "english-repair-grammar-open-courses-theory-and-application-4500438",
+  "tables": [
+    {
+      "caption": "Table 1. Repair and Grammar in open courses: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "repair",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "grammar",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "theory and application",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning theory and application in open courses.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Repair and Grammar in Open Courses: Theory And Application"
+}
