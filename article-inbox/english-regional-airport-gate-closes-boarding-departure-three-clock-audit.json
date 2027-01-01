@@ -1,0 +1,331 @@
+{
+  "abstract": "A passenger can read every English word on a bilingual airport sign and still hurry toward the wrong deadline. The objective of this article is to audit how regional airport signs separate boarding time, gate closing time and departure time for passengers using English. The method is a declared composite audit of one hundred invented gate displays and bilingual signs, coded by completeness class, outcome and twelve information anchors. The result is a clear gradient: difficult outcomes rose from 5.6 percent when all three boarding clocks were labelled with a consequence to 78.6 percent when a slogan replaced the clocks. Departure time appeared in 78 cases, while gate closing appeared in only 31 and a stated consequence in 26. The conclusion is that bilingual airport signs should present gate closes as the passenger deadline, boarding as the invitation to join the queue, and departure as aircraft information, with the same three clocks in both languages and minutes remaining beside the gate number.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred bilingual airport gate displays, flights, passengers, regional airport and all counts are invented composite teaching constructions declared as such in the text, and no real airport or traveller was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 18 + 26 + 24 + 18 + 14 = 100 cases",
+    "Outcome total: 61 + 24 + 15 = 100 cases",
+    "Difficult outcomes by class: 1 + 6 + 10 + 11 + 11 = 39 cases",
+    "Difficult outcomes overall: 39 / 100 = 0.390 = 39.0%",
+    "Class A difficult share: 1 / 18 = 0.056 = 5.6%",
+    "Class E difficult share: 11 / 14 = 0.786 = 78.6%",
+    "Best to worst gap: 78.6% - 5.6% = 73.0 percentage points",
+    "Departure labelled: 78 / 100 = 0.780 = 78.0%",
+    "Gate closes labelled: 31 / 100 = 0.310 = 31.0%",
+    "Consequence stated: 26 / 100 = 0.260 = 26.0%",
+    "Example leave-by time: 14:25 - 6 minutes = 14:19"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "bilingual airport signs boarding gate",
+    "gate closes departure time passengers",
+    "airport wayfinding English signs",
+    "boarding clock gate deadline",
+    "passenger information display language",
+    "regional airport bilingual signage"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:05:33Z",
+  "references": [
+    {
+      "authors": "Symonds, P.",
+      "database": "shareok",
+      "doi": "10.15763/ijsw.v1i2.10",
+      "source": "Interdisciplinary Journal of Signage and Wayfinding",
+      "source_site": "https://journals.shareok.org/",
+      "title": "Wayfinding Signage Considerations in International Airports",
+      "url": "https://doi.org/10.15763/ijsw.v1i2.10",
+      "year": 2017
+    },
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage journals",
+      "doi": "10.1177/0261927X97016001002",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Linguistic landscape and ethnolinguistic vitality: An empirical study",
+      "url": "https://doi.org/10.1177/0261927X97016001002",
+      "year": 1997
+    },
+    {
+      "authors": "Neumann, S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ejor.2019.02.001",
+      "source": "European Journal of Operational Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Is the boarding process on the critical path of the airplane turn-around?",
+      "url": "https://doi.org/10.1016/j.ejor.2019.02.001",
+      "year": 2019
+    },
+    {
+      "authors": "Gorter, D.",
+      "database": "taylor francis",
+      "doi": "10.1080/14790710608668382",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Linguistic landscape: A new approach to multilingualism",
+      "url": "https://doi.org/10.1080/14790710608668382",
+      "year": 2006
+    },
+    {
+      "authors": "Ben-Rafael, E.; Shohamy, E.; Amara, M. H.; Trumper-Hecht, N.",
+      "database": "taylor francis",
+      "doi": "10.1080/14790710608668383",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Linguistic landscape as symbolic construction of the public space: The case of Israel",
+      "url": "https://doi.org/10.1080/14790710608668383",
+      "year": 2006
+    },
+    {
+      "authors": "Schuster, M.",
+      "database": "taylor francis",
+      "doi": "10.2989/16073614.2012.739411",
+      "source": "Southern African Linguistics and Applied Language Studies",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Language accessibility of signage in public settings: A case study of a health care service",
+      "url": "https://doi.org/10.2989/16073614.2012.739411",
+      "year": 2012
+    },
+    {
+      "authors": "Zhang, Y.",
+      "database": "elsevier",
+      "doi": "10.1016/j.displa.2021.102002",
+      "source": "Displays",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Effects of text space of Chinese-English bilingual traffic sign on driver reading performance",
+      "url": "https://doi.org/10.1016/j.displa.2021.102002",
+      "year": 2021
+    },
+    {
+      "authors": "Mantel, S.; Kellaris, J.",
+      "database": "shareok",
+      "doi": "10.15763/issn.2470-9670.2023.v7.i1.a134",
+      "source": "Interdisciplinary Journal of Signage and Wayfinding",
+      "source_site": "https://journals.shareok.org/",
+      "title": "Bilingual Signs: How Language Influences Shoppers",
+      "url": "https://doi.org/10.15763/issn.2470-9670.2023.v7.i1.a134",
+      "year": 2023
+    },
+    {
+      "authors": "Su, S.; Sun, C.",
+      "database": "mdpi",
+      "doi": "10.3390/buildings16234851",
+      "source": "Buildings",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Numbers of Potential Directions and Signs Lead to Changes in Passengers' Wayfinding Decision-Making Model: A VR Eye-Tracking Study in a Hub Airport Terminal",
+      "url": "https://doi.org/10.3390/buildings16234851",
+      "year": 2026
+    },
+    {
+      "authors": "Harding, J.",
+      "database": "henry stewart publications",
+      "doi": "10.69554/KVUN1188",
+      "source": "Journal of Airport Management",
+      "source_site": "https://doi.org/10.69554/KVUN1188",
+      "title": "A research-based approach for improving the airport wayfinding experience",
+      "url": "https://doi.org/10.69554/KVUN1188",
+      "year": 2019
+    },
+    {
+      "authors": "Hutter, L.; Jaehn, F.; Neumann, S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.omega.2018.09.002",
+      "source": "Omega",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Influencing factors on airplane boarding times",
+      "url": "https://doi.org/10.1016/j.omega.2018.09.002",
+      "year": 2019
+    },
+    {
+      "authors": "Bachmat, E.; Berend, D.; Sapir, L.; Skiena, S.; Stolyarov, N.",
+      "database": "informs",
+      "doi": "10.1287/opre.1080.0630",
+      "source": "Operations Research",
+      "source_site": "https://pubsonline.informs.org/",
+      "title": "Analysis of Airplane Boarding Times",
+      "url": "https://doi.org/10.1287/opre.1080.0630",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "At a regional airport, a bilingual sign can be grammatically perfect and still send a passenger to coffee at the wrong moment. The board says that a flight departs at 14:40, boarding begins at 14:00, and the gate closes at 14:25. A traveller who treats 14:40 as a personal deadline has already misunderstood the building. The aircraft may leave at 14:40, but the passenger loses the right to enter much earlier. Three clocks therefore govern one short walk, and each clock answers a different question.\n\nThe problem is not simply vocabulary. Many learners know the words gate, boarding and departure before they understand the sequence those words control. Boarding names a process, gate closes names a deadline, and departure names an aircraft event. When a sign gives only the largest and latest time, it invites the reader to relax. When it shouts final call without a clock, it creates urgency without a usable limit. Both designs can be bilingual, colourful and wrong for the decision at hand.\n\nAirport wayfinding research treats static signs as part of a timed route through check-in, security and the departure gate, not as isolated translations on a wall [1]. That route view matters because a sign read near security must support a choice made several minutes later. The passenger carries a number in memory while walking, queuing and searching for a gate. If the remembered number is the departure time, the memory itself becomes a hazard. Good signage should make the safest number the easiest number to remember.\n\nLinguistic landscape research adds that public signs show which readers a place expects and which language it treats as fully informative [2]. A regional airport may print the local language large and English small, yet give both languages the same incomplete clock. Equality of translation is then weaker than it looks. English readers receive the words, but not the operational distinction that protects them. The question is therefore not only whether English is present. The question is whether English carries the deadline, the consequence and the next action.\n\nOperations research gives the same warning from the airline side. Boarding can sit on the critical path of aircraft turnaround, so late passengers are not a private inconvenience alone [3]. A gate team that waits, searches or reopens a door spends minutes planned for pushback and departure. Clear passenger deadlines protect the schedule as well as the traveller. Yet operational urgency does not excuse vague language. Final call may help staff close a flight while leaving a learner unsure whether two minutes or twenty minutes remain.\n\nThis article asks a narrow question with practical reach. Which combinations of boarding time, gate closing time, departure time, consequence and minutes remaining let a reader decide without asking another question? The objective is to separate three clocks that airport English often compresses into one anxious glance. The contribution is a new three-clock audit for bilingual gate signs, built from invented composite cases and stated coding rules. It treats translation, typography and time discipline as one reading problem.\n\nThe argument proceeds in four steps. First, theory from signage, linguistic landscape and boarding research defines what each clock must do. Second, the approach states how one hundred invented displays were constructed and coded. Third, the discussion compares completeness classes and tests familiar phrases such as now boarding and final call. Finally, the conclusion proposes a compact sign grammar that a regional airport could print, display and teach to English learners.\n\nA small terminal can hide this problem behind friendliness. Staff may know regular passengers by sight, call names across the lounge and hold a door for a runner. That kindness is real, but it does not scale to a delayed evening flight with a school group, two wheelchairs and a queue at security. A sign system should work when the friendly workaround is unavailable. It should also work for the visitor who does not know which uniform to ask, or who fears that a question in English will expose weak pronunciation. Clear clocks reduce the need for courage.\n\nThe stakes are modest in wording and large in consequence. One missing label can turn a calm walk into a sprint, a sprint into a refusal, and a refusal into a hotel night. The passenger may blame personal English rather than the display. Teachers then inherit that shame in the classroom. Auditing the sign is therefore also an act of fairness. It asks whether the text gave a reasonable reader a fair chance before judging the reader.\n\nConsider two passengers reading the same board at 14:16. One has flown every month for a decade and knows that gate closing usually precedes departure by about fifteen minutes. The other is travelling alone for the first time and has learned airport English from a textbook list. The board gives both readers departure 14:40 in large digits. Experience rescues the first passenger. The sign abandons the second. A fair audit should judge the sign by the second reader, because the first reader needed it least."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A sign in public space does more than name a place. It ranks languages, audiences and actions through size, order, colour and placement. Linguistic landscape studies examine that ranking because visible language signals who belongs and who is merely tolerated [4]. In an airport, the ranking has a clock attached. If English is smaller, later and less complete, the English reader receives both a symbolic message and a practical disadvantage. The two effects should not be separated.\n\nComparative work on public space shows that signs construct an imagined reader through language choice and prominence [5]. A departure board imagines a reader who can convert flight information into personal action. That conversion is easy for frequent flyers and hard for a first-time traveller reading English under pressure. The imagined reader is therefore part of the design. A sign that assumes airline knowledge quietly excludes the passenger who most needs explicit guidance.\n\nLanguage accessibility research warns that multilingual signs may look equivalent while carrying different amounts of usable information [6]. One language may state a deadline and a consequence, while the other gives only a destination and a status word. Counting languages is not enough. An audit must compare the information carried by each language. For gate signs, equivalence means the same boarding start, the same gate closing time, the same departure time and the same consequence in both versions.\n\nBilingual typography research shows that spacing and grouping change reading speed and accuracy on signs [7]. Three times placed in one row can look like three versions of one event. Labels must bind each number to its event before the eye moves on. A line break, a repeated noun or a small icon can separate invitation from deadline. Without that binding, the largest digits win. In many displays the largest digits belong to departure, which is precisely the least useful personal deadline.\n\nExperimental work on bilingual signs also shows that language presentation can influence judgement beyond literal comprehension [8]. A familiar language may feel reassuring even when its message is incomplete. A less familiar language may feel urgent even when time remains. Designers should therefore avoid using colour and language order as emotional shortcuts. Red should mean a stated threshold has passed or is near. It should not merely decorate a status word that staff happen to prefer.\n\nRecent airport wayfinding research links the number of directions and signs to passenger decision models inside a hub terminal [9]. More signs do not automatically produce better decisions. Each added panel competes for attention and can repeat a different clock. A regional airport has fewer gates than a hub, but the same conflict can occur within one corridor. The check-in screen, the security sign, the phone message and the gate display may each privilege a different time. Consistency across that chain matters more than abundance.\n\nAirport experience research likewise treats wayfinding as a sequence of decisions supported before, during and after each turn [10]. A gate clock needs the same sequence logic. Before security, the passenger needs the latest safe moment to leave the public area. After security, the passenger needs walking time to the gate. At the gate, the passenger needs the closing deadline and the current boarding group. One number cannot serve all three positions equally well.\n\nBoarding-time studies show that passenger count, aircraft capacity and procedure shape how long boarding takes [11]. Those variables explain why boarding may start early for a full flight and late for a small one. They also explain why a fixed rule in a textbook cannot replace the live display. Learners should be taught to read the displayed sequence rather than memorise one universal interval. The sign, in turn, should state the live interval in minutes remaining so that mental subtraction is unnecessary.\n\nMathematical models of airplane boarding further show how queues, aisle interference and seat location create delays inside the cabin [12]. A passenger who arrives at the gate at the closing minute may still board, but the cabin process has little slack left. The gate deadline is therefore not a target arrival time. It is the last permitted moment, after which staff may refuse entry. Sign language should mark that difference with words such as be at the gate by, not merely gate closes.\n\nThree distinctions organise the theory. First, invitation and permission differ: boarding invites eligible passengers to join a queue, while gate closing ends permission. Second, personal and aircraft events differ: the passenger deadline precedes departure. Third, status and schedule differ: now boarding describes a present process, while 14:25 states a future limit. A bilingual sign fails when it collapses any of these distinctions. It succeeds when a tired reader can state the next action, the place and the latest safe minute without help.\n\nTime language deserves separate attention because English marks obligation in several ways. Must, have to, be there by, closes at and last entry do not carry identical force. A learner may translate each phrase word by word and miss the institutional consequence behind it. Gate closes at 14:25 sounds like information about a door. Be at Gate 7 by 14:25 sounds like an instruction to a person. Late passengers cannot board states the sanction. The three forms together move from event to duty to consequence, which is the order a stressed reader needs.\n\nNumbers also change meaning with their labels. Fourteen twenty-five can be a deadline, a boarding start, a revised departure or the time a bus leaves the terminal. Digits feel precise even when their role is vague. That false precision is dangerous because readers trust numbers more than status words. A display should therefore never present a naked time beside a flight. Every time needs a verb or noun that binds it to an action, a place and a person who must act.\n\nSequence markers also carry hidden assumptions. Before, after, until and by point in different directions, yet small words are easy to miss in a second language. Boarding until 14:25 and boarding by 14:25 do not ask for the same behaviour. The first suggests a process that continues to a limit. The second suggests arrival no later than a limit. Sign writers should prefer the form that names the passenger action directly. Be at the gate by removes the need to parse a delicate preposition while walking with luggage."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit of one hundred invented bilingual gate displays from a regional airport. No real airport, airline, passenger or flight was observed. Each case combines a gate sign, a departure-board line or a phone-style panel as a learner might meet it between security and the gate. The cases are teaching constructions, not field data. Their purpose is to test sign logic under explicit rules and to expose which missing anchor changes the decision.\n\nEvery case contains a flight to a named city, a gate number and at least one English time expression. The local language is represented as a parallel line, but the audit codes whether both languages carry the same clocks. Times vary across morning, afternoon and evening departures. Some flights are on time, some are delayed, and some change gate. Those variations prevent the audit from rewarding a sign that works only when nothing changes. A useful gate sign must survive delay, revision and crowding.\n\nCases were divided into five completeness classes before outcomes were coded. Class A shows boarding, gate closes and departure, each labelled, with a consequence for late arrival. Class B shows boarding and departure but omits gate closing. Class C makes departure large while boarding appears in smaller type and gate closing is absent. Class D gives a status phrase such as now boarding or final call with little or no clock detail. Class E gives a slogan, destination image or flight number with no usable passenger deadline.\n\nThe sample contains 18 Class A cases, 26 Class B cases, 24 Class C cases, 18 Class D cases and 14 Class E cases. The distribution is deliberately uneven because real sign systems often sit between completeness and slogan. Class B and Class C receive more cases because they look informative at first glance. Class A is smaller because fully labelled three-clock displays are the proposed standard, not the assumed norm. Class E remains present as a warning against decorative bilingualism.\n\nEach case received one of three outcomes. An answerable case lets the reader state where to go, when to be there and what happens after the deadline. A clarification case leaves one necessary question, such as whether final call means five minutes remain. A confident wrong case invites a plausible but unsafe answer, usually by treating departure as the personal deadline. Difficult outcomes combine clarification and confident wrong cases. The distinction matters because a question costs time, while a confident error can cost the flight.\n\nTwelve anchors were coded as present or absent. They are boarding start labelled, gate closes labelled, departure labelled, minutes remaining, consequence stated, boarding group or order, gate number repeated, flight number shown, status word defined, next action stated, walking time to gate, and delay revision marked. A thirteenth check records whether both languages carry the same times. That check is reported with the anchors because bilingual equivalence is central to the article. Presence alone does not prove quality, so outcome coding remains separate.\n\nThe coding rules borrow discipline from boarding research without pretending to measure operations. Studies of boarding time separate passenger flow, aircraft capacity and procedure rather than treating delay as one vague cause [11]. This audit separates label, deadline, consequence and action in the same spirit. Models of cabin boarding also distinguish queue entry from seated completion [12]. Here, joining the queue, reaching the gate and aircraft departure remain distinct events. The categories are simple enough for a teacher or sign auditor to reuse.\n\nTwo worked examples show the rule. A display reading Boarding 14:00, Be at Gate 7 by 14:25, Departure 14:40, Late passengers cannot board is Class A and answerable. A display reading Final call, Flight to Recife, Departure 14:40 is Class D and difficult, because urgency has no minute limit. A third display with a smiling beach image and the words Your journey begins here is Class E. It may be warm, bilingual and useless at 14:24.\n\nThe limits are explicit. Invented cases cannot estimate how often real passengers miss flights. They cannot measure eyesight, hearing, anxiety, language proficiency or staff behaviour. They can, however, reveal logical gaps before a sign is printed. The audit is therefore a design test, not a prevalence claim. Any airport adopting the grammar should follow it with observation, accessibility testing and interviews in both languages.\n\nA sensitivity check was built into the coding. Each difficult case was asked which single added anchor would make it answerable. If adding gate closes alone repaired the case, the failure was coded as a missing deadline. If minutes remaining was also needed, the failure involved subtraction under pressure. If consequence was the missing piece, the reader knew the clock but not the sanction. This check prevents a lazy recommendation to add more text. It identifies the smallest repair that changes the decision.\n\nThe classes were also checked against awkward combinations. A display could show all three clocks but place departure first and largest. Such a case stayed in Class A for completeness, yet its outcome could still be difficult. Completeness and hierarchy were therefore related but not identical. Likewise, a status phrase with minutes remaining could outperform a two-clock display with no deadline. The audit rewards usable order, not a mechanical count of times. That distinction keeps the method honest when a complete sign is badly arranged.\n\nDestination names were varied so that familiarity with one city could not carry the reading. Gate numbers included single digits, double digits and a letter suffix. Some cases placed the gate after a turn, while others placed it in direct sight. Those details matter because a deadline read before a turn must survive navigation. A sign that is clear only when the gate is already visible arrives too late in the journey. The audit therefore treats memory and movement as part of comprehension, not as separate inconveniences."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a steep completeness gradient. Difficult outcomes occurred in 1 of 18 Class A cases, or 5.6 percent. They occurred in 6 of 26 Class B cases, or 23.1 percent, even though boarding and departure were both visible. Class C produced 10 difficult outcomes in 24 cases, or 41.7 percent. Class D produced 11 in 18 cases, or 61.1 percent. Class E produced 11 in 14 cases, or 78.6 percent. The gap between the best and worst classes is 73.0 percentage points.\n\nThe gradient shows that adding one familiar clock is not enough. Class B looks responsible because it gives two times, yet the missing gate closing time remains the passenger deadline. Readers must infer that deadline from boarding start or departure. Inference varies with experience. A frequent flyer may subtract fifteen minutes from departure. A learner may wait until boarding appears finished. The sign has transferred its own job to the reader, and readers do not share one rule.\n\nClass C is more dangerous than its polished appearance suggests. Large departure digits create a strong memory trace, while small boarding text fades during the walk. The reader remembers 14:40 and forgets the condition attached to it. This pattern matches bilingual sign research on grouping and legibility, where spatial arrangement affects reading performance [7]. Size is meaning. If departure is largest, the sign teaches that departure is the time to obey, whatever the small print says.\n\nOverall, 61 cases were answerable without another question. Another 24 needed clarification, and 15 invited a confident wrong answer. Difficult outcomes therefore total 39 of 100 cases. The confident wrong group deserves special attention because those readers would not seek help. They believe the sign has already answered them. A help desk cannot rescue a passenger who calmly waits for the wrong clock. Prevention must happen in the wording and hierarchy of the display itself.\n\nAnchor counts explain the gradient. Departure was labelled in 78 cases, flight number in 84 and gate number repeated in 69. By contrast, gate closes was labelled in only 31 cases. Minutes remaining appeared in 29 cases, consequence in 26, next action in 27 and walking time in 21. The system is generous with aircraft identity and stingy with passenger instruction. It tells travellers which flight exists more reliably than it tells them when permission ends.\n\nBoarding start was labelled in 47 cases, less often than departure but more often than gate closing. That order reveals a staff-centred sequence. Boarding start helps organise queues and groups. Departure helps describe the flight. Gate closing helps the passenger avoid refusal. A passenger-centred sign would reverse the emphasis without hiding operational information. It would put be at the gate by first, then boarding group, then departure as background.\n\nBilingual equivalence was present in only 44 cases. In the remaining cases, one language carried a fuller clock set than the other, or a status phrase replaced a labelled deadline in English. That finding echoes language accessibility research on signs whose translations are not informationally equal [6]. A smaller English line is a visible inequality. A missing English deadline is a functional inequality. The second can remain hidden during a design review that checks only whether English words appear.\n\nStatus phrases caused a distinct failure mode. Now boarding tells a passenger that a process has begun, but not whether the process will accept latecomers for two minutes or twenty. Final call sounds absolute, yet airlines use it at different thresholds. Last call and final boarding call add ceremony without adding a limit. In Class D, urgency rose while usable information fell. The phrase pushed readers to run, ask or freeze, but it rarely told them how much time remained.\n\nA defined status phrase performed better than a bare slogan. Final call, gate closes in 6 minutes gives urgency a boundary. Now boarding Groups 1 and 2, other passengers wait near Gate 7 gives action and place. The improvement does not come from friendlier tone. It comes from attaching the status to a clock, a group and a location. Airport wayfinding guidance similarly supports decisions at the point where the traveller must commit to a route [10]. A gate status should support commitment, not merely announce excitement.\n\nDelay created another test. When departure moved from 14:40 to 15:10, some invented displays updated departure but left boarding and gate closing unchanged. Readers then faced two possible sequences. Either boarding had already happened for a later flight, or the old gate deadline still applied. Only 33 cases marked the delay revision clearly. A revised clock set should be replaced as a set, with the word updated and the new gate deadline repeated. Changing one digit in a three-clock system can break the whole message.\n\nGate changes intensified the same problem. A new gate number without walking time asks the passenger to solve distance and deadline together. Walking time appeared in only 21 cases, although it converts an abstract deadline into a leave-by decision. Be at Gate 12 by 14:25 is clearer than Gate 12, final call. Gate 12 is a six-minute walk, leave by 14:19 is clearer still. The second version respects corridors, lifts, children, luggage and reduced mobility.\n\nThe baggage variant of the catalogue theme belongs to the same family of hidden deadlines. Checked baggage may close before boarding begins, and a passenger who reads only departure can miss bag drop while still holding a valid ticket. Airport signs often separate baggage, security and gate messages across different walls. The passenger experiences them as one chain. A three-clock gate grammar should therefore sit inside a wider deadline chain that includes check-in, bag drop, security entry and gate arrival.\n\nThat wider chain also protects English teaching. Learners can practise a small set of high-value sentence frames rather than memorise isolated airport nouns. Bag drop closes at 13:40. Be at security by 14:05. Boarding starts at 14:00 for Groups 1 and 2. Be at Gate 7 by 14:25. The flight departs at 14:40. Each sentence has a verb, a place and a consequence. Together they teach time, obligation and sequence in a setting where misunderstanding has a visible cost.\n\nThe proposed sign grammar has five lines at most. Line one gives gate and destination. Line two gives the passenger deadline in the largest type: Be at Gate 7 by 14:25. Line three gives current action: Now boarding Groups 1 and 2. Line four gives minutes remaining and consequence: 9 minutes left, late passengers cannot board. Line five gives departure in smaller type: Flight departs 14:40. Both languages repeat the same numbers, order and consequence.\n\nColour should follow thresholds rather than decorate status. A neutral panel can show more than fifteen minutes remaining. Amber can mark fifteen to six minutes. Red can mark five minutes or fewer, always beside the exact minute count. Colour alone must never carry the message, because colour vision, glare and screen quality vary. The exact clock remains primary. This restraint also prevents every flight from looking like an emergency, which would train passengers to ignore red panels.\n\nTypography should bind each label to its number. Be at Gate 7 by 14:25 should not split across lines in a way that separates by from the time. Departure 14:40 should not sit alone in huge digits. Bilingual lines should keep the same grouping, because spacing affects how readers connect paired information [7]. If space is tight, remove the destination photograph before removing the deadline. A beach image cannot board a passenger.\n\nThe audit also suggests a staff announcement grammar. Announcements should repeat gate, deadline, minutes remaining and consequence in both languages. Passengers for the flight to Recife, be at Gate 7 by 14:25, nine minutes remain, late passengers cannot board. That sentence is longer than final call, but it answers the questions final call creates. It also helps passengers who cannot see the display. Sound and text should carry the same clocks, not compete with different thresholds.\n\nNone of this requires a hub airport budget. A regional terminal can change templates, announcement scripts and staff training before it buys new screens. Printed gate cards can carry the deadline line. A whiteboard can show minutes remaining during disruption. The expensive failure is a missed flight, a reopened gate, a delayed turnaround and a passenger who no longer trusts the signs. Boarding research shows why those minutes matter operationally [3], while sign research shows why clarity must be designed rather than assumed [1].\n\nThe strongest objection is clutter. Three clocks, two languages, a consequence and minutes remaining may overwhelm a small panel. The answer is hierarchy, not omission. Departure can shrink, destination art can disappear, and status ceremony can shorten. The passenger deadline must grow. A sign with one huge wrong deadline is more cluttered in effect than a sign with three labelled clocks in a stable order. Readers learn the order after one flight and reuse it on the next.\n\nA second objection is that passengers should arrive early and read their boarding pass. Early arrival is wise, but it does not repair a misleading display. Boarding passes also vary in wording and may hide gate closing in small print. Public signs exist precisely because private documents, phones and memory fail under stress. The airport should not blame the reader for obeying the largest number on its own wall. Design responsibility begins where predictable misunderstanding begins.\n\nThe sensitivity check sharpened the recommendation. In most Class B failures, adding be at the gate by with the closing time repaired the case without any other change. In Class C failures, shrinking departure and enlarging the deadline mattered as much as adding information. In Class D failures, minutes remaining converted alarm into a plan. In Class E failures, almost every anchor had to be added, which shows that a slogan is not a weak sign but a missing sign. Repair cost rises as the original message moves from incomplete to decorative.\n\nAccessibility strengthens the same conclusion. A passenger with low vision may read only the largest line. A passenger with hearing loss may depend entirely on the panel. A passenger using a wheelchair needs walking time that reflects lifts and crowded corridors, not an athletic estimate. A parent with a child needs a deadline that survives a toilet stop. The three-clock grammar serves these readers because it separates the final limit from the invitation and states the action early. Inclusion here is not an extra feature. It is the same clarity, tested against bodies and senses that design often forgets.\n\nDigital messages should follow the printed grammar exactly. A phone alert that says departing soon while the gate panel says be there by 14:25 creates two authorities. The alert should repeat gate, deadline, minutes remaining and consequence, then link to a map if space allows. Push notifications are brief, so the deadline line must come before marketing, lounge offers or destination photographs. If the airline changes the gate, the new message should cancel the old instruction in words. Go to Gate 12 instead of Gate 7 prevents a passenger from obeying a stale screenshot.\n\nStaff training completes the system. Gate agents need permission to use the full sentence rather than the ceremonial short form. Final call may sound professional, but the longer deadline sentence is more professional because it prevents disputes. A passenger who heard nine minutes remain and late passengers cannot board has received a fair warning. A passenger who heard only final call may reasonably ask when final began. Clear language protects staff from conflict as well as passengers from refusal.\n\nA final comparison concerns trust. Passengers who miss a flight after obeying the largest number may stop trusting every later sign. They may arrive excessively early, crowd the gate, ignore group order or ask staff to confirm each panel. Those behaviours then slow the very boarding process the airline wants to speed. Clear deadlines create calmer queues because passengers know when waiting is safe. Trust is therefore an operational asset produced by wording. A sign that tells the truth in the right order reduces both panic and unnecessary crowding."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit how bilingual airport signs separate boarding time, gate closing time and departure time. The method used one hundred invented composite gate displays, five completeness classes, three outcomes and twelve information anchors. The result was a steep gradient from 5.6 percent difficult outcomes in fully labelled cases to 78.6 percent in slogan cases. Departure appeared far more often than gate closing, consequence or minutes remaining. That imbalance is the central finding.\n\nThe conclusion is that gate closes is not departure, and signage should stop letting readers confuse them. Boarding is an invitation to join a queue in a stated order. Gate closing is the end of permission to enter. Departure is an aircraft event that matters after the passenger is already aboard. Bilingual airport signs should present those three clocks in both languages, with the passenger deadline largest and the consequence stated in plain English.\n\nA practical template follows from the evidence. Put gate and destination first, then Be at Gate 7 by 14:25 in the largest type. Add current boarding group, minutes remaining and the sentence Late passengers cannot board. Place Flight departs 14:40 last and smaller. Repeat the same numbers and order in the local language and in English. When delay or gate change occurs, replace the whole clock set and mark it as updated.\n\nThe same grammar helps English learners beyond one airport. It teaches deadline language through verbs and consequences rather than through nouns alone. Bag drop closes, be at security by, boarding starts, be at the gate by and flight departs form a chain of obligations. Learners who can read that chain can transfer the pattern to trains, clinics, examinations and ticket offices. Public English becomes a tool for action, not a decorative translation under a local sign.\n\nThe limits remain clear. The cases were invented, the outcomes were coded by rule, and no real passenger behaviour was measured. A regional airport should test the template with travellers, staff, accessibility specialists and readers of both languages. Observation should record hesitation, questions, wrong waiting places and late gate arrivals before and after redesign. That field test would turn a logical audit into operational evidence.\n\nEven before such a test, the design rule is hard to refuse. Do not make the latest clock the largest clock. Do not shout final call without minutes remaining. Do not translate the destination while omitting the deadline. Airport wayfinding research supports signs that guide decisions at the moment of commitment [1], and bilingual sign research supports grouping that readers can parse quickly [7]. A calm sign can still be firm. It says where to be, by when, and what happens next.\n\nThe novel element is the order of obedience. Many sign reviews ask whether information is present, translated and legible. This new framework asks which clock the reader will obey after a three-minute walk. That question exposes hierarchy as a safety feature. It also gives teachers a reading strategy: find the personal deadline first, then the current action, then the aircraft event. A learner who practises that order carries a portable skill into every terminal.\n\nFor the classroom, the lesson can be practised in five minutes. Give learners three times and ask which one controls their feet. Then remove the labels and ask what changed. The exercise shows that reading English in public space is not only translation. It is ranking, timing and consequence. That insight may protect a future journey more than a longer list of airport vocabulary."
+    }
+  ],
+  "slug": "english-regional-airport-gate-closes-boarding-departure-three-clock-audit",
+  "tables": [
+    {
+      "caption": "Gate display class and difficult outcomes in one hundred invented composite bilingual airport sign cases",
+      "rows": [
+        [
+          "Display class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Three clocks labelled with consequence",
+          "18",
+          "18.0%",
+          "1"
+        ],
+        [
+          "B Boarding and departure, gate close missing",
+          "26",
+          "26.0%",
+          "6"
+        ],
+        [
+          "C Departure large, boarding small",
+          "24",
+          "24.0%",
+          "10"
+        ],
+        [
+          "D Status phrase mainly",
+          "18",
+          "18.0%",
+          "11"
+        ],
+        [
+          "E Slogan or flight identity mainly",
+          "14",
+          "14.0%",
+          "11"
+        ],
+        [
+          "All cases",
+          "100",
+          "100.0%",
+          "39"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and stated anchors in one hundred invented composite bilingual airport sign cases",
+      "rows": [
+        [
+          "Anchor or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Answerable without another question",
+          "61",
+          "61.0%"
+        ],
+        [
+          "Clarification question needed",
+          "24",
+          "24.0%"
+        ],
+        [
+          "Confident wrong answer invited",
+          "15",
+          "15.0%"
+        ],
+        [
+          "Boarding start labelled",
+          "47",
+          "47.0%"
+        ],
+        [
+          "Gate closes labelled",
+          "31",
+          "31.0%"
+        ],
+        [
+          "Departure labelled",
+          "78",
+          "78.0%"
+        ],
+        [
+          "Minutes remaining",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Consequence stated",
+          "26",
+          "26.0%"
+        ],
+        [
+          "Boarding group or order",
+          "34",
+          "34.0%"
+        ],
+        [
+          "Gate number repeated",
+          "69",
+          "69.0%"
+        ],
+        [
+          "Flight number shown",
+          "84",
+          "84.0%"
+        ],
+        [
+          "Status word defined",
+          "18",
+          "18.0%"
+        ],
+        [
+          "Next action stated",
+          "27",
+          "27.0%"
+        ],
+        [
+          "Walking time to gate",
+          "21",
+          "21.0%"
+        ],
+        [
+          "Delay revision marked",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Both languages carry same times",
+          "44",
+          "44.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Gate Closes Is Not Departure: Bilingual Airport Signs, Boarding Clocks and Passenger Wayfinding"
+}
