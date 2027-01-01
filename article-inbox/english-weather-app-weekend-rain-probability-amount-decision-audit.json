@@ -1,0 +1,325 @@
+{
+  "abstract": "A learner may read eighty percent on an English weather application and still protect the wrong weekend day, because a likely drizzle and an unlikely deluge are different risks. The objective of this article is to audit how weekend rain graphics separate chance, amount, time window, place and impact. The method is a declared composite audit of one hundred invented forecast entries, coded by completeness class, outcome and eight anchors. The result is a steep gradient: difficult outcomes rose from two of twenty complete entries to twelve of fourteen slogan only entries, while amount appeared in forty four entries and an impact line in only twenty nine. The conclusion is that percentage bars must never rank rainy days alone; teachers and interface writers should keep chance, millimetres, window, place and threshold in one visible group so that a high chance of one millimetre is not confused with a low chance of thirty millimetres.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG103",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred weekend rain forecast entries, families, schools, applications and all counts are invented composite teaching constructions declared as such in the text, and no real application or user was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 24 + 22 + 20 + 14 = 100 cases",
+    "Outcome total: 56 + 27 + 17 = 100 cases",
+    "Difficult outcomes by class: 2 + 5 + 11 + 14 + 12 = 44 cases",
+    "Difficult outcomes overall: 44 / 100 = 0.440 = 44.0%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 12 / 14 = 0.857 = 85.7%",
+    "Best to worst gap: 85.7% - 10.0% = 75.7 percentage points",
+    "Saturday expected amount: 0.80 x 1 mm = 0.8 mm",
+    "Sunday expected amount: 0.20 x 30 mm = 6.0 mm",
+    "Amount stated: 44 / 100 = 0.440 = 44.0%",
+    "Impact line stated: 29 / 100 = 0.290 = 29.0%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "english weather app rain graph",
+    "chance of rain amount millimetres",
+    "probability of precipitation reading",
+    "weekend forecast decision threshold",
+    "rain bar icon label audit",
+    "english learners data visualisation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:00:30Z",
+  "references": [
+    {
+      "authors": "Gigerenzer, G.; Hertwig, R.; van den Broek, E.; Fasolo, B.; Katsikopoulos, K. V.",
+      "database": "wiley",
+      "doi": "10.1111/j.1539-6924.2005.00608.x",
+      "source": "Risk Analysis",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A 30% chance of rain tomorrow: How does the public understand probabilistic weather forecasts?",
+      "url": "https://doi.org/10.1111/j.1539-6924.2005.00608.x",
+      "year": 2005
+    },
+    {
+      "authors": "Juanchich, M.; Sirota, M.",
+      "database": "taylor francis",
+      "doi": "10.1080/13669877.2014.983945",
+      "source": "Journal of Risk Research",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "How to improve people's interpretation of probabilities of precipitation",
+      "url": "https://doi.org/10.1080/13669877.2014.983945",
+      "year": 2016
+    },
+    {
+      "authors": "Morss, R. E.; Demuth, J. L.; Lazo, J. K.",
+      "database": "american meteorological society",
+      "doi": "10.1175/2008WAF2007088.1",
+      "source": "Weather and Forecasting",
+      "source_site": "https://journals.ametsoc.org/",
+      "title": "Communicating uncertainty in weather forecasts: A survey of the U.S. public",
+      "url": "https://doi.org/10.1175/2008WAF2007088.1",
+      "year": 2008
+    },
+    {
+      "authors": "Schaefer, J. T.; Livingston, R. L.",
+      "database": "noaa repository",
+      "source": "Central Region Technical Attachment 88-1, National Weather Service",
+      "source_site": "https://repository.library.noaa.gov/",
+      "title": "What does the probability of precipitation mean?",
+      "url": "https://repository.library.noaa.gov/view/noaa/33782/noaa_33782_DS1.pdf",
+      "year": 1988
+    },
+    {
+      "authors": "Juanchich, M.; Sirota, M.",
+      "database": "taylor francis",
+      "doi": "10.1080/20445911.2018.1553884",
+      "source": "Journal of Cognitive Psychology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Not as gloomy as we thought: Reassessing how the public understands probability of precipitation forecasts",
+      "url": "https://doi.org/10.1080/20445911.2018.1553884",
+      "year": 2019
+    },
+    {
+      "authors": "Joslyn, S. L.; LeClerc, J. E.",
+      "database": "american psychological association",
+      "doi": "10.1037/a0025185",
+      "source": "Journal of Experimental Psychology: Applied",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "Uncertainty forecasts improve weather-related decisions and attenuate the effects of forecast error",
+      "url": "https://doi.org/10.1037/a0025185",
+      "year": 2012
+    },
+    {
+      "authors": "Grounds, M. A.; Joslyn, S. L.",
+      "database": "american psychological association",
+      "doi": "10.1037/xap0000165",
+      "source": "Journal of Experimental Psychology: Applied",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "Communicating weather forecast uncertainty: Do individual differences matter?",
+      "url": "https://doi.org/10.1037/xap0000165",
+      "year": 2018
+    },
+    {
+      "authors": "Tak, S.; Toet, A.; van Erp, J.",
+      "database": "sage",
+      "doi": "10.1177/1555343415591275",
+      "source": "Journal of Cognitive Engineering and Decision Making",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Public understanding of visual representations of uncertainty in temperature forecasts",
+      "url": "https://doi.org/10.1177/1555343415591275",
+      "year": 2015
+    },
+    {
+      "authors": "Heggli, A.; Hatchett, B.; Tolby, Z.; Lambrecht, K.; Collins, M.; Olman, L.; Jeglum, M.",
+      "database": "american meteorological society",
+      "doi": "10.1175/BAMS-D-22-0220.1",
+      "source": "Bulletin of the American Meteorological Society",
+      "source_site": "https://journals.ametsoc.org/",
+      "title": "Visual communication of probabilistic information to enhance decision support",
+      "url": "https://doi.org/10.1175/BAMS-D-22-0220.1",
+      "year": 2023
+    },
+    {
+      "authors": "Nadav-Greenberg, L.; Joslyn, S. L.; Taing, M. U.",
+      "database": "sage",
+      "doi": "10.1518/155534308X284354",
+      "source": "Journal of Cognitive Engineering and Decision Making",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The effect of uncertainty visualizations on decision making in weather forecasting",
+      "url": "https://doi.org/10.1518/155534308X284354",
+      "year": 2008
+    },
+    {
+      "authors": "Bouttier, F.; Marchal, H.",
+      "database": "copernicus",
+      "doi": "10.5194/nhess-24-2793-2024",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://www.natural-hazards-and-earth-system-sciences.net/",
+      "title": "Probabilistic short-range forecasts of high-precipitation events: Optimal decision thresholds and predictability limits",
+      "url": "https://doi.org/10.5194/nhess-24-2793-2024",
+      "year": 2024
+    },
+    {
+      "authors": "Lee, V. R.; Harris, E. F.; Chen, R.; Levine, S.",
+      "database": "taylor francis",
+      "doi": "10.1080/26939169.2026.2670354",
+      "source": "Journal of Statistics and Data Science Education",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Words as data: Integrating data visualizations and English language arts for classrooms with multilingual students",
+      "url": "https://doi.org/10.1080/26939169.2026.2670354",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On Friday evening a family opens an English weather application to decide whether a school fair, a football game or a picnic can stay outdoors on Saturday. The screen shows a blue bar reaching eighty percent and a small cloud with three drops. Another screen, for Sunday, shows a shorter bar at twenty percent, yet underneath it promises thirty millimetres of rain. A learner of English may read both numbers correctly and still choose the wrong day to protect. Eighty percent sounds like a flood and twenty percent sounds like a footnote, although the first forecast may mean a very likely trace of drizzle and the second may mean a smaller chance of a street filling downpour. The problem is not pronunciation, and it is not solved by translating rain, chance and millimetre one word at a time. It is a problem of reading a compressed graphic in which likelihood, amount, place, time window and consequence have been squeezed into bars, icons and two short labels.\n\nThat compression is familiar in research on probabilistic weather forecasts. Gigerenzer and colleagues showed that a statement such as a thirty percent chance of rain evokes several incompatible readings, including rain during thirty percent of the time and rain over thirty percent of the area, because the reference class is left unstated [1]. Juanchich and Sirota later tested whether naming that reference class improves interpretation of probabilities of precipitation, and found that the wording of the forecast and the specification of the target area matter [2]. A large survey of the United States public likewise found that people want uncertainty information but differ in the forms they find usable, which means that a single percentage cannot carry every decision by itself [3]. These findings frame the present article as an English reading problem before it is a meteorology problem: the learner must ask what the percentage is a percentage of, over what hours, at which place, and with how much water if the rain arrives.\n\nThe distinction between chance and amount is easy to state and easy to lose on a small screen. Chance answers how likely measurable rain is at a point during a stated period. Amount answers how much rain is expected, or how much could fall if rain occurs, depending on the definition used by the service. A high chance of one millimetre and a low chance of thirty millimetres are not two versions of the same warning. The first mainly changes clothing, paper goods and the comfort of standing outside. The second can change drainage, travel, electrical safety, the condition of a field and the wisdom of leaving equipment under a light canopy. When an application draws both forecasts with the same blue bar, the eye naturally compares bar lengths and treats the longer bar as the larger danger. English labels such as chance of rain, expected rainfall, up to, at times and heavy bursts are therefore not decoration around the graphic. They are the grammar that tells the reader which quantity the bar represents and which quantity has been moved to a smaller line of text.\n\nThis article audits that grammar through a declared composite scenario. One hundred invented weekend forecast entries in English are coded by completeness class, by whether a reader could answer a practical question without asking for more information, and by eight anchors that a careful screen should make visible. The entries are not copied from a real application, no real family or school was observed, and the counts are teaching constructions rather than measurements of a market. That declaration matters because the aim is not to accuse a named company or to estimate how all users behave. The aim is to make visible, in countable form, the exact places where a weekend rain graphic can invite a confident wrong answer even when every English word on the screen is familiar. A theoretical audit can do that work if its categories are explicit, its arithmetic is shown and its invented status is never disguised as field data.\n\nThe objective is to separate four questions that weekend screens often merge: how likely is rain, how much rain is at stake, when and where does the forecast apply, and what should the reader do differently because of it. The contribution is a probability amount decision audit for English lessons and for interface writers. It gives teachers a repeatable way to turn a phone screen into a reading exercise, and it gives designers a checklist that can be applied before a graphic is published. The central claim is simple enough for a learner to carry into the next forecast: never rank two rainy days by percentage alone, because a likely drizzle and an unlikely deluge demand different preparations, and a screen that hides amount, window or impact has not finished communicating merely because its percentage is large, blue and easy to see.\n\nA short example shows why the audit begins with language rather than with colour. Suppose the Saturday card reads eighty percent, one millimetre, between nine and noon, at the school field, covers for paper stalls. The Sunday card reads twenty percent, up to thirty millimetres in bursts, between two and five, at the same field, move stock indoors and check the drain. A learner who reads both cards aloud has already done the essential work, because the sentences force chance and amount into different grammatical roles. The percentage tells how often rain would occur in similar situations, the millimetres tell what is at stake when it does, and the final clause tells which preparation belongs to which risk. Remove the small words and the two days collapse into a long blue bar and a short blue bar, a picture that is easier to glance at and easier to get wrong."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Probability of precipitation has a technical meaning that ordinary reading often replaces with a picture of coverage. Schaefer and Livingston, writing for the National Weather Service, examined competing interpretations and stressed that the value refers to a precipitation event at a given point in the forecast area during a period that must be stated or unambiguously inferred [4]. That definition contains three anchors that a weekend graphic should preserve. The first is the point or locality, because rain at an airport, a beach and a schoolyard in the same city need not be the same event. The second is the period, because eighty percent over twelve hours, over one hour and over a whole weekend support different plans. The third is the measurable threshold, because a trace that darkens pavement is not equivalent to rain that soaks books, food stalls or electrical cables. When any anchor disappears, the reader fills the gap with the most available image, often a map partly covered in blue or a day partly crossed out.\n\nLater work complicates any simple story that the public cannot understand percentages. Juanchich and Sirota argued that interpretation tasks themselves can be worded in fluent or disfluent ways, and that a clearer correct option is chosen more often, so part of the measured misunderstanding belongs to the question rather than to the reader [5]. That caution is important for English teaching. A learner who answers that eighty percent means rain for most of the day may be reasoning from the bar, from the icon and from the absence of a window, not from carelessness. The screen has supplied a visual proportion and withheld the reference class, then the test blames the reader for reading proportion as duration. A fair audit therefore codes the entry before it codes the reader. It asks whether the graphic gave the learner a fighting chance to distinguish likelihood from coverage, duration and amount.\n\nDecision research gives a second reason to keep uncertainty visible instead of replacing it with a slogan. Joslyn and LeClerc found that numeric uncertainty estimates improved weather related decisions and increased trust compared with deterministic forecasts in experimental road maintenance tasks [6]. Grounds and Joslyn then examined individual differences and reported that probabilistic forecasts helped almost all groups, with numeracy predicting decision quality across formats [7]. Translated to a weekend fair, the lesson is not that every parent needs a statistics lecture before buying lemonade. The lesson is that hiding uncertainty behind words such as rainy weekend removes the very information that lets different readers set different thresholds. A runner may accept an eighty percent chance of drizzle, a bookseller may not accept a twenty percent chance of thirty millimetres, and both decisions can be rational once chance and amount are separated.\n\nVisual form can either protect that separation or collapse it. Tak, Toet and van Erp studied public understanding of visual representations of uncertainty in temperature forecasts and showed that graphic form and width influence the probabilities people infer, including values outside the depicted range [8]. Heggli and colleagues, synthesising guidance for visual communication of probabilistic information, emphasised that an effective graphic should be paired with potential impacts and preventative guidance rather than left to speak alone [9]. A rain bar is especially vulnerable to collapse because length, colour saturation and drop icons all push in the same direction. If the bar encodes chance while the amount sits in grey text, the visual hierarchy teaches that chance is the story and amount is a detail. If the same bar sometimes encodes amount in another view, the reader must relearn the code at the exact moment when a decision is being made.\n\nUncertainty visualisations also have different strengths, and no single chart wins every task. Nadav Greenberg, Joslyn and Taing compared ways of showing wind forecast uncertainty and found that one display raised awareness of uncertainty while another improved reading accuracy, with a worst case display introducing bias [10]. For rain, the analogue is direct. A bar may be good for comparing likelihood across hours, a millimetre scale may be better for judging whether a field will drain, and a worst case line such as up to thirty millimetres in bursts may be necessary for safety while also risking alarm if it is read as the expected total. The audit therefore does not ask for more numbers everywhere. It asks whether each number is labelled by the question it answers, whether the most dangerous quantity is visually demoted, and whether the reader can tell an expected amount from a conditional amount and from an upper bound.\n\nAmount itself needs a threshold language. Bouttier and Marchal, studying probabilistic short range forecasts of high precipitation events, showed that translating ensemble predictions into warnings depends on decision thresholds and that optimal probability thresholds vary with the metric and the intensity of precipitation [11]. A school fair has lower stakes than a flood warning, yet the same principle appears in miniature. The relevant threshold is not rain or no rain in the abstract. It may be two millimetres for paper displays, five millimetres for a grass pitch, or a short burst that overwhelms a drain even when the daily total looks moderate. English phrases such as light showers, steady rain, heavy bursts and up to carry threshold information only if the reader knows whether they describe rate, total or possibility. Teaching those phrases beside millimetres and hours turns vocabulary into decision language.\n\nFinally, reading a graphic in a second language is a literacy practice, not a transparent transfer from the first language. Lee and colleagues integrated data visualisations into English language arts classrooms with multilingual students and argued that lightweight data routines can support interpretation when students are given ways to talk about what a display shows [12]. That point completes the theory. The learner needs sentence frames for the audit itself: The chance is high, but the amount is small. The chance is lower, but the amount could be large. The window is Saturday morning, not the whole weekend. The place is the coast, not our street. Such sentences are not extra speaking practice after the real reading is done. They are the means by which the reader checks whether the graphic has answered the four questions or merely produced a feeling of wetness."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit of one hundred invented English weekend rain forecast entries. Each entry represents a screen or card that a learner might meet while planning Saturday or Sunday outdoors. The entries were constructed to vary in completeness, not sampled from an application store, a website or a group of users. No real forecast, town, school, family, company or weekend is described. Amounts are defined inside the scenario as the amount expected if measurable rain occurs during the stated window, unless the entry itself fails to say so, and that failure is one of the faults being coded. This definition allows a simple expected amount calculation for teaching, while the audit also records when a real screen would need to state whether its millimetres are expected, conditional or an upper bound. The invented status is repeated in the tables and declarations so that no reader mistakes a classroom construction for evidence about a named product.\n\nEntries were placed in five completeness classes. Class A contains twenty entries that state chance, amount, time window, place and a short impact or action line, for example eighty percent chance of one millimetre between nine and noon at the school, with covers advised for paper goods. Class B contains twenty four entries that state chance and amount but omit the window, the place or the impact, so the two central quantities are present while the decision still floats. Class C contains twenty two entries that show a percentage bar and an icon with little or no amount, the familiar screen in which likelihood must impersonate severity. Class D contains twenty entries that rely mainly on an icon, a colour and a short label such as showers, with the percentage small, absent or detached from its window. Class E contains fourteen entries that use a reassurance or alarm slogan only, such as rainy weekend ahead or mostly fine, with no usable chance, amount, window or threshold. The class sizes sum to one hundred and are shown in the first table.\n\nEach entry was coded for one of three outcomes from the standpoint of a reader who must answer a practical question: should the outdoor plan proceed, proceed with protection, move indoors, or wait for an update. An entry was answerable without another question when chance, amount, window and place were clear enough to support a proportionate decision. It needed a clarification question when a careful reader would have to ask what the percentage referred to, how much rain was possible, or which hours were covered. It invited a confident wrong answer when the visual hierarchy pushed the reader toward ranking by percentage alone, treating a likely drizzle as the main danger or dismissing an unlikely heavy amount because its bar was short. Difficult outcomes combine the clarification and confident wrong categories for the class comparison, while the second table keeps them separate so that uncertainty is not confused with error. This separation follows the caution that wording and format can manufacture misunderstanding [2][5].\n\nEight anchors were coded as stated or not stated. The anchors are chance labelled as chance, amount in millimetres, time window, place or point, measurable threshold or plain equivalent, impact or action line, update time, and an icon that matches the words rather than exaggerating them. Four further features were recorded in the second table because they recur in teaching: an axis or scale label, frequency wording such as eight in ten similar mornings, a dry alternative or safer window, and decision advice that names a threshold. Coding was deliberately strict. A cloud icon did not count as amount. The word weekend did not count as a window. A city name in a header did not count as place if the graphic covered a whole region. Up to did not count as a clear amount unless the entry said whether the figure was a total, a burst or an upper bound. Strictness keeps the audit honest about what a hurried reader can actually use.\n\nThree worked comparisons anchor the arithmetic. In the first, Saturday shows an eighty percent chance of one millimetre if rain occurs, giving an expected amount of zero point eight millimetres under the scenario definition. Sunday shows a twenty percent chance of thirty millimetres if rain occurs, giving an expected amount of six millimetres. The percentage ranking and the expected amount ranking point in opposite directions, and the preparation ranking may differ again because thirty millimetres can cross a damage threshold even when it is unlikely. In the second comparison, both days show sixty percent, but one amount is two millimetres over six hours and the other is eighteen millimetres in one hour, so equal bars hide unequal rates. In the third, the chance falls from seventy to forty percent after an update while the amount rises from three to twelve millimetres, teaching that a forecast can become less likely and more serious at the same time. These examples use the decision threshold logic discussed for high precipitation forecasts, scaled down to ordinary weekend choices [11].\n\nQuality control in this theoretical audit means consistency rather than statistical inference. Class counts, outcome counts and difficult counts must each sum to one hundred, percentages must match their counts, and every claim in the discussion must be traceable to a class, an anchor or a worked comparison. No significance test is reported because the entries are invented and a p value would lend false authority to a teaching construction. The literature is used to ground the categories: reference class and point definition from probability of precipitation research [1][4], format and fluency cautions from interpretation studies [2][5], decision benefits from uncertainty forecast experiments [6][7], visual form cautions from uncertainty display research [8][9][10], threshold reasoning from high precipitation forecasting [11], and classroom data talk from multilingual English language arts [12]. The result is an audit that a teacher can rerun with real screens later, while keeping the present counts clearly composite."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a steep completeness gradient. Difficult outcomes, meaning entries that needed clarification or invited a confident wrong answer, occurred in two of twenty Class A entries, five of twenty four Class B entries, eleven of twenty two Class C entries, fourteen of twenty Class D entries and twelve of fourteen Class E entries. In percentage terms the difficult share rises from ten percent in the complete class to eighty five point seven percent in the slogan only class, a gap of seventy five point seven percentage points. The pattern is not mysterious. When chance, amount, window, place and impact travel together, the reader can disagree about the decision while still understanding the forecast. When the screen keeps only a bar or a slogan, disagreement often begins earlier, at the level of what the forecast even said. That is the practical meaning of the reference class problem for a learner: the missing words do not stay missing, they are replaced by the picture [1][2].\n\nClass B is the most instructive middle case because it looks responsible at first glance. It gives both the percentage and the millimetres, yet five of its twenty four entries still produced difficult outcomes in the composite coding. The failures were rarely about the two numbers themselves. They came from a missing window that turned a morning risk into an all day cancellation, a missing place that imported coastal rain into an inland plan, or a missing impact line that left a bookseller and a runner to treat the same amount as the same problem. This is why the audit refuses to define completeness as number density. Two numbers can still be an incomplete sentence. English forecast reading needs the prepositions and time phrases, between nine and noon, at the school, in bursts, up to, at times, because those small words attach the numbers to a plan. A screen that enlarges the percentage and shrinks the prepositions has its typography backwards for decision making.\n\nClass C shows the cost of the percentage bar when amount is absent or demoted. Eleven of twenty two entries were difficult, and the characteristic error was ranking days by bar length. Saturday at eighty percent was treated as the dangerous day even when the hidden amount in the constructed entry was one millimetre, while Sunday at twenty percent was treated as safe even when the constructed amount was thirty millimetres. The worked calculation makes the reversal plain: zero point eight millimetres expected under the scenario definition against six millimetres, before any threshold argument is added. Once thresholds enter, the reversal can become stronger, because a low chance of crossing a damage threshold may justify protection that a high chance of staying below it does not. Forecast communication research warns against assuming that a single value, however precise, is kinder than uncertainty [6][7]. Here the single percentage is not even the whole uncertainty. It is half of the uncertainty wearing the uniform of the whole.\n\nClasses D and E fail in opposite emotional directions. Icon led entries in Class D often produced alarm without proportion: three drops, a dark cloud and the word showers made a light amount feel like a storm, especially when the icon repeated across both days. Slogan entries in Class E produced either alarm or reassurance without a handle for checking: rainy weekend ahead cancelled plans that a window might have saved, while mostly fine dismissed a short heavy burst that a threshold line would have caught. Twelve of fourteen slogan entries were difficult, the worst share in the audit, because a slogan cannot be interrogated. A reader can ask a percentage what it refers to and ask millimetres over what hours. A slogan answers every question with the same mood. Visual guidance for probabilistic information makes the same point in design language: the graphic needs impact and guidance beside it, not a mood in place of both [9].\n\nThe anchor counts show which repairs are most often missing. Across the one hundred invented entries, chance was explicitly labelled as chance in sixty two entries and amount in millimetres appeared in forty four. A usable time window appeared in forty eight, place or point in fifty one, a threshold or plain equivalent in thirty three, and an impact or action line in only twenty nine. Update time appeared in thirty eight entries, while an icon that matched the words appeared in fifty seven. The second table adds that an axis or scale label appeared in forty six entries, frequency wording in twenty four, a dry alternative or safer window in thirty one, and threshold based decision advice in twenty seven. These are composite counts, not market measurements, but their ordering is pedagogically useful. The screen is most likely to tell the learner how likely rain is and least likely to tell the learner what difference the rain would make. That ordering serves curiosity better than planning.\n\nFrequency wording deserves special attention in English lessons. Saying eight in ten similar Saturday mornings would bring measurable rain at this place gives the percentage a reference class that a learner can picture, in the spirit of the interpretation research [1][2]. It also creates a natural bridge to amount: in those eight mornings, about one millimetre falls, so the question is comfort and paper, not flooding. For Sunday, two in ten similar mornings bring rain, but when it comes it may bring thirty millimetres in bursts, so the question is protection against a less likely but larger loss. The two sentences use the same grammar and opposite advice, which is exactly the contrast a bar chart hides. Teachers can ask learners to produce both sentences before choosing a plan. If a learner cannot produce the amount sentence, the screen has not given enough information or the learner has not yet read the small line, and either discovery is useful.\n\nRate is the hidden third quantity. A total of eighteen millimetres spread over a day may be manageable for a fair with covers and drainage, while eighteen millimetres in one hour can overwhelm gutters, soak stock and turn a path into mud before help arrives. Entries that stated a total without a window therefore remained difficult even when chance and amount were both present. The English phrases that carry rate are short and teachable: over six hours, in one hour, at times, in bursts, steady, easing by noon, heaviest around three. Without them, millimetres behave like a static pile of water rather than an event in time. High precipitation forecast research treats intensity and threshold together for warnings [11]; a weekend audit should do the same at lower stakes, because the decision to move stalls, delay a match or protect cables often depends on when the water arrives, not only on how much arrives before midnight.\n\nPlace works in the same quiet way. A regional graphic may be honest for a region and still mislead a schoolyard, especially where coast, hills or a river valley create sharp differences over short distances. The technical definition of probability of precipitation already contains a point and a period [4], yet the screen often shows a city name as a header and lets the reader assume that every street shares the value. In the composite entries, place was stated in only fifty one cases, and several difficult outcomes came from importing a forecast across a boundary that the entry never named. The repair is a sentence a learner can say aloud: This forecast is for the coast on Saturday morning, not for our field on Saturday afternoon. That sentence sounds elementary, and that is its strength. It forces the graphic back into the coordinates that the definition required from the start.\n\nUpdate time is the anchor most easily dismissed as housekeeping, yet it protects trust. A forecast checked on Friday evening for Sunday afternoon is a different object from the same numbers refreshed on Sunday morning. When an entry omitted the update time, readers in the scenario treated old uncertainty as current knowledge and blamed the forecast when the sky changed. Decision studies found that uncertainty information can increase trust and soften the effect of forecast error [6]. An update line supports that trust by showing that the forecast is a living estimate rather than a promise that failed. For English learners, phrases such as updated at seven, next update at noon and confidence is low for Sunday turn time into part of the message. They also give a polite reason to wait, check again or choose the reversible plan first.\n\nThe audit also separates expected amount from worst case amount, because confusing them creates two opposite errors. If thirty millimetres is an upper bound in bursts, treating it as the expected total can cancel a day unnecessarily. If thirty millimetres is the amount expected when rain occurs, treating it as a remote worst case can leave stock unprotected. The words up to, around, at least and could reach are therefore load bearing. In Class A entries they were paired with an impact line, such as covers are enough for the likely amount, but move paper stock indoors if bursts develop. That pairing follows the visual communication advice to join probabilistic graphics with impacts and preventative guidance [9], and it avoids the bias that a worst case display can introduce when it stands alone [10]. A learner who can explain the difference between expected, conditional and up to has learned more forecast English than a learner who can only name cloud types.\n\nFor classroom use, the audit becomes a five minute routine. First, learners cover the icon and read only the words, naming chance, amount, window and place. Second, they uncover the bar and ask whether its length matches the quantity it claims to encode. Third, they write the two frequency sentences, one for likelihood and one for amount if rain occurs. Fourth, they name a threshold for the plan in front of them, such as paper, grass, cables or travel. Fifth, they choose proceed, protect, move or wait, and state what update would change the choice. This routine uses data talk of the kind described for multilingual English classrooms [12], while keeping the meteorology honest. It also gives the teacher a diagnostic: a wrong plan after a complete entry is a judgement discussion, whereas a wrong plan after a slogan entry is first a reading of missing information.\n\nFor interface writers, the checklist is equally concrete. Label the bar with the quantity it encodes, and do not let one bar change meaning between views. Put amount beside chance at a readable size, with millimetres, window and rate in the same visual group. State whether amount is expected, conditional or an upper bound. Name the place or point that the value describes, especially when the header is a region. Add one impact line tied to a threshold that ordinary readers recognise, and one safer window when the forecast allows it. Show the update time where a returning reader will see it. Make the icon match the words, so that drizzle does not wear the costume of a storm. None of these repairs requires hiding uncertainty. The evidence reviewed here suggests the opposite: well labelled uncertainty supports better decisions and more trust than a confident single value or a reassuring slogan [3][6][7].\n\nThree limitations bound the claim. First, the one hundred entries and all counts are invented composites, so the percentages describe the construction, not the prevalence of faults in real applications or the behaviour of real learners. Second, forecast conventions differ by country and service, and the scenario definition of amount as the amount if rain occurs must be checked against any real screen before the calculation is reused. Third, a complete entry can still lead to a poor decision when stakes, values or local knowledge differ; the audit judges whether the screen supports an informed choice, not whether every reader must choose alike. These limits do not weaken the central distinction. They protect it from overclaim. Chance and amount are different quantities, window and place attach them to a plan, and impact language connects them to a threshold. A weekend graphic that keeps those five elements visible teaches English and meteorology at the same time.\n\nThe same audit exposes a quieter fault: comparison across days is often designed as comparison within one quantity, even when the decision needs comparison across quantities. A weekend view lines up Saturday and Sunday bars side by side, inviting the eye to ask which bar is taller. The better question is which day crosses the threshold for the plan, and that question cannot be answered from aligned bars unless amount, rate and window are aligned with equal care. Designers could repair the view by pairing each bar with a millimetre marker on a shared scale, by printing the window inside the day card rather than in a tooltip, and by using a short impact phrase that changes when the amount crosses a recognisable threshold. Teachers can repair the reading even before designers act, by asking learners to redraw the two days as two sentences and one threshold line. The redrawn version is less sleek than the application screen, and that is precisely why it teaches. It slows the eye down at the exact point where the original graphic sped the eye past the distinction between likely and large [8][9].\n\nThere is also an equity point for learners whose first language marks probability, obligation or future time differently from English. A learner may transfer a familiar reading in which a percentage attached to weather describes coverage of a region, or may treat will rain as a promise and may rain as a polite refusal to answer. The audit gives such learners a respectful way to check the screen instead of blaming their English. They can point to the missing anchor and ask a precise question: eighty percent of what, where, between which hours, and how many millimetres if it rains. Those questions are themselves valuable English, because they practise reference, place, time and quantity in one move. They also model a general habit for reading public numbers, from health risks to prices, where a percentage without a reference class is an invitation to guess. The weekend rain graphic is therefore a small text with a large teaching yield, provided the lesson keeps chance and amount apart long enough for the learner to feel the difference [1][12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A weekend rain graphic fails its reader when a blue bar makes likelihood look like severity. The objective of this article was to audit how English forecast entries separate chance, amount, window, place and impact, and the method was a declared composite coding of one hundred invented entries by completeness class, outcome and anchors. The result was a clear gradient: difficult outcomes rose from two of twenty complete entries to twelve of fourteen slogan only entries, while amount, threshold and impact lines were missing far more often than the percentage itself. The worked contrast remains the lesson to carry away. An eighty percent chance of one millimetre and a twenty percent chance of thirty millimetres should not be ranked by bar length, because expected amount, rate and damage threshold can reverse the order that the eye prefers [1][4][11].\n\nThe conclusion for teachers is to make learners say the forecast in full sentences before they decide: how likely, how much if it rains, over what hours, at which place, and what would change the plan. The conclusion for writers is to keep those five elements in one visual group, label every bar by the quantity it encodes, and let uncertainty remain visible with guidance beside it [6][9][12]. A forecast screen has finished its job not when it looks wet, but when a reader can explain why a likely drizzle and an unlikely deluge deserve different preparations, and can point to the exact words and numbers that justify the difference.\n\nThat discipline also protects trust when the sky disagrees with the card. A dry Saturday after an eighty percent chance of one millimetre is not proof that the forecast lied, and a soaked Sunday after a twenty percent chance of thirty millimetres is not proof that percentages are useless. Both outcomes belong to the uncertainty that the complete entry stated. When chance, amount, window, place and impact are visible together, the reader can update the plan without feeling deceived, and the learner can explain the update in English rather than merely reacting to a colour. The blue bar may stay, but it must stop speaking alone."
+    }
+  ],
+  "slug": "english-weather-app-weekend-rain-probability-amount-decision-audit",
+  "tables": [
+    {
+      "caption": "Forecast entry class and difficult outcomes in one hundred invented composite English weekend rain graphic entries",
+      "rows": [
+        [
+          "Entry class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Chance amount window place impact",
+          "20",
+          "20.0%",
+          "2"
+        ],
+        [
+          "B Chance and amount, anchor missing",
+          "24",
+          "24.0%",
+          "5"
+        ],
+        [
+          "C Percentage bar, amount demoted",
+          "22",
+          "22.0%",
+          "11"
+        ],
+        [
+          "D Icon colour and label mainly",
+          "20",
+          "20.0%",
+          "14"
+        ],
+        [
+          "E Slogan only",
+          "14",
+          "14.0%",
+          "12"
+        ],
+        [
+          "All cases",
+          "100",
+          "100.0%",
+          "44"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and stated anchors in one hundred invented composite English weekend rain graphic entries",
+      "rows": [
+        [
+          "Anchor or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Answerable without another question",
+          "56",
+          "56.0%"
+        ],
+        [
+          "Clarification question needed",
+          "27",
+          "27.0%"
+        ],
+        [
+          "Confident wrong answer invited",
+          "17",
+          "17.0%"
+        ],
+        [
+          "Chance labelled as chance",
+          "62",
+          "62.0%"
+        ],
+        [
+          "Amount in millimetres",
+          "44",
+          "44.0%"
+        ],
+        [
+          "Time window",
+          "48",
+          "48.0%"
+        ],
+        [
+          "Place or point",
+          "51",
+          "51.0%"
+        ],
+        [
+          "Threshold or plain equivalent",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Impact or action line",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Update time",
+          "38",
+          "38.0%"
+        ],
+        [
+          "Icon matches words",
+          "57",
+          "57.0%"
+        ],
+        [
+          "Axis or scale label",
+          "46",
+          "46.0%"
+        ],
+        [
+          "Frequency wording",
+          "24",
+          "24.0%"
+        ],
+        [
+          "Dry alternative or safer window",
+          "31",
+          "31.0%"
+        ],
+        [
+          "Threshold decision advice",
+          "27",
+          "27.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Eighty Percent of Almost Nothing: English Weekend Rain Graphics and the Chance Amount Decision"
+}
