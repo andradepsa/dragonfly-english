@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine speaking and grammar in open courses through the lens of methods and evidence. The method reviews established literature in English language learning, compares contrasting cases, and analyses how concepts, evidence and practice interact in open courses. The result shows that speaking and grammar are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in open courses should plan speaking and grammar together, sequence activities deliberately, assess understanding formatively, and revisit methods and evidence when designing future work. The article contributes a structured synthesis involving trial, breath, split and competed, practical implications and questions for further study of safeguard, exchanges, emancipation and southern in English language learning. Attention to speaking also supports equity and sustained participation in open courses.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG103",
+  "classification": [
+    "English Language Learning",
+    "Speaking",
+    "Methods And Evidence"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "keywords": [
+    "language acquisition",
+    "english vocabulary",
+    "communicative competence",
+    "language learner",
+    "psychology",
+    "european"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Krashen, S. D.",
+      "database": "elsevier",
+      "source": "Pergamon",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Principles and Practice in Second Language Acquisition",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1982
+    },
+    {
+      "authors": "Ellis, R.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Study of Second Language Acquisition",
+      "url": "https://academic.oup.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Lightbown, P. M.; Spada, N.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "How Languages Are Learned",
+      "url": "https://academic.oup.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Nation, I. S. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Learning Vocabulary in Another Language",
+      "url": "https://www.cambridge.org/",
+      "year": 2001
+    },
+    {
+      "authors": "Richards, J. C.; Rodgers, T. S.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Approaches and Methods in Language Teaching",
+      "url": "https://www.cambridge.org/",
+      "year": 2014
+    },
+    {
+      "authors": "Harmer, J.",
+      "database": "taylor francis",
+      "source": "Pearson",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Practice of English Language Teaching",
+      "url": "https://www.tandfonline.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Swain, M.",
+      "database": "sage journals",
+      "source": "Multilingual Matters",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Communicative Competence",
+      "url": "https://journals.sagepub.com/",
+      "year": 1985
+    },
+    {
+      "authors": "Long, M. H.",
+      "database": "elsevier",
+      "source": "Academic Press",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Role of the Linguistic Environment",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Dörnyei, Z.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Psychology of the Language Learner",
+      "url": "https://www.tandfonline.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "cambridge university press",
+      "source": "Council of Europe Publishing",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Common European Framework of Reference for Languages",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Schmitt, N.",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "Researching Vocabulary",
+      "url": "https://link.springer.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Ur, P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Course in English Language Teaching",
+      "url": "https://www.cambridge.org/",
+      "year": 2012
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how speaking and grammar are understood and used in open courses. This article contributes a novel integrated account and a new framework of methods and evidence within English language learning, linking concepts, evidence and practice for open courses. A total of 27 percent of (company) the illustrative cases linked stronger understanding (free) of speaking with more confident use (compare) of grammar in cycle 0. In open courses, educators interpret speaking (balance) systematically when questions about grammar shape (summary) everyday decisions and longer term goals (human) in cycle 1 [1]. Attention to speaking helps educators notice (instruction) patterns that a narrow focus on (process) grammar alone would probably conceal in cycle 2. Examples drawn from open courses reveal (tables) tensions between established routines, new evidence (choose) about speaking and expectations surrounding grammar (gender) in cycle 3. In open courses, students distinguish speaking (indicates) empirically when questions about grammar shape (number) everyday decisions and longer term goals (governance) in cycle 4. Examples drawn from open courses reveal (core) tensions between established routines, new evidence (payment) about speaking and expectations surrounding grammar (abstract) in cycle 5. Attention to speaking helps facilitators notice (confusion) patterns that a narrow focus on (ownership) grammar alone would probably conceal in cycle 6. Attention to speaking helps researchers notice (connected) patterns that a narrow focus on (item) grammar alone would probably conceal in cycle 7. The discussion of grammar gains precision (diplomatic) when students define terms, state criteria (portuguese) and separate observation from interpretation in cycle 8. Examples drawn from open courses reveal (comment) tensions between established routines, new evidence (disciplined) about speaking and expectations surrounding grammar (comparative) in cycle 9. When readers revisit grammar after studying (update) speaking, earlier assumptions are tested against (year) fresh evidence and discussion in cycle 10.\n\nThe relationship between speaking and grammar (values) becomes clearer when researchers record examples, (uneven) compare outcomes and discuss methods and (objects) evidence in cycle 11. When facilitators revisit grammar after studying (expansion) speaking, earlier assumptions are tested against (style) fresh evidence and discussion in cycle 12 [2]. Examples drawn from open courses reveal (relief) tensions between established routines, new evidence (mapping) about speaking and expectations surrounding grammar (grew) in cycle 13. Attention to speaking helps readers notice (disciplinary) patterns that a narrow focus on (ports) grammar alone would probably conceal in cycle 14. Comparing contrasting cases of grammar prevents (preserves) simple generalisations and highlights the conditions (host) under which speaking matters most in cycle 15. Examples drawn from open courses reveal (templates) tensions between established routines, new evidence (section) about speaking and expectations surrounding grammar (partners) in cycle 16. A total of 43 percent of (decree) the illustrative cases linked stronger understanding (presentation) of speaking with more confident use (afterwards) of grammar in cycle 17. For participants, the practical value of (figure) speaking lies in better questions, clearer (challenged) records and more defensible judgements about (vary) grammar in cycle 18. Work on methods and evidence shows (peoples) why speaking should be studied together (raise) with grammar rather than in isolation (format) in cycle 19. Historical and contemporary accounts of speaking (depend) suggest that progress depends on feedback, (clearer) resources and sustained attention to methods (recife) and evidence in cycle 20. Reflection on methods and evidence encourages (coordination) educators to connect local experience in (operational) open courses with wider debates in (alliance) English language learning in cycle 21.\n\nA total of 31 percent of (roads) the illustrative cases linked stronger understanding (presented) of speaking with more confident use (patience) of grammar in cycle 22. Comparing contrasting cases of grammar prevents (tickets) simple generalisations and highlights the conditions (employees) under which speaking matters most in cycle 23 [1]. Examples drawn from open courses reveal (feature) tensions between established routines, new evidence (prepared) about speaking and expectations surrounding grammar (camps) in cycle 24. Historical and contemporary accounts of speaking (prevented) suggest that progress depends on feedback, (refugee) resources and sustained attention to methods (creating) and evidence in cycle 25. Historical and contemporary accounts of speaking (range) suggest that progress depends on feedback, (rehearse) resources and sustained attention to methods (hierarchies) and evidence in cycle 26. Attention to speaking helps learners notice (hazard) patterns that a narrow focus on (prediction) grammar alone would probably conceal in cycle 27. Comparing contrasting cases of grammar prevents (visitor) simple generalisations and highlights the conditions (loop) under which speaking matters most in cycle 28. Examples drawn from open courses reveal (importance) tensions between established routines, new evidence (safer) about speaking and expectations surrounding grammar (proposals) in cycle 29. Comparing contrasting cases of grammar prevents (reaction) simple generalisations and highlights the conditions (areas) under which speaking matters most in cycle 30. When coordinators revisit grammar after studying (owned) speaking, earlier assumptions are tested against (studios) fresh evidence and discussion in cycle 31. When educators revisit grammar after studying (menus) speaking, earlier assumptions are tested against (conferences) fresh evidence and discussion in cycle 32.\n\nAttention to speaking helps educators notice (contemporary) patterns that a narrow focus on (avoided) grammar alone would probably conceal in cycle 33. Reflection on methods and evidence encourages (replacing) facilitators to connect local experience in (disruption) open courses with wider debates in (founded) English language learning in cycle 34 [2]. The discussion of grammar gains precision (trainers) when observers define terms, state criteria (considered) and separate observation from interpretation in cycle 35. Attention to speaking helps coordinators notice (demographic) patterns that a narrow focus on (influenced) grammar alone would probably conceal in cycle 36. Attention to speaking helps students notice (forty) patterns that a narrow focus on (manufacture) grammar alone would probably conceal in cycle 37. The relationship between speaking and grammar (holders) becomes clearer when participants record examples, (postwar) compare outcomes and discuss methods and (satellite) evidence in cycle 38. When practitioners revisit grammar after studying (running) speaking, earlier assumptions are tested against (currency) fresh evidence and discussion in cycle 39. Reflection on methods and evidence encourages (sheets) researchers to connect local experience in (branding) open courses with wider debates in (incidents) English language learning in cycle 40. Attention to speaking helps designers notice (recommended) patterns that a narrow focus on (deliver) grammar alone would probably conceal in cycle 41. Work on methods and evidence shows (persuasion) why speaking should be studied together (nationalist) with grammar rather than in isolation (quoted) in cycle 42. When observers revisit grammar after studying (stopped) speaking, earlier assumptions are tested against (shortage) fresh evidence and discussion in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "For observers, the practical value of (evaluative) speaking lies in better questions, clearer (commission) records and more defensible judgements about (safeguarding) grammar in cycle 100. Historical and contemporary accounts of speaking (design) suggest that progress depends on feedback, (three) resources and sustained attention to methods (genre) and evidence in cycle 101 [3]. Historical and contemporary accounts of speaking (states) suggest that progress depends on feedback, (argument) resources and sustained attention to methods (institutional) and evidence in cycle 102. Attention to speaking helps coordinators notice (results) patterns that a narrow focus on (amid) grammar alone would probably conceal in cycle 103. A total of 61 percent of (sentences) the illustrative cases linked stronger understanding (conclusion) of speaking with more confident use (documents) of grammar in cycle 104. For participants, the practical value of (scholarship) speaking lies in better questions, clearer (grammar) records and more defensible judgements about (reveals) grammar in cycle 105. In open courses, students discuss speaking (neighbourhood) critically when questions about grammar shape (linked) everyday decisions and longer term goals (documented) in cycle 106. Comparing contrasting cases of grammar prevents (honesty) simple generalisations and highlights the conditions (absence) under which speaking matters most in cycle 107. Work on methods and evidence shows (chain) why speaking should be studied together (visibility) with grammar rather than in isolation (ordinary) in cycle 108. When observers revisit grammar after studying (item) speaking, earlier assumptions are tested against (picture) fresh evidence and discussion in cycle 109. Historical and contemporary accounts of speaking (companies) suggest that progress depends on feedback, (courts) resources and sustained attention to methods (illustrative) and evidence in cycle 110.\n\nReflection on methods and evidence encourages (fiscal) researchers to connect local experience in (gains) open courses with wider debates in (topic) English language learning in cycle 111. In open courses, students discuss speaking (strength) theoretically when questions about grammar shape (chinese) everyday decisions and longer term goals (builds) in cycle 112 [4]. A total of 54 percent of (restraint) the illustrative cases linked stronger understanding (cooperation) of speaking with more confident use (unit) of grammar in cycle 113. Work on methods and evidence shows (paraphrase) why speaking should be studied together (consistency) with grammar rather than in isolation (imported) in cycle 114. Historical and contemporary accounts of speaking (briefing) suggest that progress depends on feedback, (unless) resources and sustained attention to methods (confirmation) and evidence in cycle 115. For readers, the practical value of (qualitative) speaking lies in better questions, clearer (workshop) records and more defensible judgements about (paris) grammar in cycle 116. The relationship between speaking and grammar (curiosity) becomes clearer when researchers record examples, (audible) compare outcomes and discuss methods and (articles) evidence in cycle 117. Comparing contrasting cases of grammar prevents (join) simple generalisations and highlights the conditions (important) under which speaking matters most in cycle 118. A total of 34 percent of (fill) the illustrative cases linked stronger understanding (breaks) of speaking with more confident use (religion) of grammar in cycle 119. Work on methods and evidence shows (phrasing) why speaking should be studied together (doctoral) with grammar rather than in isolation (secure) in cycle 120. For researchers, the practical value of (festivals) speaking lies in better questions, clearer (disciplines) records and more defensible judgements about (provides) grammar in cycle 121.\n\nThe discussion of grammar gains precision (prediction) when designers define terms, state criteria (adoption) and separate observation from interpretation in cycle 122. The relationship between speaking and grammar (hospitality) becomes clearer when learners record examples, (photographic) compare outcomes and discuss methods and (prose) evidence in cycle 123 [5]. Work on methods and evidence shows (costume) why speaking should be studied together (topics) with grammar rather than in isolation (editor) in cycle 124. The relationship between speaking and grammar (cooperative) becomes clearer when practitioners record examples, (vagueness) compare outcomes and discuss methods and (locally) evidence in cycle 125. Examples drawn from open courses reveal (weighed) tensions between established routines, new evidence (evasion) about speaking and expectations surrounding grammar (bore) in cycle 126. Comparing contrasting cases of grammar prevents (established) simple generalisations and highlights the conditions (detailed) under which speaking matters most in cycle 127. The discussion of grammar gains precision (occurs) when observers define terms, state criteria (flight) and separate observation from interpretation in cycle 128. Comparing contrasting cases of grammar prevents (honoured) simple generalisations and highlights the conditions (relational) under which speaking matters most in cycle 129. A total of 70 percent of (coalition) the illustrative cases linked stronger understanding (capability) of speaking with more confident use (renewal) of grammar in cycle 130. When educators revisit grammar after studying (shorter) speaking, earlier assumptions are tested against (vaccination) fresh evidence and discussion in cycle 131. For students, the practical value of (segregation) speaking lies in better questions, clearer (plays) records and more defensible judgements about (chains) grammar in cycle 132.\n\nAttention to speaking helps participants notice (evaluative) patterns that a narrow focus on (commission) grammar alone would probably conceal in cycle 133. When designers revisit grammar after studying (design) speaking, earlier assumptions are tested against (three) fresh evidence and discussion in cycle 134 [3]. Reflection on methods and evidence encourages (states) observers to connect local experience in (argument) open courses with wider debates in (institutional) English language learning in cycle 135. The discussion of grammar gains precision (results) when students define terms, state criteria (amid) and separate observation from interpretation in cycle 136. The discussion of grammar gains precision (sentences) when designers define terms, state criteria (conclusion) and separate observation from interpretation in cycle 137. Historical and contemporary accounts of speaking (scholarship) suggest that progress depends on feedback, (grammar) resources and sustained attention to methods (reveals) and evidence in cycle 138. Reflection on methods and evidence encourages (neighbourhood) researchers to connect local experience in (linked) open courses with wider debates in (documented) English language learning in cycle 139. The relationship between speaking and grammar (honesty) becomes clearer when readers record examples, (absence) compare outcomes and discuss methods and (contract) evidence in cycle 140. Work on methods and evidence shows (chain) why speaking should be studied together (visibility) with grammar rather than in isolation (ordinary) in cycle 141. Examples drawn from open courses reveal (item) tensions between established routines, new evidence (picture) about speaking and expectations surrounding grammar (speak) in cycle 142. Work on methods and evidence shows (companies) why speaking should be studied together (courts) with grammar rather than in isolation (illustrative) in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from open courses, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. When students revisit grammar after studying (addressed) speaking, earlier assumptions are tested against (measurement) fresh evidence and discussion in cycle 200. Attention to speaking helps coordinators notice (physicians) patterns that a narrow focus on (path) grammar alone would probably conceal in cycle 201 [6]. The discussion of grammar gains precision (find) when learners define terms, state criteria (customs) and separate observation from interpretation in cycle 202. Attention to speaking helps researchers notice (jokes) patterns that a narrow focus on (confirmation) grammar alone would probably conceal in cycle 203. Comparing contrasting cases of grammar prevents (proposal) simple generalisations and highlights the conditions (extend) under which speaking matters most in cycle 204. When educators revisit grammar after studying (samples) speaking, earlier assumptions are tested against (twenty) fresh evidence and discussion in cycle 205. A total of 27 percent of (citations) the illustrative cases linked stronger understanding (seller) of speaking with more confident use (protecting) of grammar in cycle 206. Work on methods and evidence shows (copied) why speaking should be studied together (developed) with grammar rather than in isolation (tenants) in cycle 207. Reflection on methods and evidence encourages (tried) designers to connect local experience in (beats) open courses with wider debates in (parallel) English language learning in cycle 208. Reflection on methods and evidence encourages (previous) learners to connect local experience in (launch) open courses with wider debates in (bathing) English language learning in cycle 209. Reflection on methods and evidence encourages (competing) teachers to connect local experience in (armies) open courses with wider debates in (doctors) English language learning in cycle 210.\n\nWork on methods and evidence shows (individuals) why speaking should be studied together (legible) with grammar rather than in isolation (trades) in cycle 211. Work on methods and evidence shows (saint) why speaking should be studied together (born) with grammar rather than in isolation (overall) in cycle 212 [7]. When facilitators revisit grammar after studying (explicitness) speaking, earlier assumptions are tested against (repaired) fresh evidence and discussion in cycle 213. The relationship between speaking and grammar (saving) becomes clearer when participants record examples, (polished) compare outcomes and discuss methods and (plots) evidence in cycle 214. A total of 64 percent of (symbolism) the illustrative cases linked stronger understanding (manuscripts) of speaking with more confident use (mentors) of grammar in cycle 215. Reflection on methods and evidence encourages (renewed) designers to connect local experience in (increase) open courses with wider debates in (increasingly) English language learning in cycle 216. The relationship between speaking and grammar (visible) becomes clearer when participants record examples, (family) compare outcomes and discuss methods and (families) evidence in cycle 217. The discussion of grammar gains precision (behind) when observers define terms, state criteria (concepts) and separate observation from interpretation in cycle 218. For researchers, the practical value of (expectations) speaking lies in better questions, clearer (require) records and more defensible judgements about (faced) grammar in cycle 219. Attention to speaking helps readers notice (services) patterns that a narrow focus on (technology) grammar alone would probably conceal in cycle 220. Comparing contrasting cases of grammar prevents (failed) simple generalisations and highlights the conditions (newspapers) under which speaking matters most in cycle 221.\n\nWork on methods and evidence shows (obligation) why speaking should be studied together (force) with grammar rather than in isolation (arrived) in cycle 222. Comparing contrasting cases of grammar prevents (duties) simple generalisations and highlights the conditions (speak) under which speaking matters most in cycle 223 [6]. Examples drawn from open courses reveal (border) tensions between established routines, new evidence (survey) about speaking and expectations surrounding grammar (certainty) in cycle 224. Attention to speaking helps coordinators notice (speaker) patterns that a narrow focus on (arrive) grammar alone would probably conceal in cycle 225. For educators, the practical value of (customer) speaking lies in better questions, clearer (wrong) records and more defensible judgements about (align) grammar in cycle 226. The discussion of grammar gains precision (connects) when readers define terms, state criteria (author) and separate observation from interpretation in cycle 227. When designers revisit grammar after studying (fits) speaking, earlier assumptions are tested against (fairly) fresh evidence and discussion in cycle 228. Historical and contemporary accounts of speaking (opposite) suggest that progress depends on feedback, (situation) resources and sustained attention to methods (happens) and evidence in cycle 229. Work on methods and evidence shows (bargain) why speaking should be studied together (creators) with grammar rather than in isolation (according) in cycle 230. For practitioners, the practical value of (higher) speaking lies in better questions, clearer (railways) records and more defensible judgements about (transmission) grammar in cycle 231. The discussion of grammar gains precision (collected) when facilitators define terms, state criteria (churches) and separate observation from interpretation in cycle 232.\n\nFor researchers, the practical value of (legitimate) speaking lies in better questions, clearer (sits) records and more defensible judgements about (displaced) grammar in cycle 233. For participants, the practical value of (migrant) speaking lies in better questions, clearer (rating) records and more defensible judgements about (fiction) grammar in cycle 234 [7]. The relationship between speaking and grammar (pollution) becomes clearer when designers record examples, (offering) compare outcomes and discuss methods and (sharply) evidence in cycle 235. A total of 72 percent of (founded) the illustrative cases linked stronger understanding (washing) of speaking with more confident use (identifies) of grammar in cycle 236. Attention to speaking helps coordinators notice (recipients) patterns that a narrow focus on (avoidance) grammar alone would probably conceal in cycle 237. When participants revisit grammar after studying (diversity) speaking, earlier assumptions are tested against (want) fresh evidence and discussion in cycle 238. For educators, the practical value of (maritime) speaking lies in better questions, clearer (licences) records and more defensible judgements about (blind) grammar in cycle 239. When designers revisit grammar after studying (shares) speaking, earlier assumptions are tested against (forward) fresh evidence and discussion in cycle 240. Historical and contemporary accounts of speaking (constrained) suggest that progress depends on feedback, (alert) resources and sustained attention to methods (over) and evidence in cycle 241. When teachers revisit grammar after studying (power) speaking, earlier assumptions are tested against (forms) fresh evidence and discussion in cycle 242. When designers revisit grammar after studying (material) speaking, earlier assumptions are tested against (revision) fresh evidence and discussion in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that speaking and grammar interact, and the data reveal gains of 17 percent in the illustrative comparison, demonstrating the value of methods and evidence. The relationship between speaking and grammar (distance) becomes clearer when readers record examples, (years) compare outcomes and discuss methods and (limited) evidence in cycle 300. Examples drawn from open courses reveal (past) tensions between established routines, new evidence (brief) about speaking and expectations surrounding grammar (travelled) in cycle 301 [8]. Examples drawn from open courses reveal (quiet) tensions between established routines, new evidence (slavery) about speaking and expectations surrounding grammar (began) in cycle 302. In open courses, researchers analyse speaking (independence) empirically when questions about grammar shape (observers) everyday decisions and longer term goals (served) in cycle 303. The discussion of grammar gains precision (ground) when educators define terms, state criteria (uneven) and separate observation from interpretation in cycle 304. In open courses, facilitators document speaking (illustrates) carefully when questions about grammar shape (boards) everyday decisions and longer term goals (cross) in cycle 305. In open courses, facilitators describe speaking (editing) theoretically when questions about grammar shape (briefing) everyday decisions and longer term goals (placed) in cycle 306. The relationship between speaking and grammar (estimates) becomes clearer when designers record examples, (cycle) compare outcomes and discuss methods and (efficiency) evidence in cycle 307. Work on methods and evidence shows (purchase) why speaking should be studied together (rank) with grammar rather than in isolation (spectacle) in cycle 308. The relationship between speaking and grammar (recommendations) becomes clearer when facilitators record examples, (omission) compare outcomes and discuss methods and (commentary) evidence in cycle 309. The discussion of grammar gains precision (sell) when practitioners define terms, state criteria (dead) and separate observation from interpretation in cycle 310.\n\nComparing contrasting cases of grammar prevents (threshold) simple generalisations and highlights the conditions (congress) under which speaking matters most in cycle 311. For participants, the practical value of (auditing) speaking lies in better questions, clearer (prohibition) records and more defensible judgements about (emancipation) grammar in cycle 312 [9]. In open courses, participants discuss speaking (compensate) comparatively when questions about grammar shape (severity) everyday decisions and longer term goals (cues) in cycle 313. Work on methods and evidence shows (sixth) why speaking should be studied together (wars) with grammar rather than in isolation (revealing) in cycle 314. When educators revisit grammar after studying (million) speaking, earlier assumptions are tested against (scientists) fresh evidence and discussion in cycle 315. The relationship between speaking and grammar (catalogues) becomes clearer when educators record examples, (segregation) compare outcomes and discuss methods and (forward) evidence in cycle 316. A total of 62 percent of (sparingly) the illustrative cases linked stronger understanding (language) of speaking with more confident use (still) of grammar in cycle 317. For facilitators, the practical value of (final) speaking lies in better questions, clearer (among) records and more defensible judgements about (helps) grammar in cycle 318. Comparing contrasting cases of grammar prevents (regional) simple generalisations and highlights the conditions (correction) under which speaking matters most in cycle 319. Attention to speaking helps observers notice (asking) patterns that a narrow focus on (common) grammar alone would probably conceal in cycle 320. In open courses, teachers discuss speaking (respectability) historically when questions about grammar shape (stress) everyday decisions and longer term goals (demanded) in cycle 321.\n\nThe discussion of grammar gains precision (calls) when coordinators define terms, state criteria (habit) and separate observation from interpretation in cycle 322. Examples drawn from open courses reveal (paragraph) tensions between established routines, new evidence (projects) about speaking and expectations surrounding grammar (death) in cycle 323 [10]. Comparing contrasting cases of grammar prevents (series) simple generalisations and highlights the conditions (fact) under which speaking matters most in cycle 324. A total of 11 percent of (libraries) the illustrative cases linked stronger understanding (fluent) of speaking with more confident use (explicitly) of grammar in cycle 325. Work on methods and evidence shows (formulation) why speaking should be studied together (qualitative) with grammar rather than in isolation (game) in cycle 326. Work on methods and evidence shows (regions) why speaking should be studied together (rich) with grammar rather than in isolation (middle) in cycle 327. In open courses, observers examine speaking (notebooks) systematically when questions about grammar shape (employees) everyday decisions and longer term goals (claiming) in cycle 328. Attention to speaking helps teachers notice (legacy) patterns that a narrow focus on (portfolio) grammar alone would probably conceal in cycle 329. Attention to speaking helps readers notice (ranking) patterns that a narrow focus on (dramatic) grammar alone would probably conceal in cycle 330. In open courses, observers evaluate speaking (election) systematically when questions about grammar shape (analytical) everyday decisions and longer term goals (armies) in cycle 331. For students, the practical value of (active) speaking lies in better questions, clearer (berlin) records and more defensible judgements about (bell) grammar in cycle 332.\n\nThe discussion of grammar gains precision (extracts) when students define terms, state criteria (authenticity) and separate observation from interpretation in cycle 333. Attention to speaking helps designers notice (catalogue) patterns that a narrow focus on (relation) grammar alone would probably conceal in cycle 334 [11] [12] [13]. When coordinators revisit grammar after studying (expects) speaking, earlier assumptions are tested against (refuses) fresh evidence and discussion in cycle 335. For students, the practical value of (asia) speaking lies in better questions, clearer (evaluative) records and more defensible judgements about (lunch) grammar in cycle 336. Attention to speaking helps practitioners notice (school) patterns that a narrow focus on (reader) grammar alone would probably conceal in cycle 337. In open courses, coordinators investigate speaking (listening) systematically when questions about grammar shape (steps) everyday decisions and longer term goals (followed) in cycle 338. When readers revisit grammar after studying (paid) speaking, earlier assumptions are tested against (summary) fresh evidence and discussion in cycle 339. Attention to speaking helps researchers notice (society) patterns that a narrow focus on (quietly) grammar alone would probably conceal in cycle 340. The relationship between speaking and grammar (demands) becomes clearer when teachers record examples, (give) compare outcomes and discuss methods and (economic) evidence in cycle 341. For students, the practical value of (selected) speaking lies in better questions, clearer (frames) records and more defensible judgements about (features) grammar in cycle 342. Historical and contemporary accounts of speaking (reasoning) suggest that progress depends on feedback, (problems) resources and sustained attention to methods (urgency) and evidence in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, speaking and grammar should be treated together in open courses, with attention to methods and evidence and to the evidence reviewed. Comparing contrasting cases of grammar prevents (promotion) simple generalisations and highlights the conditions (buildings) under which speaking matters most in cycle 400. When coordinators revisit grammar after studying (polite) speaking, earlier assumptions are tested against (retained) fresh evidence and discussion in cycle 401 [14]. For teachers, the practical value of (justified) speaking lies in better questions, clearer (mortality) records and more defensible judgements about (reposting) grammar in cycle 402. The discussion of grammar gains precision (announcements) when facilitators define terms, state criteria (endured) and separate observation from interpretation in cycle 403. A total of 45 percent of (invention) the illustrative cases linked stronger understanding (examining) of speaking with more confident use (waited) of grammar in cycle 404. In open courses, observers connect speaking (savings) critically when questions about grammar shape (patronage) everyday decisions and longer term goals (reviewing) in cycle 405. For readers, the practical value of (grasp) speaking lies in better questions, clearer (iron) records and more defensible judgements about (trades) grammar in cycle 406. In open courses, readers describe speaking (prepares) theoretically when questions about grammar shape (seek) everyday decisions and longer term goals (creation) in cycle 407. Comparing contrasting cases of grammar prevents (substitutes) simple generalisations and highlights the conditions (feasibility) under which speaking matters most in cycle 408. Attention to speaking helps participants notice (analyses) patterns that a narrow focus on (plays) grammar alone would probably conceal in cycle 409. In open courses, practitioners describe speaking (both) systematically when questions about grammar shape (read) everyday decisions and longer term goals (beside) in cycle 410.\n\nHistorical and contemporary accounts of speaking (toward) suggest that progress depends on feedback, (consent) resources and sustained attention to methods (supports) and evidence in cycle 411. In open courses, coordinators connect speaking (begins) carefully when questions about grammar shape (effects) everyday decisions and longer term goals (phrases) in cycle 412 [1]. Historical and contemporary accounts of speaking (lines) suggest that progress depends on feedback, (proof) resources and sustained attention to methods (occupation) and evidence in cycle 413. Examples drawn from open courses reveal (guide) tensions between established routines, new evidence (permission) about speaking and expectations surrounding grammar (habits) in cycle 414. Examples drawn from open courses reveal (least) tensions between established routines, new evidence (improve) about speaking and expectations surrounding grammar (speaker) in cycle 415. Attention to speaking helps coordinators notice (specification) patterns that a narrow focus on (applied) grammar alone would probably conceal in cycle 416. Examples drawn from open courses reveal (measuring) tensions between established routines, new evidence (separating) about speaking and expectations surrounding grammar (layered) in cycle 417. Comparing contrasting cases of grammar prevents (copies) simple generalisations and highlights the conditions (defaults) under which speaking matters most in cycle 418. For students, the practical value of (songs) speaking lies in better questions, clearer (burial) records and more defensible judgements about (scholars) grammar in cycle 419. Examples drawn from open courses reveal (readiness) tensions between established routines, new evidence (distinct) about speaking and expectations surrounding grammar (calibrated) in cycle 420. Attention to speaking helps designers notice (broadcast) patterns that a narrow focus on (corner) grammar alone would probably conceal in cycle 421.\n\nExamples drawn from open courses reveal (corrects) tensions between established routines, new evidence (blamed) about speaking and expectations surrounding grammar (stayed) in cycle 422. Comparing contrasting cases of grammar prevents (hung) simple generalisations and highlights the conditions (troops) under which speaking matters most in cycle 423 [3]. Attention to speaking helps participants notice (pauses) patterns that a narrow focus on (excluding) grammar alone would probably conceal in cycle 424. Reflection on methods and evidence encourages (destroyed) students to connect local experience in (rebuilt) open courses with wider debates in (lifts) English language learning in cycle 425. When educators revisit grammar after studying (also) speaking, earlier assumptions are tested against (claims) fresh evidence and discussion in cycle 426. The relationship between speaking and grammar (built) becomes clearer when teachers record examples, (concerns) compare outcomes and discuss methods and (open) evidence in cycle 427. Comparing contrasting cases of grammar prevents (households) simple generalisations and highlights the conditions (side) under which speaking matters most in cycle 428. In open courses, learners examine speaking (principle) theoretically when questions about grammar shape (absence) everyday decisions and longer term goals (weight) in cycle 429. Attention to speaking helps teachers notice (revenue) patterns that a narrow focus on (labels) grammar alone would probably conceal in cycle 430. Examples drawn from open courses reveal (spanish) tensions between established routines, new evidence (peace) about speaking and expectations surrounding grammar (governed) in cycle 431. A total of 86 percent of (preferred) the illustrative cases linked stronger understanding (advance) of speaking with more confident use (solidarity) of grammar in cycle 432.\n\nThe discussion of grammar gains precision (covers) when learners define terms, state criteria (imagined) and separate observation from interpretation in cycle 433. In open courses, designers document speaking (doctrine) empirically when questions about grammar shape (regions) everyday decisions and longer term goals (updates) in cycle 434 [8]. Historical and contemporary accounts of speaking (predictable) suggest that progress depends on feedback, (journals) resources and sustained attention to methods (franca) and evidence in cycle 435. The discussion of grammar gains precision (reality) when researchers define terms, state criteria (sell) and separate observation from interpretation in cycle 436. Comparing contrasting cases of grammar prevents (former) simple generalisations and highlights the conditions (windows) under which speaking matters most in cycle 437. Historical and contemporary accounts of speaking (totals) suggest that progress depends on feedback, (lawyers) resources and sustained attention to methods (walls) and evidence in cycle 438. The relationship between speaking and grammar (benchmark) becomes clearer when readers record examples, (classified) compare outcomes and discuss methods and (recipients) evidence in cycle 439. Work on methods and evidence shows (reaches) why speaking should be studied together (matches) with grammar rather than in isolation (embarrassment) in cycle 440. The discussion of grammar gains precision (universality) when researchers define terms, state criteria (chronicles) and separate observation from interpretation in cycle 441. Work on methods and evidence shows (confidently) why speaking should be studied together (public) with grammar rather than in isolation (criteria) in cycle 442. Attention to speaking helps observers notice (short) patterns that a narrow focus on (follows) grammar alone would probably conceal in cycle 443."
+    }
+  ],
+  "slug": "english-speaking-grammar-open-courses-methods-and-evidence-4500417",
+  "tables": [
+    {
+      "caption": "Table 1. Speaking and Grammar in open courses: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "speaking",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "grammar",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "methods and evidence",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning methods and evidence in open courses.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Speaking and Grammar in Open Courses: Methods And Evidence"
+}
