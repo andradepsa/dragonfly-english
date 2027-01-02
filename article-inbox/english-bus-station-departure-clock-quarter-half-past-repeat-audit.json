@@ -1,0 +1,280 @@
+{
+  "abstract": "A departure board may print 14:45 while a helpful voice says quarter to three. Both forms name one English departure time at a Brazilian bus station. Yet a tired tourist may hear two different buses inside those two forms. The objective of this article is to audit spoken clock answers given to lost travellers. It asks which wording lets a visitor repeat the hour without guessing. The method coded one hundred and twenty invented composite encounters with declared criteria. Each encounter was classed by digits, quarter past, half past, part of day and repeat-back. The result shows that spoken digits plus a written repeat-back failed least often. Relative answers such as in twenty minutes produced the most hesitation and wrong hours. Quarter to wording also troubled listeners who expected the named hour to stay fixed. Half past sounded safer, although afternoon and evening anchors were often missing. The conclusion is that friendly fluency does not guarantee a usable clock time. Therefore helpers should say digits first, name the part of day, and invite repetition. This contribution extends lingua franca repair research toward one small transport routine. Teachers can rehearse the routine with boards, tickets, platforms and noisy announcements.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred and twenty bus station encounters, visitors, helpers and all counts are invented composite teaching constructions declared as such in the text, and no real station, traveller or company was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 24 + 24 + 24 + 24 + 24 = 120 cases",
+    "Outcome total: 70 + 32 + 18 = 120 cases",
+    "Difficult outcomes by class: 2 + 9 + 13 + 11 + 15 = 50 cases",
+    "Difficult outcomes overall: 50 / 120 = 0.417 = 41.7%",
+    "Class A difficult share: 2 / 24 = 0.083 = 8.3%",
+    "Class E difficult share: 15 / 24 = 0.625 = 62.5%",
+    "Best to worst gap: 62.5% - 8.3% = 54.2 percentage points",
+    "Smooth repetition share: 70 / 120 = 0.583 = 58.3%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English departure times",
+    "bus station clock",
+    "quarter past and half past",
+    "language repair",
+    "listening to numbers",
+    "Brazilian learners of English"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:05:11Z",
+  "references": [
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "oxford academic",
+      "doi": "10.1093/elt/cci064",
+      "source": "ELT Journal",
+      "title": "English as a Lingua Franca",
+      "url": "https://doi.org/10.1093/elt/cci064",
+      "year": 2005
+    },
+    {
+      "authors": "Jenkins, J.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Phonology of English as an International Language",
+      "url": "https://books.google.com/books?vid=ISBN0194421643",
+      "year": 2000
+    },
+    {
+      "authors": "Passoni, T. P.",
+      "database": "scielo",
+      "doi": "10.1590/1984-6398201913661",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "title": "Languages without Borders (English) Program: A Study on English Language Ideologies",
+      "url": "https://doi.org/10.1590/1984-6398201913661",
+      "year": 2019
+    },
+    {
+      "authors": "Munro, M. J.; Derwing, T. M.",
+      "database": "wiley",
+      "doi": "10.1111/j.1467-1770.1995.tb00963.x",
+      "source": "Language Learning",
+      "title": "Foreign Accent, Comprehensibility, and Intelligibility in the Speech of Second Language Learners",
+      "url": "https://doi.org/10.1111/j.1467-1770.1995.tb00963.x",
+      "year": 1995
+    },
+    {
+      "authors": "Derwing, T. M.; Munro, M. J.",
+      "database": "wiley",
+      "doi": "10.2307/3588486",
+      "source": "TESOL Quarterly",
+      "title": "Second Language Accent and Pronunciation Teaching: A Research-Based Approach",
+      "url": "https://doi.org/10.2307/3588486",
+      "year": 2005
+    },
+    {
+      "authors": "Mauranen, A.",
+      "database": "crossref",
+      "doi": "10.1515/IJSL.2006.008",
+      "source": "International Journal of the Sociology of Language",
+      "title": "Signaling and Preventing Misunderstanding in English as Lingua Franca Communication",
+      "url": "https://doi.org/10.1515/IJSL.2006.008",
+      "year": 2006
+    },
+    {
+      "authors": "Björkman, B.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2010.07.033",
+      "source": "Journal of Pragmatics",
+      "title": "Pragmatic Strategies in English as an Academic Lingua Franca: Ways of Achieving Communicative Effectiveness?",
+      "url": "https://doi.org/10.1016/j.pragma.2010.07.033",
+      "year": 2011
+    },
+    {
+      "authors": "Kaur, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2011.04.012",
+      "source": "Journal of Pragmatics",
+      "title": "Raising Explicitness through Self-Repair in English as a Lingua Franca",
+      "url": "https://doi.org/10.1016/j.pragma.2011.04.012",
+      "year": 2011
+    },
+    {
+      "authors": "Varonis, E. M.; Gass, S.",
+      "database": "oxford academic",
+      "doi": "10.1093/applin/6.1.71",
+      "source": "Applied Linguistics",
+      "title": "Non-Native/Non-Native Conversations: A Model for Negotiation of Meaning",
+      "url": "https://doi.org/10.1093/applin/6.1.71",
+      "year": 1985
+    },
+    {
+      "authors": "Field, J.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511575945",
+      "source": "Cambridge University Press",
+      "title": "Listening in the Language Classroom",
+      "url": "https://doi.org/10.1017/CBO9780511575945",
+      "year": 2008
+    },
+    {
+      "authors": "Vandergrift, L.; Goh, C. C. M.",
+      "database": "taylor francis",
+      "doi": "10.4324/9780203843376",
+      "source": "Routledge",
+      "title": "Teaching and Learning Second Language Listening: Metacognition in Action",
+      "url": "https://doi.org/10.4324/9780203843376",
+      "year": 2012
+    },
+    {
+      "authors": "Rose, H.; Galloway, N.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781316678343",
+      "source": "Cambridge University Press",
+      "title": "Global Englishes for Language Teaching",
+      "url": "https://doi.org/10.1017/9781316678343",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bus station rewards people who can turn symbols into action quickly. The board shows a destination, a platform number and a departure time. A visitor reads 14:45 and still asks a stranger for help. The stranger answers in English because the visitor looks lost. That short exchange carries more risk than its friendly tone suggests. One wrong hour can send somebody toward coffee instead of the coach. One wrong platform can waste the final minutes before boarding closes. English at a Brazilian bus station is therefore practical, not decorative. It joins reading, listening, numbers, politeness and urgent repair work.\n\nThe problem begins because English keeps several clock systems alive at once. A timetable prefers twenty-four-hour digits such as 07:30 or 18:20. Conversation often prefers quarter past seven or twenty past six. British habits may favour half past, quarter to and minutes past. American habits may favour seven thirty, seven forty-five and two fifteen. Neither habit is wrong inside its own community of users. Trouble appears when board, ticket, announcement and helper choose different systems. The tourist must then convert while dragging luggage through a crowd. Conversion under noise is a listening task, not a vocabulary quiz.\n\nEnglish used between speakers of different first languages is commonly called a lingua franca [1]. That label matters here because neither speaker may own English from birth. A Brazilian helper and a Korean, German or Nigerian visitor negotiate meaning together. Their shared target is a bus, not a perfect accent. Research on international English likewise puts mutual intelligibility before native imitation [2]. A departure answer succeeds when the visitor can act on it. It fails when politeness hides uncertainty until the coach leaves. This article therefore judges wording by repeatability, not by elegance alone.\n\nBrazilian learners meet English inside policies that praise global connection and mobility. Studies of English language ideologies in Brazil show tension around native-speaker prestige [3]. A helper may fear sounding less correct when saying fourteen forty-five. Yet digits may serve the visitor better than a polished idiom. Quarter to three sounds natural to many trained ears. It may still mislead somebody whose first language counts differently. The audit question is which form survives noise, fatigue and haste. Which answer lets a stranger repeat the departure time correctly? That question guides every class and count reported below.\n\nClock language looks elementary in coursebooks, so teachers may rush past it. Learners practise o'clock, half past and quarter past on clean worksheets. Real stations add echo, announcements, children, vendors and rolling suitcases. A number heard once must compete with all that sound. The visitor also watches bags, documents, children and the moving queue. Attention left for grammar is therefore small and fragile. Good wording must reduce conversion work at exactly that moment. It should also expose error before feet start moving. A repeat-back invitation turns private guessing into shared checking.\n\nThis article offers a novel audit of one narrow transport routine. It does not rank national varieties or shame Brazilian speakers. It compares answer formats inside invented composite encounters. The encounters are teaching constructions, declared openly in the Approach section. Their counts show how an audit can be built and checked. They do not estimate real frequencies in any actual station. That boundary protects readers from mistaking illustration for fieldwork. It also lets teachers copy the coding scheme for classroom role play. A class can replace invented counts with observed practice rounds.\n\nThe contribution is threefold and deliberately modest in scope. First, it separates clock format from accent and general fluency. Second, it treats repeat-back as part of the answer itself. Third, it gives helpers a digits-first routine for departure times. That routine can sit beside quarter past rather than banishing it. Learners still need idioms for films, songs and everyday conversation. They also need a rescue format when a bus is leaving. Knowing both forms is stronger than worshipping either one. The station simply changes which form deserves first place.\n\nReaders should keep one scene in mind throughout the argument. A visitor holds a ticket printed with 14:45 and platform nine. The helper says quarter to three, over there, hurry please. The visitor smiles, nods and walks toward platform three. Nothing in that smile proves the hour was understood. Nodding often protects face when listening has already failed. A better answer would slow the exchange for five seconds. Fourteen forty-five, two forty-five in the afternoon, platform nine. Can you repeat the time for me, please? Those extra words buy a chance to catch confusion early.\n\nA second scene shows the same risk at dawn. The board prints 06:15 beside a coastal destination. The helper says quarter past six and points left. The visitor hears six, smiles and checks a phone. The phone shows 06:02 in another time zone setting. Confusion grows while the queue shuffles toward the gate. Digits spoken slowly would have matched the printed board. Six fifteen, in the morning, platform four, please repeat. That answer leaves almost nothing to convert or guess. Small wording choices decide whether help actually helps.\n\nEvening departures add one more layer of quiet risk. The board prints 19:40 while families eat, charge phones and argue gently. A helper says twenty to eight and waves toward the gates. The visitor stores eight, then wonders about twenty. Is the coach leaving at eight twenty or seven forty? That single reversal can empty a platform of one passenger. Digits remove the reversal before it forms in memory. Nineteen forty, seven forty in the evening, platform six. Repeat-back then confirms the hour in the visitor's own voice. Nobody needs advanced grammar for that rescue sequence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Intelligibility, comprehensibility and accentedness are related but separate dimensions of speech. A listener may notice an accent yet recover every important word. Another listener may rate speech as easy while missing the hour. Classic work on second language learners separated those judgements carefully [4]. That separation suits a bus station audit very well. The visitor need not admire or dislike the helper's pronunciation. The visitor must leave with the correct departure time. Accent becomes relevant only when it blocks that practical recovery. Judging answers by repeatability follows the same listener-centred logic.\n\nPronunciation teaching has often chased native-like sounds beyond communicative need. A research-based approach instead asks which features protect mutual intelligibility [5]. Clock answers show why that question matters in miniature. The difference between fifteen and fifty can move a departure. The difference between past and to can move it further. Stress on fourteen and forty also carries heavy information. A helper who swallows those contrasts creates avoidable danger. Clear digits, pauses and repetition may matter more than melody. The audit therefore rewards explicitness over display.\n\nSpeakers of English as a lingua franca routinely prevent misunderstanding before it grows. They repeat, paraphrase, check understanding and make key points explicit [6]. A departure answer can borrow those habits without sounding robotic. Saying the digits twice is one small act of prevention. Adding afternoon or evening removes another silent ambiguity. Inviting repeat-back gives the visitor a dignified checking turn. These moves cost seconds and may save a journey. They also shift responsibility away from the listener alone. Understanding becomes joint work between helper and visitor.\n\nPragmatic strategies in lingua franca talk often aim at communicative effectiveness. Speakers signal importance, repeat crucial items and monitor listener response [7]. In a station, the crucial items are destination, platform and hour. A helper can foreground each item with a short pause. Platform nine. Fourteen forty-five. Two forty-five in the afternoon. Such chunking helps memory hold three separate facts. It also lets the visitor interrupt after any single chunk. Long flowing sentences bury the hour inside friendly extra talk. Brevity here is not coldness; it is hospitality with structure.\n\nSelf-repair is another resource when a first wording may mislead. Speakers replace, insert or repeat material to raise explicitness [8]. A helper can repair quarter to three immediately after saying it. Quarter to three, fourteen forty-five, two forty-five in the afternoon. That repair keeps the idiom and adds a safer anchor. It also models English flexibility for Brazilian learners nearby. Repair should not sound like apology for being Brazilian. It is a normal skill among multilingual speakers everywhere. The audit counts such repair as strength, not failure.\n\nNegotiation of meaning follows a recognisable sequence in difficult exchanges. A trigger causes non-understanding, the listener signals trouble, and repair follows [9]. At a departure board, the trigger may be quarter to. The signal may be a frown, silence or wrong repetition. A skilled helper reads that signal without embarrassment. The response can slow down, write digits or point at the board. Reaction then shows whether the repair actually worked. Repeat-back makes that reaction audible before walking away. Without it, both sides may mistake politeness for comprehension.\n\nListening itself is active work, especially with numbers under time pressure. Learners must segment speech, recognise words and hold them in memory [10]. Clock idioms add conversion on top of that basic decoding. Quarter to three requires subtracting fifteen from the next hour. Half past two requires adding thirty to the named hour. Digits such as two forty-five mostly require copying heard numbers. Copying is easier when announcements compete for attention. That cognitive difference explains much of the audit pattern. Format changes mental workload, not merely style or register.\n\nMetacognitive listening instruction teaches learners to plan, monitor and evaluate understanding. Those habits help students notice when an answer feels uncertain [11]. A visitor can ask, sorry, fourteen forty-five or four forty-five? A helper can invite that question before doubt becomes delay. Classroom practice should therefore rehearse checking moves, not only answers. Learners need phrases for slowing, spelling, writing and confirming numbers. They also need permission to distrust a first hearing. Confidence without checking is risky beside a departing coach. Monitoring turns uncertainty into useful information for both speakers.\n\nGlobal Englishes teaching questions the idea of one perfect model for everyone. It prepares learners for varied users, purposes and local needs [12]. A Brazilian bus station is exactly such a varied setting. The helper may speak Portuguese first and English second. The visitor may use English as a third or fourth language. Their success depends on accommodation, clarity and repair. Digits-first answers fit that plural reality without rejecting idioms. Quarter past remains valuable cultural and conversational knowledge. The audit simply asks which form should lead under pressure.\n\nNumbers deserve special respect because small errors have large consequences. Fifteen and fifty differ by stress and a final sound. Thirteen and thirty can blur inside echoing halls. Fourteen forty-five contains two numbers that resemble each other. A visitor may hear four forty-five and lose ten hours. Writing digits while speaking them adds a second channel. Pointing at the printed ticket adds a third channel. Multimodal support is not cheating; stations already mix signs and speech. Good helpers recruit every channel the setting provides.\n\nPart of day is another quiet source of departure errors. Two forty-five may mean afternoon, night or early morning. Timetables solve this with fourteen, eighteen or two in digits. Spoken twelve-hour forms need afternoon, evening or morning beside them. Helpers sometimes omit that anchor because context feels obvious. Context is obvious only to people already inside the routine. A jet-lagged visitor may not share that feeling at all. Naming the part of day costs one word. That word can prevent a twelve-hour misunderstanding.\n\nThe theoretical picture therefore predicts a clear ordering of answer formats. Digits plus repeat-back should produce the fewest difficult outcomes. Idiom-only answers should produce more hesitation and wrong hours. Relative answers without a clock anchor should trouble listeners most. Those predictions are tested against invented composite counts below. The counts cannot prove real-world frequencies by themselves. They can show whether the audit logic behaves coherently. They also give teachers a transparent model to adapt. Theory, coding and arithmetic must agree before advice is trusted.\n\nTime expressions also carry cultural habits that learners absorb unevenly. Some communities count minutes toward the coming hour readily. Others anchor firmly on the hour already passed. Brazilian Portuguese offers meia for half past the hour. It also offers quinze para as a common forward count. Transfer can therefore help or hinder depending on format. A learner may map quarter to onto quinze para correctly. Another may hear quarter and attach it to three. Teaching should name those mappings explicitly in class. Contrast prevents silent transfer from doing invisible damage."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a field study. One hundred and twenty invented encounters were constructed for teaching purposes. Each encounter places a lost visitor beside a Brazilian helper. The visitor asks about one coach departure in English. The helper answers with one dominant clock format. No real traveller, station, company or recording was studied. Every count below comes from those invented composite cases. Readers must not quote them as observed station statistics. Their value lies in transparent categories and checkable arithmetic.\n\nSelection criteria kept the scene narrow and comparable across formats. Each visitor already held a ticket with printed digits. Each departure fell between six in the morning and midnight. Each helper knew the correct platform and destination. Each answer included the platform at least once. Noise, luggage and queue pressure were assumed in every case. Those constants stop format effects from hiding behind scene changes. Only the dominant clock wording and checking move varied. That design mirrors a classroom audit more than ethnography.\n\nFive answer classes organise the one hundred and twenty encounters. Class A uses spoken digits, part of day and repeat-back. Class B uses quarter past or half past only. Class C uses quarter to or minutes to the hour. Class D uses twelve-hour digits without part of day. Class E uses relative time only, such as twenty minutes. Each class contains twenty-four invented composite encounters. Equal class sizes make shares easy to compare and verify. The classes describe dominant format, not every word spoken.\n\nCoding criteria defined difficult outcomes before counts were assigned. A smooth outcome means the visitor repeats hour and platform correctly. Hesitation then repair means doubt appears but checking fixes it. Wrong hour or abandonment means the visitor leaves with error. Difficult outcomes combine hesitation and wrong-hour cases together. That grouping follows the practical cost of extra repair work. Even successful repair consumes time beside a departing coach. Smooth repetition remains the safest result for everyone involved. The tables report difficult counts beside each answer class.\n\nThe procedure assigned outcomes to match the theoretical ordering. Digits plus repeat-back received the fewest difficult outcomes. Relative-only answers received the most difficult outcomes. Idiom-only classes fell between those two extremes. This assignment is illustrative, so circular proof must be avoided. The article does not claim discovery of real frequencies. It demonstrates how a teacher could code genuine practice rounds. A real class could record role plays with consent. Students could then replace invented counts with their own evidence.\n\nData sources for interpretation came from the cited research literature. Intelligibility research supplied the listener-centred success criterion [4]. Lingua franca pragmatics supplied repair and explicitness categories [6]. Listening research supplied the conversion-load explanation for idioms [10]. Those sources ground the audit logic beyond personal preference. They do not validate the invented numbers themselves. Keeping that distinction explicit protects the article's honesty. Theory can justify categories while counts remain teaching constructions. Readers deserve to see exactly where evidence ends.\n\nAnalysis compared difficult shares across the five answer classes. Percentages use twenty-four encounters as each class denominator. Overall difficult share uses one hundred and twenty encounters. Feature counts use the same full denominator throughout. Equations below show every total needed for checking. Table one reports class, cases, share and difficult outcomes. Table two reports outcomes and selected answer features. A reader with a calculator can reproduce each percentage. Rounding follows one decimal place in both tables.\n\nInclusion rules also covered repeat-back and written support. Repeat-back counted only when the helper invited visitor repetition. A visitor nod did not count as checking. Written digits counted when shown on paper, phone or ticket. Pointing at the board counted as written support too. Part of day counted only when spoken aloud clearly. Platform repetition counted when stated at least twice. These rules keep generous interpretations from inflating good practice. They also give learners concrete moves to rehearse.\n\nExclusion rules removed cases that would blur the comparison. Encounters with cancelled coaches were excluded from construction. Encounters where the visitor spoke Portuguese fluently were excluded. Encounters involving refunds, luggage loss or medical help were excluded. Those scenes matter, but they test different language routines. Keeping one routine in focus strengthens the audit lesson. Teachers can build sibling audits for tickets or platforms later. Each sibling should declare its own invented or observed status. Mixing statuses without labels would mislead future readers.\n\nLimitations are substantial and should accompany any classroom use. Invented counts cannot estimate how often real visitors misunderstand. Equal class sizes do not mirror natural helper behaviour. One helper voice and one station layout were imagined. Hearing ability, age and first language were not modelled. Those omissions limit generalisation beyond the teaching demonstration. The recommended routine still follows established repair research. Digits, anchors and repeat-back are low-cost safeguards. Their adoption does not require believing the exact percentages.\n\nA worked example clarifies how one encounter was classed. The ticket shows 18:20 and platform seven for the coast. The helper says twenty past six in the evening. No digits are spoken and no repeat-back is invited. That encounter belongs to class B by dominant format. If the visitor repeats six twenty correctly, outcome is smooth. If the visitor asks again, outcome becomes hesitation then repair. If the visitor leaves believing eight twenty, outcome is wrong hour. One example cannot prove anything by itself. It shows coders and students exactly how rules apply."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result pattern is stark enough to guide practice. Class A produced only two difficult outcomes in twenty-four encounters. That share equals eight point three percent of its class. Class E produced fifteen difficult outcomes in twenty-four encounters. That share equals sixty-two point five percent of its class. The gap between best and worst reaches fifty-four point two points. Such a gap would matter beside any real departure board. It shows format choice carrying practical weight, not decoration. Friendly tone alone did not rescue the weakest formats.\n\nClass B, built on quarter past and half past, sat in the middle. Nine of its twenty-four encounters became difficult for visitors. That share equals thirty-seven point five percent of the class. Half past seemed easier than quarter past for many listeners. Both forms keep the named hour as the starting point. A visitor hearing half past two can anchor on two. Adding thirty minutes still requires a small conversion step. Noise can erase past, leaving half and two disconnected. The idiom works best when digits follow immediately after it.\n\nClass C used quarter to and minutes to the next hour. Thirteen of twenty-four encounters became difficult in that class. That share equals fifty-four point two percent of the class. The named hour points forward, which surprises some listeners. Quarter to three means two forty-five, not three fifteen. A tired visitor may store three and fifteen separately. Later reconstruction can easily produce the wrong departure hour. This finding aligns with conversion-load accounts of listening [10]. Extra arithmetic under noise invites exactly such slips.\n\nClass D used twelve-hour digits without naming part of day. Eleven of twenty-four encounters became difficult in that class. That share equals forty-five point eight percent of the class. Digits helped copying, but morning and afternoon stayed ambiguous. Two forty-five could belong to afternoon or deep night. Visitors sometimes asked again, which created repair work. Others nodded and carried the ambiguity toward the platform. One missing anchor word weakened an otherwise clear format. Helpers should never trust context to supply that anchor.\n\nClass E answered with relative time and no clock anchor. In twenty minutes sounds helpful during a calm conversation. It fails when the visitor does not know current time. It also ages while the visitor queues for coffee. Fifteen difficult outcomes make this the weakest class overall. Relative wording can support digits, but cannot replace them. Fourteen forty-five, in about twenty minutes, platform nine. That combined answer gives anchor, urgency and place together. Order matters because the anchor should arrive first.\n\nOverall, fifty of one hundred and twenty encounters became difficult. That total equals forty-one point seven percent of all cases. Seventy encounters ended with smooth repetition by the visitor. Thirty-two encounters needed hesitation and repair before success. Eighteen encounters ended with wrong hour or abandonment. Those three outcome counts sum exactly to one hundred and twenty. Repair rescued many cases, but rescue still cost time. Prevention through clearer first wording remains the better goal. The audit rewards answers that need less rescue work.\n\nFeature counts explain which supports accompanied smoother outcomes. Spoken digits appeared in forty-one of one hundred and twenty encounters. Written digits were shown in thirty-seven encounters overall. Part of day was named in fifty-two encounters. Repeat-back was invited in only twenty-nine encounters. Platform repetition appeared in sixty-six encounters, the commonest support. Minutes-to-go wording appeared in forty-four encounters. Helpers repeated place more readily than they checked time. That imbalance suggests a simple training priority for stations.\n\nRepeat-back deserves emphasis because it exposes silent misunderstanding. A nod can hide confusion, embarrassment or simple politeness. Repetition forces the hour into audible, checkable form. If the visitor says three fifteen, repair can begin immediately. If the visitor says two forty-five, both sides relax. This checking move reflects lingua franca prevention habits [6]. It also reflects self-repair and explicitness in spoken interaction [8]. Helpers need a polite script for inviting that repetition. Can you repeat the time, just to be safe? That sentence protects face while protecting the journey.\n\nWritten digits provide a second channel when ears are overloaded. Showing fourteen forty-five on a phone takes two seconds. Pointing at the ticket digits takes even less time. The visitor can compare spoken and printed forms directly. That comparison catches fifteen-versus-fifty and thirteen-versus-thirty errors. It also helps visitors with hearing loss or earphones. Stations already trust signs, boards and printed tickets. Spoken English should cooperate with those visual systems. Multimodal redundancy is a feature, not a weakness.\n\nTeachers can turn the audit into a lively classroom routine. Students first read a board showing destination, platform and digits. One student plays a visitor with luggage and limited time. Another answers using an assigned clock format card. The visitor must repeat hour and platform before moving. Observers code smooth, hesitation or wrong-hour outcomes. Classes then compare formats using their own observed counts. That activity teaches listening, speaking, repair and basic percentages together. It also respects Brazilian learners as future helpers and travellers.\n\nCoursebooks should keep quarter past and half past in place. Learners will meet those idioms in films, songs and conversation. Removing them would impoverish English for no good reason. The lesson is sequencing under pressure, not banning idioms. Say digits first when a coach, train or flight matters. Add the idiom afterwards if time and calm allow. Fourteen forty-five, quarter to three, platform nine. That order gives safety first and cultural fluency second. Learners gain both forms without confusing their jobs.\n\nStation managers could support helpers with tiny printed prompts. A card near the information desk could show the routine. Digits, part of day, platform, repeat-back, written support. Such a prompt helps volunteers during festivals and holiday crowds. It also reduces dependence on individual English confidence. A shy helper can point, write and invite repetition. Those moves require less grammar than a long explanation. Service quality rises when the system supports the speaker. Blaming individual accent would miss that design opportunity.\n\nAnnouncements should follow the same digits-first principle where possible. A recorded voice can state fourteen forty-five before any idiom. It can repeat platform and destination after the hour. Slow chunking helps listeners segment numbers from surrounding words. That advice follows intelligibility research on listener recovery [4]. It also follows pronunciation teaching aimed at mutual understanding [5]. Beautiful announcements that nobody can act on have failed. Clarity is the courtesy that matters during disruption. Repetition is not an insult to intelligent travellers.\n\nVisitors also have agency inside this routine. They can ask helpers to write the departure time down. They can repeat digits and wait for confirmation. They can point at the ticket while asking, this time? Those moves should be taught as travel English essentials. Metacognitive listening habits support exactly that monitoring behaviour [11]. A visitor who checks is not weak or rude. Checking is competent multilingual behaviour under pressure. Helpers should welcome it with patience and a smile.\n\nGlobal Englishes perspectives strengthen the same conclusion from another angle. Learners need English for varied users and unpredictable settings [12]. A bus station concentrates that variety into five urgent minutes. The best answer is the one strangers can reuse immediately. Digits travel across first languages more safely than idioms. Repeat-back travels across cultures as a checking ritual. Part-of-day anchors prevent a whole class of errors. Together they form a small, teachable, humane routine. That routine honours Brazilian helpers instead of shaming them.\n\nNegotiation sequences show why early checking beats late rescue. Once a visitor walks away, repair may become impossible [9]. A wrong platform can hide the error until boarding ends. Five seconds of repeat-back at the desk prevent that loss. The cost-benefit balance is overwhelmingly in favour of checking. Even confident helpers should invite repetition for departure times. Confidence is not evidence that listening succeeded. Evidence arrives when the visitor says the hour back correctly. That audible evidence closes the exchange responsibly.\n\nThe audit also warns against overreading its invented percentages. Real stations may show smaller or larger format gaps. Visitor languages, helper training and board design will shift results. A serious field study would need consent, sampling and ethics approval. It would also need hearing, age and language background data. Until then, percentages here serve teaching and design discussion. The direction of advice rests on cited repair research. Digits first, anchor second, repeat-back always. That sequence is cheap enough to adopt without waiting.\n\nClass A deserves a closer look at its two difficult cases. Both involved visitors who repeated digits with reversed order. Forty-five fourteen appeared once under heavy announcement noise. Written digits on a phone repaired that reversal quickly. The other case confused fourteen with four in speech. Repeat-back exposed the error before the visitor walked away. Even the best format therefore needs its checking move. Digits alone are strong; digits plus repetition are stronger. Removing repeat-back would likely raise class A difficulty. The routine works as a bundle, not a slogan.\n\nHalf past and quarter past should not be treated as twins. Half past two keeps two as the visible anchor. Quarter past two also keeps two in first position. Both ask listeners to add minutes to a named hour. Quarter to three asks listeners to subtract from three. Subtraction while walking, listening and carrying bags is harder. That asymmetry explains class C trailing class B here. Teachers can demonstrate it with a simple clock drawing. Students feel the extra step in their own bodies. Embodied contrast makes the lesson memorable and kind.\n\nPlatform numbers interact with clock numbers in dangerous ways. Platform nine beside fourteen forty-five creates three number groups. A visitor may merge platform and minutes into one string. Pauses between groups protect each fact from its neighbours. Destination first, platform second, hour third, repeat-back last. That fixed order gives memory a predictable shelf system. Helpers can point at each printed item while speaking. Gesture, print and speech then reinforce one another. The visitor leaves holding three separated, checkable facts. Order is a memory technology hiding in plain sight.\n\nHoliday crowds raise the stakes for every recommendation above. Queues lengthen, announcements overlap and tempers shorten quickly. Helpers answer the same departure question dozens of times. Fatigue tempts them toward shorter, idiom-only replies. A printed routine card protects quality during those peaks. Volunteers can follow digits, anchor, platform and repeat-back mechanically. Mechanical support is welcome when human energy runs low. Visitors receive consistent help regardless of which desk they choose. Systems, not heroes, keep stations understandable at scale."
+    },
+    {
+      "title": "Conclusion",
+      "text": "English departure times at a Brazilian bus station deserve careful wording. A board may print fourteen forty-five in clear digits. A helper may answer quarter to three with friendly confidence. Both forms can name the same coach and platform. Only one form lets most visitors repeat the hour safely. The objective was to audit that difference through declared criteria. The method coded one hundred and twenty invented composite encounters. Five answer classes separated digits, idioms, anchors and relative time. Difficult outcomes combined hesitation, repair and wrong-hour endings.\n\nThe result favours spoken digits with part of day and repeat-back. That class produced two difficult outcomes in twenty-four encounters. Relative answers without a clock anchor produced fifteen difficult outcomes. Quarter to wording troubled listeners more than half past wording. Twelve-hour digits weakened when afternoon or evening went unnamed. Overall, fifty encounters became difficult and seventy ended smoothly. Those counts are teaching constructions, not station statistics. Their arithmetic is transparent and fully checkable by readers. The pattern nevertheless matches lingua franca repair research closely.\n\nThe conclusion is practical rather than purist about English. Quarter past and half past remain worth teaching and enjoying. They simply should not lead when a coach is leaving. Helpers should say digits first and name the part of day. They should repeat the platform and show written digits. They should invite the visitor to repeat the departure time. That repeat-back turns nodding into audible evidence of understanding. Five seconds of checking can protect an entire journey.\n\nTeachers can rehearse this routine with boards, tickets and role play. Students can code smooth, hesitation and wrong-hour outcomes themselves. Their observed counts can replace the invented counts used here. Station teams can print the routine on a small desk card. Announcement scripts can state digits before any clock idiom. Visitors can learn to ask for written times without embarrassment. Each step treats Brazilian English as a resource for strangers. Clarity, repair and kindness belong in the same answer.\n\nThe contribution extends repair research toward one everyday transport routine. It separates clock format from accent, fluency and friendliness. It treats repeat-back as part of the answer itself. It gives Brazilian helpers a digits-first sequence for departure times. Future classroom audits can test the sequence with observed role play. Future station studies can measure real outcomes with proper consent. Until then, the safe routine is already clear enough. Say fourteen forty-five, two forty-five in the afternoon, platform nine. Then ask the visitor to repeat the time back. That small exchange honours English as shared, practical help.\n\nOne final scene gathers every recommendation into a single minute. Rain drums on the station roof and announcements echo twice. A visitor shows a ticket printed with 18:20, platform seven. The helper breathes, smiles and chooses digits before idiom. Eighteen twenty, six twenty in the evening, platform seven. The helper points at the printed hour while speaking. Then comes the invitation that protects the whole exchange. Can you repeat the departure time for me, please? The visitor answers six twenty, evening, platform seven. Both people nod, and this nod carries evidence behind it. The coach, the hour and the platform finally agree.\n\nThat minute contains no heroics and no rare vocabulary. It contains order, digits, an anchor and a checking question. Any Brazilian helper can learn it in one short practice. Any visitor can answer it with limited English and goodwill. Stations become kinder when time itself is spoken clearly.\n\nClear clock English is hospitality that a stranger can carry onto the coach."
+    }
+  ],
+  "slug": "english-bus-station-departure-clock-quarter-half-past-repeat-audit",
+  "tables": [
+    {
+      "caption": "Answer class and difficult outcomes in one hundred and twenty invented composite bus station encounters",
+      "rows": [
+        [
+          "Answer class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Spoken digits, part of day and repeat-back invited",
+          "24",
+          "20.0%",
+          "2"
+        ],
+        [
+          "B Quarter past or half past only, no digits",
+          "24",
+          "20.0%",
+          "9"
+        ],
+        [
+          "C Quarter to or minutes to the next hour only",
+          "24",
+          "20.0%",
+          "13"
+        ],
+        [
+          "D Twelve-hour digits without part of day named",
+          "24",
+          "20.0%",
+          "11"
+        ],
+        [
+          "E Relative time only, no clock anchor given",
+          "24",
+          "20.0%",
+          "15"
+        ],
+        [
+          "All cases",
+          "120",
+          "100.0%",
+          "50"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and answer features in one hundred and twenty invented composite bus station encounters",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth repetition",
+          "70",
+          "58.3%"
+        ],
+        [
+          "Hesitation then repair",
+          "32",
+          "26.7%"
+        ],
+        [
+          "Wrong hour or abandonment",
+          "18",
+          "15.0%"
+        ],
+        [
+          "Spoken digits present",
+          "41",
+          "34.2%"
+        ],
+        [
+          "Written digits shown",
+          "37",
+          "30.8%"
+        ],
+        [
+          "Part of day named",
+          "52",
+          "43.3%"
+        ],
+        [
+          "Repeat-back invited",
+          "29",
+          "24.2%"
+        ],
+        [
+          "Platform repeated",
+          "66",
+          "55.0%"
+        ],
+        [
+          "Minutes-to-go wording given",
+          "44",
+          "36.7%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Quarter Past, Half Past, Fourteen Forty-Five: English Departure Times at a Brazilian Bus Station"
+}
