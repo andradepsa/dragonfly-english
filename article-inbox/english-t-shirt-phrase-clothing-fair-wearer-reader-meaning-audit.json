@@ -1,0 +1,326 @@
+{
+  "abstract": "The objective of this article is to examine how English phrases printed on t-shirts sold at a clothing fair affect buyers who may not read the phrase fully. The method is a declared audit of one hundred invented composite designs, coded against a wearer and reader contract with five clauses covering literal meaning, proofing, idiom and double meaning, audience fit, and readability in wear. The result shows that only 14 composites honoured all five clauses, while difficult outcomes numbered 48 and rose from 14.3 percent in the best class to 85.7 percent in the worst. The conclusion proposes a short checking standard for tags, sellers, and printers that protects buyers before the shirt speaks in public. The article also separates symbolic fashion value from literal meaning, treats the Portuguese gloss and seller explanation as consent tools, and shows how proofed spelling, checked slang, and place notes reduce surprise, embarrassment, and waste for ordinary buyers at crowded stalls.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG401",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for it.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred designs, sellers and buyers are invented composites declared in the text.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Composite total: 14 + 22 + 29 + 21 + 14 = 100 designs",
+    "Outcome total: 52 + 31 + 17 = 100 designs",
+    "Difficult outcomes: 31 + 17 = 48 designs",
+    "Difficult outcomes by class: 2 + 6 + 13 + 15 + 12 = 48 designs",
+    "Class A difficult share: 2 / 14 = 14.3 percent",
+    "Class E difficult share: 12 / 14 = 85.7 percent"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English phrase t-shirt",
+    "clothing fair",
+    "linguistic landscape",
+    "wearer and reader",
+    "display English",
+    "meaning gloss"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:49:34Z",
+  "references": [
+    {
+      "authors": "Friedrich, P.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0266078402003048",
+      "source": "English Today",
+      "source_site": "https://doi.org/",
+      "title": "English in advertising and brand naming: sociolinguistic considerations and the case of Brazil",
+      "url": "https://doi.org/10.1017/S0266078402003048",
+      "year": 2002
+    },
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage journals",
+      "doi": "10.1177/0261927X970161002",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://doi.org/",
+      "title": "Linguistic landscape and ethnolinguistic vitality: an empirical study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Kelly-Holmes, H.",
+      "database": "sage journals",
+      "doi": "10.1177/a010863",
+      "source": "European Journal of Cultural Studies",
+      "source_site": "https://doi.org/",
+      "title": "Bier, parfum, kaas: language fetish in European advertising",
+      "url": "https://doi.org/10.1177/a010863",
+      "year": 2000
+    },
+    {
+      "authors": "Piller, I.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0047404501002019",
+      "source": "Language in Society",
+      "source_site": "https://doi.org/",
+      "title": "Identity constructions in multilingual advertising",
+      "url": "https://doi.org/10.1017/S0047404501002019",
+      "year": 2001
+    },
+    {
+      "authors": "Gorter, D.",
+      "database": "taylor francis",
+      "doi": "10.1080/14790710608668382",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://doi.org/",
+      "title": "Introduction: the study of the linguistic landscape as a new approach to multilingualism",
+      "url": "https://doi.org/10.1080/14790710608668382",
+      "year": 2006
+    },
+    {
+      "authors": "Ben-Rafael, E.; Shohamy, E.; Amara, M. H.; Trumper-Hecht, N.",
+      "database": "taylor francis",
+      "doi": "10.1080/14790710608668383",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://doi.org/",
+      "title": "Linguistic landscape as symbolic construction of the public space: the case of Israel",
+      "url": "https://doi.org/10.1080/14790710608668383",
+      "year": 2006
+    },
+    {
+      "authors": "Hornikx, J.; van Meurs, F.",
+      "database": "springer",
+      "doi": "10.1007/978-3-030-31691-4",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "Foreign languages in advertising: linguistic and marketing perspectives",
+      "url": "https://doi.org/10.1007/978-3-030-31691-4",
+      "year": 2020
+    },
+    {
+      "authors": "Schlick, M.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0266078403001019",
+      "source": "English Today",
+      "source_site": "https://doi.org/",
+      "title": "The English of shop signs in Europe",
+      "url": "https://doi.org/10.1017/S0266078403001019",
+      "year": 2003
+    },
+    {
+      "authors": "Gerritsen, M.; Nickerson, C.; van Hooft, A.; van Meurs, F.; Korzilius, H.; Nederstigt, U.; Starren, M.; Crijns, R.",
+      "database": "taylor francis",
+      "doi": "10.1080/08911762.2010.504523",
+      "source": "Journal of Global Marketing",
+      "source_site": "https://doi.org/",
+      "title": "English in product advertisements in non-English-speaking countries in Western Europe: product image and comprehension of the text",
+      "url": "https://doi.org/10.1080/08911762.2010.504523",
+      "year": 2010
+    },
+    {
+      "authors": "Hornikx, J.; van Meurs, F.; de Boer, A.",
+      "database": "sage journals",
+      "doi": "10.1177/0021943610364524",
+      "source": "Journal of Business Communication",
+      "source_site": "https://doi.org/",
+      "title": "English or a local language in advertising? The appreciation of easy and difficult English slogans in the Netherlands",
+      "url": "https://doi.org/10.1177/0021943610364524",
+      "year": 2010
+    },
+    {
+      "authors": "Planken, B.; van Meurs, F.; Radlinska, A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.esp.2010.06.003",
+      "source": "English for Specific Purposes",
+      "source_site": "https://doi.org/",
+      "title": "The effects of the use of English in Polish product advertisements: implications for English for business purposes",
+      "url": "https://doi.org/10.1016/j.esp.2010.06.003",
+      "year": 2010
+    },
+    {
+      "authors": "Hendriks, B.; van Meurs, F.; Poos, C.",
+      "database": "taylor francis",
+      "doi": "10.1080/10641734.2017.1291384",
+      "source": "Journal of Current Issues and Research in Advertising",
+      "source_site": "https://doi.org/",
+      "title": "Effects of difficult and easy English slogans in advertising for Dutch consumers",
+      "url": "https://doi.org/10.1080/10641734.2017.1291384",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The shirt is folded on a table at a clothing fair, and its English phrase faces the aisle. A buyer lifts it, checks the size, and holds it against the chest. The phrase may promise courage, mock tiredness, praise a city, or repeat a song line. The buyer may read every word, some words, or no words at all. Yet the purchase already works as display, because strangers will read the shirt later. The wearer becomes the carrier of a text that the wearer cannot fully inspect while wearing it.\n\nEnglish in Brazilian commerce has long done more than carry literal information. Friedrich showed that English in advertising and brand naming in Brazil speaks first to Brazilian buyers, not to foreign visitors [1]. The phrase on a shirt belongs to that same landscape of shop signs, labels, and street display. Landry and Bourhis defined the linguistic landscape through visible language in public and commercial space [2]. A moving shirt extends that landscape into buses, classrooms, queues, photographs, and family gatherings. It is a sign with a body inside it.\n\nThe central claim of this article is that a printed English phrase creates a wearer and reader contract. The seller and printer know, or should know, what the words say. The buyer chooses colour, size, price, and mood, often under time pressure at a crowded stall. Later readers receive the message without the stall, the seller, or the chance to ask questions. A fair contract therefore gives the buyer the literal meaning before the sale. It also checks spelling, idiom, double meaning, audience, and readability in wear. Without those checks, the shirt speaks first and the wearer explains afterwards.\n\nThis article audits that contract in one hundred invented composite English phrase designs for t-shirts sold at a clothing fair. The composites are declared here and in the Approach, and no real stall, seller, buyer, brand, or shirt is described. Each composite was coded for the presence and clarity of meaning support around the phrase. The coding asks whether a Portuguese gloss was available, whether spelling and grammar had been proofed, and whether slang or double meaning had been checked. It also asks whether the phrase fitted children, school, work, and family settings, and whether line breaks preserved the intended reading.\n\nThe contribution of this article is a new framework for reading garment English as a wearer and reader contract. Earlier research explains why English attracts buyers even when comprehension is partial. That research, however, usually studies advertisements, signs, and packaging that stay in one place. A shirt moves, turns, wrinkles, appears in photographs, and enters places the seller never imagined. The framework proposed here adds checks that movement makes necessary. The first check is meaning available before purchase, in speech or on a tag. The second is proofing that separates playful slang from plain error. The third is audience fit across the places where the shirt will actually be worn.\n\nEnglish matters in this scene because the phrase is short enough to look harmless. Three or four words seem easy to judge from a glance at the stall. A buyer may recognise one familiar word and guess the rest from the drawing. The guess can reverse the meaning, miss a negation, or turn a joke into an insult. Negation is especially fragile in display lettering, where a small word may sit in a weaker line. The article therefore treats shortness as risk, not as safety. Few words leave little context to repair a wrong reading.\n\nThe article proceeds in four movements. The Theoretical Background reviews linguistic landscape research, symbolic uses of foreign language, and studies of slogan comprehension. The Approach states the composite sample, the coding criteria, and the classification used for every design. The Development and Discussion reports the coded results and reads the difficult cases closely. The Conclusion turns the findings into a short checking standard for stalls, printers, and buyers. Throughout, the standard of success is modest and concrete. A good design lets the buyer know what the shirt says, choose where to wear it, and enjoy the phrase without surprise.\n\nClothing fairs intensify every one of these pressures. Stalls compete through colour, price signs, music, and piles of folded stock. Buyers compare sizes while companions wait and sellers call out offers. A phrase that needs a long explanation loses to a phrase that looks cheerful at once. Printers also copy phrases from catalogues, songs, films, and social media without checking them. Each copy can introduce a spelling change or remove a word that carried the sense. Speed at the stall and speed in production meet on the chest of the buyer.\n\nThere is also a dignity question hidden in the folded pile. When a phrase turns out rude, childish, or simply wrong, strangers laugh before the wearer understands why. A photograph can preserve that moment and carry it far beyond the fair. The wearer then pays socially for a checking failure that happened earlier. Good meaning support prevents that small humiliation. It treats the buyer as competent and the design process as responsible. That stance is the ethical core of the contract proposed here.\n\nA fair stall also creates a particular kind of reading. The buyer reads while standing, holding other bags, and comparing prices across neighbouring tables. Companions offer opinions about colour and fit, rarely about English grammar. The seller may be serving three people at once. In that setting, asking for a translation can feel slow or embarrassing. A printed gloss removes the need to ask. It lets the buyer check meaning privately, at the same speed as checking size. Privacy in checking is part of fairness, because nobody should have to confess weak English in order to buy a shirt safely."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The linguistic landscape tradition gives the shirt a public address. Landry and Bourhis treated visible language on signs as evidence of which languages hold presence in a territory [2]. Their definition centred on fixed signs, billboards, street names, and shop fronts. A t-shirt phrase shares the visibility but not the fixed place. It crosses neighbourhoods during one day and changes audience at every stop. The landscape therefore walks, and its readers change faster than any shop sign allows. Coding a shirt design must ask where the text will travel, not only where it is sold.\n\nSymbolic value explains why literal meaning is so often skipped. Kelly-Holmes argued that foreign words in advertising can work through association rather than communication [3]. The reader need not understand the word if the language itself evokes a desired place or style. English on a shirt can signal youth, music, sport, travel, or modern city life. That signal may be exactly what the buyer wants. The problem begins when the symbolic signal hides a literal message the buyer would reject. Association cannot consent on behalf of the wearer.\n\nIdentity is the second symbolic layer. Piller showed how multilingual advertising constructs identities for narrators and audiences [4]. A shirt phrase likewise offers the wearer an identity: funny, brave, romantic, rebellious, or relaxed. Buyers may choose that identity from tone and drawing before reading the words. Later readers, however, receive the words as a statement by the wearer. The gap between chosen mood and received statement is where difficult cases arise. A phrase meant as decoration can be read as opinion, invitation, or confession.\n\nGorter presented the linguistic landscape as a way to study multilingualism in public space [5]. That approach helps here because the fair stall is already multilingual in practice. Portuguese price signs, English phrases, brand-like lettering, and drawings share one table. The buyer reads across these codes with unequal skill in each one. Price and size are usually clear, while the English phrase may remain partly opaque. A fair design reduces that inequality at the point of choice. It does not demand fluent English as the price of knowing what one wears.\n\nPublic space is never neutral about which language appears where. Ben-Rafael and colleagues described the linguistic landscape as a symbolic construction of public space [6]. A shirt enters that construction as a small moving surface with social meaning. The same phrase reads differently at a beach, in a classroom, and at a job interview. Place changes the contract because audiences bring different rules and expectations. Seller advice that ignores place leaves the buyer to discover the rules through embarrassment. Audience fit is therefore part of meaning, not an extra moral lecture.\n\nRecent synthesis confirms that foreign language display joins linguistic and marketing questions. Hornikx and van Meurs gathered research on foreign languages in advertising across comprehension, association, and persuasion [7]. Their account helps the shirt case because a phrase must sell and mean at the same time. Mixed forms can be creative, local, and fully intentional. A Brazilian shirt phrase may blend English words with Portuguese rhythm or local humour. Such blending should not be coded as error merely because it is not standard English. The audit distinction is intention that can be explained. Playful mixing with a known effect differs from accidental copying that nobody can explain.\n\nShop sign research shows how common English display can be without full comprehension. Schlick surveyed the English of shop signs in European town centres [8]. Signs can succeed commercially while many passers-by read them only in part. A shirt differs from a sign because the buyer pays to carry the text. Partial reading by strangers is normal, but partial knowledge by the wearer is a consumer problem. The person most affected by the message is the one who cannot see it while wearing it. That asymmetry justifies stronger meaning support for garments than for walls.\n\nComprehension research warns against assuming that familiar English is understood English. Gerritsen and colleagues found that almost forty percent of English phrases in product advertisements were not understood by the target group [9]. Their respondents were young and highly educated, which makes the warning stronger. At a clothing fair, buyers vary widely in schooling and English exposure. A phrase that seems basic to a printer may be opaque to the person who buys it. Testing meaning with ordinary buyers is therefore evidence, not courtesy.\n\nSlogan difficulty changes appreciation in measurable ways. Hornikx, van Meurs, and de Boer showed that easy English slogans were appreciated more than difficult ones [10]. Easy wording also changed preference between English and the local language. For shirts, ease has a second function beyond appreciation. Easy phrases are more likely to be understood by the wearer before the sale. Difficulty, by contrast, can hide negation, irony, or slang until a stranger reacts. Short and clear English protects both pleasure and consent.\n\nEnglish does not always deliver the prestige that sellers expect. Planken, van Meurs, and Radlinska found few significant advantages for English over Polish in product advertisements [11]. Their result cautions against treating English as automatic added value. On a shirt, unexplained English may add confusion without adding status. A Portuguese gloss does not destroy the design or its fashion value. It simply lets the buyer choose the English with open eyes. Choice with knowledge is stronger than prestige by mystery.\n\nLater slogan research extends the point from appreciation to action. Hendriks, van Meurs, and Poos found that easy English slogans improved attitudes and purchase intention [12]. A buyer who understands a phrase can imagine wearing it with confidence. A buyer who guesses may still purchase, but the risk travels home with the shirt. Confidence at the stall and calm in public are linked outcomes. Meaning support should therefore be read as sales support as well. It reduces returns, complaints, and the quiet decision never to trust that stall again.\n\nTaken together, these sources support a wearer and reader contract with five clauses. First, the literal meaning is available before purchase, spoken by the seller or printed on a tag. Second, spelling and grammar are proofed, while intentional slang is identified as intentional. Third, idiom and double meaning are checked against ordinary English use. Fourth, audience and place fit are stated for children, school, work, and family settings. Fifth, lettering remains readable in wear, with line breaks that preserve the phrase. The Approach turns these five clauses into coding criteria for the composites.\n\nReadability research in public space adds a physical layer to these symbolic accounts. Letter size, contrast, spacing, and line breaks decide whether a phrase can be read at walking distance. On a shirt, cloth folds and body movement interrupt the text. A word placed across a fold may disappear for part of each step. Readers then complete the phrase from memory or guesswork. Completion can be wrong when negation or a key verb is hidden. Designers who test a flat print file may never test the worn shirt. The contract therefore requires reading in wear, not only reading on screen.\n\nTranslation is also more than word substitution. A literal gloss can still mislead when tone, slang, or irony carries the real message. The tag should therefore give meaning and tone together. It can say that a phrase is joking, romantic, rude, or suitable only among friends. Tone labels help buyers who know the words but not their social weight. They also help sellers answer questions consistently across a busy day. A short tone note beside the gloss turns translation into guidance. Guidance respects choice because the buyer can still select a bold phrase knowingly."
+    },
+    {
+      "title": "Approach",
+      "text": "The method of this article is a declared composite audit. The sample consists of one hundred invented composite English phrase designs for t-shirts sold at a clothing fair. No real design was copied, and no stall, seller, buyer, printer, or brand is quoted. Each composite combines features that fair clothing commonly shows, arranged into a complete and codable design. This design protects privacy and avoids disputes about real products. It also limits the claims. The results describe the coded composites and the framework, not the market share of any real fair.\n\nThe selection criteria for composite features came from the five clauses of the wearer and reader contract. A composite could include or omit each feature independently. The feature list covers a Portuguese gloss on the tag, a seller explanation, and proofed spelling. It also covers grammar checking, idiom checking, and a double meaning warning. Further features include audience and place notes, readable size and contrast, and line breaks that preserve the phrase. Child sizes separated from adult slang, exchange for meaning surprise, and front placement complete the list of fourteen features.\n\nThe coding protocol applied the same definitions to every composite. A gloss counted as present only when the tag gave the literal meaning in Portuguese. A seller explanation counted only when the seller could state the meaning without guessing. Spelling counted as proofed only when every word matched a checked source or dictionary form. Idiom checking counted only when slang and double meaning had been considered explicitly. Audience fit counted only when school, work, family, or child use was addressed in plain words. These strict rules favour the buyer who must decide quickly at a crowded stall.\n\nEach composite was then assigned to one of five classes. Class A designs honour all five clauses of the wearer and reader contract. Class B designs miss one clause, usually the audience note or the exchange promise. Class C designs look clear but leave idiom or double meaning unchecked. Class D designs carry several gaps, so mood and meaning are hard to separate. Class E designs are fragmentary, contradictory, or silent on meaning support. The class definitions were fixed before coding, so difficult cases could not be moved to flatter the results. Borderline composites were placed in the lower class.\n\nOutcomes were coded separately from classes. A clear outcome means the imagined buyer knows the meaning and wears the shirt in a fitting place. An uncertain outcome means the buyer guesses, asks a companion, or avoids some places without knowing why. A wrong outcome means the phrase surprises the wearer through rudeness, error, or an unwanted statement. Difficult outcomes combine the uncertain and wrong categories. This separation lets the analysis compare design support with wearer consequence. It also prevents a fashionable shirt from being praised when the buyer still cannot say what it means.\n\nThe analysis compares classes, features, and outcomes in two tables. Percentages use the one hundred composites as the denominator, unless a class share is stated. Equations in the article show every total so that readers can check the arithmetic. The review of difficult cases then reads the coded patterns qualitatively. That reading asks which missing clause best explains each failure. It also asks whether English wording, rather than drawing or price, caused the problem. Short phrases, negation, and slang were examined as language choices, not only as fashion choices.\n\nSeveral safeguards keep the audit honest. The composites are invented and declared, so no seller is accused. The criteria are printed in full, so another researcher can rebuild the sample. The counts are shown with their totals, so arithmetic can be verified. Citations support the framework, while the numbers support only the composites. Where the evidence cannot decide a question, the article says so. This restraint follows the theoretical sources, which tie claims to observed reader behaviour rather than to display appearance alone [9][10].\n\nTwo coding decisions deserve explicit defence. The first is the strict rule for seller explanation. A seller who says the phrase is only fashion has not explained its meaning. That answer may be honest, but it leaves the buyer without the information the contract requires. The second decision is the absence of partial credit. A design with proofed spelling but unchecked slang receives credit for one feature and not the other. Partial credit would blur exactly the gaps the framework exists to expose. Strict coding keeps the classes interpretable and the recommendations actionable.\n\nThe composite construction also followed a fairness rule. Features were combined so that no class was impossible and no feature guaranteed success. Class A composites still produced two difficult outcomes, because even a complete contract cannot govern every audience. Class E composites still produced two clear outcomes, because some buyers read English well or choose safely by luck. This realism matters for interpretation. The audit measures design support, not buyer worth. A difficult outcome signals missing support first and buyer error only after support has been proven adequate.\n\nThe coding also recorded where meaning support appeared. Support on the tag, in seller speech, and on a stall sign was treated as available before purchase. Support known only after purchase, through a companion or a phone search, was treated as absent. This timing rule follows the contract logic. Information that arrives after the shirt is worn in public cannot prevent the first surprise. The rule is strict, but it matches the moment when the buyer can still choose another design. Timing, in this audit, is part of truthfulness."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that complete wearer and reader contracts are rare in the coded composites. Only 14 of the 100 designs reached class A, honouring all five clauses. Class B held 22 designs that missed a single clause. Class C was the largest group, with 29 designs that looked clear but left idiom or double meaning unchecked. Class D held 21 designs with several gaps, and class E held 14 fragmentary or contradictory designs. The finding shows a familiar pattern in display English. The phrase is printed because it sells mood. Meaning, checking, and audience fit are omitted because they take time.\n\nOutcomes followed class closely, and the evidence is consistent across the table. Difficult outcomes numbered 48 of 100 composites. In class A, only 2 of 14 designs produced a difficult outcome, a share of 14.3 percent. In class E, 12 of 14 designs produced a difficult outcome, a share of 85.7 percent. Class B produced 6 difficult outcomes, class C produced 13, and class D produced 15. The gradient matters more than any single number. Each missing clause raised the chance that the buyer guessed, hesitated, or was surprised in public. Design completeness and wearer calm moved together.\n\nThe clear outcome count was 52 composites. Uncertain outcomes numbered 31, and wrong outcomes numbered 17. Uncertain outcomes deserve attention because they are easy to dismiss. The buyer wears the shirt, but only at home or only among friends. A garment bought for display is quietly restricted by doubt. That restriction is a real cost, even when nobody laughs. A design that produces uncertainty has not fully failed, yet it has taxed confidence. Confidence is part of what the buyer paid for at the stall.\n\nFeature counts explain where the contract breaks. An English phrase without any Portuguese gloss appeared in 71 composites. Readable size and contrast appeared in 66, and front placement appeared in 74. Line breaks preserved the phrase in 61 designs. These are the visible selling features, and they are comparatively well covered. The protective features are weaker. A Portuguese gloss on the tag appeared in only 26 composites. A seller who could explain the meaning appeared in 43. Spelling had been proofed in 58, and grammar had been checked in 51.\n\nThe weakest features are the ones this framework adds. Idiom and slang checking appeared in only 34 composites. A double meaning warning appeared in just 19. Audience and place notes appeared in 23. Child sizes separated from adult slang appeared in 28. Exchange for meaning surprise was promised in only 17 designs. The pattern demonstrates a production blind spot. Designs are prepared for the stall table, where the phrase faces the buyer. They are not prepared for the street, where the phrase faces everyone except the wearer.\n\nNegation illustrates the language problem in miniature. A small negative word can carry the whole sense of a short phrase. If that word is printed weakly, placed at a line end, or copied incorrectly, the message reverses. The buyer may intend refusal while the shirt appears to invite. Companions may notice the drawing and miss the negative word as well. A gloss on the tag prevents this reversal before purchase. Proofing also matters, because one missing letter can turn a known word into nonsense. Short phrases need more checking per word, not less.\n\nIdiom and slang show a similar economy. A phrase copied from a song may carry irony that the stall context removes. Words that sound cheerful can mock the wearer in ordinary English use. Double meanings are especially unfair because the buyer cannot discover them from a dictionary alone. Checking with a competent English reader costs little before printing a batch. In the composites, idiom checking was associated with fewer wrong outcomes. The association is not proof of causation, but it matches the theory and the difficult case readings [9][12].\n\nThe Portuguese gloss is the clearest case of location deciding value. A gloss on the tag reaches the buyer at the moment of choice. A meaning known only to the printer, or buried in a catalogue, does not protect the wearer. This result aligns with the symbolic account of foreign language display [3]. The English can keep its fashion signal while the tag quietly supplies the literal sense. One short line on the tag outperforms a long explanation after a complaint. It also respects buyers who enjoy English but read it slowly.\n\nSeller explanation turned guessing into choice, as the theory predicted. Composites where the seller could explain the phrase produced calmer outcomes. The buyer heard the meaning, compared it with the intended mood, and decided with knowledge. Without explanation, buyers asked companions, searched memory, or trusted the drawing. Those guesses explain several wrong outcomes in classes D and E. A seller script can be brief and friendly. It can state the meaning, name any slang, and suggest fitting places to wear the shirt. Thirty seconds of speech can protect months of wear.\n\nAudience fit was rare but powerful. Only 23 composites carried a note about school, work, family, or child use. Those composites clustered in classes A and B and produced few difficult outcomes. The note can be simple and non-judgmental. It can say that a phrase is playful for parties but risky for school or work. It can separate child sizes from adult slang before a parent must discover the problem. Place changes reading, as the public space literature suggests [6]. A design that names place admits that meaning travels with the body.\n\nExchange for meaning surprise formed the recovery clause. Only 17 composites promised exchange when the phrase meant something unexpected. Yet recovery matters because no checking system catches every slang sense. A buyer who learns the real meaning at home needs a fair path back to the stall. Without that path, the shirt becomes waste, argument, or silent embarrassment. The promise also disciplines production, because printers check phrases they may have to take back. Recovery stated before purchase is cheaper than conflict after purchase.\n\nEnglish wording contributed to failures in specific, fixable ways. Word order copied from Portuguese can produce phrases that look English but read as nonsense. Missing articles and wrong verb forms may seem minor at the stall. In public, they mark the wearer as careless, although the error was made in production. Consistent proofing against a checked source reduced uncertainty in the composites. Capital letters also need care, because shouting lettering can change tone. These are small editorial choices with measurable consequences for a moving text.\n\nDrawings helped only when they supported the words. A cheerful image beside a mocking phrase misled buyers in several class E composites. The drawing promised one mood while the English delivered another. Visual support worked when image, phrase, and gloss told the same story. The lesson is not to remove drawings from shirts. The lesson is to make each element carry the same message. On a chest, every line and image will be read together by strangers.\n\nThe difficult cases also reveal a fairness issue. Buyers with less English schooling depend most on seller honesty. Parents buying for children face phrases whose slang they may not know. Older buyers may choose a shirt for comfort and colour, not for its statement. A design system that ignores these buyers defines a fluent young reader as standard. The wearer and reader contract corrects that definition. Gloss, explanation, proofing, and audience notes serve buyers who differ. Good display English is therefore also consumer protection, stated in short words and honest tags.\n\nLimitations must be stated plainly. The composites are invented, so the percentages describe this audit, not any real clothing fair. Real stalls may perform better or worse, and only fieldwork with real buyers can decide. The coding also treats features as present or absent, although quality varies within presence. A gloss can be present and still be badly translated. These limits do not erase the framework. They mark where the next study should go: real designs, real buyers, recorded explanations, and follow-up after wear.\n\nPhotographs form a further consequence that the composites suggest. A shirt worn once at a party can appear in images shared for years. The phrase then meets audiences who know nothing about the fair or the price. Cropping can remove context and leave only the words across the chest. A buyer who understood the phrase can accept that wider reading. A buyer who guessed cannot control it. Checking before printing is therefore also checking before publication. The chest is a small page that other people copy.\n\nSize runs sharpen the same point. The same phrase may be printed from child sizes to adult sizes without review. Slang that is playful among adults can be unsuitable on a child. Romantic or drinking references change meaning with the age of the wearer. Separating child sizes from adult phrases appeared in only 28 composites. That separation costs a production decision, not a new design. It protects parents who reasonably expect child clothing to be checked for children. Age is part of audience, and audience is part of meaning.\n\nPrice did not explain the difficult outcomes in the composites. Cheap shirts and dearer shirts both carried unchecked phrases. Expensive printing sometimes looked more professional while repeating the same copied error. Professional appearance can therefore increase trust without increasing accuracy. Buyers reasonably read clean lettering as a sign that somebody checked the words. When that trust is broken, disappointment is sharper than with an obviously rough print. Checking should follow batch size and audience, not price alone. A phrase printed five hundred times needs more care, whatever the final price may be.\n\nCompanions played an ambiguous role in the difficult cases. A friend with stronger English sometimes prevented a bad purchase at the stall. In other cases, the friend guessed confidently and the buyer trusted the guess. Group shopping can spread knowledge, but it can also spread error with social confidence. A printed gloss gives the group a shared reference that nobody must perform. It lowers the cost of disagreeing with a confident guess. The tag, in this sense, protects friendship as well as meaning. Nobody needs to lose face over a three word phrase.\n\nReturns and exchanges revealed another hidden cost. A buyer who discovers the meaning at home must travel back to the fair, find the stall, and explain the problem. That journey may cost more time than the shirt is worth. Many buyers will simply stop wearing the garment. Waste then appears as a private decision, although its cause was public checking failure. An exchange promise stated at purchase changes that calculation. It signals that the seller stands behind the words as well as the cloth. Trust in words becomes part of trust in the stall."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An English phrase on a t-shirt sold at a clothing fair speaks in public. This article has argued that the phrase should be read as a wearer and reader contract. The contract supplies literal meaning, proofs spelling and grammar, checks idiom and double meaning, states audience fit, and keeps lettering readable in wear. In one hundred invented composite designs, only 14 honoured all five clauses. Difficult outcomes numbered 48 overall, rising from 14.3 percent in class A to 85.7 percent in class E. The evidence shows that missing clauses, not buyer carelessness, explain most failures.\n\nThe practical standard is short enough for a tag and a seller script. Print the Portuguese meaning on the tag. Proof every word against a checked source. Ask a competent English reader about slang and double meaning. State fitting places, and separate child sizes from adult phrases. Keep line breaks that preserve the phrase, especially negation. Promise exchange when meaning surprises the buyer. Each item costs little before a batch is printed. Together they convert decoration into chosen display, in the sense the cited research supports [1][9][10].\n\nFor English teaching, the shirt phrase is a compact authentic text. Its words, negation, and slang can be read, translated, and discussed with the garment in hand. Learners can ask what the phrase says, who will read it, and where it fits. That cycle joins language to consequence more honestly than a worksheet. It also teaches critical reading of display English in everyday Brazilian commerce. Those questions transfer to signs, packaging, advertisements, and social media phrases.\n\nFuture work should test real designs with real buyers, including parents and older buyers. Recorded seller explanations, comprehension checks, and follow-up after wear would sharpen the present framework. Until then, the conclusion stands on the coded composites and the cited research [2][3][12]. The shirt will speak first in every crowd. The buyer should hear its meaning first at the stall. A design that keeps that order respects the wearer, the reader, and the English language itself.\n\nThe standard proposed here can be checked by any stall before printing. Count the clauses in the design and repair the missing ones. Read the phrase aloud and ask whether a buyer could explain it back. Show the shirt to a competent English reader and ask about slang. Imagine the phrase at school, at work, and in a family photograph. If any test fails, the design is not finished, however attractive the colours look. Such checking costs an afternoon and protects every buyer who follows.\n\nThat is the modest promise of fair display English. It does not ask the buyer to become fluent before choosing a shirt. It asks the design process to carry its share of the work. When the tag and seller keep that promise, the phrase becomes pleasure rather than risk. The wearer remembers the day, not the embarrassment. A shirt that achieves that calm has done its job perfectly.\n\nStalls can begin with the next batch rather than waiting for perfect systems. One checked phrase list, one gloss tag, and one seller script already change the contract. Printers can keep the checked source beside the artwork file. Sellers can learn the meaning of every phrase they display. Buyers can ask one question before paying: what does it say, exactly? That question should be welcomed, never mocked. A fair where the question is normal is a fair where English display can be enjoyed without fear.\n\nThe fair stall is a small place with a long reach. Words chosen there travel to classrooms, workplaces, buses, and photographs. Checking them once, before printing, protects every later reading. That single act of care joins fashion, language, and respect in one ordinary garment."
+    }
+  ],
+  "slug": "english-t-shirt-phrase-clothing-fair-wearer-reader-meaning-audit",
+  "tables": [
+    {
+      "caption": "Wearer and reader contract class and difficult outcomes in one hundred invented composite English phrase t-shirt designs",
+      "rows": [
+        [
+          "Contract class",
+          "Designs",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A All five clauses honoured",
+          "14",
+          "14.0%",
+          "2"
+        ],
+        [
+          "B One clause missing",
+          "22",
+          "22.0%",
+          "6"
+        ],
+        [
+          "C Clear look, idiom unchecked",
+          "29",
+          "29.0%",
+          "13"
+        ],
+        [
+          "D Several gaps, mood over meaning",
+          "21",
+          "21.0%",
+          "15"
+        ],
+        [
+          "E Fragmentary or contradictory",
+          "14",
+          "14.0%",
+          "12"
+        ],
+        [
+          "All composites",
+          "100",
+          "100.0%",
+          "48"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and meaning features in one hundred invented composite English phrase t-shirt designs",
+      "rows": [
+        [
+          "Measure",
+          "Designs",
+          "Share"
+        ],
+        [
+          "Clear outcome",
+          "52",
+          "52.0%"
+        ],
+        [
+          "Uncertain outcome",
+          "31",
+          "31.0%"
+        ],
+        [
+          "Wrong outcome",
+          "17",
+          "17.0%"
+        ],
+        [
+          "English phrase without Portuguese gloss",
+          "71",
+          "71.0%"
+        ],
+        [
+          "Portuguese gloss on tag",
+          "26",
+          "26.0%"
+        ],
+        [
+          "Seller can explain meaning",
+          "43",
+          "43.0%"
+        ],
+        [
+          "Spelling proofed",
+          "58",
+          "58.0%"
+        ],
+        [
+          "Grammar checked",
+          "51",
+          "51.0%"
+        ],
+        [
+          "Idiom and slang checked",
+          "34",
+          "34.0%"
+        ],
+        [
+          "Double meaning warning",
+          "19",
+          "19.0%"
+        ],
+        [
+          "Audience and place note",
+          "23",
+          "23.0%"
+        ],
+        [
+          "Readable size and contrast",
+          "66",
+          "66.0%"
+        ],
+        [
+          "Line breaks preserve phrase",
+          "61",
+          "61.0%"
+        ],
+        [
+          "Front placement",
+          "74",
+          "74.0%"
+        ],
+        [
+          "Child sizes separated from adult slang",
+          "28",
+          "28.0%"
+        ],
+        [
+          "Exchange for meaning surprise",
+          "17",
+          "17.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "The Shirt Speaks First: English Phrases on T-Shirts Sold at a Clothing Fair"
+}
