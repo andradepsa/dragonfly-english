@@ -1,0 +1,311 @@
+{
+  "abstract": "The objective of this article is to examine whether accent or protocol explains failed confirmation codes in English call center talk. The method is a theoretical audit of one hundred invented composite exchanges, coded by protocol class, boundary features and outcome. Classes range from grouping with spelling anchors, repeat-back and correction to a fast ungrouped string with no echo. The result shows a steep gradient in difficult outcomes, from 10.0 percent in the complete bundle to 80.0 percent in the weakest class. Accent complaints clustered where verification was absent, suggesting reverse causality in blame. The conclusion is that a fair code protocol signals length, groups characters, anchors confusable letters, invites repeat-back and opens a correction slot. This five-move habit protects customers from wrong codes and agents from unfair accent blame. It also gives trainers observable behaviors to teach and managers a fairer dashboard than complaint wording alone. The article distinguishes accentedness from intelligibility and treats repair as competence in global English service talk.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG401",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred exchanges, agents, customers, codes and outcomes are invented composites declared in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Composite total: 20 + 24 + 22 + 19 + 15 = 100 exchanges",
+    "Outcome total: 61 + 25 + 14 = 100 exchanges",
+    "Difficult outcomes: 25 + 14 = 39 exchanges",
+    "Difficult outcomes by class: 2 + 5 + 9 + 11 + 12 = 39 exchanges",
+    "Class A difficult share: 2 / 20 = 10.0 percent",
+    "Class E difficult share: 12 / 15 = 80.0 percent"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "call center English",
+    "confirmation code",
+    "repeat-back repair",
+    "accent intelligibility",
+    "letter spelling",
+    "digit grouping"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:46:32Z",
+  "references": [
+    {
+      "authors": "Bourdin, D.; Sichtmann, C.; Davvetas, V.",
+      "database": "crossref",
+      "doi": "10.1177/10946705231171740",
+      "source": "Journal of Service Research",
+      "source_site": "https://doi.org/",
+      "title": "The Influence of Employee Accent on Customer Participation in Services",
+      "url": "https://doi.org/10.1177/10946705231171740",
+      "year": 2024
+    },
+    {
+      "authors": "Wang, Z.; Arndt, A. D.; Singh, S. N.; Biernat, M.; Liu, F.",
+      "database": "crossref",
+      "doi": "10.1016/j.ijresmar.2012.09.004",
+      "source": "International Journal of Research in Marketing",
+      "source_site": "https://doi.org/",
+      "title": "\"You lost me at hello\": How and when accent-based biases are expressed and suppressed",
+      "url": "https://doi.org/10.1016/j.ijresmar.2012.09.004",
+      "year": 2013
+    },
+    {
+      "authors": "Munro, M. J.; Derwing, T. M.",
+      "database": "crossref",
+      "doi": "10.1111/j.1467-1770.1995.tb00963.x",
+      "source": "Language Learning",
+      "source_site": "https://doi.org/",
+      "title": "Foreign accent, comprehensibility, and intelligibility in the speech of second language learners",
+      "url": "https://doi.org/10.1111/j.1467-1770.1995.tb00963.x",
+      "year": 1995
+    },
+    {
+      "authors": "Kennedy, S.; Trofimovich, P.",
+      "database": "crossref",
+      "doi": "10.3138/cmlr.64.3.459",
+      "source": "The Canadian Modern Language Review",
+      "source_site": "https://doi.org/",
+      "title": "Intelligibility, Comprehensibility, and Accentedness of L2 Speech: The Role of Listener Experience and Semantic Context",
+      "url": "https://doi.org/10.3138/cmlr.64.3.459",
+      "year": 2008
+    },
+    {
+      "authors": "Jułkowska, I.; Cebrian, J.",
+      "database": "crossref",
+      "doi": "10.1075/jslp.1.2.04jul",
+      "source": "Journal of Second Language Pronunciation",
+      "source_site": "https://doi.org/",
+      "title": "Effects of listener factors and stimulus properties on the intelligibility, comprehensibility and accentedness of L2 speech",
+      "url": "https://doi.org/10.1075/jslp.1.2.04jul",
+      "year": 2015
+    },
+    {
+      "authors": "Jeong, H.; Elgemark, A.; Thorén, B.",
+      "database": "crossref",
+      "doi": "10.3389/feduc.2021.651908",
+      "source": "Frontiers in Education",
+      "source_site": "https://doi.org/",
+      "title": "Swedish Youths as Listeners of Global Englishes Speakers With Diverse Accents: Listener Intelligibility, Listener Comprehensibility, Accentedness Perception, and Accentedness Acceptance",
+      "url": "https://doi.org/10.3389/feduc.2021.651908",
+      "year": 2021
+    },
+    {
+      "authors": "Hill, S. R.; Tombs, A.",
+      "database": "crossref",
+      "doi": "10.1108/09604521111185637",
+      "source": "Managing Service Quality",
+      "source_site": "https://doi.org/",
+      "title": "The effect of accent of service employee on customer service evaluation",
+      "url": "https://doi.org/10.1108/09604521111185637",
+      "year": 2011
+    },
+    {
+      "authors": "Tombs, A.; Hill, S. R.",
+      "database": "crossref",
+      "doi": "10.1108/EJM-03-2013-0115",
+      "source": "European Journal of Marketing",
+      "source_site": "https://doi.org/",
+      "title": "The effect of service employees' accent on customer reactions",
+      "url": "https://doi.org/10.1108/EJM-03-2013-0115",
+      "year": 2014
+    },
+    {
+      "authors": "Kaur, J.",
+      "database": "crossref",
+      "doi": "10.1016/j.pragma.2011.04.012",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://doi.org/",
+      "title": "Raising explicitness through self-repair in English as a lingua franca",
+      "url": "https://doi.org/10.1016/j.pragma.2011.04.012",
+      "year": 2011
+    },
+    {
+      "authors": "Hanusková, M.",
+      "database": "crossref",
+      "doi": "10.5817/BSE2019-2-2",
+      "source": "Brno Studies in English",
+      "source_site": "https://doi.org/",
+      "title": "Interactive repair among English as a lingua franca speakers in academic settings",
+      "url": "https://doi.org/10.5817/BSE2019-2-2",
+      "year": 2019
+    },
+    {
+      "authors": "Pickering, L.",
+      "database": "crossref",
+      "doi": "10.1515/IPRG.2009.013",
+      "source": "Intercultural Pragmatics",
+      "source_site": "https://doi.org/",
+      "title": "Intonation as a pragmatic resource in ELF interaction",
+      "url": "https://doi.org/10.1515/IPRG.2009.013",
+      "year": 2009
+    },
+    {
+      "authors": "Morrow, D.; Lee, A.; Rodvold, M.",
+      "database": "crossref",
+      "doi": "10.1207/s15327108ijap0304_3",
+      "source": "The International Journal of Aviation Psychology",
+      "source_site": "https://doi.org/",
+      "title": "Analysis of problems in routine controller-pilot communication",
+      "url": "https://doi.org/10.1207/s15327108ijap0304_3",
+      "year": 1993
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The most fragile seconds of a service call often arrive near the end. The agent reads a confirmation code, the customer reaches for a pen, and the line goes quiet. A letter is missed, a digit is reversed, or fifteen becomes fifty. The customer then explains the trouble with one ready word: accent. This article asks whether that explanation names the real failure. Research on employee accent shows that listeners judge service encounters through stereotypes as well as through sound [1]. The code moment therefore deserves a closer audit.\n\nAccent can certainly shape how a call is received and remembered. Customers may participate less, trust less, or evaluate the employee more harshly. Such effects are real, and they are not evenly distributed across accents. Yet a biased evaluation after a failed exchange is not proof of a hearing failure. Bias in call service encounters is often expressed most strongly when the service outcome is already unfavorable [2]. A wrong code can thus create the very disappointment that later makes accent look like the cause.\n\nPronunciation research gives a useful warning against that shortcut. Accentedness, comprehensibility and intelligibility are related, but they are not the same thing. A speaker can sound strongly accented and still be understood accurately. Another speaker can sound familiar and still transmit a code badly. Munro and Derwing showed that a strong foreign accent does not necessarily reduce intelligibility [3]. The practical question is therefore narrower than accent in general. It concerns what the protocol lets the listener check.\n\nA confirmation code is unusually hostile material for spoken transmission. Ordinary sentences carry grammar, topic and prediction, so listeners can repair small losses. A code carries almost no such redundancy. Each character is arbitrary, and one substitution creates a different valid-looking string. The listener cannot infer a missing letter from the meaning of the sentence. Nor can the agent rely on shared context to rescue the sequence. Design must supply the redundancy that the code itself lacks.\n\nEnglish adds several predictable traps to this already difficult task. The letters B, D, E, G, P, T and V rhyme in many pronunciations. M and N differ by a small nasal contrast that telephone audio can blur. Fifteen and fifty differ in stress and in a final sound that noise may hide. Zero and the letter O compete for the same spoken form, oh. None of these traps belongs to one nationality or one first language. They belong to the channel, the code and the protocol.\n\nThis article proposes a novel framework for separating accent blame from protocol failure. The framework treats a code exchange as five linked moves. The agent signals the code, groups it, anchors confusable letters, invites an echo, and opens a correction slot. The contribution is a way to audit each move before judging the voice. A call can then fail at grouping, anchoring, echoing or correcting. Each failure has a different remedy, and none requires erasing an accent.\n\nThe evidence base is deliberately modest and fully declared. One hundred invented composite English call center exchanges were constructed for this theoretical audit. No real customer, agent, recording or company is represented in the sample. Accents varied across the composites, but accent origin was not coded as a cause. Instead, each exchange was coded by the protocol bundle that the agent used. Outcomes were coded as clear, uncertain or wrong-next-step. The invented status of the scenario is stated here and in the declarations.\n\nConsider two agents reading the same eight-character code to similar customers. The first agent groups the characters, anchors the letters and invites an echo. The second agent reads the string quickly and asks whether everything is clear. If only the second customer leaves with a wrong code, accent is a lazy explanation. The observable difference sits in the protocol, where training can reach it. This contrast motivates the audit design that follows. It also shows why complaint wording alone cannot guide fair management action.\n\nThe result is a steep gradient across five protocol classes. Difficult outcomes reached 10.0 percent when grouping, spelling anchors, repeat-back and correction were combined. They reached 80.0 percent when a fast ungrouped string received no echo at all. Intermediate bundles fell between those poles in an orderly sequence. That pattern does not prove that accent never matters in real calls. It shows that a fair audit must measure the protocol before it measures the person. Otherwise, weak design will keep manufacturing evidence against accented voices.\n\nThe article proceeds in four steps. First, it reviews intelligibility, accent bias and repair research. Second, it states the coding method, criteria and limits of the composite audit. Third, it develops the class gradient and the boundary features behind it. Finally, it offers a short rewrite pattern for agents and trainers. The pattern is brief enough for ordinary service talk. It also protects customers who need the code for a later claim, booking or complaint. Accuracy and fairness turn out to need the same moves."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The classic distinction among accentedness, comprehensibility and intelligibility anchors this audit. Accentedness concerns how different speech sounds from an expected variety. Comprehensibility concerns how much effort a listener feels during understanding. Intelligibility concerns whether the intended message was actually recovered. These dimensions can move together, but they need not move in step [3]. A confirmation code makes the distinction unusually visible. The customer either writes the right string or writes a wrong one. Feelings of effort cannot substitute for that check.\n\nListener experience also changes what is heard and what is reported. Kennedy and Trofimovich examined listener experience and semantic context in second language speech. Their work warns against treating every listener report as a pure speaker measure [4]. A customer who knows the service script may predict words with ease. The same customer may still fail on an arbitrary code with no context. Familiarity with one accent can help, but it is not a protocol. Training should therefore test the code task itself, not only general conversation.\n\nStimulus properties matter alongside listener properties in accented speech research. Jułkowska and Cebrian studied how listener factors and stimulus properties affect ratings [5]. A code is an extreme stimulus because every element carries equal weight. Speed, grouping, pausing and character order all change the listening task. Two agents with similar accents can therefore produce very different outcomes. One may pause between groups of three characters. The other may deliver eight characters as one breath. Rating only the voice hides that design difference.\n\nGlobal Englishes research adds an acceptance dimension to the problem. Jeong, Elgemark and Thorén separated listener intelligibility, comprehensibility, accentedness perception and accentedness acceptance [6]. Their Swedish youth listeners did not treat all diverse accents alike. Attitudes favored privileged varieties even within a global Englishes setting. A call center inherits that wider hierarchy of prestige. Customers may arrive already expecting some voices to be difficult. The audit must therefore avoid converting expectation into evidence. Protocol coding gives the exchange a fairer first description.\n\nService research shows why voice-only encounters are especially vulnerable. Hill and Tombs found negative predispositions toward some foreign accents in Australian service settings. The effect was stronger without face-to-face contact, and tolerance could fall quickly [7]. A telephone code exchange removes gesture, lip movement and shared paper. The customer cannot point at the doubtful character. The agent cannot see where the pen stopped. That missing visual channel must be replaced by verbal checking. Repeat-back is the simplest replacement available.\n\nAccent effects also interact with competence and emotion. Tombs and Hill showed that a foreign accent alone did not always change customer reactions. When the employee seemed incompetent, or the customer felt negative, accent could exacerbate the situation [8]. A failed code can create exactly that appearance of incompetence. The sequence matters for fair interpretation. First the protocol lets an error through, then the customer judges the agent. Managers who read only the final rating will reverse the causality. The remedy then targets identity instead of design.\n\nThe justification and suppression account sharpens this warning further. Wang and colleagues studied accent-based biases in call service encounters. Customers rated negatively biased accents lower mainly when the service outcome was unfavorable [2]. A wrong confirmation code is a concrete unfavorable outcome. It can license a complaint that sounds like a hearing report. The complaint may still contain a real misunderstanding. Yet its accent wording is not neutral evidence about pronunciation. Outcome, bias and intelligibility must be separated before action is taken.\n\nCustomer participation research shows another path from accent to failure. Bourdin, Sichtmann and Davvetas found that unfavorable foreign accents reduced voluntary participation. Stereotypes about superiority, attractiveness and dynamism helped explain the effect [1]. Participation matters greatly during a code exchange. The customer must listen, write, repeat and correct. A customer who withdraws effort may stop asking for repetition. Silence then looks like understanding until the code is used later. Inviting the echo explicitly lowers that participation barrier.\n\nEnglish as a lingua franca research offers a more constructive model. Kaur showed that speakers raise explicitness through self-repair in lingua franca interaction [9]. They replace vague forms, repeat key items and make referents clearer. Such moves are not signs of deficient English. They are competent strategies for preventing misunderstanding among diverse listeners. A code protocol can borrow that competence deliberately. Spelling anchors and grouped repetition make the string explicit. The agent need not apologize for using them.\n\nInteractive repair research supports the same practical conclusion. Hanusková studied repair among English as a lingua franca speakers in academic settings. Repair helped participants maintain mutual understanding and prevent breakdown [10]. The important point is timing. Repair works best while both parties still share the trouble source. A code repeated immediately can be corrected character by character. A code discovered wrong next week cannot. The correction slot must therefore sit inside the call, not after it. Later goodwill cannot recover a lost character.\n\nIntonation can signal where trouble begins and where repair ends. Pickering argued that pitch movement and pitch level contribute to intelligibility in lingua franca interaction [11]. A falling contour can mark each completed group of characters. A checking rise can invite the customer to echo the group. A level, confirming tone can close the correction slot. These cues are small, but the code task is made of small cues. Flat speed removes them all at once. Deliberate contour gives the listener places to breathe and write.\n\nAviation communication provides the clearest readback analogy. Morrow, Lee and Rodvold analyzed problems in routine controller-pilot communication. Partial readbacks and incorrect readbacks were central procedural problems [12]. The readback loop exists because memory and hearing are fallible for everyone. It does not assume that one accent group is unreliable. It assumes that consequential strings need public checking. Confirmation codes deserve the same humility. The customer echo is not a courtesy; it is the verification step.\n\nWorking memory limits make grouping more than a courtesy. Listeners must hear, hold, write and monitor characters at the same time. Each new character can displace an earlier one that was not yet written. Pauses convert that race into a sequence of finished units. The customer can check a group before the next group arrives. Errors then stay local and repairable, instead of spreading silently. This cognitive account complements the social account of accent bias [5]. Both accounts point toward structured transmission.\n\nGrouping addresses the memory side of the task. A long string arrives faster than most listeners can write it accurately. Groups of three or four characters create manageable units. Pauses between groups let the pen catch up with the ear. Group labels, such as first group and second group, add a map. If one group fails, only that group needs repetition. The whole code need not be restarted from the beginning. This lowers embarrassment and keeps repair local [12].\n\nLetter spelling anchors address the identity side of the task. Saying B as in Bravo separates B from D, E, P and T. Saying M as in Mike separates M from N. Familiar anchor words work better than rare or technical names. The anchor should be short, common and phonetically unlike its rivals. Agents should not invent a new anchor for every call. A shared short list reduces learning load for both parties. Consistency also helps customers who call more than once.\n\nThe framework can now be stated as a sequence of five moves. Signal the code and its length before reading it. Group the characters and pause between groups. Anchor confusable letters with familiar spelling words. Invite the customer to repeat the code back. Open an explicit correction slot and confirm the final version. Each move is observable in a transcript or a training role play. Together they form the new framework used in the audit. The framework judges the exchange before judging the accent.\n\nA final theoretical caution concerns prestige inside the anchor list itself. Spelling words drawn from aviation may feel foreign to some customers. Local place names or everyday objects may anchor letters more kindly. The principle is shared familiarity, not loyalty to one imported alphabet. Agents should know which anchors their customer base actually recognizes. Testing anchor familiarity is part of respecting global Englishes [6]. A protocol that only insiders understand reproduces the hierarchy it should soften. Familiarity must be verified, never assumed from headquarters."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not a field study of real calls. The sample consists of one hundred invented composite exchanges in English. Each composite contains an agent, a customer, a confirmation code and a closing. The source material for the composites is the research reviewed above. No recording, transcript archive or company data was used. This declaration matters because the counts illustrate a coding logic. They do not estimate how often any real call center fails. The analysis compares protocol bundles under controlled invented conditions.\n\nThe first step was to define the unit of analysis. One unit is one complete code exchange, from signal to closing. The selection criteria required a code of six to ten characters. Each code mixed letters and digits, as booking and complaint codes often do. Passwords and payment credentials were excluded for safety and privacy. The protocol also excluded codes sent only by text or email. Those channels raise different questions about reading rather than hearing. Spoken transmission was the procedure under review.\n\nThe second step assigned each composite to one protocol class. Class A combined grouping, spelling anchors, repeat-back and an explicit correction slot. Class B combined grouping and repeat-back without systematic spelling anchors. Class C used slow ungrouped reading with repeat-back. Class D used slow ungrouped reading without repeat-back. Class E used a fast ungrouped string without repeat-back. The criteria concern observable moves, not the agent accent. Accent variety was present across classes but never coded as a cause.\n\nClass sizes were set to make the arithmetic transparent. Class A contained 20 exchanges, and class B contained 24 exchanges. Class C contained 22 exchanges, and class D contained 19 exchanges. Class E contained 15 exchanges, completing the sample of 100. These sizes are invented design choices, not observed market shares. Their purpose is to show how an audit table should be read. A real study would replace them with sampled call data. The coding categories would remain usable in that stronger design.\n\nOutcomes were coded in three mutually exclusive categories. A clear outcome meant the customer held the correct code at closing. An uncertain outcome meant doubt remained, but no wrong code was confirmed. A wrong-next-step outcome meant the customer left with an incorrect code. Uncertain and wrong-next-step outcomes together count as difficult outcomes. This definition follows the intelligibility distinction in the literature [3]. Feeling that a call was hard is not the outcome. Holding a usable code is the outcome that matters.\n\nBoundary features were coded separately from class membership. The feature list included code length stated, grouping, spelling anchors and repeat-back invited. It also included correction slot, confusable pair named and zero clarified. Further features covered pace check, written follow-up offered and accent blamed at closing. These data points show which moves travel together in practice. They also reveal where a bundle is only partly implemented. A class label alone can hide such partial implementation. Feature coding keeps the audit honest about detail.\n\nA worked coding example clarifies the procedure for future replication. Suppose an agent groups a code, anchors two letters and invites an echo. The customer echoes one group wrongly, and the agent corrects it. That exchange belongs to class A, with a clear outcome after repair. Suppose instead that the agent reads slowly and closes without an echo. That exchange belongs to class D, whatever the agent accent may be. The example shows why class follows moves, not impressions of voice quality.\n\nThe coding procedure borrowed its repair logic from lingua franca research. Explicitness raising was treated as a positive protocol move [9]. Interactive repair was treated as a joint achievement, not an agent solo [10]. Readback research supplied the warning about partial and incorrect echoes [12]. Each composite was therefore checked for who repaired, when, and with what result. An echo that nobody listened to did not count as verification. The agent had to confirm or correct the customer version. Silence after an echo was coded as a missing correction slot.\n\nAnalysis used counts, shares and class comparisons only. No significance test is reported, because the sample is invented. Percentages are shown to one decimal place for readability. Difficult outcomes totaled 39 of the 100 composites. Clear outcomes totaled 61, uncertain outcomes 25, and wrong-next-step outcomes 14. The compare step asks whether difficult outcomes rise as protocol moves are removed. A monotone gradient would support the framework as a coding tool. It would not prove a causal effect in real call centers.\n\nSeveral limits must accompany any use of this audit. Invented composites cannot measure real accent effects, noise, headset quality or customer hearing. They cannot capture anger, time pressure or a crying child nearby. They also simplify the many English varieties that agents and customers bring. The review of prior research supplies the empirical grounding for the categories. The composites supply only a worked example of the audit logic. Readers should treat the gradient as a hypothesis with a clear test. Real call sampling could confirm, revise or reject it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central result is an orderly gradient across the five classes. Difficult outcomes were 2 of 20 in class A, or 10.0 percent. They were 5 of 24 in class B, or 20.8 percent. Class C reached 9 of 22, or 40.9 percent. Class D reached 11 of 19, or 57.9 percent. Class E reached 12 of 15, or 80.0 percent. The finding shows that removing protocol moves steadily removes protection. Evidence of this shape is exactly what a fair audit should seek.\n\nClass A demonstrates what a complete bundle can do. Grouping protected memory, anchors protected letter identity, and repeat-back exposed remaining errors. The correction slot then gave those errors a legitimate place to surface. Only 2 difficult outcomes remained among its 20 composites. Both involved a customer who echoed correctly but wrote one character wrongly. That residual risk is instructive rather than embarrassing. Even a strong protocol cannot see the customer notebook. Written follow-up remains a useful final safeguard.\n\nClass B shows the cost of dropping systematic spelling anchors. Grouping and repeat-back still caught many errors before closing. Yet difficult outcomes rose to 20.8 percent, double the class A share. The typical failure was a rhyming letter heard confidently and echoed wrongly. Because the echo matched the customer belief, the agent sometimes confirmed too quickly. This is the hearback problem in miniature [12]. An echo verifies only when the agent listens against the source code. Agreement without checking is merely shared error.\n\nClass C shows that slowness alone is a weak remedy. Slow ungrouped reading with repeat-back produced 40.9 percent difficult outcomes. Customers lost their place in the middle of long strings. They then echoed a sequence with one character omitted or transposed. Repair required restarting the whole code, which raised embarrassment. Some customers accepted an uncertain version to end the discomfort. The evidence demonstrates that pace cannot replace structure. A slow string is still a string without landmarks.\n\nClass D removes the echo and difficult outcomes pass one half. Slow ungrouped reading without repeat-back reached 57.9 percent difficult outcomes. Many customers said thank you while holding a doubtful character. Politeness concealed the trouble until the closing had passed. This pattern matches the participation problem in service research [1]. Customers who feel less able to participate may not request another repetition. The agent hears acceptance and records success. The audit records an unverified code instead.\n\nClass E is the clearest warning in the sample. A fast ungrouped string without repeat-back produced 80.0 percent difficult outcomes. Twelve of its 15 composites ended uncertain or wrong. Speed compressed confusable letters and removed writing pauses. Customers guessed, abbreviated, or wrote only part of the code. Such an exchange would almost certainly generate accent complaints. Yet the protocol, not any particular voice, predicts the failure. Replacing the agent while keeping class E would preserve the problem.\n\nThe overall outcome split reinforces the class story. Clear outcomes were 61 of 100 composites. Uncertain outcomes were 25, and wrong-next-step outcomes were 14. Difficult outcomes therefore totaled 39, matching the class sum. Uncertainty is not a harmless middle category. An uncertain customer may delay a claim, call again, or mistype the code later. Each path costs time for the customer and the company. Preventing uncertainty inside the call is cheaper than repairing it afterward.\n\nThe uncertain outcomes deserve separate attention in the discussion. Twenty-five composites ended with doubt rather than a confirmed error. Uncertainty often appeared when customers echoed hesitantly and agents closed quickly. A hesitant echo is a repair invitation that the protocol must accept. Agents should treat rising intonation, pauses and partial echoes as signals [11]. Asking which character feels doubtful costs little and reveals much. Closing over hesitation converts a solvable doubt into a later failure. The correction slot exists precisely for that moment.\n\nBoundary features show which moves were present across the sample. Code length was stated in 92 composites, so signaling was usually present. Grouping appeared in 44 composites, exactly classes A and B. Repeat-back was invited in 66 composites, covering classes A, B and C. Spelling anchors appeared in 31 composites, including some partial use outside class A. An explicit correction slot appeared in 41 composites. The finding is that signaling is easy, while verification is rarer. Scripts often announce codes better than they check them.\n\nConfusable pairs deserve named attention in training. A confusable pair was named in only 33 composites. Zero was clarified against the letter O in only 27 composites. Yet B and D, M and N, and fifteen and fifty caused repeated trouble. Naming the trap before it bites changes the listening task. The customer listens for a contrast instead of a blur. This is explicitness raising applied to a tiny, consequential detail [9]. Small explicit moves carry disproportionate value in code talk.\n\nThe fifteen and fifty contrast illustrates a wider digit problem. Customers may write a number word correctly in ordinary conversation. Inside a code, however, digits usually arrive one by one. Trouble begins when an agent mixes styles, saying fifteen inside a digit string. The customer must decide whether that means one five or a quantity. Consistent digit-by-digit reading removes the ambiguity. Grouping then shows where each digit belongs. Style consistency is a protocol choice, not an accent feature.\n\nZero and oh require the same consistency discipline. If the character is a digit, the agent should say zero every time. If the character is a letter, the agent should anchor it as O as in Oscar. Mixing oh for both invites a substitution that looks plausible later. Only 27 composites clarified this contrast explicitly. Several difficult outcomes traced back to that single ambiguity. The remedy costs two seconds and no technology. Scripts should mandate the distinction rather than leave it to habit.\n\nSpelling anchors work best when they are boringly consistent. B as in Bravo and D as in Delta separate rhyming letters cleanly. M as in Mike and N as in November separate the nasal pair. Inventive anchors can backfire when the anchor word itself is unfamiliar. A customer who does not know the anchor must solve two puzzles at once. The audit therefore favors a short shared anchor list. Trainers should test anchor familiarity with the actual customer base. Local familiar words may beat imported lists in some markets.\n\nRepeat-back quality matters as much as repeat-back presence. In several composites, customers echoed only the final group. Agents accepted the partial echo as if the whole code were verified. Aviation research warns precisely against partial readbacks [12]. The customer should echo group by group, or the agent should prompt each group. Group labels make partial echoes visible immediately. First group correct, second group please is a kind and precise prompt. It repairs locally without shaming the customer.\n\nPace checks formed another revealing boundary feature in the composites. Agents who asked whether the pace was comfortable received more repair requests. The question gave customers permission to slow the exchange without apology. It also signaled that accuracy mattered more than call speed. Such permission is especially valuable when accent anxiety is present [7][8]. Customers may fear that asking again confirms a stereotype about the agent. A routine pace check removes that social cost. Routine kindness is also quality control.\n\nThe correction slot is the social heart of the protocol. Customers need permission to say that a character is doubtful. A direct invitation works better than a general any questions closing. Please read it back, and we will fix any letter together, sets the norm. Interactive repair research shows that such joint work prevents breakdown [10]. The slot also protects agents from later blame. A corrected echo is evidence that verification happened. An unexamined thank you is evidence of nothing.\n\nWritten follow-up was offered in only 29 composites. That low share is surprising, because text and email already exist in most services. A written copy converts a hearing task into a reading task. It also gives the customer a durable record for later use. Privacy rules may limit what can be sent, and codes differ in sensitivity. Confirmation codes for bookings and complaints are usually safe to send. The spoken protocol still matters when messages fail or arrive late. Redundancy across channels is the strongest safeguard.\n\nAccent was blamed at closing in 18 composites. Those closings clustered in classes D and E, where verification was absent. This clustering supports the reverse-causality warning from service research [2][8]. Failure came first, and accent language followed. Managers who count accent complaints without coding protocol will misread the signal. They may coach voices while leaving fast ungrouped scripts untouched. The audit shows a fairer dashboard: class, features, outcome, then complaint wording. Complaint text should be read last, not first.\n\nTransfer offers appeared in 12 composites, usually after repeated trouble. Transfer can help when a customer requests it or a specialist is needed. It harms when it becomes the default response to accented speech. The customer learns that some voices are treated as defective. The agent learns that verification skill matters less than voice prestige. Global Englishes research warns against exactly this hierarchy [6]. A protocol-first response offers repair before replacement. Dignity and accuracy are protected by the same order of moves.\n\nTraining implications follow directly from the gradient. Trainers should drill the five moves until they become automatic. Role plays should include rhyming letters, nasal pairs and zero contrasts. Assessment should score grouping, anchoring, echo invitation and correction. Accent ratings should not substitute for those observable behaviors. Listener training also belongs in the program, following intelligibility research [3][4]. Supervisors who hear diverse English daily judge more fairly. The goal is verified codes, not uniform voices.\n\nA short rewrite pattern makes the protocol easy to adopt. The agent says: your code has eight characters, in two groups. First group: B as in Bravo, seven, M as in Mike, zero. Second group: four, D as in Delta, nine, K as in Kilo. Please read both groups back to me. We will correct any character together before we finish. This script takes well under a minute. It also sounds helpful rather than defensive.\n\nQuality assurance can audit the same moves at scale. Call sampling should code class and boundary features before outcome. Dashboards should report difficult outcomes by protocol class. Accent complaint rates should be shown beside, not instead of, those figures. If class E exchanges dominate complaints, the script is the first suspect. If class A exchanges still fail, deeper causes deserve study. Either way, evidence replaces impression in management decisions. That is the practical contribution of the framework.\n\nCounterexamples keep the framework honest. A familiar local accent can still deliver a class E string badly. A strongly accented agent can deliver class A with near-perfect verification. A customer with hearing loss may need written follow-up regardless of protocol. A noisy street may defeat even careful grouping and anchoring. These cases show that protocol is necessary, not magical. They also show why accent alone predicts so little. Channel, task, listener and protocol interact in every exchange [5].\n\nThe discussion therefore returns to the opening question. Whose accent failed when a confirmation code went wrong? In this composite audit, the honest answer is usually that the protocol failed first. Accent bias then named the failure in the readiest available language. Intelligibility research, repair research and readback research converge on one remedy [3][9][12]. Make the string explicit, invite the echo, and correct together. That remedy respects customers, agents and the English they share. It also produces codes that work when they are needed.\n\nOne further implication concerns the design of codes themselves. Companies choose code length, character sets and confusable combinations. Codes that avoid rhyming letters and zero letter mixtures are easier to transmit. Where systems allow it, designers should exclude the most confusable characters. Where exclusion is impossible, the spoken protocol must compensate. Blaming agents for a code alphabet chosen by software is doubly unfair. Design responsibility sits with the organization, from alphabet to script. The audit framework makes that responsibility visible and assignable."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article audited confirmation codes as a test of accent blame. One hundred invented composite exchanges were coded by protocol class and outcome. Difficult outcomes rose from one in ten exchanges under the complete bundle to four in five without grouping or echo. The gradient shows that verification moves, not voice identity, structured success. Accent bias remains real in service encounters [1][2]. It should be studied after the protocol has been made fair. Otherwise, weak design manufactures misleading evidence.\n\nThe practical conclusion is a five-move habit for agents. Signal the code and its length, group the characters, and anchor confusable letters. Invite the customer to repeat the code back, group by group. Open a correction slot and confirm the final version together. Add written follow-up whenever privacy rules allow it. These moves borrow from lingua franca repair and readback discipline [9][12]. They cost seconds and require no accent erasure.\n\nFor trainers and managers, the conclusion concerns measurement. Score observable protocol moves before scoring voices. Report difficult outcomes by class, feature and channel condition. Read accent complaints in that context, not in isolation. Intelligibility, comprehensibility and accentedness must stay distinct in every dashboard [3]. A fair metric protects customers from wrong codes. It also protects agents from blame that belongs to script design. Both protections serve service quality.\n\nThe framework also travels beyond call centers to other spoken code tasks. Clinic appointment codes, school enrollment codes and delivery codes share the same fragility. Each setting can adopt grouping, anchoring, echo and correction without new technology. Each setting should also offer a written channel when privacy allows. The transferable lesson is simple and humane. Verification is a shared achievement between speaker and listener. No accent should carry the blame for a missing verification step.\n\nThe limits of this theoretical audit remain clear. Invented composites cannot estimate real failure rates or real accent effects. Future work should sample actual calls with consent and privacy safeguards. Such work could test whether the class gradient survives noise and time pressure. It could also compare anchor lists across customer communities. The framework offered here makes that test possible. Each move is observable, countable and teachable.\n\nEnglish in call centers is global English under time pressure. Agents and customers bring many varieties to a shared task. The code moment concentrates that diversity into a few fragile characters. Treating repair as competence, rather than deficiency, changes the whole encounter [9][10]. Customers leave with codes that work. Agents leave with skill that is recognized. The accent, in the end, was rarely the thing that failed. The missing echo was."
+    }
+  ],
+  "slug": "english-call-center-accent-confirmation-code-repeat-back-spelling-audit",
+  "tables": [
+    {
+      "caption": "Protocol class and difficult outcomes in one hundred invented composite English call center confirmation code exchanges",
+      "rows": [
+        [
+          "Protocol class",
+          "Exchanges",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Grouping, spelling anchors, repeat-back, correction slot",
+          "20",
+          "20.0%",
+          "2"
+        ],
+        [
+          "B Grouping and repeat-back, no systematic anchors",
+          "24",
+          "24.0%",
+          "5"
+        ],
+        [
+          "C Slow ungrouped reading with repeat-back",
+          "22",
+          "22.0%",
+          "9"
+        ],
+        [
+          "D Slow ungrouped reading, no repeat-back",
+          "19",
+          "19.0%",
+          "11"
+        ],
+        [
+          "E Fast ungrouped string, no repeat-back",
+          "15",
+          "15.0%",
+          "12"
+        ],
+        [
+          "All composites",
+          "100",
+          "100.0%",
+          "39"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and boundary features in one hundred invented composite English call center confirmation code exchanges",
+      "rows": [
+        [
+          "Measure",
+          "Exchanges",
+          "Share"
+        ],
+        [
+          "Clear outcome",
+          "61",
+          "61.0%"
+        ],
+        [
+          "Uncertain outcome",
+          "25",
+          "25.0%"
+        ],
+        [
+          "Wrong-next-step outcome",
+          "14",
+          "14.0%"
+        ],
+        [
+          "Code length stated",
+          "92",
+          "92.0%"
+        ],
+        [
+          "Grouping used",
+          "44",
+          "44.0%"
+        ],
+        [
+          "Spelling anchors used",
+          "31",
+          "31.0%"
+        ],
+        [
+          "Repeat-back invited",
+          "66",
+          "66.0%"
+        ],
+        [
+          "Explicit correction slot",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Confusable pair named",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Zero clarified against letter O",
+          "27",
+          "27.0%"
+        ],
+        [
+          "Written follow-up offered",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Accent blamed at closing",
+          "18",
+          "18.0%"
+        ],
+        [
+          "Transfer offered",
+          "12",
+          "12.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Whose Accent Failed? Confirmation Codes and Repeat-Back Repair in English Call Center Talk"
+}
