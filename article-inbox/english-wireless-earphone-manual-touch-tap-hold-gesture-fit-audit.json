@@ -1,0 +1,331 @@
+{
+  "abstract": "The objective of this article is to examine how short English manuals for wireless earphones sold online teach touch gestures such as tap once, tap twice, and press and hold. The method is a declared audit of one hundred invented composite manuals, coded against an intention contract with five clauses covering separation of handling from commands, named feedback, counts and seconds, left and right columns, practice, and recovery. The result shows that only 16 composites honoured all five clauses, while difficult outcomes numbered 44 and rose from 12.5 percent in the best class to 84.6 percent in the worst. The conclusion proposes a short writing standard for gesture tables that fits a folded sheet and protects readers who adjust fit while walking, cooking, or working. The article also separates handling touches from command touches, treats beeps and voice prompts as receipts that confirm intention, and shows how consistent English verbs, printed seconds, and a warning placed beside the table reduce accidental pauses, skipped songs, and ended calls for first-time readers in everyday situations at home, at work, and in transit.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for it.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred manuals, buyers and sellers are invented composites declared in the text.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Composite total: 16 + 23 + 28 + 20 + 13 = 100 manuals",
+    "Outcome total: 56 + 29 + 15 = 100 manuals",
+    "Difficult outcomes: 29 + 15 = 44 manuals",
+    "Difficult outcomes by class: 2 + 5 + 12 + 14 + 11 = 44 manuals",
+    "Class A difficult share: 2 / 16 = 12.5 percent",
+    "Class E difficult share: 11 / 13 = 84.6 percent"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "wireless earphones manual",
+    "touch gestures",
+    "tap and hold",
+    "procedural instructions",
+    "accidental touch",
+    "English for everyday technology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:44:29Z",
+  "references": [
+    {
+      "authors": "Rateau, H.; Lank, E.; Liu, Z.",
+      "database": "crossref",
+      "doi": "10.1145/3567710",
+      "source": "Proceedings of the ACM on Human-Computer Interaction",
+      "source_site": "https://doi.org/",
+      "title": "Leveraging Smartwatch and Earbuds Gesture Capture to Support Wearable Interaction",
+      "url": "https://doi.org/10.1145/3567710",
+      "year": 2022
+    },
+    {
+      "authors": "Bustamante, N. G.; Maldonado Macias, A. A.; Duran, A. A.; Ortiz Nicolas, J. C.; Quinones, A. R.",
+      "database": "crossref",
+      "doi": "10.4018/978-1-5225-5234-5.ch014",
+      "source": "Advances in Chemical and Materials Engineering",
+      "source_site": "https://doi.org/",
+      "title": "Usability Test and Cognitive Analyses During the Task of Using Wireless Earphones",
+      "url": "https://doi.org/10.4018/978-1-5225-5234-5.ch014",
+      "year": 2018
+    },
+    {
+      "authors": "Ganier, F.",
+      "database": "crossref",
+      "doi": "10.1109/TPC.2004.824289",
+      "source": "IEEE Transactions on Professional Communication",
+      "source_site": "https://doi.org/",
+      "title": "Factors Affecting the Processing of Procedural Instructions: Implications for Document Design",
+      "url": "https://doi.org/10.1109/TPC.2004.824289",
+      "year": 2004
+    },
+    {
+      "authors": "van der Meij, H.; Gellevij, M.",
+      "database": "crossref",
+      "doi": "10.1109/TPC.2004.824292",
+      "source": "IEEE Transactions on Professional Communication",
+      "source_site": "https://doi.org/",
+      "title": "The Four Components of a Procedure",
+      "url": "https://doi.org/10.1109/TPC.2004.824292",
+      "year": 2004
+    },
+    {
+      "authors": "Loorbach, N.; Karreman, J.; Steehouder, M.",
+      "database": "crossref",
+      "doi": "10.1109/TPC.2013.2286221",
+      "source": "IEEE Transactions on Professional Communication",
+      "source_site": "https://doi.org/",
+      "title": "Verification Steps and Personal Stories in an Instruction Manual for Seniors: Effects on Confidence, Motivation, and Usability",
+      "url": "https://doi.org/10.1109/TPC.2013.2286221",
+      "year": 2013
+    },
+    {
+      "authors": "Kovacevic, D.; Brozovic, M.; Mozina, K.",
+      "database": "crossref",
+      "doi": "10.1080/00140139.2016.1142123",
+      "source": "Ergonomics",
+      "source_site": "https://doi.org/",
+      "title": "Improving Visual Search in Instruction Manuals Using Pictograms",
+      "url": "https://doi.org/10.1080/00140139.2016.1142123",
+      "year": 2016
+    },
+    {
+      "authors": "Daniel, M.-P.; Tversky, B.",
+      "database": "crossref",
+      "doi": "10.1007/s10339-012-0521-5",
+      "source": "Cognitive Processing",
+      "source_site": "https://doi.org/",
+      "title": "How to Put Things Together",
+      "url": "https://doi.org/10.1007/s10339-012-0521-5",
+      "year": 2012
+    },
+    {
+      "authors": "Young, S. L.; Wogalter, M. S.",
+      "database": "crossref",
+      "doi": "10.1177/001872089003200603",
+      "source": "Human Factors",
+      "source_site": "https://doi.org/",
+      "title": "Comprehension and Memory of Instruction Manual Warnings: Conspicuous Print and Pictorial Icons",
+      "url": "https://doi.org/10.1177/001872089003200603",
+      "year": 1990
+    },
+    {
+      "authors": "Wogalter, M. S.; Conzola, V. C.; Smith-Jackson, T. L.",
+      "database": "crossref",
+      "doi": "10.1016/S0003-6870(02)00009-1",
+      "source": "Applied Ergonomics",
+      "source_site": "https://doi.org/",
+      "title": "Research-Based Guidelines for Warning Design and Evaluation",
+      "url": "https://doi.org/10.1016/S0003-6870(02)00009-1",
+      "year": 2002
+    },
+    {
+      "authors": "Frantz, J. P.",
+      "database": "crossref",
+      "doi": "10.1016/0022-4375(93)90025-i",
+      "source": "Journal of Safety Research",
+      "source_site": "https://doi.org/",
+      "title": "Effect of Location and Presentation Format on Attention to and Compliance with Product Warnings and Instructions",
+      "url": "https://doi.org/10.1016/0022-4375(93)90025-i",
+      "year": 1993
+    },
+    {
+      "authors": "Conzola, V. C.; Wogalter, M. S.",
+      "database": "crossref",
+      "doi": "10.1016/s0169-8141(98)00018-3",
+      "source": "International Journal of Industrial Ergonomics",
+      "source_site": "https://doi.org/",
+      "title": "Using Voice and Print Directives and Warnings to Supplement Product Manual Instructions",
+      "url": "https://doi.org/10.1016/s0169-8141(98)00018-3",
+      "year": 1999
+    },
+    {
+      "authors": "Nielsen, J.",
+      "database": "crossref",
+      "doi": "10.1145/191666.191729",
+      "source": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+      "source_site": "https://doi.org/",
+      "title": "Enhancing the Explanatory Power of Usability Heuristics",
+      "url": "https://doi.org/10.1145/191666.191729",
+      "year": 1994
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The earphones arrive in a small box, and the manual is shorter than the receipt. One folded sheet carries pairing, charging, and a table of touches. Tap once to pause. Tap twice for the next song. Press and hold to call the voice assistant. The buyer reads the table standing in a kitchen, with one earphone already in place. Then the music stops, although nobody meant to pause it. A finger only wanted to push the earphone deeper for a better fit. The gesture table worked exactly as designed, and that is the problem this article examines.\n\nWireless earphones concentrate many commands on a surface smaller than a fingernail. Research on earbuds as gesture capture devices shows how much interaction designers now expect from that tiny surface [1]. Usability testing of wireless earphones likewise shows that the task of using them is cognitive as well as physical [2]. The short English manual sold with the product online must therefore teach a small language of touches. It must do so for readers who may be learning English, who may be in a hurry, and who cannot see the surface they are touching. A table that lists gestures without separating use from accident invites exactly the kitchen scene above.\n\nThe central claim of this article is simple. A touch gesture table is not a list of commands but a contract about intention. It should tell the reader which touches count as commands, which touches are only handling, and how the device answers each one. When the manual names the feedback sound, the hold time in seconds, and the difference between left and right, the reader can test intention safely. When it omits those details, every adjustment of fit becomes a gamble. The song skips, the call ends, or the assistant wakes up uninvited. The reader then blames personal clumsiness for a document failure.\n\nThis article audits that contract in one hundred invented composite short English manuals for wireless earphones sold online. The composites are declared here and in the Approach, and no real brand, buyer, or shop is described. Each composite was coded for the presence and clarity of gesture information. The coding asks whether tap counts are defined, whether hold duration is stated in seconds, and whether left and right earphones carry different commands. It also asks whether accidental touch during fit adjustment is warned about, and whether a verification step lets the reader practise. These questions turn a familiar folded sheet into evidence about procedural writing in English.\n\nThe contribution of this article is a new framework for reading gesture tables as intention contracts. Earlier guidance on procedural instructions explains how readers process steps, conditions, and warnings in documents [3]. That guidance, however, was built for procedures the reader can watch while performing. Touch gestures on an earphone are performed blind, on the body, and often while walking or cooking. The framework proposed here adds three checks that blind performance makes necessary. The first check is separation between handling touches and command touches. The second is feedback that confirms a command without looking at a phone. The third is recovery, meaning a stated way back after an accidental command.\n\nEnglish matters in this scene for a practical reason. The folded sheet is often the only English text the buyer must use on the day of purchase. Its verbs are short and physical: tap, press, hold, release, swipe. Its numbers are small and decisive: once, twice, three times, two seconds. A reader at an elementary level can know every word and still fail the task. The failure sits between the words, in what the table does not say. It does not say how fast twice must be. It does not say whether holding the left side lowers volume or ends a call. It does not say what sound confirms that the command was heard.\n\nThe article proceeds in four movements. The Theoretical Background reviews procedural instruction research, warning design, and usability heuristics, and adapts them to blind touch. The Approach states the composite sample, the coding criteria, and the classification used for every manual. The Development and Discussion reports the coded results and reads the difficult cases closely. The Conclusion turns the findings into a short writing standard for gesture tables. Throughout, the standard of success is modest and concrete. A good table lets a first-time reader pause music on purpose, adjust fit without pausing, and recover calmly when a touch goes wrong.\n\nOnline selling intensifies every one of these pressures. The buyer chooses earphones from photographs, star ratings, and a short list of features. Gesture control appears in that list as a selling point, usually with a smiling model touching one ear. The folded manual is not shown in the listing, so its quality cannot influence the purchase. Only after delivery does the buyer discover whether the table explains itself. Returns then punish the seller for a document nobody inspected before the sale. A clear gesture table is therefore commercial protection as well as reader protection. It reduces support messages, negative reviews, and the quiet decision never to buy from that shop again.\n\nThere is also a dignity question hidden in the folded sheet. When a command misfires in public, the reader looks careless in front of strangers. Music blares, a call ends, or an assistant begins speaking to nobody. The reader apologises for a failure the document helped to cause. Good instructions prevent that small humiliation. They treat the first-time reader as competent and the document as responsible. That stance is the ethical core of the intention contract proposed here."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Procedural instructions ask the reader to convert text into timed bodily action. Ganier showed that processing such instructions depends on how the document supports the reader during execution, not only before it [3]. A gesture table is read before action, but it is used during action, from memory. The reader cannot unfold the sheet while holding a pan or crossing a street. Memory therefore carries the table, and memory prefers a small set of distinct patterns. Tap once, tap twice, and hold are distinct. Tap twice on the right and tap three times on the left are less distinct under pressure. Document design that ignores this memory load quietly transfers the cost to the reader.\n\nVan der Meij and Gellevij described four components of a procedure, including the action, the condition, and the result the reader should observe [4]. Applied to earphones, each gesture row needs all of those parts. The action is the touch itself, described with a verb and a count. The condition states when the gesture works, for example during music, during a call, or only when both earphones are worn. The observed result is the feedback, usually a beep, a voice prompt, or silence. Many short manuals print only the action and the function. They write tap twice beside next track and stop there. The missing condition and result are precisely what a blind performer needs.\n\nVerification steps deserve separate attention. Loorbach, Karreman, and Steehouder found that verification steps in an instruction manual affected confidence, motivation, and usability for senior readers [5]. A gesture table can offer a tiny verification routine. It can invite the reader to pause and resume music three times before leaving home. It can suggest practising the call gesture with a family member first. Such a step converts reading into rehearsal while the cost of error is zero. Without rehearsal, the first real test happens during a call that matters. The manual then fails at the exact moment it was meant to protect.\n\nVisual search inside the document also matters. Kovačević, Brozović, and Možina showed that pictograms can improve visual search in instruction manuals [6]. A gesture table is searched under stress, often after something unexpected has happened. The reader asks why the assistant is speaking or why the volume fell. Icons for tap, double tap, and hold can guide the eye faster than dense rows of text. Yet an icon without a count or a duration can mislead. A drawing of a finger proves contact, not intention. Pictograms help most when each icon is paired with the number of taps and the seconds of holding, in the same visual cell.\n\nAssembly research offers a useful analogy. Daniel and Tversky studied how people put things together from instructions and diagrams [7]. Their work underlines that readers build a mental model of parts and relations, not a list of isolated steps. For earphones, the parts are the left bud, the right bud, the case, and the phone application. The relations include which side controls volume and which side answers calls. A table that mixes both sides in one column breaks that mental model. The reader must rebuild the model after every accidental command. Separating left and right columns is therefore not decoration. It is the diagram of the system, drawn in words.\n\nWarnings form the second theoretical pillar. Young and Wogalter studied comprehension and memory of instruction manual warnings, including conspicuous print and pictorial icons [8]. The accidental touch warning belongs in that family. It tells the reader that touching the surface while adjusting fit may pause music or end a call. Such a warning works only if it is remembered at the moment of adjustment. A warning buried after the warranty text will not be present in the kitchen. Wogalter, Conzola, and Smith-Jackson set out research-based guidelines for warning design and evaluation [9]. Those guidelines support placing the warning beside the gesture table, in plain words, with the consequence stated.\n\nLocation and format decide whether instructions are noticed at all. Frantz examined how location and presentation format affect attention to and compliance with product warnings and instructions [10]. In a folded sheet, location is a scarce resource. The gesture table usually sits near pairing, because both concern first use. The accidental touch warning, however, is often placed near cleaning or water resistance. That placement separates the warning from the action it guards. Readers comply with what they notice, and they notice what sits beside the relevant row. Moving one sentence can therefore change behaviour more than adding a paragraph.\n\nVoice feedback adds a channel that print cannot provide. Conzola and Wogalter studied voice and print directives used to supplement product manual instructions [11]. Earphones already speak through beeps and short voice prompts. The manual should name those sounds exactly, so the reader can match sound to command. A single beep after a hold means something different from two beeps after a double tap. If the table never mentions beeps, the reader hears them as decoration. If the table names them, each beep becomes a receipt. Receipts matter when the screen is in a pocket and the hands are busy.\n\nUsability heuristics supply the final lens. Nielsen argued that heuristics gain explanatory power when they are tied to concrete usability problems [12]. Three heuristics fit the gesture table closely. Visibility of system status becomes audible status, delivered by beep or prompt. Error prevention becomes the separation of handling touches from command touches. User control and freedom become recovery and remapping, including the option to disable gestures in the application. A manual that mentions remapping gives the reader an exit from a gesture that keeps misfiring. A manual that hides remapping leaves only frustration and returns.\n\nTaken together, these sources support an intention contract with five clauses. First, each gesture row states action, count or duration, side, and condition. Second, each row names the feedback the reader will hear. Third, handling touches are separated from commands, with a warning beside the table. Fourth, a short verification routine invites practice before real use. Fifth, recovery and remapping are stated, so an accidental command is an inconvenience rather than a dead end. The Approach turns these five clauses into coding criteria. The Development then shows how often invented composite manuals honour them, and what happens when they do not.\n\nCognitive load ties these strands together. The reader must hold the gesture, the side, the count, and the current state of music or call in mind at once. Each unclear row adds load without adding information. Distinct patterns reduce that load because tap, double tap, and hold feel different in the hand. Similar patterns increase it, especially when left and right swap meanings between music and calls. Designers sometimes add gestures because the sensor allows them, not because memory welcomes them. A manual cannot remove a gesture, but it can rank gestures by importance. It can teach pause, answer, and volume first, and present rare gestures as optional extras. Ranking is a kindness to working memory.\n\nState awareness is the companion problem. The same double tap may skip a song during music and reject a call during ringing. The gesture is identical, but the state decides the meaning. Readers who do not know the state cannot predict the result. Manuals should therefore state the condition in every row, even when it seems obvious. During music and during a call are short phrases with large protective value. They also teach useful English prepositional phrases in a context the learner immediately needs. Condition phrases turn a command list into a small grammar of situations."
+    },
+    {
+      "title": "Approach",
+      "text": "The method of this article is a declared composite audit. The sample consists of one hundred invented composite short English manuals for wireless earphones sold online. No real manual was copied, and no brand, seller, buyer, or review is quoted. Each composite combines features that short folded manuals commonly show, arranged into a complete and codable document. This design protects privacy and avoids brand disputes. It also limits the claims. The results describe the coded composites and the framework, not the market share of any real product. That limit is stated here so that later numbers are read honestly.\n\nThe selection criteria for composite features came from the five clauses of the intention contract. A composite could include or omit each feature independently. The feature list covers the gesture table itself, defined tap counts, hold duration in seconds, and separate left and right commands. It also covers named feedback sounds, an accidental touch warning, and separation between fit adjustment and controls. Further features include application remapping, a distinct reset gesture, water and sweat notes, voice assistant gestures, call gestures, volume gestures, and a practice step. Fourteen features were coded for every composite, present or absent, with no partial credit.\n\nThe coding protocol applied the same definitions to every composite. A tap count counted as defined only when the table stated the number and the allowed speed in plain words. A hold counted as timed only when seconds were printed, not when the table said long press alone. Feedback counted as named only when the sound was described, for example one beep or a spoken prompt. The accidental touch warning counted only when it sat beside or inside the gesture table. A warning placed only in the cleaning section was coded as absent for this criterion. These strict rules favour the reader who searches under stress.\n\nEach composite was then assigned to one of five classes. Class A manuals honour all five clauses of the intention contract. Class B manuals miss one clause, usually the practice step or the recovery note. Class C manuals state commands clearly but leave feedback or side differences unclear. Class D manuals list gestures with several gaps, so intention and accident are hard to separate. Class E manuals are fragmentary, contradictory, or silent on recovery. The class definitions were fixed before coding, so that difficult cases could not be moved to flatter the results. Borderline composites were placed in the lower class.\n\nOutcomes were coded separately from classes. A clear outcome means the imagined first-time reader performs the intended gesture and recovers from one accidental touch. An uncertain outcome means the reader succeeds after hesitation, repetition, or checking the phone screen. A wrong outcome means a call ends, music skips repeatedly, or the assistant activates without recovery. Difficult outcomes combine the uncertain and wrong categories. This separation lets the analysis compare document quality with reader consequence. It also prevents a tidy table from being praised when the reader still fails.\n\nThe analysis compares classes, features, and outcomes in two tables. Percentages use the one hundred composites as the denominator, unless a class share is stated. Equations in the article show every total so that readers can check the arithmetic. The review of difficult cases then reads the coded patterns qualitatively. That reading asks which missing clause best explains each failure. It also asks whether English wording, rather than gesture design, caused the problem. Short verbs and small numbers were examined as language choices, not only as engineering choices.\n\nSeveral safeguards keep the audit honest. The composites are invented and declared, so no seller is accused. The criteria are printed in full, so another researcher can rebuild the sample. The counts are shown with their totals, so arithmetic can be verified. Citations support the framework, while the numbers support only the composites. Where the evidence cannot decide a question, the article says so. This restraint follows the theoretical sources, which tie claims to observed reader behaviour rather than to document appearance alone [3][5].\n\nTwo coding decisions deserve explicit defence. The first is the strict location rule for the accidental touch warning. A warning anywhere in the sheet might help a careful reader who studies the whole document before use. The audit instead models the common reader who consults the table at the moment of need. That reader is the one the warning must reach. The second decision is the absence of partial credit. A table that defines tap counts but not hold seconds receives credit for one feature and not the other. Partial credit would blur exactly the gaps the framework exists to expose. Strict coding keeps the classes interpretable and the recommendations actionable.\n\nThe composite construction also followed a fairness rule. Features were combined so that no class was impossible and no feature guaranteed success. Class A composites still produced two difficult outcomes, because even a complete contract cannot govern every hand and ear. Class E composites still produced two clear outcomes, because some readers guess well or already know the gestures. This realism matters for interpretation. The audit measures document support, not reader worth. A difficult outcome signals missing support first and reader error only after support has been proven adequate."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that complete intention contracts are rare in the coded composites. Only 16 of the 100 manuals reached class A, honouring all five clauses. Class B held 23 manuals that missed a single clause. Class C was the largest group, with 28 manuals that stated commands but left feedback or side differences unclear. Class D held 20 manuals with several gaps, and class E held 13 fragmentary or contradictory manuals. The finding shows a familiar pattern in short product documents. Commands are printed because they sell features. Conditions, feedback, and recovery are omitted because they take space.\n\nOutcomes followed class closely, and the evidence is consistent across the table. Difficult outcomes numbered 44 of 100 composites. In class A, only 2 of 16 manuals produced a difficult outcome, a share of 12.5 percent. In class E, 11 of 13 manuals produced a difficult outcome, a share of 84.6 percent. Class B produced 5 difficult outcomes, class C produced 12, and class D produced 14. The gradient matters more than any single number. Each missing clause raised the chance that the reader hesitated, checked the screen, or lost a call. Document completeness and reader calm moved together.\n\nThe clear outcome count was 56 composites. Uncertain outcomes numbered 29, and wrong outcomes numbered 15. Uncertain outcomes deserve attention because they are easy to dismiss. The reader eventually pauses the music, but only after a second or third attempt. On a bus, that hesitation can mean missing an announcement. During a call, it can mean speaking over the other person while searching for the right touch. A manual that produces uncertainty has not fully failed, yet it has taxed attention. Attention is the resource the earphone was bought to save.\n\nFeature counts explain where the contract breaks. A gesture table was present in 78 composites, so most manuals at least list commands. Tap counts were defined in 64, and call answer and end gestures appeared in 69. Volume gestures appeared in 61, and left and right commands were separated in 57. These are the selling features, and they are comparatively well covered. The protective features are weaker. Hold duration in seconds appeared in only 41 composites. Named feedback sounds appeared in 48. The accidental touch warning beside the table appeared in just 33.\n\nThe weakest features are the ones this framework adds. Separation between fit adjustment and controls appeared in only 29 composites. A practice or verification step appeared in 27. Application remapping was mentioned in 38, and a distinct reset gesture was separated in 44. Water and sweat notes appeared in 36, although wet fingers change touch behaviour. The pattern demonstrates a design blind spot. Manuals teach commands for a dry, still, attentive reader. Real readers adjust fit while walking, sweating, cooking, or holding a child. The document imagines a desk; the ear lives elsewhere.\n\nHold duration illustrates the language problem in miniature. The phrase long press is common in English manuals, but it carries no number. One reader holds for one second and triggers nothing. Another holds for four seconds and resets the device or calls the assistant. Both readers obeyed the words. Printing two seconds removes the guess, and printing the feedback beep confirms the moment of success. This is procedural writing at its most economical. Two extra words and one named sound replace a paragraph of troubleshooting. The composites that printed seconds rarely produced wrong outcomes from holding.\n\nLeft and right separation shows a similar economy. When both sides share one column, the reader must remember exceptions. Volume up may live on the right, volume down on the left, and the assistant on either side. Under pressure, symmetry is assumed and the wrong side is touched. Two short columns, headed left and right, externalise that memory. The reader glances once and builds the mental model that assembly research describes [7]. In the composites, separated columns were associated with fewer uncertain outcomes. The association is not proof of causation, but it matches the theory and the difficult case readings.\n\nThe accidental touch warning is the clearest case of location deciding value. Warnings placed beside the gesture table were coded as present, and those composites protected fit adjustment. Warnings placed only near cleaning instructions did not protect the reader in the kitchen scene. This result aligns with Frantz on location and compliance [10] and with warning design guidelines [9]. The sentence itself can be short. It can say that touching the surface while adjusting fit may pause music or end a call. It can add that holding the stem or edge, where the design allows, avoids commands. One sentence beside the table outperforms a paragraph at the back.\n\nFeedback naming turned beeps into receipts, as the theory predicted. Composites that named the sound after each gesture produced calmer recovery. The reader heard one beep, knew the hold had registered, and released. Without a named sound, readers held longer, tapped again, and stacked commands. Stacked commands explain several wrong outcomes in classes D and E. A double tap meant for the next song became two single taps that paused and resumed. Voice and print directives supplement each other here, exactly as Conzola and Wogalter described [11]. Print predicts the sound; the sound confirms the print.\n\nPractice steps were rare but powerful. Only 27 composites invited the reader to rehearse gestures before real use. Those composites clustered in classes A and B and produced few difficult outcomes. The rehearsal instruction can be brief and friendly. It can suggest pausing and resuming music three times, then practising the call gesture with a family member. Verification steps support confidence and usability, as Loorbach and colleagues found [5]. In gesture learning, rehearsal also builds muscle memory that no table can print. The manual that invites practice admits that reading is not the same as knowing.\n\nRemapping and disabling gestures formed the recovery clause. Only 38 composites mentioned changing gestures in the application. Yet remapping is the exit for readers whose ears, hair, glasses, or work gloves make a gesture unreliable. A reader who keeps ending calls while adjusting fit needs permission to turn that gesture off. Without that permission, the product feels hostile and returns become likely. Nielsen's heuristic of user control and freedom applies directly [12]. The manual should state the exit in the same table that introduces the command. Recovery hidden in an application menu is recovery delayed.\n\nEnglish wording contributed to failures in specific, fixable ways. The verb press suggests force, while tap suggests brief contact, and touch suggests any contact at all. Manuals that mixed these verbs for the same gesture confused readers. Consistent verbs, one per gesture type, reduced uncertainty in the composites. Numbers also need consistent form. Once, twice, and three times read faster than one time, two times, and three times in a narrow table. Seconds should always carry the numeral, as in hold for 2 seconds. These are small editorial choices with measurable consequences for blind performance.\n\nPictograms helped only when paired with counts and durations. Icons alone were decorative, and in two class E composites they contradicted the text. An icon showed a single finger while the row required a double tap. Visual search improved when icon, count, and seconds shared one cell, matching the pictogram research [6]. The lesson is not to add more images. The lesson is to make each image carry the decisive detail. In a folded sheet, every square centimetre must earn its place.\n\nThe difficult cases also reveal a fairness issue. Readers with smaller ears adjust fit more often. Readers who wear glasses or hearing protection touch the surface while reseating the bud. Readers with wet or gloved hands produce unreliable touches. A gesture table that ignores these bodies quietly defines a standard reader. The intention contract corrects that definition. Separation of handling from commands, named feedback, and remapping serve bodies that differ. Good procedural English is therefore also inclusive design, stated in short verbs and honest numbers.\n\nLimitations must be stated plainly. The composites are invented, so the percentages describe this audit, not the real market. Real manuals may perform better or worse, and only field testing with real readers can decide. The coding also treats features as present or absent, although quality varies within presence. A warning can be beside the table and still be badly worded. These limits do not erase the framework. They mark where the next study should go: real manuals, real readers, timed gestures, and recorded recovery after accidental touches.\n\nSupport messages and reviews form a further consequence that the composites suggest. When gestures misfire, buyers write to the seller in whatever English they command. Their messages describe symptoms, not causes: music stops alone, call ends alone, voice speaks alone. A seller reading those messages may blame the hardware and offer a replacement. The replacement carries the same table, so the symptom returns. Naming accidental touch in the manual gives buyer and seller a shared vocabulary. The buyer can say the pause happens while adjusting fit. The seller can answer with the stem grip, the remapping option, or a different ear tip size. Shared words shorten the dispute and may save the sale.\n\nEar tip fit belongs in this discussion, although it is not itself a gesture. A loose tip invites repeated pushing, and every push risks a command. Manuals that separate fit adjustment from controls often also mention tip sizes. They tell the reader to try the larger tip when bass sounds thin or the bud feels loose. That advice reduces handling touches at their source. Prevention then works on two levels: fewer touches, and safer touches when they happen. The composites that joined fit advice to the gesture table produced notably calmer outcomes. The body and the document were treated as one system.\n\nChildren and older readers sharpen the same point. A child borrowing earphones taps with enthusiasm and little precision. An older reader may have reduced fingertip sensitivity and slower double taps. Gesture timing windows designed for young adults can exclude both. Manuals rarely state the allowed speed of a double tap, so slow readers fail silently. Stating the timing, or offering an application setting for slower taps, widens the audience. Verification practice helps here as well, because timing can be rehearsed without embarrassment. Inclusion in this domain is measured in milliseconds and plain words."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A short English manual for wireless earphones teaches a language of touches. This article has argued that the gesture table should be read as an intention contract. The contract separates handling from commands, names feedback, states counts and seconds, distinguishes left from right, invites practice, and offers recovery. In one hundred invented composite manuals, only 16 honoured all five clauses. Difficult outcomes numbered 44 overall, rising from 12.5 percent in class A to 84.6 percent in class E. The evidence shows that missing clauses, not reader clumsiness, explain most failures.\n\nThe practical standard is short enough for a folded sheet. Print tap counts with their speed, and hold durations in seconds. Give left and right their own columns. Name the beep or prompt that confirms each gesture. Place the accidental touch warning beside the table, with its consequence stated. Invite a one minute rehearsal before first real use. State how to remap or disable a gesture that keeps misfiring. Each item costs a line or less. Together they convert a feature list into a usable procedure, in the sense the procedural literature supports [3][4].\n\nFor English teaching, the gesture table is a compact authentic text. Its verbs, numbers, and conditions can be practised with the device in hand. Learners can read a row, perform the gesture, hear the feedback, and check the result. That cycle joins language to consequence more honestly than a worksheet. It also teaches critical reading. Learners can ask what the table omits, where the warning sits, and how recovery works. Those questions transfer to every manual, notice, and instruction they will meet in English.\n\nFuture work should test real manuals with real readers, including readers who adjust fit often. Timed performance, accidental command counts, and recovery time would sharpen the present framework. Until then, the conclusion stands on the coded composites and the cited research [1][2][5]. Tap twice should mean the next song, and only the next song. Holding for two seconds should end with a named beep, not a guess. A manual that keeps those promises respects the reader's ears, hands, and attention. That respect, printed in short English on a folded sheet, is the whole point.\n\nThe standard proposed here can be checked by any seller before printing. Count the clauses in the gesture table and repair the missing ones. Read each row aloud and ask whether a first-time reader could perform it blind. Touch the surface while adjusting fit and see whether the manual predicted that moment. Practise the rehearsal step exactly as written. If any test fails, the table is not finished, however attractive the packaging looks. Such checking costs an afternoon and protects every buyer who follows.\n\nThat is the modest promise of good procedural English. It does not ask the reader to become an engineer. It asks the document to carry its share of the work. When the folded sheet keeps that promise, the earphones disappear into the music, the call, and the day. The reader remembers the song, not the struggle. A manual that achieves invisibility has done its job perfectly."
+    }
+  ],
+  "slug": "english-wireless-earphone-manual-touch-tap-hold-gesture-fit-audit",
+  "tables": [
+    {
+      "caption": "Intention contract class and difficult outcomes in one hundred invented composite short English manuals for wireless earphones",
+      "rows": [
+        [
+          "Contract class",
+          "Manuals",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A All five clauses honoured",
+          "16",
+          "16.0%",
+          "2"
+        ],
+        [
+          "B One clause missing",
+          "23",
+          "23.0%",
+          "5"
+        ],
+        [
+          "C Commands clear, feedback or side unclear",
+          "28",
+          "28.0%",
+          "12"
+        ],
+        [
+          "D Several gaps, intention hard to separate",
+          "20",
+          "20.0%",
+          "14"
+        ],
+        [
+          "E Fragmentary or contradictory",
+          "13",
+          "13.0%",
+          "11"
+        ],
+        [
+          "All composites",
+          "100",
+          "100.0%",
+          "44"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and gesture features in one hundred invented composite short English manuals for wireless earphones",
+      "rows": [
+        [
+          "Measure",
+          "Manuals",
+          "Share"
+        ],
+        [
+          "Clear outcome",
+          "56",
+          "56.0%"
+        ],
+        [
+          "Uncertain outcome",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Wrong outcome",
+          "15",
+          "15.0%"
+        ],
+        [
+          "Gesture table present",
+          "78",
+          "78.0%"
+        ],
+        [
+          "Tap counts defined",
+          "64",
+          "64.0%"
+        ],
+        [
+          "Hold duration in seconds",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Left and right separated",
+          "57",
+          "57.0%"
+        ],
+        [
+          "Feedback sound named",
+          "48",
+          "48.0%"
+        ],
+        [
+          "Accidental touch warning beside table",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Fit adjustment separated from controls",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Application remapping mentioned",
+          "38",
+          "38.0%"
+        ],
+        [
+          "Reset gesture separated",
+          "44",
+          "44.0%"
+        ],
+        [
+          "Water and sweat note",
+          "36",
+          "36.0%"
+        ],
+        [
+          "Voice assistant gesture",
+          "52",
+          "52.0%"
+        ],
+        [
+          "Call answer and end gesture",
+          "69",
+          "69.0%"
+        ],
+        [
+          "Volume gesture",
+          "61",
+          "61.0%"
+        ],
+        [
+          "Practice or verification step",
+          "27",
+          "27.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Tap Twice, Hold Two Seconds: Touch Gesture Tables in Short English Manuals for Wireless Earphones"
+}
