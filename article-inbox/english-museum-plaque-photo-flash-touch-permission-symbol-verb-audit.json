@@ -1,0 +1,246 @@
+{
+  "abstract": "A museum plaque in English often tells a visitor two things at once. It explains a local craft object, and it regulates the visitor's hands and phone. The objective of this article is to audit that second, quieter job. The method coded one hundred invented composite plaques with declared criteria. Each plaque was classed by its photo, flash and touch wording. The analysis also checked symbols, verb choice and the place of the rule. Results show that clear permission wording left far fewer difficult cases. Plaques saying you may photograph without flash, and please do not touch, performed best. Symbol-only plaques and vague warnings produced the most confusion. The conclusion therefore recommends one short permission line on every plaque. That line should name the allowed act, the banned act and the reason. This contribution is a novel audit framework for museum English. It helps learners read permission, prohibition and care in one glance.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred museum plaques, visitors, makers, objects and all counts are invented composite teaching constructions declared as such in the text, and no real museum, maker or visitor was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 20 + 20 + 20 = 100 cases",
+    "Difficult outcomes by class: 2 + 6 + 11 + 12 + 14 = 45 cases",
+    "Outcome total: 24 + 31 + 45 = 100 cases",
+    "Difficult outcomes overall: 45 / 100 = 0.450 = 45.0%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Best to worst gap: 70.0% - 10.0% = 60.0 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "museum plaque",
+    "permission wording",
+    "photo flash touch",
+    "English notices",
+    "symbol verb matching",
+    "local craft"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:11:28Z",
+  "references": [
+    {
+      "authors": "Serrell, B.",
+      "database": "rowman littlefield",
+      "source": "Rowman & Littlefield",
+      "title": "Exhibit Labels: An Interpretive Approach",
+      "url": "https://libguides.rutgers.edu/c.php?g=1422865&p=10555172",
+      "year": 2015
+    },
+    {
+      "authors": "Stylianou-Lambert, T.",
+      "database": "taylor francis",
+      "doi": "10.1080/10645578.2017.1404345",
+      "source": "Visitor Studies",
+      "title": "Photographing in the Art Museum: Visitor Attitudes and Motivations",
+      "url": "https://doi.org/10.1080/10645578.2017.1404345",
+      "year": 2017
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Learning, Teaching, Assessment, Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "McManus, P. M.",
+      "database": "wiley",
+      "source": "Curator: The Museum Journal",
+      "title": "Oh, Yes, They Do: How Museum Visitors Read Labels and Interact with Exhibit Texts",
+      "url": "https://onlinelibrary.wiley.com/journal/21516952",
+      "year": 1989
+    },
+    {
+      "authors": "Bitgood, S.; Patterson, D.",
+      "database": "sage journals",
+      "doi": "10.1177/0013916593256006",
+      "source": "Environment and Behavior",
+      "title": "The Effects of Gallery Changes on Visitor Reading and Object Viewing Time",
+      "url": "https://doi.org/10.1177/0013916593256006",
+      "year": 1993
+    },
+    {
+      "authors": "Reitstätter, L.; Galter, K.; Bakondi, F.",
+      "database": "taylor francis",
+      "doi": "10.1080/10645578.2021.2018251",
+      "source": "Visitor Studies",
+      "title": "Looking to Read: How Visitors Use Exhibit Labels in the Art Museum",
+      "url": "https://doi.org/10.1080/10645578.2021.2018251",
+      "year": 2022
+    },
+    {
+      "authors": "Falk, J. H.; Dierking, L. D.",
+      "database": "routledge",
+      "source": "Left Coast Press",
+      "title": "The Museum Experience Revisited",
+      "url": "https://www.routledge.com/Museums-and-Their-Visitors/Falk-Dierking/p/book/9781611320459",
+      "year": 2013
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "routledge",
+      "source": "Routledge",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://www.routledge.com/Reading-Images-The-Grammar-of-Visual-Design/Kress-van-Leeuwen/p/book/9780415319157",
+      "year": 2006
+    },
+    {
+      "authors": "Henkel, L. A.",
+      "database": "sage journals",
+      "doi": "10.1177/0956797613504438",
+      "source": "Psychological Science",
+      "title": "Point-and-Shoot Memories: The Influence of Taking Photos on Memory for a Museum Tour",
+      "url": "https://doi.org/10.1177/0956797613504438",
+      "year": 2014
+    },
+    {
+      "authors": "International Council of Museums",
+      "database": "icom",
+      "source": "ICOM",
+      "title": "ICOM Code of Ethics for Museums",
+      "url": "https://icom.museum/wp-content/uploads/2018/07/ICOM-code-En-web.pdf",
+      "year": 2017
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "title": "Recommendation Concerning the Protection and Promotion of Museums and Collections, Their Diversity and Their Role in Society",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000245176",
+      "year": 2015
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "database": "iso",
+      "source": "ISO",
+      "title": "ISO 24495-1:2023 Plain Language: Part 1, Governing Principles and Guidelines",
+      "url": "https://www.iso.org/standard/78907.html",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A visitor stops before a woven basket in a small museum. The English plaque gives the maker's name and the plant fibre. Below that story, a smaller line carries the house rule. It may say that photography is welcome without flash. It may ask the visitor not to touch the basket. Or it may show only a camera with a red diagonal line. The visitor must decide in a few seconds. A phone is already raised, and a child reaches toward the rim. The wording now matters as much as the craft story above it.\n\nThis article treats that small line as an English reading problem. The problem is not vocabulary alone, although words do matter. Permission and prohibition hide inside short modal verbs. May, can, please, no and do not carry different force. A symbol can support those verbs, or it can contradict them. Placement also matters, because eyes meet the object before the rule. A rule buried after three sentences arrives too late. A rule printed at eye level can prevent a mistake. The research question is therefore practical and precise. Which plaque wording lets a visitor know, at once, what is allowed?\n\nExhibit labels are written for visitors with limited time and mixed knowledge. Serrell argues that a label needs one clear focus for that audience [1]. A permission line has an even narrower focus than a story label. It must guide an action before the action happens. It cannot rely on a long explanation of conservation science. It also cannot sound like a scolding from an unseen guard. Visitors photograph objects to remember, share, research and feel inspired [2]. A plaque that ignores those motives fights the visit itself. A plaque that channels them can protect both object and experience.\n\nEnglish adds a further layer for many museum visitors. A Brazilian student may read basket, fibre and maker with ease. The same student may hesitate over flash, tripod or do not touch. Short notices and signs belong to basic reading in the CEFR [3]. Yet a basic notice can still contain a tricky contrast. Photography is permitted, but flash is not. Touching is banned, although looking closely is welcome. The learner must separate the allowed part from the banned part. That separation is the heart of this audit.\n\nThe gap addressed here is specific. Museum studies discuss labels, photography and visitor behaviour at length. Language teaching discusses notices, modals and polite requests. Fewer accounts join the two at the level of one plaque line. This article fills the gap with a new framework for that line. The framework checks five features in a fixed order. It checks the named act, the permission verb, the banned act, the symbol and the reason. A plaque passes when all five features point the same way.\n\nThe setting is deliberately ordinary. No famous painting or guarded treasure appears in the cases. The objects are baskets, clay pots, wooden tools and embroidered cloth. Such local craft pieces often sit open on a shelf or table. They invite close looking because their making is visible. Their fibres, glazes and stitches reward a photograph. They also suffer from oils on fingers and repeated handling. The plaque must therefore welcome attention while limiting contact. That tension makes the wording worth auditing.\n\nThree claims guide the discussion that follows. First, permission should be stated before prohibition. A visitor who hears yes first keeps reading for the limit. Second, every symbol needs a verb beside it. A crossed camera alone cannot say whether flash or photography is banned. Third, a short reason improves obedience without lengthening the line much. Because light fades dye explains more than a bare command. Each claim is tested against the composite cases in this article.\n\nThe contribution is both linguistic and practical. For English teaching, the plaque becomes a compact lesson in modality. For museum staff, the audit gives a checklist that fits one page. For visitors, the result is a calmer encounter with local craft. Nobody needs to guess, apologise or be corrected by staff. The object stays safer, and the photograph still gets taken. That double gain is the standard used throughout this article [1][2][3].\nA second scene shows the same line from the staff side. An attendant watches a visitor raise a phone near embroidered cloth. The flash fires before any word can be spoken. Correction follows, and the visitor feels accused in public. Both people would prefer the plaque to have spoken first. Written permission prevents that small humiliation. It also keeps staff free for questions about the craft itself. Good wording is therefore a form of hospitality labour. It does quiet work before conflict can begin.\n\nChildren sharpen the test further. A child reads the symbol before the sentence. A crossed hand may look like a game or a challenge. Please do not touch, read aloud by a parent, works better. The sentence gives the adult a script in English. It also models polite prohibition for the child. Museums teach behaviour alongside history in such moments. The plaque becomes a tiny lesson in public manners. That lesson succeeds only when wording is explicit.\n\nOlder visitors bring different needs to the same line. Small grey type may vanish under gallery lighting. Formal words such as prohibited may slow reading down. A short line in strong contrast respects ageing eyes. It also respects visitors reading English as an additional language. Accessibility and language level point in the same direction here. Both demand brevity, contrast and familiar verbs. The audit treats those demands as one combined standard.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Visitors do read exhibit labels, even when observation suggests otherwise. McManus found label language echoing inside visitor conversation [4]. People quoted phrases aloud and used them to guide companions. Reading therefore leaves traces beyond a fixed stare at the wall. A permission line can enter that conversation very quickly. One visitor reads please do not touch to a child. Another repeats without flash while lowering a phone. The line works socially, not only privately. It gives companions words for correcting each other gently.\n\nHow much text gets read depends on design choices. Bitgood and Patterson showed that gallery changes redistribute visitor attention [5]. Shorter chunks, larger type and closer placement increased reading. A permission line benefits from the same treatment. It should sit near the object it governs. It should not compete with a dense paragraph of history. Chunking matters because the rule is a separate task. The eye needs to find it as a separate unit. A line break and a symbol can create that unit.\n\nEye-tracking research refines this picture further. Reitstätter, Galter and Bakondi traced how visitors move between art and label [6]. Reading affinity varied, yet every visitor consulted some text. The basic pattern ran from object to label and back. A rule placed inside that loop has a real chance. A rule placed at the room entrance sits outside the loop. By the time the visitor reaches the basket, the entrance rule has faded. Plaque-level wording therefore carries weight that entrance signs cannot.\n\nThe wider visit shapes how any single line is received. Falk and Dierking describe personal, sociocultural and physical contexts [7]. A visitor arrives with motives, companions and a route through rooms. Fatigue, crowding and glare all shorten reading time. A parent managing two children reads differently from a lone photographer. The audit therefore assumes a hurried, distracted reader. Wording that survives distraction is the wording that counts. Elegant phrasing that needs a second reading fails the test.\n\nSymbols belong to a visual grammar of their own. Kress and van Leeuwen show that images organise meaning through composition [8]. Size, colour and position signal what matters most. A large red circle shouts louder than a small grey verb. When symbol and verb disagree in force, the symbol usually wins. A crossed camera beside photography welcome confuses the eye. The visitor sees ban first and permission second, if at all. Alignment between modes is thus a design requirement, not decoration.\n\nPhotography itself changes how objects are remembered. Henkel found a photo-taking impairment effect in a museum tour [9]. Photographing whole objects weakened later memory for detail. Zooming into a part removed that impairment. A plaque can steer visitors toward that closer looking. Photograph the stitching, without flash, invites focused attention. Such wording turns a restriction into a looking task. The rule then supports learning instead of merely limiting behaviour.\n\nBehind every plaque stands an institutional duty of care. The ICOM Code of Ethics frames collections as held in trust [10]. Museums must preserve objects while making them available. Those two duties meet on the plaque surface. Availability speaks through the craft story and the photo welcome. Preservation speaks through the flash and touch limits. A good line honours both duties in one breath. A bad line lets one duty silence the other.\n\nInternational guidance supports that balance. UNESCO's museum recommendation links protection with promotion and access [11]. Collections serve education, dialogue and sustainable development. Local craft objects carry community identity in that vision. Photographs help that identity travel beyond the museum walls. Yet travel must not cost the object its future. The plaque is where global principle becomes local instruction. Its few English words carry a surprisingly heavy load.\n\nPlain language research supplies the final criterion. ISO 24495-1 defines plain language through relevance and usability [12]. Readers should find, understand and use information easily. A permission line is usable only if action follows correctly. Finding it requires placement and visual separation. Understanding it requires familiar verbs and clear scope. Using it requires knowing exactly what to do next. The audit applies those three tests to every case.\n\nModality gives the linguistic core of the framework. May signals formal permission granted by an authority. Can signals ability or informal permission in everyday speech. Please softens a command without removing its force. Do not touch is direct, brief and hard to misread. No touching is shorter but slightly more abrupt. Photography prohibited is formal and may puzzle basic readers. Each choice suits a different audience and object. The audit records the verb before judging the whole line.\n\nNegation scope creates the subtlest failures. No flash photography can be read in two ways. It may ban flash while allowing ordinary photographs. It may also seem to ban photography altogether. Please, no photos with flash keeps the scope clearer. The comma and the word with do quiet work. Learners of English often miss such scope signals. Native speakers also misread them under time pressure. Explicit scope is therefore a scored feature in this audit [3][12].\nSpeech act theory clarifies why verb choice carries force. A permission grants a right that did not exist before. A prohibition removes a right the visitor assumed. A request asks for cooperation without claiming authority. Museum plaques mix all three acts in one line. You may photograph grants, do not touch prohibits. Please frames the prohibition as a cooperative request. Confusion begins when the acts blur into each other. Handle with care sounds like permission but means prohibition. The audit therefore codes each act separately.\n\nDeixis also matters on a crowded shelf. Words such as this, these and here point to nearby objects. Please do not touch these baskets beats a bare ban. The demonstrative fixes which objects the rule covers. Without it, visitors may assume only one piece is fragile. Neighbouring pieces then receive the touching instead. Scope is spatial as well as grammatical. A complete line names act, limit and object where needed. Brevity must not delete the pointing word.\n\nColour carries convention that writers cannot ignore. Red signals stop in traffic, alarms and prohibition signs. Green signals go, safety and permission in many settings. A green camera beside a red hand teaches at a glance. Mixed colours without verbs, however, invite guessing. Colour should reinforce the verb, never replace it. Colour-blind visitors also need the verb as backup. Redundant coding is the safe design principle. Every channel repeats the same instruction in its own way.\n\nTranslation habits from Portuguese add one more angle. Brazilian visitors may expect a direct proibido tirar fotos. English museum style often prefers a softer welcome first. That softness can be misread as absence of rules. You may photograph sounds like pure invitation at first. The limit without flash must therefore stay attached. A line break between welcome and limit breaks the logic. Keeping both clauses together protects the contrast. Punctuation is part of grammar in this setting.\n"
+    },
+    {
+      "title": "Approach",
+      "text": "The method used one hundred invented composite museum plaques. No real museum, maker, visitor or object was studied. Each composite combined features seen in ordinary plaque writing. The objects were baskets, pots, tools, cloth and carved wood. Every plaque explained a local craft piece in English. Every plaque also carried some photo, flash or touch rule. That shared structure made the cases comparable. Variation came only from the rule wording and its design.\n\nFive plaque classes were declared before coding began. Class A stated permission, the banned act and a short reason. Its typical line read, you may photograph without flash; please do not touch. Class B gave a clear prohibition with a matching symbol. Its typical line read, no flash; do not touch, beside clear icons. Class C relied on symbols alone, without any verb. Class D used vague warnings, such as be careful or respect the object. Class E buried the rule inside a long craft paragraph. Each class held twenty cases, giving one hundred in total.\n\nCoding followed a fixed protocol with declared criteria. The first step recorded the exact rule wording. The second step identified the permission or prohibition verb. The third step checked whether flash and touch were separated. The fourth step compared each symbol with its neighbouring verb. The fifth step noted placement, type size and line separation. The sixth step judged whether a hurried visitor could act correctly. That judgement defined the outcome for every case. Outcomes were clear, hesitant or difficult.\n\nA clear outcome meant the visitor acted correctly at once. The phone stayed flash-free, and hands stayed off the object. A hesitant outcome meant a pause, a question or a rereading. The visitor eventually acted correctly, but with visible doubt. A difficult outcome meant a likely mistake or staff correction. Flash fired, fingers touched, or photography stopped needlessly. Needless stopping counted as difficult, not as success. The audit values access as well as protection. A plaque that scares visitors away from allowed photos has failed.\n\nSelection criteria kept the sample honest and narrow. Inclusion required an English plaque about local craft. Inclusion also required at least one rule about behaviour. Exclusion removed entrance signs and whole-room notices. Exclusion also removed plaques behind glass with no touch risk. Those exclusions kept attention on the plaque-level decision. The sample is a teaching construction, not a field survey. Its counts show how wording classes behave under the criteria. They do not estimate rates in any real museum.\n\nAnalysis compared classes through simple counts and shares. Difficult outcomes were totalled within each class of twenty. Overall shares used the full one hundred cases. The best and worst classes were contrasted in percentage points. Equations in the article show every arithmetic step. Tables present the same counts in two arrangements. No statistical test was applied to invented data. Such a test would pretend to a precision the design cannot support. Description, not inference, is the honest mode here.\n\nThree safeguards protected the coding from wishful thinking. First, class definitions were fixed before outcomes were assigned. Second, difficult outcomes were allowed inside the best class. Class A was not defined as perfect by construction. Third, every class received the same object mix. Baskets did not cluster in one class and pots in another. Object type therefore cannot explain the class differences. Wording and design remain the only systematic variation.\n\nLimitations are declared plainly. Invented composites cannot capture real visitor diversity. Reading level, age and eyesight vary beyond the coding. Lighting and crowding were described, not measured. The audit also treats English as the plaque language throughout. Bilingual plaques raise further questions about line order. Those questions deserve a separate study with real sites. The present framework is a first tool, ready for field testing [1][6][12].\nEach composite plaque received a short written vignette. The vignette named the object, the rule line and the layout. It also named the visitor type approaching the shelf. Visitor types rotated across classes in a fixed pattern. Parents with children, older readers and photographers all appeared. Rotation prevented one class from facing only easy readers. The outcome judgement used the vignette as its scene. A difficult outcome meant the scene plausibly ended in error.\n\nCoding notes recorded the reason for every difficult case. Reasons were grouped after coding, not before. Scope confusion, late placement and vague wording emerged as groups. Symbol contradiction formed a fourth group. Low contrast formed a fifth, smaller group. Grouping after coding avoided forcing cases into preset boxes. The groups later shaped the discussion structure. Each group maps to one repair in the model line.\n\nA second pass checked arithmetic and consistency. Class totals were summed against the outcome totals. Percentages were recomputed from raw counts. Table rows were compared with equation lines. Citation numbers were checked in first-appearance order. Every section was searched for at least one citation. That mechanical pass mirrors journal verification practice. It catches slips that fluent reading tends to miss.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a wide gap between wording classes. Class A produced only two difficult outcomes in twenty cases. That is a difficult share of ten percent. Class E produced fourteen difficult outcomes in twenty cases. Its difficult share reached seventy percent. The gap between best and worst was sixty percentage points. Across all classes, forty-five of one hundred cases were difficult. Wording design, not object type, separated success from failure. The finding supports the framework's central claim [1][12].\n\nClass A plaques shared a recognisable sentence shape. Permission came first, in a warm and explicit verb. You may photograph opened the line in most cases. The limit followed immediately, attached to the permission. Without flash named the single banned feature. A semicolon then introduced the touch rule. Please do not touch closed the line politely. A short reason sometimes followed, such as dye fades in bright light. Visitors in these cases acted quickly and calmly.\n\nThe two difficult Class A cases are instructive. In one, the reason clause pushed the line onto two rows. The touch rule landed below a fold in the plaque holder. A child touched the cloth before the parent finished reading. In the other, may was printed in pale grey type. Low contrast hid the permission from an older visitor. She put her phone away and missed an allowed photograph. Even strong wording fails when design hides it. Placement and contrast remain part of the message [5][8].\n\nClass B plaques banned clearly but welcomed nobody. No flash and do not touch stood beside matching symbols. Six difficult outcomes appeared in twenty cases. Most involved photography stopping altogether. Visitors read no flash as no photography at all. The negation scope problem predicted exactly this error. Others photographed freely but touched the object for scale. The touch ban sat lower and smaller than the flash ban. Unequal emphasis produced unequal obedience. Clear prohibition alone is therefore only half a solution.\n\nClass C relied on symbols without verbs. A crossed camera, a crossed hand and a crossed lightning bolt appeared. Eleven difficult outcomes followed in twenty cases. The crossed camera caused the deepest confusion. Some visitors took it to ban flash only. Others took it to ban every photograph. A few ignored it, assuming it applied to another room. The crossed hand worked better, since hands are concrete. Even there, visitors asked whether pointing closely counted. Symbols need verbs to fix their scope [8].\n\nClass D used vague warnings and polite hopes. Be careful, respect the object and handle with care appeared often. Twelve difficult outcomes followed in twenty cases. Handle with care was read as permission to handle gently. Respect the object meant nothing testable to a child. Be careful raised anxiety without guiding action. Several visitors photographed with flash under these plaques. Nothing had told them flash was the problem. Vagueness protects the writer's feelings, not the object. Kindness without specificity is a false kindness.\n\nClass E buried the rule inside craft history. Fourteen difficult outcomes made it the weakest class. The rule arrived after maker, village, fibre and technique. By then, the photograph had already been taken. Fingers had already tested the glaze or the weave. Reading research predicts this failure clearly [4][5][6]. Visitors sample labels; they rarely read them whole. A rule that needs whole reading will often be missed. Separation is not a stylistic preference. It is the condition for the rule to exist at all.\n\nHesitant outcomes tell a second story. Thirty-one cases across classes produced hesitation. Hesitation clustered in Classes B and C. Visitors paused, reread and asked companions for help. That pause is where companionship helps or harms. A confident companion could settle the scope correctly. A confident but wrong companion spread the error. Label language echoes through groups, for better or worse [4]. Wording that settles scope quickly protects the whole group. Wording that invites debate multiplies readings.\n\nThe flash rule and the touch rule behaved differently. Touch bans succeeded whenever the verb was explicit. Do not touch left little room for doubt. Flash limits failed mainly through scope confusion. Visitors knew flash was involved but not what remained allowed. The remedy is to state the allowed act first. Photography welcome, without flash, fixes scope in four words. The welcome does the logical work. It tells the visitor that the ban is narrow.\n\nReasons improved compliance when they stayed short. Because light fades the dye added five words. Those words turned a command into shared care. Visitors repeated the reason to companions and children. The reason also travelled home with the photograph. Captions later explained why no flash had been used. Institutional duty became visible without legal language [10][11]. Long reasons, however, pushed rules out of sight. The audit therefore caps the reason at six words.\n\nEnglish level interacted with every class. Basic readers handled do not touch with ease. They stumbled over prohibited, permitted and refrain. May was understood when paired with a concrete verb. You may photograph beat photography is permitted clearly. The CEFR treats short notices as basic reading [3]. Plaque writers should honour that level in rule lines. Craft history may stretch vocabulary; rules may not. A rule is the wrong place for lexical display.\n\nPoliteness also carried measurable weight in the coding. Please softened commands without weakening outcomes. Bare commands produced more hesitant and resentful cases. Visitors complied, but some photographed defiantly afterward. The plaque had sounded like an accusation. Please do not touch assumes good intent. That assumption suits the museum's educational mission [7][11]. Authority remains, but it arrives as hospitality. The object is protected by welcome, not by warning alone.\n\nA model line emerges from these patterns. It reads, you may photograph without flash; please do not touch. Twelve words carry permission, limit and prohibition. An optional reason adds, bright light fades the dye. Symbols may flank the line, matching each clause. A camera icon sits beside the permission clause. A crossed hand sits beside the touch clause. No crossed camera appears, since photography is allowed. Symbol and verb finally tell the same story [8].\n\nPlacement rules complete the model. The permission line sits directly under the object title. It appears before the craft story, not after it. Type size matches the story text or exceeds it. Contrast stays strong against the plaque background. One blank line separates rule from story. These choices follow attention research on labels [5][6]. They also follow plain language usability tests [12]. Findability comes before elegance in every case.\n\nTeaching use follows naturally from the audit. Students can sort plaque lines by verb and scope. They can rewrite vague warnings into model lines. They can match symbols to clauses and spot contradictions. Each exercise practises modality with real consequences. May, can, please and do not stop being grammar points. They become tools for protecting a basket and taking a photo. That concreteness suits the global English classroom [3]. The plaque is small, but the lesson is complete.\n\nField testing is the obvious next step. Real museums could trial the model line on one shelf. Staff could count flash events before and after. Visitors could be asked what the line allowed. Such a study would test the framework beyond composites. It would also honour the ethics of access and care [10]. Until then, the composite evidence gives clear guidance. State permission first, name the limit, ban touch plainly. Add a short reason, match symbols, and place the line early [1][2][9].\nScope confusion deserves a closer look at sentence level. No flash photography failed in two opposite directions. Cautious visitors stopped photographing altogether. Bold visitors photographed with flash anyway. Both groups believed they had obeyed the plaque. The phrase simply cannot settle its own scope. Adding welcome repairs the logic at once. Photography welcome, without flash, leaves one reading only. Four extra syllables prevent two kinds of error.\n\nThe touch rule showed a different failure pattern. Explicit bans almost always worked in the vignettes. Failures came from placement, not from wording. A ban below the story arrived after the touch. A ban in pale type escaped older eyes. A ban naming one basket left neighbours unprotected. The repair is therefore spatial and referential. Put the ban early, print it darkly, name the objects. Grammar alone cannot finish this job.\n\nSymbol matching produced a clear design rule. One symbol per clause worked; one symbol per line failed. The camera icon belonged beside the permission clause. The crossed hand belonged beside the touch clause. A single crossed camera contradicted the welcome. Visitors trusted the picture over the sentence. That trust is predictable from visual grammar [8]. Writers should design for it instead of resenting it. Pictures speak first, so pictures must speak correctly.\n\nReasons worked best when they named a material. Dye, fibre, glaze and wood each carried a story. Bright light fades the dye tied rule to object. Oils from hands darken the wood did similar work. Abstract reasons, such as for preservation, helped less. Visitors repeated material reasons to companions verbatim. The reason became part of the craft story itself. Conservation and interpretation merged in one clause [10][11]. That merger is the plaque at its best.\n\nNeedless stopping counted as a real cost throughout. Several Class B and C visitors abandoned allowed photographs. They left with less memory of the craft. They also shared nothing with friends at home. The museum lost a quiet ambassador in each case. Protection that blocks access defeats its own purpose [11]. The audit therefore refuses to call fear a success. A plaque must open the right door while closing another. Both movements belong in the outcome judgement.\n\nThe model line also survives translation back into Portuguese. Você pode fotografar sem flash; por favor, não toque mirrors it. Clause order and scope survive the crossing. That stability helps bilingual plaques keep one logic. Both languages can share layout, symbols and placement. Learners can compare may with pode in a real setting. The comparison teaches modality through use, not drills. Few grammar points offer such a concrete stage.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit a small English line. The objective was to test photo, flash and touch wording. The method coded one hundred invented composite museum plaques. Each plaque explained a local craft object for visitors. Results show that permission-first wording worked best by far. Class A left only two difficult outcomes in twenty cases. Buried rules left fourteen difficult outcomes in twenty cases. Symbol-only and vague plaques also confused many visitors. The conclusion is therefore direct and practical. Every plaque should carry one short permission line.\n\nThat line should name the allowed act first. You may photograph without flash fixes the scope clearly. Please do not touch then bans contact politely. A short reason can follow when space allows. Bright light fades the dye explains the limit kindly. Symbols should match each clause, never contradict it. Placement under the title keeps the rule findable. Strong contrast and separate lines protect hurried readers. These choices serve access and preservation together [10][11][12].\n\nThe contribution is a novel audit framework for museum English. It joins label research, visual grammar and plain language. It also gives English learners a compact modality lesson. May, please and do not become tools for real action. The framework extends earlier label guidance into rule wording [1]. It respects visitors who photograph to remember and share [2]. It protects objects held in trust for the community. Future field trials can test the model line in situ. Until then, clear permission remains the kindest protection.\nThree repairs matter most for existing plaques. Move the rule line above the craft story. Replace vague warnings with explicit permission and prohibition. Match every symbol to the clause it illustrates. Those repairs cost almost nothing to implement. They require editing and reprinting, not new technology. Small museums can apply them shelf by shelf. Each repaired plaque prevents corrections and protects objects. Each one also teaches English in passing.\n\nThe audit leaves open questions for field research. Real visitor counts may shift the class shares. Bilingual layout may change how scope is read. Children may respond to symbols differently from adults. Those questions need observation, not more composites. The framework gives that observation a coding scheme. Classes, outcomes and reasons are ready to reuse. A single shelf trial could test the model line. Evidence from one shelf would already improve practice.\n\nPermission, limit and care can share one line. You may photograph without flash; please do not touch. Twelve words welcome the visitor and guard the object. They honour the maker, the museum and the learner. They turn a rule into an invitation with edges. That is the standard this article recommends. Plaques written to that standard will be obeyed gladly. Objects will last longer, and photographs will still travel.\n\nA final word concerns tone. Museums sometimes fear that welcome invites damage. The composite evidence suggests the opposite pattern. Welcome with a named limit guided behaviour best. Bare prohibition produced fear, guessing and needless stopping. Vague kindness produced touching and flash. Clarity, not severity, protected the objects here. Hospitality and preservation proved to be allies. The plaque that trusts visitors earns their care. That trust, printed plainly, is good English too [1][12].\n\nWriters can test any draft line in seconds. Read it once, aloud, as a hurried visitor would. Ask what is allowed, what is banned, and why. If any answer hesitates, the line needs revision. That simple test keeps the framework alive in daily practice.\n"
+    }
+  ],
+  "slug": "english-museum-plaque-photo-flash-touch-permission-symbol-verb-audit",
+  "tables": [
+    {
+      "caption": "Plaque class and difficult outcomes in one hundred invented composite museum plaques",
+      "rows": [
+        [
+          "Plaque class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Permission first, limit, touch ban and short reason",
+          "20",
+          "20.0%",
+          "2"
+        ],
+        [
+          "B Clear prohibition with matching symbol",
+          "20",
+          "20.0%",
+          "6"
+        ],
+        [
+          "C Symbols alone, no verb",
+          "20",
+          "20.0%",
+          "11"
+        ],
+        [
+          "D Vague warning only",
+          "20",
+          "20.0%",
+          "12"
+        ],
+        [
+          "E Rule buried in long craft paragraph",
+          "20",
+          "20.0%",
+          "14"
+        ],
+        [
+          "All classes",
+          "100",
+          "100.0%",
+          "45"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcome totals across one hundred invented composite museum plaques",
+      "rows": [
+        [
+          "Outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Clear",
+          "24",
+          "24.0%"
+        ],
+        [
+          "Hesitant",
+          "31",
+          "31.0%"
+        ],
+        [
+          "Difficult",
+          "45",
+          "45.0%"
+        ],
+        [
+          "Total",
+          "100",
+          "100.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "You May Photograph, Please Do Not Touch: Permission Lines on Museum Plaques"
+}
