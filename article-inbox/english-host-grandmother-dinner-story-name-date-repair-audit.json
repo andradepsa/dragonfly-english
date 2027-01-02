@@ -1,0 +1,294 @@
+{
+  "abstract": "A dinner story can turn on one small name or one quiet date. The objective of this article is to audit how an English-speaking guest repairs a missed name or date while a host grandmother tells a family story at dinner. The method coded ninety-six invented composite dinner episodes with declared criteria and exact counts. Each episode used one repair move, from silent nodding to a targeted name check or a candidate understanding with a family anchor. The results show that silent nodding protected politeness but carried the wrong person forward most often. Open questions such as a bare sorry located the trouble weakly and often broke the story thread. Targeted checks and candidate understandings recovered the name or date with far fewer difficult outcomes. Similar names caused more trouble than unfamiliar names, decade dates or place names. The conclusion is that good dinner listening is visible, specific and kind at the same time. Therefore guests should ask early, name the two options they heard, and let the grandmother confirm the right one. This contribution turns conversation repair into a practical English skill for respectful family listening.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG402",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite classes, coding criteria and counts are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six dinner episodes, grandmothers, guests, families, names, dates and all counts are invented composite teaching constructions declared as such in the text, and no real dinner or conversation was observed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total by repair class: 20 + 20 + 20 + 18 + 18 = 96 episodes",
+    "Outcome total: 60 smooth + 19 thread breaks + 17 wrong carries = 96 episodes",
+    "Difficult outcomes by class: 14 + 10 + 3 + 2 + 7 = 36 episodes",
+    "Difficult outcomes overall: 36 / 96 = 0.375 = 37.5%",
+    "Silent nodding difficult share: 14 / 20 = 0.700 = 70.0%",
+    "Anchored candidate difficult share: 2 / 18 = 0.111 = 11.1%",
+    "Best to worst gap: 70.0% - 11.1% = 58.9 percentage points",
+    "Difficult outcomes by trouble type: 10 + 12 + 8 + 6 = 36 episodes",
+    "Silent nodding share of wrong carries: 9 / 17 = 0.529 = 52.9%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "host grandmother dinner",
+    "English story listening",
+    "name and date repair",
+    "conversation repair",
+    "intercultural pragmatics",
+    "dinner table narrative"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:36:00Z",
+  "references": [
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "Li, H.",
+      "database": "scielo",
+      "doi": "10.1590/0101-3173.2024.v47.n4.e0240089",
+      "source": "Trans/Form/Ação",
+      "title": "Evaluation of English Intercultural Adaptability and Teaching Realization from the Perspective of Philosophical Deconstruction",
+      "url": "https://doi.org/10.1590/0101-3173.2024.v47.n4.e0240089",
+      "year": 2024
+    },
+    {
+      "authors": "Schegloff, E. A.; Jefferson, G.; Sacks, H.",
+      "database": "crossref",
+      "doi": "10.2307/413107",
+      "source": "Language",
+      "title": "The Preference for Self-Correction in the Organization of Repair in Conversation",
+      "url": "https://doi.org/10.2307/413107",
+      "year": 1977
+    },
+    {
+      "authors": "Drew, P.",
+      "database": "elsevier",
+      "doi": "10.1016/S0378-2166(97)89759-7",
+      "source": "Journal of Pragmatics",
+      "title": "Open Class Repair Initiators in Response to Sequential Sources of Troubles in Conversation",
+      "url": "https://doi.org/10.1016/S0378-2166(97)89759-7",
+      "year": 1997
+    },
+    {
+      "authors": "Thongphut, A.; Kaur, J.",
+      "database": "crossref",
+      "doi": "10.1075/prag.22065.tho",
+      "source": "Pragmatics",
+      "title": "Multiple Repair Solutions in Response to Open Class Repair Initiators (OCRIs) in Next Turn",
+      "url": "https://doi.org/10.1075/prag.22065.tho",
+      "year": 2024
+    },
+    {
+      "authors": "Mauranen, A.",
+      "database": "crossref",
+      "doi": "10.1515/ijsl.2006.008",
+      "source": "International Journal of the Sociology of Language",
+      "title": "Signaling and Preventing Misunderstanding in English as Lingua Franca Communication",
+      "url": "https://doi.org/10.1515/ijsl.2006.008",
+      "year": 2006
+    },
+    {
+      "authors": "Kaur, J.",
+      "database": "crossref",
+      "doi": "10.1515/iprg.2011.004",
+      "source": "Intercultural Pragmatics",
+      "title": "Intercultural Communication in English as a Lingua Franca: Some Sources of Misunderstanding",
+      "url": "https://doi.org/10.1515/iprg.2011.004",
+      "year": 2011
+    },
+    {
+      "authors": "Labov, W.; Waletzky, J.",
+      "database": "crossref",
+      "doi": "10.1075/jnlh.7.02nar",
+      "source": "Journal of Narrative and Life History",
+      "title": "Narrative Analysis: Oral Versions of Personal Experience",
+      "url": "https://doi.org/10.1075/jnlh.7.02nar",
+      "year": 1997
+    },
+    {
+      "authors": "Norrick, N. R.",
+      "database": "crossref",
+      "doi": "10.1075/cilt.203",
+      "source": "John Benjamins Publishing Company",
+      "title": "Conversational Narrative: Storytelling in Everyday Talk",
+      "url": "https://doi.org/10.1075/cilt.203",
+      "year": 2000
+    },
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511813085",
+      "source": "Cambridge University Press",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/CBO9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Giles, H.; Coupland, N.; Coupland, J.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511663673.001",
+      "source": "Contexts of Accommodation, Cambridge University Press",
+      "title": "Accommodation Theory: Communication, Context, and Consequence",
+      "url": "https://doi.org/10.1017/CBO9780511663673.001",
+      "year": 1991
+    },
+    {
+      "authors": "Goh, C. C. M.; Vandergrift, L.",
+      "database": "taylor francis",
+      "doi": "10.4324/9780429287749",
+      "source": "Routledge",
+      "title": "Teaching and Learning Second Language Listening",
+      "url": "https://doi.org/10.4324/9780429287749",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a conversation in English with the grandmother of a host family during dinner. The scene looks gentle from the outside. Plates pass from hand to hand. Someone asks for more salad. Then the grandmother begins a story about a brother, a wedding, a house, a train or a year that changed the family. The guest smiles and listens in English. One name arrives too fast. One date sounds like another date. The story keeps moving, and the guest must decide what to do with the small hole in understanding.\n\nThat decision is the real subject of this audit. A missed name is never only a sound problem at a family table. The name carries kinship, memory and respect. A wrong date can move a wedding before a birth. It can place a migration in the wrong decade. It can turn an uncle into a cousin. The guest who nods without checking may look polite for ten seconds. Later, however, the same guest may ask about the wrong person with great confidence. The table then has to repair a larger error, in public, after the story has already travelled.\n\nEnglish teaching often prepares learners for service encounters. Learners practise hotels, stations, shops, clinics and interviews. Family dinner talk receives less attention, although it can matter more for belonging. A guest at a host table is not buying a ticket. The guest is being trusted with a family past. Listening there means following names, dates, places and feelings together. The Common European Framework treats listening as an active social activity, not as silent reception [1]. That view fits the dinner table well. A listener shows understanding through timing, gaze, small sounds and well-placed questions.\n\nIntercultural adaptability also matters in such a scene. Recent work on English intercultural adaptability argues that language knowledge alone does not remove obstacles in cross-cultural communication [2]. The dinner story shows why. A guest may know every verb in the story. The guest may still miss which Marta married which Tomas. The guest may hear nineteen sixty-eight as nineteen seventy-eight. Grammar does not solve that problem. A short, kind repair move can solve it before the error hardens.\n\nThis article therefore audits five ways of handling a missed name or date. The first way is silent nodding, with hope that later context will help. The second way is an open question, such as a bare sorry or what. The third way is a targeted check that offers the two heard options. The fourth way is a candidate understanding tied to a family anchor. The fifth way is a delayed recap after dinner, when the guest checks the story away from the table. Each way has a social price. Each way also has a different chance of saving the story.\n\nAll ninety-six dinner episodes in this audit are invented composite teaching constructions. No real grandmother, guest, family or dinner was observed. The names, dates, dishes and counts are declared inventions, built so that every total can be checked. This limit is deliberate. The article does not claim how often real families behave in each way. It asks a narrower question with a clear answer. Inside a declared model, which repair move best protects the name, the date, the story thread and the grandmother's dignity at the same time?\n\nThe question matters for English classes that prepare students for exchange, travel and hosting. A learner can memorise polite phrases and still freeze when a name is missed. The freeze is understandable. Interrupting an elder feels risky. Asking about a date can sound like doubting her memory. Yet silence has its own risk, and the risk grows with every new sentence. A good repair move gives the grandmother the last word on her own story. It says, in effect, your story matters enough for me to get the name right.\n\nThree ideas guide the audit from the start. First, repair should locate the trouble, not merely announce confusion. Second, repair should arrive early, before later pronouns attach to the wrong person. Third, repair should protect face on both sides of the table. The guest should not perform ignorance. The grandmother should not be treated as unclear. A targeted question can meet all three tests in one breath. It can also fail when it sounds like an exam. Wording, timing and tone therefore belong inside the audit, not outside it.\n\nThe article proceeds in a simple order. The theoretical background joins repair research, narrative study, politeness, accommodation and second language listening. The approach defines the composite episodes, the five repair classes and the outcome rules. The development and discussion section reads the counts class by class and trouble by trouble. It also gives model sentences that a guest can actually say. The conclusion returns to teaching, hosting and the ethics of listening to an elder in English.\n\nThe contribution of this article is a new model for a familiar classroom gap. Listening lessons often end when the learner understands the gist. Dinner listening continues after the gist, inside names and dates that carry family meaning. This audit extends repair research into that warm and risky setting. It also gives teachers a countable way to compare silence, open questions, targeted checks, anchored guesses and delayed recap. The comparison is original in setting, even though its theory is established. That combination is deliberate. A host table does not need a new theory of conversation. It needs established theory translated into sentences a guest can say between serving dishes."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Conversation repair is the set of practices people use to deal with trouble in speaking, hearing or understanding. Classic repair research showed a strong preference for self-correction in conversation [3]. Speakers usually get the first chance to fix their own talk. Listeners still play a vital part. A listener can signal trouble and invite the speaker to redo a small piece. At the dinner table, that invitation must be light. The grandmother is mid-story, not mid-lesson. The guest needs a signal that opens a tiny repair space without seizing the floor.\n\nOpen class repair initiators, such as what or sorry, announce trouble without locating it [4]. The speaker must guess which part failed. Was it the name, the date, the place or the whole sentence? That guesswork costs turns. It can also make the teller repeat the loudest part rather than the missed part. A grandmother may repeat the wedding and skip the brother's name again. The guest then faces the same hole, now with more embarrassment. Recent repair research shows that speakers answer open initiators with varied repair solutions in the next turn [5]. Variety is useful in ordinary talk. At a crowded table, however, variety can scatter the story.\n\nTargeted repair works differently. The listener offers a candidate hearing and asks for confirmation. Was that Marta or Martha is a small question with a clear address. In nineteen sixty-eight or nineteen seventy-eight points to one exact slot. The teller can answer with one word and continue. The repair stays inside the story instead of replacing it. This is why the audit separates open questions from targeted checks. Both are questions, but they do different work. One asks the teller to search. The other asks the teller to choose.\n\nEnglish as a lingua franca research adds a second lesson. Speakers who expect misunderstanding often signal and prevent it early [6]. They repeat key items, check names and make reference explicit. Such moves are not signs of weak English. They are signs of careful shared work. Sources of misunderstanding in lingua franca talk often hide inside reference, idiom and assumed shared knowledge [7]. A family story is full of assumed shared knowledge. Everyone else at the table knows which uncle is meant. The guest alone lacks the family map. Explicit reference is therefore a kindness to the guest and to the story.\n\nNarrative study explains why names and dates carry so much weight. Oral versions of personal experience organise past events through sequence, orientation and evaluation [8]. Orientation tells who was there, where and when. If the guest misses the orientation, later events float. A pronoun such as he then points to nobody stable. A phrase such as after that then hangs from the wrong year. Repairing orientation early is thus different from repairing a decorative detail. It repairs the frame that holds every later clause.\n\nConversational storytelling is also co-built by listeners [9]. Small listener responses encourage, surprise, doubt or invite more detail. A well-timed question can show that the listener is following the family map. A late question can reveal that the listener lost the map long ago. Timing therefore changes the meaning of the same words. Sorry, was that Marta works best near the name itself. The same sentence ten minutes later asks the grandmother to rebuild the whole cast. The audit counts that difference through story thread outcomes, not through politeness alone.\n\nPoliteness theory warns that every repair touches face [10]. The grandmother may want to appear clear, competent and worth hearing. The guest may want to appear attentive, grateful and not slow. A blunt what can threaten both faces at once. A soft targeted check can protect both. It blames the guest's ear, not the teller's clarity. It also credits the story by asking for the exact name. Phrases such as I want to remember her name rightly turn repair into respect. The wording matters because the relationship matters more than the information.\n\nAccommodation theory adds the question of adjustment [11]. Speakers adjust speed, volume, vocabulary and explicitness for their listeners. A grandmother may slow down when she sees a guest struggle. She may also over-adjust and simplify the story into baby talk. The guest can guide accommodation with a precise request. Please say the names slowly once helps more than a vague plea for clarity. The request tells the teller exactly where help is needed. It also keeps the rest of the story at adult level. Good accommodation is specific, temporary and reversible.\n\nSecond language listening research completes the frame. Listening competence joins decoding sounds with building meaning and monitoring understanding [12]. A missed name can come from fast decoding, unknown spelling or weak family knowledge. Monitoring tells the listener that a gap exists. Repair is the social tool that closes the gap. Teaching listening without teaching repair leaves learners alone at the exact moment of trouble. They may understand that they missed something. They may still lack a sentence that saves the story without stopping dinner.\n\nThese strands meet in one practical claim. The best dinner repair move should be early, targeted, face-saving and easy to answer. Silent nodding is face-saving in appearance but weak in reference. An open question is early but poorly targeted. A delayed recap is targeted but late. A candidate understanding with a family anchor can be early, targeted and warm. It also risks sounding presumptuous when the guess is wrong. The composite audit tests these trade-offs with counts instead of slogans.\n\nOne more distinction matters before the counts begin. Hearing a name and recognising a person are different achievements. A guest may decode Marta perfectly and still not know which Marta is meant. Families reuse names across generations with pride. A grandmother, an aunt and a baby may share one name at the same table. Relation anchors solve that second problem. My sister Marta, the nurse, separates the aunt from the baby. The year then separates the wedding from the christening. Repair that only repeats sound can still leave identity unresolved. Repair that anchors identity gives the story a stable cast.\n\nDates carry a similar double burden. A year can be heard correctly and placed wrongly. Nineteen seventy-eight may belong to a move, a birth or a first job. The guest who checks only the digits may keep the wrong chapter. Anchoring the year to a life event checks placement as well as sound. This is why class D joins name, date and family anchor in one move. It treats orientation as a small map, not as isolated facts. The map is what later pronouns, places and feelings attach to."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit, not a field study. Ninety-six invented dinner episodes were built from one catalogue scene. In each episode, a host grandmother tells a family story in English during dinner. A guest misses exactly one name or one date near the start of the story. The guest then uses one of five repair moves. The episode ends with one of three outcomes. Every name, date, dish and count in the model is invented for teaching and checking.\n\nClass A is silent nodding. The guest smiles, nods and hopes that later context will repair the gap. No question is asked during the story. Class B is an open question. The guest says sorry, pardon or what, without naming the missed item. Class C is a targeted name or date check. The guest offers the two options heard and asks the grandmother to choose. Class D is a candidate understanding with a family anchor. The guest links the guessed person or year to a relation, place or event already mentioned. Class E is a delayed recap. The guest waits until after dinner and checks the story away from the table.\n\nThe class sizes are twenty, twenty, twenty, eighteen and eighteen episodes. Together they make ninety-six episodes. The sizes are close enough for fair comparison. They are not equal, so the audit reports both counts and shares. A share always names its denominator in the text or tables. No percentage floats without a visible base. This rule keeps the arithmetic honest for classroom reuse.\n\nEach episode received one outcome. A smooth outcome means the correct name or date was recovered and the grandmother continued warmly. A thread-break outcome means the correct item was recovered, but the story lost its flow or warmth. A wrong-carry outcome means the wrong person, place or year travelled forward into later talk. Difficult outcomes join thread breaks and wrong carries. The join is useful because both outcomes damage the dinner in different ways. The audit still reports them separately, so the join never hides the difference.\n\nFour trouble types cut across the five classes. An unfamiliar name is a name the guest has never heard before. A similar-names trouble joins two names that sound close, such as Marta and Martha. A decade-date trouble joins years such as nineteen sixty-eight and nineteen seventy-eight. A place-name trouble joins two towns, streets or regions with similar sounds. The trouble counts are thirty-two, twenty-four, twenty-two and eighteen. Together they also make ninety-six episodes. Each episode has one main trouble type, even when real talk would mix several troubles.\n\nCoding rules were fixed before the counts were read. A repair counted as early only when it came within two turns of the missed item. A candidate understanding needed both a guess and an anchor. A bare guess without an anchor counted as a targeted check. A delayed recap counted as smooth only when the grandmother still enjoyed retelling the key part. If the recap felt like homework, the outcome was a thread break. If the guest had already used the wrong name at the table, the outcome was a wrong carry.\n\nThe model follows the listening view that understanding must be monitored, not assumed [12]. It also follows the repair view that locating trouble helps the speaker fix it [4]. Face protection was coded through wording and timing, following politeness concerns [10]. Accommodation was coded when the grandmother adjusted speed or explicitness after the repair move [11]. These rules turn theory into countable decisions. They do not turn invented episodes into evidence about real families.\n\nThree checks guard the arithmetic. First, class counts must sum to ninety-six. Second, outcome counts must sum to ninety-six. Third, difficult outcomes by class must equal difficult outcomes by trouble type. The tables and equations show all three checks. A reader with a pencil can verify every total. A teacher can change one count and see which totals break. That transparency is the point of a composite model.\n\nThe audit also records model sentences for each class. Sentences were judged for length, clarity and warmth. A good sentence fits between two bites of food. It does not demand a spelling lesson at the table. It gives the grandmother an easy answer. It leaves room for her to correct the guest without losing the story. These sentence judgements are qualitative and declared as such. They support the counts, but they do not replace them.\n\nLimits are stated plainly. The model has one guest, one grandmother and one missed item per episode. Real dinners have interruptions, children, phones, serving dishes and overlapping talk. Real grandmothers differ in hearing, patience, humour and English experience. Real guests differ in courage and vocabulary. The model also treats warmth as an outcome, although warmth is hard to count. For these reasons, the results guide practice and teaching. They do not measure any real population.\n\nThe procedure followed five explicit steps. Step one fixed the selection criteria for the catalogue scene and the guest role. Step two built the composite sample of ninety-six episodes from the five repair classes. Step three applied inclusion and exclusion rules to each invented episode. An episode entered the data only when one name or date was missed near the story opening. Episodes with two missed items, a phone interruption or a second storyteller were excluded by protocol. Step four coded outcomes through the analysis rules for smooth, thread-break and wrong-carry endings. Step five compared classes and trouble types against the same denominators. The source of every count is the declared model itself. No external data source, search result or classroom sample entered the counts. This method is modest by design. Its strength is auditability, not representativeness. A reader can retrace each step, challenge each criterion and rebuild the sample with different numbers."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is simple. Early and targeted repair protected the story far better than silence or delay. Across all ninety-six invented episodes, sixty outcomes were smooth. Nineteen outcomes broke the story thread. Seventeen outcomes carried the wrong name or date forward. Difficult outcomes therefore totalled thirty-six of ninety-six episodes. That is 37.5 percent of the model. The average hides sharp differences between repair classes, so the class reading matters more than the average.\n\nSilent nodding was the weakest move in the audit. Class A held twenty episodes. Only six ended smoothly. Five broke the thread when the guest finally asked too late. Nine carried the wrong person or year forward. Difficult outcomes reached fourteen of twenty episodes, or 70.0 percent. Silence looked polite at the moment of trouble. It stored the cost for later, with interest. The later correction had to undo pronouns, reactions and questions built on the wrong name.\n\nThe wrong-carry pattern is the clearest warning. Nine of the seventeen wrong carries came from silent nodding. That is 52.9 percent of all wrong carries. One class with about one fifth of episodes produced over half of the worst outcome. The reason is built into narrative orientation [8]. Once the guest assigns events to the wrong brother, every later he confirms the error. The guest feels more certain while becoming more wrong. Confidence without repair is therefore a danger sign at the table.\n\nOpen questions did better than silence, but not by enough. Class B also held twenty episodes. Ten ended smoothly. Seven broke the thread. Three episodes sent the wrong name onward. Difficult outcomes were ten of twenty, or 50.0 percent. The bare sorry did locate a problem in time. It did not locate the problem in the story. Grandmothers in the model often repeated the whole sentence louder. The missed name sometimes stayed missed inside the louder sentence.\n\nThis pattern matches repair research on open initiators [4]. The teller must search for the trouble source. Search takes turns, and turns at dinner compete with serving, chewing and side talk. Recent work shows varied solutions after open initiators [5]. In the model, variety often meant a full retelling from the wedding, the house or the train. The guest received more story before receiving the missing name. More input did not equal more clarity. A smaller question would have served the story better.\n\nTargeted checks changed the picture. Class C held twenty episodes. Seventeen ended smoothly. Two broke the thread. A single episode kept the wrong option alive. Difficult outcomes were three of twenty, or 15.0 percent. The guest offered two heard options and let the grandmother choose. That choice took one word. The story then resumed with the correct cast or calendar. The repair stayed small because its address was exact.\n\nCandidate understandings with a family anchor did slightly better. Class D held eighteen episodes. Sixteen ended smoothly. One broke the thread. One carried the wrong item forward. Difficult outcomes were two of eighteen, or 11.1 percent. A sentence such as your brother Tomas, the one who moved in nineteen seventy-eight, does three jobs at once. It checks the name, checks the date and shows the guest's family map. The grandmother can confirm the whole map with a nod. She can also correct one corner without rebuilding the house.\n\nThe gap between silence and anchored candidate understanding is large. Class A difficult outcomes reached 70.0 percent. Class D difficult outcomes reached 11.1 percent. The difference is 58.9 percentage points. No teacher should read that gap as a real-world effect size. The episodes are invented, and the gap belongs to the model. Still, the direction is theoretically sound. Early, targeted and anchored repair gives the teller the easiest correction task [3]. It also signals misunderstanding before it spreads, as lingua franca research recommends [6].\n\nDelayed recap sat in the middle. Class E held eighteen episodes. Eleven ended smoothly. Four broke the thread. In three episodes the wrong year survived the meal. Difficult outcomes were seven of eighteen, or 38.9 percent. The after-dinner check protected the table from interruption. It could not protect the story already heard with the wrong name. It also asked the grandmother to retell key parts when she might prefer tea and rest. Delay is kind to the meal and costly to memory.\n\nTrouble type adds a second reading. Unfamiliar names caused ten difficult outcomes in thirty-two episodes, or 31.3 percent. Similar names caused twelve difficult outcomes in twenty-four episodes, or 50.0 percent. Decade dates caused eight difficult outcomes in twenty-two episodes, or 36.4 percent. Place names caused six difficult outcomes in eighteen episodes, or 33.3 percent. Similar names were the hardest trouble in the model. Marta and Martha, Tomas and Thomas, Ana and Anna punish a guest who guesses silently.\n\nThe similar-names result has a direct teaching consequence. Learners should practise hearing name pairs, not only single names. A guest who hears two possible names already has the material for a targeted check. The check sounds competent because it shows close listening. Was that Marta or Martha proves attention. It also invites the grandmother to enjoy the distinction. She may add a family joke about the two women. Repair can then become belonging, not interruption.\n\nDates need a different anchor. A decade date becomes easier when tied to a life event. Before the wedding or after the move gives the year a hook. The guest can ask whether the event came before or after a known family moment. That question respects the grandmother's memory structure. Older tellers often store years inside life chapters, not as bare numbers. A bare year check can sound like a quiz. An anchored year check sounds like shared remembering.\n\nPlace names sit between names and dates. A town name can be checked through direction, distance or a known relative. The town near the river or the town where your sister lived gives the teller two paths to answer. This follows the lingua franca lesson that explicit reference prevents misunderstanding [7]. It also follows accommodation, because the guest requests a specific kind of help [11]. The grandmother does not need to speak more slowly everywhere. She only needs to place one town on the guest's map.\n\nFace explains why some good repairs still failed. Two targeted checks broke the thread in the model. Both sounded like corrections of the grandmother rather than checks of the guest's ear. Wording such as no, was it Marta or Martha puts the elder on trial. Wording such as my ear heard Marta or Martha puts the trouble in the guest. Politeness is not decoration here [10]. It decides whether the same information question feels like respect or doubt.\n\nWarmth also explains the success of anchored guesses. A candidate understanding shows that the guest has been building the family tree. That effort honours the teller. Conversational storytelling rewards listeners who co-build the tale [9]. The grandmother sees her story landing in another mind. Even a wrong guess can please her when the anchor is thoughtful. She corrects the branch and keeps the tree. The guest learns the family faster because the map is spoken aloud.\n\nTeachers can turn the audit into a short classroom routine. First, learners hear a one-minute family story with two similar names. Second, they must ask one targeted check within two turns. Third, they repeat the story with the correct name and date. The routine trains decoding, monitoring and repair together [12]. It also trains courage in a safe room. Courage matters because the best sentence is useless when fear keeps it unspoken.\n\nHosts can help from the other side of the table. A grandmother who names relations slowly gives the guest anchors. My brother Tomas, not my cousin Thomas, prevents trouble before it starts. A host who pauses after names invites repair without shame. A family that laughs kindly at name checks makes the next check easier. Intercultural adaptability is therefore shared work, not guest work alone [2]. The table can design listening conditions, just as a classroom can.\n\nThe audit also warns against over-repair. A guest who checks every name turns dinner into dictation. The model only required repair for one missed item per episode. Real guests should reserve targeted checks for names and dates that carry later events. Minor details can pass. A missed side dish name rarely breaks a story. A missed brother, bride, town or decade usually does. Judgement means knowing which hole will widen.\n\nAssessment should reward the repair move, not only final comprehension. A learner who asks a kind targeted question has done skilled listening. A learner who nods and later retells the wrong brother has not. Framework descriptors for listening and interaction support this wider view [1]. The dinner table makes the point visible. Understanding is proved in the next turn, not hidden inside the guest's head.\n\nA worked miniature shows the classes in one story. The grandmother says that Marta married Tomas in nineteen sixty-eight, near the river town. The silent guest nods and later asks about Martha and the wedding in nineteen seventy-eight. Two errors have now joined, and the table must untangle both. The open-question guest says sorry, and the grandmother repeats the wedding sentence louder. The names still blur inside the louder sentence. The targeted guest asks Marta or Martha, then nineteen sixty-eight or nineteen seventy-eight. Two one-word answers restore the cast and the calendar. The anchored guest asks whether Marta is the sister who later moved to the river town. The grandmother confirms the sister, the town and the year in one warm correction. The delayed guest waits for tea and checks the story in the kitchen. The check is accurate, but the dinner reactions already belonged to the wrong couple.\n\nThe miniature also shows why repair should stay small. Each successful question took less time than one serving spoon travelling around the table. None demanded spelling, translation or a family lecture. The grandmother remained the storyteller throughout. The guest remained a listener, not an examiner. That balance is the social heart of the audit. Information moved, dignity stayed, and the story kept its warmth. A repair move that wins the name but loses the teller has failed at dinner, whatever a vocabulary test might say."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A host grandmother's dinner story asks for more than vocabulary. It asks the guest to follow names, dates, places and love in real time. The composite audit shows a clear order of repair moves. Anchored candidate understandings and targeted checks protected the story best. Delayed recap helped, but arrived after some damage. Open questions located trouble weakly. Silent nodding carried the wrong person or year forward most often.\n\nThe practical rule is short enough to remember at a table. Ask early, offer the two options heard, and anchor the guess in the family. Was that Marta or Martha is better than a bare sorry. Your brother Tomas, the one who moved in nineteen seventy-eight, is better still when the anchor is ready. Both sentences give the grandmother the final word on her own story. Both show that the guest values the name enough to check it.\n\nTeaching should practise that rule until it feels kind, not brave. Learners need name pairs, decade dates, relation anchors and face-saving openings. They also need permission to interrupt an elder gently. Listening competence grows when monitoring and repair are taught together [12]. Interaction competence grows when a question is judged by what it does to the story [1]. The dinner table is a serious classroom for both.\n\nThe limits remain plain. Ninety-six invented episodes cannot describe real families. Counts in this article check a declared model, not a population. Real research would need consent, recordings and care with elder tellers. Such research could test whether targeted checks keep their advantage across languages and tables. Until then, the model offers a disciplined rehearsal space. It lets teachers compare moves without exposing any real grandmother to analysis.\n\nRespect is the final measure. A guest who checks a name honours the person named. A guest who checks a date honours the life that date contains. Silence can look respectful while quietly replacing both. The kindest listener at the table is therefore not the quietest one. It is the listener who asks one small, exact question and then lets the grandmother continue.\n\nFor the guest, three habits carry the whole lesson. First, treat a missed name as a missing person, not as a missing sound. Second, offer the options your ear actually heard, with the trouble placed in your ear. Third, attach the answer to a relation, a place or a life event before the story moves on. These habits fit exchange students, new partners, visiting researchers and grandchildren returning from abroad. They also fit any English speaker entering a family that is not their own. The language level required is modest. The social attention required is high. That is why the skill belongs in English teaching, beside listening and speaking, rather than in etiquette alone.\n\nFor the host family, the matching habit is invitation. Pause after the first names. Say the relation once, slowly, without apology. Welcome the check when it comes, and answer the small question before retelling the large story. A table that rewards repair teaches the guest to repair again. A table that mocks repair teaches silence, and silence carries wrong names forward. The audit began with one catalogue dinner scene. It ends with a shared responsibility. Grandmother, guest and family together decide whether a missed name becomes a brief, kind correction or the wrong person remembered with confidence. Getting Marta, Tomas, the river town and nineteen sixty-eight right is not pedantry. It is how a guest says that this family, in this story, at this table, was truly heard."
+    }
+  ],
+  "slug": "english-host-grandmother-dinner-story-name-date-repair-audit",
+  "tables": [
+    {
+      "caption": "Repair class and difficult outcomes in ninety-six invented composite host grandmother dinner episodes",
+      "rows": [
+        [
+          "Repair class",
+          "Episodes",
+          "Smooth",
+          "Thread break",
+          "Wrong carry",
+          "Difficult",
+          "Difficult share"
+        ],
+        [
+          "A Silent nodding",
+          "20",
+          "6",
+          "5",
+          "9",
+          "14",
+          "70.0%"
+        ],
+        [
+          "B Open question",
+          "20",
+          "10",
+          "7",
+          "3",
+          "10",
+          "50.0%"
+        ],
+        [
+          "C Targeted name or date check",
+          "20",
+          "17",
+          "2",
+          "1",
+          "3",
+          "15.0%"
+        ],
+        [
+          "D Candidate understanding with family anchor",
+          "18",
+          "16",
+          "1",
+          "1",
+          "2",
+          "11.1%"
+        ],
+        [
+          "E Delayed after-dinner recap",
+          "18",
+          "11",
+          "4",
+          "3",
+          "7",
+          "38.9%"
+        ],
+        [
+          "Total",
+          "96",
+          "60",
+          "19",
+          "17",
+          "36",
+          "37.5%"
+        ]
+      ],
+      "source": "Author's exact counting from the declared composite model; no real grandmother, guest, family or dinner was observed."
+    },
+    {
+      "caption": "Trouble type and difficult outcomes in ninety-six invented composite host grandmother dinner episodes",
+      "rows": [
+        [
+          "Trouble type",
+          "Episodes",
+          "Difficult",
+          "Difficult share",
+          "Model example"
+        ],
+        [
+          "Unfamiliar name",
+          "32",
+          "10",
+          "31.3%",
+          "A name heard for the first time"
+        ],
+        [
+          "Similar names",
+          "24",
+          "12",
+          "50.0%",
+          "Marta or Martha"
+        ],
+        [
+          "Decade date",
+          "22",
+          "8",
+          "36.4%",
+          "1968 or 1978"
+        ],
+        [
+          "Place name",
+          "18",
+          "6",
+          "33.3%",
+          "Two similar town names"
+        ],
+        [
+          "Total",
+          "96",
+          "36",
+          "37.5%",
+          "All declared trouble types"
+        ]
+      ],
+      "source": "Author's exact counting from the declared composite model; trouble types and counts are invented teaching constructions."
+    }
+  ],
+  "title": "Was That Marta or Martha? Name and Date Repair in Host Grandmother Dinner Stories"
+}
