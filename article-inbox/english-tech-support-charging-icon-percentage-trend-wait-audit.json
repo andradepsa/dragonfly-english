@@ -1,0 +1,306 @@
+{
+  "abstract": "The objective of this article is to examine how English technical support can distinguish a phone that is charging slowly from one that only displays a charging icon while its battery percentage stays flat or falls. The method is a theoretical audit of one hundred invented composite support chats, coded for safety screening, icon description, starting percentage, timed waiting, ending percentage, read-back, and conditional next steps. The result shows a steep gradient: chats that joined the icon to two percentages separated by a fixed wait produced difficult outcomes in 2 of 26 encounters, while reassurance that slow charging was normal, without any observation, produced difficult outcomes in 11 of 14 encounters. The conclusion proposes a short sequence that checks danger first, records the icon and number, waits without changing the setup, reads the number again, and only then names the next test. This contribution separates a symbol, a level, and a trend, three things that everyday English often compresses into the single sentence 'it is charging'.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG402",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred support chats, phones, chargers, readings and outcomes are invented composites declared in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Composite total: 26 + 24 + 20 + 16 + 14 = 100 chats",
+    "Outcome total: 63 + 24 + 13 = 100 chats",
+    "Difficult outcomes: 24 + 13 = 37 chats",
+    "Difficult outcomes by class: 2 + 5 + 9 + 10 + 11 = 37 chats",
+    "Class A difficult share: 2 / 26 = 7.7 percent",
+    "Class E difficult share: 11 / 14 = 78.6 percent"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English technical support",
+    "phone charging icon",
+    "battery percentage trend",
+    "timed wait observation",
+    "repair and read-back",
+    "safety stop conditions"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:46:21Z",
+  "references": [
+    {
+      "authors": "Morris, N. M.; Rouse, W. B.",
+      "database": "crossref",
+      "doi": "10.1109/TSMC.1985.6313453",
+      "source": "IEEE Transactions on Systems, Man, and Cybernetics",
+      "source_site": "https://doi.org/",
+      "title": "The effects of type of knowledge upon human problem solving in a process control task",
+      "url": "https://doi.org/10.1109/TSMC.1985.6313453",
+      "year": 1985
+    },
+    {
+      "authors": "Clark, H. H.; Wilkes-Gibbs, D.",
+      "database": "elsevier",
+      "doi": "10.1016/0010-0277(86)90010-7",
+      "source": "Cognition",
+      "source_site": "https://doi.org/",
+      "title": "Referring as a collaborative process",
+      "url": "https://doi.org/10.1016/0010-0277(86)90010-7",
+      "year": 1986
+    },
+    {
+      "authors": "Thongphut, A.; Kaur, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.esp.2023.01.003",
+      "source": "English for Specific Purposes",
+      "source_site": "https://doi.org/",
+      "title": "Doing explicit in hospitality and tourism service encounters in English as a lingua franca",
+      "url": "https://doi.org/10.1016/j.esp.2023.01.003",
+      "year": 2023
+    },
+    {
+      "authors": "Kaur, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2011.04.012",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://doi.org/",
+      "title": "Raising explicitness through self-repair in English as a lingua franca",
+      "url": "https://doi.org/10.1016/j.pragma.2011.04.012",
+      "year": 2011
+    },
+    {
+      "authors": "Kaur, J.",
+      "database": "degruyter",
+      "doi": "10.1515/text-2012-0028",
+      "source": "Text and Talk",
+      "source_site": "https://doi.org/",
+      "title": "Saying it again: Enhancing clarity in English as a lingua franca talk through self-repetition",
+      "url": "https://doi.org/10.1515/text-2012-0028",
+      "year": 2012
+    },
+    {
+      "authors": "Hanusková, M.",
+      "database": "crossref",
+      "doi": "10.5817/BSE2019-2-2",
+      "source": "Brno Studies in English",
+      "source_site": "https://doi.org/",
+      "title": "Interactive repair among English as a lingua franca speakers in academic settings",
+      "url": "https://doi.org/10.5817/BSE2019-2-2",
+      "year": 2019
+    },
+    {
+      "authors": "Dingemanse, M.; Roberts, S. G.; Baranova, J.; Blythe, J.; Drew, P.; Floyd, S.; Gisladottir, R. S.; Kendrick, K. H.; Levinson, S. C.; Manrique, E.; Rossi, G.; Enfield, N. J.",
+      "database": "plos",
+      "doi": "10.1371/journal.pone.0136100",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/",
+      "title": "Universal principles in the repair of communication problems",
+      "url": "https://doi.org/10.1371/journal.pone.0136100",
+      "year": 2015
+    },
+    {
+      "authors": "Følstad, A.; Taylor, C.",
+      "database": "springer",
+      "doi": "10.1007/978-3-030-39540-7_14",
+      "source": "Chatbot Research and Design",
+      "source_site": "https://doi.org/",
+      "title": "Conversational repair in chatbots for customer service: The effect of expressing uncertainty and suggesting alternatives",
+      "url": "https://doi.org/10.1007/978-3-030-39540-7_14",
+      "year": 2020
+    },
+    {
+      "authors": "Wright, P.",
+      "database": "elsevier",
+      "doi": "10.1016/0003-6870(81)90002-8",
+      "source": "Applied Ergonomics",
+      "source_site": "https://doi.org/",
+      "title": "The instructions clearly state...: Can't people read?",
+      "url": "https://doi.org/10.1016/0003-6870(81)90002-8",
+      "year": 1981
+    },
+    {
+      "authors": "Heaps, C. M.; Henley, T. B.",
+      "database": "crossref",
+      "doi": "10.1080/00223989909599747",
+      "source": "The Journal of Psychology: Interdisciplinary and Applied",
+      "source_site": "https://doi.org/",
+      "title": "Language matters: Wording considerations in hazard perception and warning comprehension",
+      "url": "https://doi.org/10.1080/00223989909599747",
+      "year": 1999
+    },
+    {
+      "authors": "Laughery, K. R.; Wogalter, M. S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ssci.2011.02.012",
+      "source": "Safety Science",
+      "source_site": "https://doi.org/",
+      "title": "A three-stage model summarizes product warning and environmental sign research",
+      "url": "https://doi.org/10.1016/j.ssci.2011.02.012",
+      "year": 2014
+    },
+    {
+      "authors": "Young, S. L.; Wogalter, M. S.",
+      "database": "crossref",
+      "doi": "10.1177/001872089003200603",
+      "source": "Human Factors",
+      "source_site": "https://doi.org/",
+      "title": "Comprehension and memory of instruction manual warnings: Conspicuous print and pictorial icons",
+      "url": "https://doi.org/10.1177/001872089003200603",
+      "year": 1990
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A phone can show a small lightning bolt beside its battery outline and still lose charge. The user writes to technical support in English and says, 'It is charging, but the number is going down.' That sentence sounds contradictory only if the icon and the percentage are treated as the same evidence. They are not. The icon reports that the phone has detected a power source or has entered a charging state. The percentage reports an estimated level at one moment. Neither one, alone, reports a trend. A trend needs at least two readings separated by known time, taken while the rest of the setup stays still.\n\nThis distinction matters because the first support reply often chooses the next action. If the agent hears 'charging' and answers 'then wait, slow charging is normal', the conversation may close around the wrong fact. If the agent hears 'going down' and immediately orders a new cable, a restart, and a settings change in one message, several variables move at once. Later, nobody can say which change helped, harmed, or made no difference. Troubleshooting research has long separated kinds of knowledge about a system from procedures for acting on it, and that separation is useful here [1]. The user may know the visible symbol, the agent may know a script, and neither may yet know the direction of the battery level over time.\n\nReference itself is collaborative. When the agent asks, 'What does it show?', the word 'it' may point to the icon, the percentage, the lock screen, a warning message, or the charger light. The user answers one of those things, the agent records another, and both believe that agreement has been reached. Studies of referring as a collaborative process show that a description is not finished when it is spoken; it is finished when the partner gives evidence that the intended object has been identified [2]. In a charging chat, that evidence can be very small: 'the bolt, yes; forty-one percent, yes; at 21:04, yes.'\n\nThe problem is also linguistic. English gives the participants short forms that hide the observation behind a conclusion. 'It is charging' uses the present continuous, as if a process were already proved. 'It is not charging' can mean that no icon appears, that the percentage is flat, that the percentage falls, or that the phone will not switch on. 'Slowly' has no shared scale. 'A bit' has no clock. 'Normal' closes the question before the evidence is stated. In a service encounter conducted in English as a lingua franca, such compressed forms need repair, expansion, and checking rather than blame for weak vocabulary [3].\n\nThe present article therefore asks a narrow question. In an English support conversation about a phone that may not be charging, what wording turns a symbol and a number into a checkable trend, and what wording leaves the next step uncertain or wrong? The scope is deliberately limited. The article does not diagnose a battery, a port, a cable, or a charger. It audits the conversation that precedes diagnosis. That limit is important, because a support agent who cannot see the phone must work through the user's eyes, and the user's report must be shaped so that another person could repeat the observation.\n\nThe contribution is a novel framework with three levels: symbol, level, and trend. The symbol is the bolt, plug, ring, light, or message. The level is the percentage at a stated clock time. The trend is the signed difference between two levels after a fixed wait, with the charger, cable, socket, screen use, and phone activity held as steady as the situation allows. A fourth element stands outside the ladder and can stop it at any point: danger. Heat, swelling, smell, smoke, moisture, or visible damage ends the waiting test and changes the advice. A framework that asks a user to wait beside a damaged battery would be precise and irresponsible at the same time.\n\nOne hundred invented composite chats are used to test the framework. They are not transcripts, not customer records, and not a sample of any company. Each composite was built to contain a stated combination of moves, such as asking about the icon, recording a starting percentage, fixing a wait of ten minutes, keeping the setup unchanged, reading the ending percentage, and confirming the two numbers by read-back. The outcomes are coded inside the fiction of the audit: clear, uncertain, or wrong next step. The value of the exercise is comparative. It shows which missing move makes the following sentence hard to justify, even before any real phone is repaired.\n\nThe argument proceeds in four moves. First, the theoretical background joins repair in lingua-franca talk, explicitness in service encounters, instruction wording, and warning comprehension. Second, the approach states the coding criteria in enough detail for the counts to be checked against the tables. Third, the development compares five guidance classes and follows the failure modes that separate them. Finally, the conclusion gives a short support sequence that can be taught, rehearsed, and later tested with real users. The central claim is modest: before English support says 'wait', 'swap', or 'restart', it should know whether the number rose, stayed flat, or fell."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Troubleshooting begins with a model of the system, even when the model is only a short list of parts. For a charging phone, the list includes the socket, adapter, cable, connector, phone port, software state, battery, temperature, and any charge limit set by the user or the system. Morris and Rouse studied how different kinds of instruction about a process control task affected problem solving and diagnosis of unfamiliar failures [1]. Their setting was not a phone chat, and the transfer must be careful. The useful point is structural: knowing names, knowing procedures, and knowing relations among variables are different possessions. A user can name the bolt, an agent can recite a procedure, and both can still lack the relation that matters, namely whether stored charge is increasing.\n\nA percentage is a level, not a flow. The difference between 41 percent at 21:04 and 43 percent at 21:14 is a rise of two percentage points in ten minutes. The difference between 41 and 41 is flat within the resolution of the display. The difference between 41 and 39 is a fall of two points. These are not exact measures of energy, because the displayed percentage is an estimate and may be rounded, delayed, or revised by the phone. The audit treats the number as a shared reading, not as laboratory truth. Even a rounded reading can discipline talk. It prevents 'slowly' from meaning three incompatible things in the same conversation.\n\nThe icon has a different grammar. A bolt usually marks a state recognised by the device, while the absence of a bolt may reflect no power, a poor connection, a software display choice, or a phone too depleted to show the usual screen. Support English often turns the icon into a verb: 'the bolt means it is charging.' That sentence may be practically helpful in many cases, but it hides the step from detection to net gain. A phone can receive some power and still lose level if use, heat, a weak source, or a fault consumes or blocks more than arrives. The theoretical point does not depend on any one model of phone. It depends on separating an indicator from the quantity the user cares about.\n\nCollaborative reference explains why the separation must be spoken. Clark and Wilkes-Gibbs showed that speakers and addressees work together until a referring expression is accepted as identifying the intended thing [2]. In the charging chat, at least four referents compete: the icon, the percentage, the message on the screen, and the physical setup. A question such as 'Is it still there?' is therefore weak. A better question names the object and the value: 'Is the bolt still beside the battery, and what percentage is shown now?' The second form costs a few words and saves a repair sequence later.\n\nService encounters in English as a lingua franca reward explicitness. Thongphut and Kaur examined how participants in hospitality and tourism encounters made meanings explicit when accuracy mattered [3]. Technical support has the same need with higher stakes, because the next sentence may ask the user to unplug, wait, restart, or stop using the device. Explicitness is not long explanation. It is the naming of the object, value, time, condition, and next action in an order the user can check. 'Wait a bit and tell me' is short but not explicit. 'Keep the same cable plugged in for ten minutes, then read the percentage again' is still short and carries a test.\n\nSelf-repair is one way speakers raise explicitness before trouble hardens. Kaur showed that lingua-franca speakers repair their own talk to make expression clearer, not only to correct errors [4]. An agent can do this inside one message: 'It is charging, I mean the bolt is showing; we do not yet know if the percentage is rising.' The repair replaces a conclusion with an observation. It also protects the user's face. The user is not told that the first sentence was wrong. The agent narrows the claim and invites the missing reading.\n\nRepetition can also add prominence to the part that must be remembered. Kaur's study of self-repetition in lingua-franca talk found that saying a segment again can foreground what is crucial for meaning [5]. In support chat, repetition works best when it repeats the variable, not the reassurance. 'Forty-one at 21:04; we will compare with the number at 21:14' gives the user a hook. Repeating 'do not worry, do not worry' gives comfort without a hook. The difference is not politeness. Both can be polite. Only one leaves a trace that the next message can use.\n\nInteractive repair among lingua-franca speakers shows that understanding is negotiated through offers, checks, and adjustments [6]. That finding supports a read-back move that is sometimes treated as bureaucratic. The agent writes, 'I have bolt yes, 41 percent, 21:04, same cable. Is that right?' The user can correct one element without rewriting the whole story. Read-back is especially valuable for numbers, because fourteen and forty, fifteen and fifty, and 41 and 14 can be confused in speech and misread in a hurry. In text chat the digits are visible, but visibility is not the same as agreement.\n\nRepair is not a defect of second-language talk. Dingemanse and colleagues compared conversation across twelve languages and found a shared system for signalling and fixing problems of speaking, hearing, and understanding [7]. That result removes stigma from clarification. A support script that contains no place for 'sorry, which number?' is not efficient; it is fragile. The script should expect repair at the exact points where reference, number, and time enter the record. A short repair early is cheaper than a confident wrong instruction later.\n\nCustomer-service chat adds a further constraint: the interface may reward closing the case. Følstad and Taylor studied conversational repair in chatbots for customer service, including expressing uncertainty and suggesting alternatives [8]. A human agent faces a similar temptation in softer form. 'Probably the cable' sounds decisive, while 'we have one reading, so the next step is a timed second reading' sounds slower. Yet the second sentence states the uncertainty and gives the user a way to reduce it. In diagnostic talk, admitted uncertainty with a test is stronger than false certainty with a guess.\n\nInstruction wording has its own literature. Wright asked how people deal with instructions that accompany consumer products and what safe instructions require in content, presentation, and structure [9]. A chat instruction is read on the same phone that may be failing, often with low battery and divided attention. It should therefore carry one action, one waiting condition, and one report format. A paragraph containing unplug, inspect, restart, update, and reply with three numbers invites partial compliance. The user may do the easiest action and report the most visible number, while the agent assumes the whole sequence was followed.\n\nWarning wording matters when the test must stop. Heaps and Henley found that explicit mention of the hazard-causing agent, the worst outcome, and definite consequences increased warning believability in their experiments [10]. A charging chat should not borrow alarm for ordinary slowness, but it should be definite about danger signs. 'If the phone is swollen, very hot, wet, or smells burnt, unplug it and do not wait for the second reading' names the condition and the action. Vague wording such as 'be careful if it seems bad' leaves the threshold to a worried user.\n\nThe warning process also has stages. Laughery and Wogalter summarised warning research in a three-stage model of attention, knowledge, and compliance [11]. In chat, attention means the stop condition is placed before the waiting instruction, not after it. Knowledge means the user can recognise swelling, unusual heat, moisture, or damage in ordinary words. Compliance means the requested action is possible: unplug, move away from flammable material if needed, and seek qualified help. A warning buried after ten minutes of waiting fails at the first stage, however correct its content may be. The device icon likewise needs conspicuous words beside it, because icon and print together support comprehension and memory better than a symbol left to speak alone [12].\n\nThree confusions recur across these literatures. The first is state against trend: the bolt is present, so charging is assumed to be succeeding. The second is level against rate: 80 percent is high, so a flat reading at a charge limit is treated as failure, or 12 percent is low, so any icon is treated as rescue. The third is advice against evidence: a swap, restart, or setting change is ordered before the baseline is recorded. The audit classes below were built to separate those confusions. Each class removes one support from the full sequence, so the cost of the missing move can be seen in the coded outcome."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of one hundred invented composite English support chats about a phone that might not be charging. No real customer, agent, phone, company, transcript, or ticket was used. The scenario is invented and declared as such, in line with the need to state the source and limits of the data before drawing conclusions [3]. Each composite contains a user opening, an agent reply, a short follow-up, and a coded outcome. The composites were written to vary the guidance moves, not to imitate the frequency of any real service desk. Their purpose is to compare wording structures under controlled differences.\n\nThe sample was divided into five guidance classes. Class A joined safety screening, icon description, starting percentage, clock time, a fixed ten-minute wait, an unchanged setup, ending percentage, difference calculation, and read-back. Class B recorded the icon and two percentages but left the wait unfixed, using phrases such as 'after a while'. Class C asked about the icon and told the user to wait a bit, without a starting percentage. Class D took one percentage and moved immediately to a swap or restart. Class E offered reassurance that slow charging was normal, without asking for an observation. The class sizes were 26, 24, 20, 16, and 14, which sum to one hundred.\n\nThe selection criteria were stated before coding. A composite entered the set only if the opening contained an ambiguity that the framework could address: bolt present with falling number, no bolt with stable number, percentage flat near a possible charge limit, slow rise during heavy use, or a danger sign mentioned in passing. Openings that already contained two timed readings were excluded, because the research question concerns how support creates the second reading. Openings about a broken screen, forgotten password, or network failure were also excluded. The sample is therefore a constructed test bed, not a prevalence estimate.\n\nEach chat was coded for eleven moves. The moves were safety stop question, icon described in words, starting percentage, clock time, fixed wait, unchanged charger and cable during the wait, screen or activity state stated, ending percentage, difference calculated, read-back completed, and conditional next step. A move counted only when the text made it checkable. 'Wait a bit' did not count as a fixed wait. 'It went up' did not count as an ending percentage. 'Probably fine' did not count as a conditional next step. This strict rule follows the explicitness criterion: the record must contain the object and value, not only a feeling about them [4].\n\nOutcomes were coded in three categories. A clear outcome meant that the final agent sentence followed from the recorded observation: continue waiting, change one variable, stop for safety, or seek service, with the reason named. An uncertain outcome meant that the conversation ended without enough evidence to choose the next step, so another round of questions was required. A wrong-next-step outcome meant that the agent ordered an action contradicted by the composite facts, such as waiting beside a swollen phone, swapping parts after a normal rise at a charge limit, or restarting before any baseline existed. Difficult outcomes combine uncertain and wrong-next-step cases.\n\nThe protocol for the timed wait was fixed in the coding manual. The user keeps the same socket, adapter, cable, and phone position for ten minutes. The screen is left off unless the composite states a reason to use the phone. At the end, the user reports the bolt or its absence, the percentage, and the clock time. The agent calculates the difference in percentage points and reads back both readings. If a danger sign appears at any point, the wait is abandoned and the safety instruction takes over. The protocol is an audit device, not a universal repair instruction for every device.\n\nAnalysis proceeded by class and by move. First, difficult outcomes were compared across the five classes. Second, the presence of each move was counted across all one hundred composites. Third, failure modes were grouped by the confusion they expressed: state against trend, level against rate, advice against evidence, vague time, number confusion, and missed danger. The analysis is descriptive. No statistical test is claimed, because the composites were constructed to embody the classes rather than drawn from a population. Percentages are shares of the invented set and must not be read as field rates.\n\nThe review step checked internal consistency. Class sizes sum to one hundred. Outcome counts sum to one hundred. Difficult outcomes by class sum to the same total as uncertain plus wrong-next-step outcomes. Equations and tables use the same counts as the text. This arithmetic discipline matters because the article criticises support talk for losing numbers. It would be a poor contribution if its own numbers could not be followed from table to sentence. Where a share is given, the denominator is named in the same sentence or in the table row.\n\nTwo comparison rules guarded against overclaiming. First, a class was not praised merely for containing more words; class A is longer than class E, but the relevant difference is the presence of checkable moves. Second, a clear outcome inside a composite does not prove that a real phone would charge. It proves only that the next conversational step was justified by the recorded observation. That distinction follows the repair literature: agreement about reference and value is a precondition for action, not the action itself [2].\n\nThe source base was limited to twelve references on troubleshooting knowledge, collaborative reference, lingua-franca repair, service explicitness, chatbot repair, instruction wording, and warning comprehension. Each reference was used for the claim it can support, and none was treated as evidence about the invented chats. The chats supply the audit counts. The literature supplies the reasons why a missing move should matter. Keeping those roles separate prevents a common circularity in theoretical articles, where a framework is built from literature and then the same literature is cited as if it had tested the framework.\n\nThe procedure also included a language check. Every agent sentence in the composites was tested for vague time words, unnamed referents, and conclusions disguised as observations. Words such as 'slowly', 'normal', 'a bit', 'soon', and 'fine' were allowed only when the same message also gave a number, time, or condition. This rule reflects instruction research: content, presentation, and structure must help the reader act safely [9]. It also reflects warning research, because a stop condition must attract attention before the waiting instruction is followed [11].\n\nThe main limitation is plain. Invented composites cannot show how often real agents omit a starting percentage or how real users answer a read-back. They can show what follows, inside a controlled fiction, when a move is absent. That is enough for a theoretical audit whose product is a sequence to be field-tested. It is not enough for claims about companies, countries, phone brands, or user proficiency. The article therefore avoids those claims and keeps its result at the level of wording, evidence, and next-step justification."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a clear gradient across the five guidance classes. Class A, with icon, two percentages, fixed wait, unchanged setup, difference, and read-back, produced difficult outcomes in 2 of 26 composites, or 7.7 percent. Class B, with two percentages but no fixed wait, produced difficult outcomes in 5 of 24, or 20.8 percent. Class C, with icon and vague waiting but no starting percentage, produced difficult outcomes in 9 of 20, or 45.0 percent. Class D, with one percentage and immediate advice, produced difficult outcomes in 10 of 16, or 62.5 percent. Class E, with reassurance and no observation, produced difficult outcomes in 11 of 14, or 78.6 percent. The finding shows that each removed move has a cost inside the audit.\n\nThe gradient should not be read as a law of nature. It is the consequence of the coding rules and the constructed classes. Its value lies in the order. A second percentage without a fixed interval still helps, because direction can be seen even when rate cannot. An icon without a starting percentage helps less, because the later number has nothing to be compared with. One percentage followed by immediate advice is weaker still, because the advice destroys the baseline. Reassurance without observation is weakest, because it answers the user's anxiety while leaving the phone unexamined. The evidence demonstrates a hierarchy of conversational evidence, not a hierarchy of agent kindness.\n\nAcross all one hundred composites, 63 outcomes were clear, 24 were uncertain, and 13 were wrong next step. Difficult outcomes therefore total 37. The uncertain cases were concentrated where time was vague or the starting value was missing. The wrong-next-step cases were concentrated where advice came before evidence or where a danger sign was treated as ordinary slowness. This split matters for training. Uncertainty asks for one more observation. A wrong next step asks for a stop rule and a correction. Treating both as 'communication problems' would hide the different remedies.\n\nThe move counts show which parts of the full sequence were most often present. A safety stop question appeared in 71 composites. The icon was described in words in 68. A starting percentage appeared in 58, an ending percentage in 52, and a calculated difference in 41. Clock time appeared in 44, a fixed wait in 39, and an unchanged setup during the wait in 47. Screen or activity state was stated in 36, read-back was completed in 33, and a conditional next step appeared in 49. The pattern is instructive: agents in the composites often asked about danger and the symbol, but less often completed the arithmetic that turns two readings into a trend.\n\nThat gap between collecting numbers and using them is a central finding. In several class B composites, the user reported 41 percent and later 43 percent, yet the agent replied only 'good, it is working'. The conclusion was probably reasonable inside the fiction, but the rate remained unstated because the interval was unknown. In other composites, 41 to 41 was called 'still charging' because the bolt remained. The icon had been allowed to overrule the flat level. The framework's three levels prevent that overruling by forcing the sentence to name which level supports the claim: symbol yes, level flat, trend zero over the stated interval.\n\nState against trend was the most instructive failure mode. A typical composite opened with 'bolt is there, number 38, now 36'. The weak reply was 'if the bolt is there, it is charging, wait more'. The strong reply was 'the bolt shows detection, but the level fell two points, so we will not simply wait; first, is the phone hot, swollen, wet, or damaged?' The strong reply does not yet know the cause. It knows that the trend contradicts the reassuring reading of the symbol. That knowledge is enough to change the next step from passive waiting to safety screening and one-variable testing.\n\nLevel against rate produced a different error. In composites set near 80 percent, a flat reading was sometimes treated as a fault even when the user mentioned a charge limit or optimised charging pause. The agent ordered a cable swap and a restart, although the level was high and stable. The opposite error appeared near 9 percent, where any bolt was celebrated while the level continued to fall during video use. The lesson is that a percentage has meaning only with its context: limit, activity, temperature, and direction. English support should ask for that context in plain words rather than assume that high means safe and low means urgent in every case.\n\nAdvice against evidence was the costliest ordinary failure. Class D composites took one reading and immediately changed the cable, socket, or settings. When the next reading improved, the agent could not know why. When it worsened, the user had lost the original setup and sometimes the original cable. The conversation became longer, not shorter. This result aligns with troubleshooting knowledge research: procedures without a model of relations can stabilise action while leaving diagnosis weak [1]. A ten-minute baseline can feel slow in a chat window and still be the fastest route to a justified second step.\n\nVague time words carried much of the uncertainty. 'Wait a bit', 'check soon', and 'after some time' produced intervals that ranged, inside the composites, from one minute to forty minutes. A rise of one point in one minute and a rise of one point in forty minutes were then discussed as if they were the same event. They are not. The fixed wait does not need to be ten minutes in every service. It needs to be stated, shared, and recorded. A shorter wait may be enough when the level is falling fast or danger is present. A longer wait may be needed when the display changes slowly near a limit. The linguistic requirement is a named interval, not a magic number.\n\nNumber confusion appeared even in text chat. Users wrote 41 and agents read 14. Users wrote 'forty-one' and agents recorded 40. A percentage sign was dropped, and 41 became a time, a model number, or a ticket fragment in the agent's summary. Read-back reduced these errors inside the audit because it forced the pair into one sentence: '41 at 21:04, 43 at 21:14, rise of two points.' That sentence also gave the user a chance to correct the clock. The repair literature predicts this benefit: a candidate understanding offered for confirmation lets the partner fix one element before action follows [6].\n\nMissed danger was rare but decisive. In the composites where swelling, unusual heat, moisture, a burnt smell, or a damaged cable was mentioned, any reply that continued the waiting test was coded as wrong next step. The reason is not that every warm phone is an emergency. Phones and chargers can become warm in ordinary use. The reason is that the audit's stop list was defined in advance, and the agent must not ask for a timed observation when the stated condition crosses that list. Warning research supports placing the stop condition first and making the action definite [10]. A support sequence that begins with arithmetic and ends with safety has the order backwards.\n\nThe safety question also needs ordinary vocabulary. 'Is there thermal runaway?' would be precise for an engineer and useless for many users. 'Is the back bulging, is it too hot to hold comfortably, is it wet, or does the cable look cut or burnt?' can be answered from sight and touch. The question should not ask the user to open the phone, press on a swollen battery, or insert anything into a port. Explicitness includes the boundary of the requested action. In lingua-franca service talk, making the limit explicit is part of making the instruction safe [3].\n\nConditional next steps separated strong endings from weak ones. A strong ending sounded like this: 'If the number rises by at least one point in ten minutes with the screen off, keep this setup and check again in thirty minutes. If it stays flat or falls, unplug and tell me before restarting.' The sentence gives the user a branch for each result and prevents improvisation. A weak ending said 'let me know how it goes'. That phrase is friendly, but it does not tell the user what counts as going well. Chatbot repair research shows the value of expressing uncertainty with alternatives; the conditional ending does that in human form [8].\n\nThe results also show why reassurance should come after observation, not instead of it. Class E replies were often warm: 'Do not worry, phones charge slowly sometimes.' The warmth did not save the outcome when the composite contained a falling level or a danger sign. Reassurance after a rising trend is different: 'It rose two points in ten minutes with the screen off, so this setup is gaining charge; keep it plugged in and check again at 21:44.' The second sentence comforts by evidence. The first comforts by dismissal. Users can hear the difference, especially when their number is falling.\n\nLimitations remain. The display percentage is an estimate, and a one-point change may reflect rounding rather than a real gain or loss. The audit handled this by treating flat and small changes cautiously and by requiring context near charge limits. Real services would need device-specific guidance, accessibility alternatives for users who cannot read small icons, and escalation routes that this article does not design. A user with low vision, a cracked screen, or no second device may need voice guidance or in-person help. The framework should be adapted, not imposed, in those cases.\n\nEven with those limits, the comparison is useful. It shows that the cheapest diagnostic instrument in the chat is often a clock plus two readings. No new part is bought, no setting is changed, and no data are risked. The cost is ten minutes and a few exact sentences. Where danger is present, even that cost must not be paid. Where danger is absent, the timed wait converts an argument about the word 'charging' into a shared observation. That conversion is the article's practical result."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The bolt, the percentage, and the trend answer different questions. The bolt says that a charging state or power source has been detected. The percentage says where the estimated level stood at one moment. The trend says whether that level rose, stayed flat, or fell over a named interval. English technical support becomes clearer when it refuses to let one of these answers impersonate the others. That refusal is the core of the new framework proposed here, and it is a contribution to service language rather than to battery engineering.\n\nThe audit of one hundred invented composites showed the cost of missing moves. Full guidance with safety screening, icon, two percentages, fixed wait, unchanged setup, difference, and read-back produced difficult outcomes in 2 of 26 cases. Reassurance without observation produced difficult outcomes in 11 of 14 cases. Between those poles, removing the fixed interval, the starting percentage, or the baseline before advice steadily weakened the next step. The numbers belong to the constructed set, but the ordering gives trainers a reason to teach the full sequence before teaching shortcuts.\n\nThe recommended sequence is short. First, ask the safety stop question in ordinary words and act on a positive answer before any waiting test. Second, name the symbol: bolt, plug, light, message, or none. Third, record the percentage and clock time. Fourth, keep the setup unchanged for a stated wait and note screen or activity state. Fifth, record the percentage and clock time again, calculate the difference in percentage points, and read both readings back. Sixth, give a conditional next step for rise, flat, and fall. Each step can be checked by the user, and each missing step is visible in the record.\n\nThis sequence respects repair as a normal part of conversation. The user may correct the number, the agent may repair a conclusion into an observation, and both may discover that 'it' referred to different things. Those corrections are not delays to be hidden. They are the mechanism by which a shared object is built [2]. Explicitness, repetition of the key value, and confirmation are therefore not decorative politeness. They are the means by which a remote agent earns the right to advise action on a device that only the user can see [4].\n\nSafety remains the boundary condition. A warning that arrives after the waiting instruction has already failed to organise attention, knowledge, and compliance in the right order [11]. The stop list must come first, in words a worried user can apply: swollen, very hot, wet, burnt smell, smoke, or visibly damaged cable or connector. When any item on that list is present, the correct English is not 'wait and see'. It is 'unplug, stop the test, and seek qualified help'. Precision about numbers must never outrank that sentence.\n\nFuture work should test the sequence with real users, real devices, and consent, measuring time to a justified next step, number errors, repeat contacts, and user confidence. It should also test shorter and longer waits, voice-only support, and accessible alternatives to reading a small icon. Until such evidence exists, the claim stays theoretical. What can be said now is narrower and still useful: before support says that a phone is charging, it should know whether the number moved. The symbol begins the conversation. The trend earns the conclusion. A trainer can observe that sequence in rehearsal, count the missing moves, and correct the exact sentence that lost the number, the interval, or the stop condition before real users are asked to trust it."
+    }
+  ],
+  "slug": "english-tech-support-charging-icon-percentage-trend-wait-audit",
+  "tables": [
+    {
+      "caption": "Guidance class and difficult outcomes in one hundred invented composite English technical support chats about a phone that may not be charging",
+      "rows": [
+        [
+          "Guidance class",
+          "Chats",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Icon, two percentages, fixed wait, read-back",
+          "26",
+          "26.0%",
+          "2"
+        ],
+        [
+          "B Icon and two percentages, wait not fixed",
+          "24",
+          "24.0%",
+          "5"
+        ],
+        [
+          "C Icon and vague wait, no starting percentage",
+          "20",
+          "20.0%",
+          "9"
+        ],
+        [
+          "D One percentage, immediate swap or restart",
+          "16",
+          "16.0%",
+          "10"
+        ],
+        [
+          "E Reassurance only, no observation",
+          "14",
+          "14.0%",
+          "11"
+        ],
+        [
+          "All composites",
+          "100",
+          "100.0%",
+          "37"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and stated guidance moves in one hundred invented composite English technical support chats about a phone that may not be charging",
+      "rows": [
+        [
+          "Measure",
+          "Chats",
+          "Share"
+        ],
+        [
+          "Clear outcome",
+          "63",
+          "63.0%"
+        ],
+        [
+          "Uncertain outcome",
+          "24",
+          "24.0%"
+        ],
+        [
+          "Wrong-next-step outcome",
+          "13",
+          "13.0%"
+        ],
+        [
+          "Safety stop question asked",
+          "71",
+          "71.0%"
+        ],
+        [
+          "Charging icon described in words",
+          "68",
+          "68.0%"
+        ],
+        [
+          "Starting percentage recorded",
+          "58",
+          "58.0%"
+        ],
+        [
+          "Ending percentage recorded",
+          "52",
+          "52.0%"
+        ],
+        [
+          "Clock time recorded",
+          "44",
+          "44.0%"
+        ],
+        [
+          "Fixed wait stated",
+          "39",
+          "39.0%"
+        ],
+        [
+          "Setup unchanged during wait",
+          "47",
+          "47.0%"
+        ],
+        [
+          "Percentage difference calculated",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Read-back completed",
+          "33",
+          "33.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "The Bolt Is There, but the Number Falls: Charging Icon, Percentage Trend and Timed Wait in English Tech Support"
+}
