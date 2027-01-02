@@ -1,0 +1,306 @@
+{
+  "abstract": "The objective of this article is to audit English deadline extension emails sent to a professor through three decision aids: a proposed new date, the remaining work stated as a fraction, and a fallback submission if the answer is no. The method coded ninety-six invented composite extension email drafts into five classes according to which aids each draft contained. Each draft was judged ready to send, needing one edit, or risky and hard to answer, using declared criteria about answerability, imposition, tone, and the professor's reply cost. The results show that drafts carrying all three aids were ready in eighteen of twenty-four cases, or 75.0%, while drafts with none of the aids were ready in only two of twenty cases, or 10.0%. A named date separated answerable requests from vague ones more sharply than apology or gratitude did. The conclusion is that a polite extension email should lower the cost of saying yes or no, not merely sound sorry. This novel audit contributes a teachable routine: name the date, quantify what remains, and state the fallback before pressing send.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG402",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite classes, coding criteria, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six extension email drafts, professors, assignments, dates, fractions, fallbacks and all counts are invented composite teaching constructions declared as such in the text, and no real student, professor, inbox or institution was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Class total: 24 + 20 + 16 + 16 + 20 = 96 invented composite drafts",
+    "Ready total: 18 + 11 + 8 + 5 + 2 = 44 drafts",
+    "Risky total: 1 + 2 + 2 + 4 + 10 = 19 drafts",
+    "Class A ready share: 18 / 24 = 0.750 = 75.0%",
+    "Class E ready share: 2 / 20 = 0.100 = 10.0%",
+    "Complete-versus-empty ready gap: 75.0% - 10.0% = 65.0 percentage points",
+    "Date-present ready share: 37 / 60 = 0.617 = 61.7%",
+    "Essay remainder example: 600 / 2400 = 0.250 = 25.0% remaining"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "deadline extension email",
+    "English request",
+    "professor",
+    "remaining work",
+    "fallback submission",
+    "politeness audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:27:17Z",
+  "references": [
+    {
+      "authors": "Biesenbach-Lucas, S.",
+      "database": "eric",
+      "source": "Language Learning & Technology",
+      "title": "Students Writing Emails to Faculty: An Examination of E-Politeness among Native and Non-Native Speakers of English",
+      "url": "https://eric.ed.gov/?id=EJ805421",
+      "year": 2007
+    },
+    {
+      "authors": "Economidou-Kogetsidis, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2011.06.006",
+      "source": "Journal of Pragmatics",
+      "title": "Please Answer Me as Soon as Possible: Pragmatic Failure in Non-Native Speakers' E-Mail Requests to Faculty",
+      "url": "https://doi.org/10.1016/j.pragma.2011.06.006",
+      "year": 2011
+    },
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511813085",
+      "source": "Cambridge University Press",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/CBO9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Bjørge, A. K.",
+      "database": "wiley",
+      "doi": "10.1111/j.1473-4192.2007.00133.x",
+      "source": "International Journal of Applied Linguistics",
+      "title": "Power Distance in English Lingua Franca Email Communication",
+      "url": "https://doi.org/10.1111/j.1473-4192.2007.00133.x",
+      "year": 2007
+    },
+    {
+      "authors": "Merrison, A. J.; Wilson, J. J.; Davies, B. L.; Haugh, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2012.05.009",
+      "source": "Journal of Pragmatics",
+      "title": "Getting Stuff Done: Comparing E-Mail Requests from Students in Higher Education in Britain and Australia",
+      "url": "https://doi.org/10.1016/j.pragma.2012.05.009",
+      "year": 2012
+    },
+    {
+      "authors": "Savić, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2017.12.005",
+      "source": "Journal of Pragmatics",
+      "title": "Lecturer Perceptions of Im/Politeness and In/Appropriateness in Student E-Mail Requests: A Norwegian Perspective",
+      "url": "https://doi.org/10.1016/j.pragma.2017.12.005",
+      "year": 2018
+    },
+    {
+      "authors": "Economidou-Kogetsidis, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2016.10.001",
+      "source": "Journal of Pragmatics",
+      "title": "Variation in Evaluations of the (Im)Politeness of Emails from L2 Learners and Perceptions of the Personality of Their Senders",
+      "url": "https://doi.org/10.1016/j.pragma.2016.10.001",
+      "year": 2016
+    },
+    {
+      "authors": "House, J.; Kádár, D. Z.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781108954587",
+      "source": "Cambridge University Press",
+      "title": "Cross-Cultural Pragmatics",
+      "url": "https://doi.org/10.1017/9781108954587",
+      "year": 2021
+    },
+    {
+      "authors": "Chen, Y.-S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2014.05.009",
+      "source": "Journal of Pragmatics",
+      "title": "Developing Chinese EFL Learners' Email Literacy through Requests to Faculty",
+      "url": "https://doi.org/10.1016/j.pragma.2014.05.009",
+      "year": 2015
+    },
+    {
+      "authors": "Nguyen, T. T. M.; Do, T. T. H.; Nguyen, A. T.; Pham, T. T. T.",
+      "database": "taylor francis",
+      "doi": "10.1080/09658416.2015.1010543",
+      "source": "Language Awareness",
+      "title": "Teaching Email Requests in the Academic Context: A Focus on the Role of Corrective Feedback",
+      "url": "https://doi.org/10.1080/09658416.2015.1010543",
+      "year": 2015
+    },
+    {
+      "authors": "Taguchi, N.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0261444814000263",
+      "source": "Language Teaching",
+      "title": "Instructed Pragmatics at a Glance: Where Instructional Studies Were, Are, and Should Be Going",
+      "url": "https://doi.org/10.1017/S0261444814000263",
+      "year": 2015
+    },
+    {
+      "authors": "Winans, M. D.",
+      "database": "language learning and technology",
+      "source": "Language Learning & Technology",
+      "title": "Email Requests: Politeness Evaluations by Instructors from Diverse Language Backgrounds",
+      "url": "http://hdl.handle.net/10125/44728",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student opens a blank email late in the evening. The essay is due on Friday morning. Most of the argument exists, but the ending still resists every attempt. The student writes in English to a professor in another country. The first draft says only that more time is needed. It apologises three times before naming the assignment. It never proposes a new date. It also leaves the professor guessing about the state of the work. Such a message may be grammatically correct and still fail as a request. The problem is not vocabulary alone. The problem is that the reader cannot answer without asking further questions. A deadline extension is a decision, and decisions need usable information [1].\n\nResearch on student email has long treated requests to faculty as a demanding genre. Writers must balance clarity, deference, and the unequal status of the two parties [1]. Direct wording can sound abrupt when it gives the reader no visible choice. Excessive apology can also bury the actual request under emotion. Studies of non-native speakers' messages found directness, missing greetings, and weak acknowledgement of imposition in some faculty email [2]. Those findings matter, yet they leave a narrower question open. Which concrete details make an extension request easy to grant or refuse? A professor may forgive an awkward article or preposition. The same professor may stall when no date, no progress report, and no alternative plan appear. This article therefore shifts attention from general politeness to decision design.\n\nThe gap addressed here concerns three details that teachers often mention only in passing. The first detail is a proposed new date, stated as a day rather than a vague stretch of time. The second detail is the remaining work, expressed as a fraction or a short inventory. The third detail is a fallback submission, meaning what the student will hand in if the extension is refused. Each detail answers a silent question in the professor's mind. The date answers when the work would arrive. The fraction answers how much risk remains. The fallback answers whether refusal creates a crisis or merely a weaker submission. Together, the three details turn a plea into a small proposal. The research question asks how these aids relate to readiness in invented composite drafts.\n\nConsider two short invented messages with the same reason for delay. One says that the student is very sorry and hopes for a few more days. The other asks for Tuesday instead of Friday, reports that three of four sections are drafted, and promises the current version on Friday if Tuesday is impossible. The second message is not longer by much. It is, however, far easier to judge. The professor can check a calendar, estimate the remaining risk, and refuse without fearing total non-submission. That difference is the heart of this audit. Politeness here is not decoration added after the request. Politeness is the practical courtesy of making a decision cheap, reversible, and free from guilt. The contribution claimed is a novel three-aid routine for teaching extension email in English.\n\nThe article proceeds as a theoretical audit rather than a report on real students. All ninety-six drafts, professors, assignments, dates, and outcomes are invented composite teaching constructions. They are declared as invented wherever counts appear. No inbox was opened, and no real learner was observed. This design allows clean comparison because the reason for delay stays broadly similar across classes. Only the presence or absence of the three aids changes in a controlled way. Real classrooms will add illness notes, institutional rules, prior warnings, and personal history. Those factors matter and return later as limits. The narrower comparison still has value because it isolates wording choices that students can revise tonight. A learner cannot rewrite an institution before Friday, but a learner can add a date, a fraction, and a fallback.\n\nThe stakes are ordinary, which is exactly why the genre deserves care. Extension requests arrive during illness, bereavement, shift work, childcare breakdowns, and assessment pile-ups. A student writing in a second or third language must manage all that pressure through a narrow channel. The professor, meanwhile, may read the message between meetings, on a phone, with forty other messages waiting. Neither side benefits from a long emotional narrative. Both sides benefit from a compact proposal that can be approved, refused, or redirected to a formal process. Brevity alone is not the goal, however. A two-line demand can be brief and still unanswerable. The goal is sufficient information in a respectful order: identification, request, date, remainder, fallback, thanks. That order mirrors how a busy reader actually decides.\n\nSubject lines belong to the same decision design, although they are not one of the three coded aids. A subject naming the course, assignment, and requested day helps the professor file and find the message later. It also prevents the request from looking like a general complaint or a grade dispute. Inside the body, the first two sentences should identify the student and the assessment. Only then should the reason appear, briefly and without intimate detail. This ordering may feel abrupt to learners whose home conventions place lengthy greetings before business. Local guidance should therefore be explicit. Students can honour respectful address while still placing the proposal early. Respect is shown by clarity about the favour, not by delaying its mention until the final line."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Politeness theory begins with face, the public self-image that people try to protect. Brown and Levinson treat requests as acts that can threaten the hearer's freedom from imposition [3]. A deadline extension asks the professor to bend a rule, spend attention, and accept later marking. It may also create a fairness problem toward students who submitted on time. Redressive language therefore matters, including softeners, reasons, thanks, and respectful address [3]. Yet redress has two faces in an extension email. Apology acknowledges the burden, but repeated apology can increase the burden by demanding emotional reassurance. A proposed date also performs redress, although in a quieter way. It limits the size of the favour. The professor is not asked for open-ended mercy, only for a bounded move from Friday to Tuesday.\n\nStatus and cultural expectations shape how that bounded favour should be phrased. Bjørge found that students from relatively high power-distance cultures favoured more formal greetings and closings in English lingua franca email to academic staff [4]. Formality can signal respect, especially where the student-professor relationship is distant. Formality alone, however, does not supply the facts needed for a decision. A perfectly formal message can still ask for some extra days without naming any day. Conversely, a plain message with a clear date and fallback may respect the professor's time more effectively. The audit therefore separates framing courtesy from decision courtesy. Framing courtesy covers address, greeting, closing, and tone. Decision courtesy covers date, remaining fraction, and fallback. Both matter, but they solve different problems and should not be confused in teaching.\n\nComparative work on student requests shows that local norms vary even among English-speaking universities. Merrison and colleagues compared email requests from students in Britain and Australia and found differences in forms such as formal titles [5]. That variation warns against one universal template for every campus. A greeting that sounds warm in one setting may sound presumptuous in another. The three aids proposed here are less culture-bound than greetings because they concern the logic of the decision itself. Calendars, unfinished sections, and refusal plans exist in every institution. Their wording still needs local adjustment, especially around titles and directness. A student should learn the house style of the department as well as the proposal structure. Structure travels well; surface formulas need local listening.\n\nReader perception adds another layer because professors judge the writer as well as the request. Savić reported lecturer perceptions of politeness and appropriateness in Norwegian students' email requests, showing that small opening choices could be read as rude [6]. Economidou-Kogetsidis likewise showed variation in evaluations of learner email politeness and in perceptions of the senders' personalities [7]. These studies imply that an extension email creates an impression of reliability or chaos. A quantified remainder supports an impression of control. Saying that 600 of 2,400 words remain sounds different from saying that the essay is almost finished. The first statement can be checked against a plan. The second asks for trust without evidence. A fallback further protects the writer's image because it shows acceptance of a possible no. The student appears prepared rather than entitled.\n\nCross-cultural pragmatics also warns that directness is not a single scale from rude to polite. House and Kádár place speech acts inside wider linguacultural expectations about rights, obligations, and appropriate conduct [8]. An extension request sits at the crossing of those expectations. The student has a right to ask, while the professor has a duty of fairness to the whole class. Naming a fallback acknowledges that duty. It tells the professor that refusal will not be punished by disappearance or drama. Quantifying the remainder acknowledges the professor's marking schedule. Naming the date acknowledges that other students and later assessments also occupy the calendar. In this sense, the three aids are ethical signals as much as informational ones. They show that the writer has imagined the reader's constraints before asking for an exception.\n\nA final theoretical distinction separates apology, explanation, and proposal. Apology looks backward toward the missed plan. Explanation describes the cause, such as illness, caring duties, or a broken laptop. Proposal looks forward and gives the reader something to approve. Weak drafts often contain apology and explanation but no proposal. They ask the professor to invent the solution, which transfers work upward. Stronger drafts keep the explanation brief and spend their words on the proposal. This ordering also protects privacy. A student rarely needs to disclose medical detail in the email itself. A category, a date, a fraction, and a fallback usually carry enough information for a first decision. Documentation can follow institutional channels when rules require it. The theory therefore predicts a clear pattern: drafts with all three aids should look ready far more often than drafts with none.\n\nImposition can be measured in more than one currency. Time is the obvious currency, because marking moves to a later day. Fairness is a second currency, since classmates met the original deadline. Precedent is a third currency, because one exception may invite similar requests. Attention is a fourth currency, spent when the professor must ask what day, how much remains, or what happens after refusal. The three aids pay down different parts of that bill. A date caps the time cost. A fraction estimates the completion risk. A fallback protects fairness by keeping a submission attached to the original day. Apology, by contrast, mainly signals awareness of cost. Awareness matters, but it does not reduce the cost itself. Teaching that distinction helps learners move from sounding sorry to being considerate in practical terms.\n\nGenre knowledge also includes knowing when not to negotiate by email. Some assessments have fixed external deadlines, professional accreditation rules, or group dependencies. In those settings, a beautifully structured request may still be the wrong channel. The student should use the mitigating-circumstances form, disability support route, or programme office as directed. Pragmatic competence includes channel selection, not only sentence softening. A learner who sends the right proposal through the wrong channel has solved only half the problem. Departments can help by stating the channel beside every deadline. Silence about process forces students to improvise under stress. Clear process information is therefore part of polite institutional communication, flowing from professor to student as well as back again."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses ninety-six invented composite drafts, declared here as teaching constructions rather than observed messages. Each draft asks a foreign professor for more time on a written assignment. Reasons rotate among illness, family duties, paid-work clashes, data loss, and overlapping assessments. The surface politeness stays broadly acceptable in every class, with a greeting, thanks, and a closing. This control matters because the audit targets decision aids, not missing salutations. Drafts were sorted into five classes by the presence of a proposed new date, a remaining-work fraction, and a fallback submission. Class A contains all three aids and has twenty-four drafts. Class B contains date and fraction, with twenty drafts. Class C contains date and fallback, with sixteen drafts. Class D contains fraction and fallback but no date, also with sixteen drafts. Class E contains none of the three aids and has twenty drafts.\n\nGenre-based teaching research supports coding email by moves rather than by impression alone. Chen found that instruction improved framing moves such as subject, greeting, and closing more readily than content moves such as request strategy and support [9]. The present classes therefore focus on content moves that learners may neglect after mastering the frame. A draft counted as carrying a date only when it named a weekday or calendar day. Phrases such as soon, later, or a few days did not count. A fraction counted only when the remainder was quantified, for example two sections of five or 600 words of 2,400. Vague claims such as nearly done did not count. A fallback counted only when the draft stated a concrete action after refusal. Promising to submit the current version on the original day counted, while hoping for understanding did not.\n\nOutcomes used three declared judgements. Ready to send means the professor could answer yes or no without a clarifying question. Needs one edit means a single missing aid or unclear phrase blocked an easy answer. Risky or hard to answer means the draft invited delay, guilt, suspicion, or a follow-up exchange. Corrective feedback research shows that learners can improve recognition and production of appropriate email requests after pragmatic instruction [10]. The outcome labels therefore mirror feedback a teacher could give in class. They are not predictions about any real professor. A strict department might refuse every late request regardless of wording. A generous tutor might grant even the vaguest plea. The audit compares answerability inside the invented set, nothing more. That boundary keeps the arithmetic honest and the teaching claim modest.\n\nInstructional pragmatics research also cautions against treating one routine as magic. Taguchi's synthesis of instructional studies shows that teaching can help, while methods and contexts shape the gains [11]. The three-aid routine should thus be practised with contrasting examples, not memorised as a spell. Learners need to see a vague draft repaired in stages. They also need cases where asking is inappropriate, such as after repeated extensions or during a fixed examination. Recent work on instructor evaluations further shows that syntactic softeners correlate with perceived politeness, yet context and writer background complicate simple rules [12]. The coding therefore rewards softened requests, such as asking whether Tuesday would be possible. It does not reward softeners that hide the date. Courtesy and clarity must appear together, because either one alone leaves the professor with work.\n\nAnalysis followed four steps with checkable arithmetic. First, class sizes were summed to confirm the total of ninety-six drafts. Second, outcome counts were summed within each class and across classes. Third, ready and risky shares were calculated as percentages with one decimal place. Fourth, feature totals compared drafts with and without each aid. These steps use only the invented counts stated in the tables. No statistical test is claimed, because invented cases cannot support inference about real students. Percentages describe the composite set and help teachers see the contrast. The criteria, selection of classes, sample size, data source, inclusion rules, exclusion rules, procedure, and comparison logic are all stated before results. That transparency lets another teacher rebuild the exercise with different numbers. It also prevents the invented ledger from masquerading as fieldwork.\n\nBorderline cases were resolved by the stricter reading. A draft saying that submission would happen by the weekend did not earn date credit, because Saturday and Sunday carry different marking implications. A draft saying that only the conclusion remained earned no fraction credit unless the whole structure was also stated. A draft promising to try harder after refusal earned no fallback credit, because effort is not a submittable object. These strict rules may undercount warm intentions, yet they match the professor's practical position. Intentions cannot be entered into a calendar or a mark book. Objects, days, and proportions can. The strictness also makes classroom repair visible. Learners can watch a borderline phrase become countable by adding one precise element.\n\nReason categories were rotated so that sympathy would not drive the outcome labels. Illness appeared in complete and incomplete classes alike. So did caring duties, transport failure, and overlapping deadlines. A dramatic reason attached to a vague request remained risky when no date was named. A mundane reason attached to a complete proposal could still be ready. This separation is deliberate and slightly artificial. Real professors may weigh reasons heavily, and institutional rules often require evidence for serious circumstances. The audit asks a prior question about message design. Before any reason is believed or doubted, can the reader tell what decision is being requested? If the answer is no, even a genuine emergency is poorly served by the wording."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep gradient from complete proposals to vague pleas. Class A, with date, fraction, and fallback, produced eighteen ready drafts among twenty-four, which is 75.0%. Only one class A draft was judged risky, a share of 4.2%. Class E, with none of the aids, produced two ready drafts among twenty, or 10.0%. Ten class E drafts were risky, exactly half of that class. The ready gap between the complete and empty classes is therefore 65.0 percentage points. The risky gap is 45.8 percentage points in the opposite direction. These invented counts support the theoretical expectation, but their real use is pedagogical. They give learners a visible price for vagueness. A missing date is not a small stylistic blemish; in this ledger it travels with unanswerability.\n\nIntermediate classes reveal which aid carries the most weight. Class B, with date and fraction but no fallback, reached eleven ready drafts among twenty, or 55.0%. Class C, with date and fallback but no fraction, reached eight ready drafts among sixteen, or 50.0%. Class D, with fraction and fallback but no date, reached only five ready drafts among sixteen, or 31.3%. The ordering suggests that the proposed date is the keystone aid. Without a date, even honest progress reporting leaves the professor unable to approve a specific move. A fallback without a date also sounds odd, because the student promises a plan for refusal while leaving the request itself undefined. Teachers should therefore repair the date first. Once Tuesday is named, the fraction and fallback have something firm to support.\n\nFeature totals sharpen the same finding. Drafts containing a date number sixty, combining classes A, B, and C. Among them, thirty-seven were ready, which is 61.7%, and five were risky, which is 8.3%. Drafts without a date number thirty-six, combining classes D and E. Among them, only seven were ready, or 19.4%, while fourteen were risky, or 38.9%. The date thus separates the ledger more cleanly than any other single feature. This pattern fits the decision logic described earlier. A professor can consult a marking timetable only when a day is proposed. The phrase a few more days forces the reader to guess whether the student means Monday, Thursday, or the following week. Guessing is reply cost, and reply cost is a quiet form of impoliteness.\n\nThe remaining-work fraction matters most as a credibility device. Drafts with a fraction number sixty, combining classes A, B, and D. Thirty-four were ready, or 56.7%, and seven were risky, or 11.7%. Drafts without a fraction number thirty-six, combining classes C and E. Ten were ready, or 27.8%, and twelve were risky, or 33.3%. A fraction works because it converts effort into evidence. Three drafted sections of four, with references still to format, tells a different story from a bare claim of hard work. It also disciplines the student before sending. Counting the remainder may reveal that the request is too small or too large. If 1,800 of 2,400 words are drafted, the remaining 600 words are 25.0% of the whole. Asking for four extra days for that remainder may need a reason beyond writing time, such as awaiting data or feedback.\n\nThe fallback contributes a different kind of safety. Drafts with a fallback number fifty-six, combining classes A, C, and D. Thirty-one were ready, or 55.4%, and seven were risky, or 12.5%. Drafts without a fallback number forty, combining classes B and E. Thirteen were ready, or 32.5%, and twelve were risky, or 30.0%. The fallback lowers the emotional stakes of refusal. It tells the professor that a no will still produce a submission, perhaps shorter or less polished. That assurance protects fairness, because the student is not bargaining with total failure. It also protects the student, who must decide in advance what can be handed in on the original day. A fallback invented during panic is rarely good. A fallback named calmly in the email shows planning under pressure.\n\nWorked examples make the arithmetic tangible for learners. Suppose an essay limit is 2,400 words and 1,800 words are drafted. The remainder is 600 words, and 600 divided by 2,400 equals 0.250, or 25.0%. Suppose the deadline is Friday and the student proposes Tuesday. The move adds four calendar days, although only Monday and Tuesday are ordinary teaching days in many timetables. That distinction should be stated honestly rather than hidden. A laboratory report might have five sections, with results and discussion still missing. Two missing sections of five equal 40.0% remaining, a larger risk than the essay example. The same four-day request therefore carries different weight in the two cases. Fractions prevent students from using one emotional scale for every assignment.\n\nSeveral failure patterns deserve direct classroom attention. The first pattern is apology inflation, where sorry appears in the subject, opening, middle, and closing. The reader finishes the message feeling managed rather than informed. The second pattern is reason sprawl, where family history, transport trouble, and software failure compete for sympathy. A brief category usually suffices for the first decision. The third pattern is false precision, such as promising submission at 9:04 on Tuesday without any basis. Exactness should serve the calendar, not decorate anxiety. The fourth pattern is the hostage fallback, where the student threatens to submit nothing if refused. That wording converts a request into pressure and should be rewritten. The fifth pattern is the silent attachment, where a draft is attached but never mentioned. If a partial draft supports the fraction, the email should name it in one sentence.\n\nCounterexamples keep the routine honest. A complete three-aid email can still be wrong when institutional rules forbid extensions. It can also be wrong when the student has already received two extensions and offers no new evidence. A named date may clash with moderation, external examining, or a group presentation. A fraction may expose that almost nothing exists, making the honest answer a formal mitigating-circumstances process instead. A fallback may be impossible when the assessment is a live performance or a laboratory slot. These limits do not weaken the audit; they define its territory. The routine suits written coursework where a short move is genuinely discretionary. Outside that territory, the polite act may be to follow the formal process early. Teaching should include refusal-ready examples so learners do not treat wording as entitlement.\n\nThe findings also speak to how feedback should be sequenced. Teachers often correct articles, verb forms, and greeting formulas because those errors are easy to mark. Chen's distinction between framing and content moves suggests that content repair needs explicit attention [9]. A useful comment might ask three questions in the margin: which day, how much remains, and what happens after no? Those questions are shorter than a rewritten model email. They also transfer across assignments and disciplines. Nguyen and colleagues show that feedback type can affect recognition of appropriate requests [10]. Margin questions invite recognition before production, because the learner must notice the missing decision aid. Taguchi's synthesis supports combining explicit explanation with practice rather than relying on exposure alone [11]. The routine is therefore a feedback lens, not merely a template.\n\nEquity considerations strengthen the case for teaching the routine openly. Students with academic family backgrounds may absorb extension conventions without instruction. First-generation students and newcomers to a country may not know that proposing a date is welcome rather than presumptuous. Research on reader perception shows that wording can shape judgements of the sender [6][7]. Leaving those conventions tacit rewards prior cultural capital. Naming the three aids makes a hidden genre visible. It also reduces the need for intimate disclosure, because a fraction and fallback can carry credibility without a detailed personal story. Winans found that instructor politeness judgements are context-sensitive rather than mechanical [12]. Transparency about structure still helps learners enter that context with fewer avoidable errors. Fair teaching should not require students to guess the rules of asking.\n\nA practical classroom sequence follows from the ledger. Learners first sort invented drafts into the five classes. They then repair a class E draft by adding only a date, and discuss why it still feels incomplete. Next they add a fraction, checking the arithmetic aloud. Finally they add a fallback and read the message as the professor. The reading test is simple: can the reader answer yes or no in one sentence? If not, the class identifies the missing aid. Learners should also practise the refusal branch, because a fallback that cannot be executed is decoration. The sequence ends with local adaptation, including title, greeting, and departmental rules [4][5]. This order respects both structure and culture. It treats English as a tool for fair negotiation, not as a costume of deference.\n\nThe subject-line and identification habits surrounding the three aids also deserve mention in feedback. Several risky drafts in the invented set opened with a long apology before naming the course. The reader had to excavate the assignment from the third paragraph. Ready drafts tended to identify the assessment early and keep the reason to one clause. That pattern was not coded as a fourth aid, because the audit promised a three-aid comparison. It still matters for teaching sequence. Learners should first make the message findable and identifiable, then build the proposal. A professor who cannot tell which module the email concerns will not reach the fraction with goodwill intact. Order is a courtesy. It tells the reader that the writer has considered the inbox as a workplace, not as a confessional.\n\nDigital habits create further risks that a checklist can catch. Sending from a personal address without a student number may slow identification. Attaching an unnamed file called final version two may undermine the stated fraction. Writing at 3 a.m. on the deadline day may be honest, yet it signals that the fallback was never planned. None of these details decides the request alone. Together they form the reliability impression that perception research warns about [6][7]. A final pre-send check should therefore cover address, subject, attachment name, date, fraction, and fallback. That check takes one minute. It can prevent the follow-up exchange that both sides wanted to avoid. The routine is small enough to remember under pressure, which is when it is most needed."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective of auditing English deadline extension emails through a proposed new date, the remaining work fraction, and a fallback submission. The method coded ninety-six invented composite drafts, and the results show complete proposals ready far more often than vague pleas. Drafts with all three aids reached 75.0% ready, while drafts with none reached only 10.0% ready. A named date was the strongest single separator, because it let the professor judge a bounded move. The remaining fraction supplied credibility, and the fallback made refusal safe. Together, the aids lower reply cost and protect fairness. That is the central finding for teaching.\n\nFor the student writing tonight, the routine fits in three sentences. Ask whether a named day would be possible instead of the original deadline. State how much work remains, using a fraction that can be checked. Promise the concrete submission that will arrive if the answer is no. Keep the reason brief, the greeting local, and the thanks measured. Earlier research on faculty email shows why such clarity and mitigation belong together [1][2]. Instructor evaluations likewise warn that politeness is read in context, not counted by softeners alone [12]. The email should sound respectful because it respects time, evidence, and the right to refuse.\n\nThe contribution is a novel, teachable audit rather than a claim about real inboxes. Its limits are plain: invented drafts, discretionary written coursework, and no institutional rulebook. Future classroom work could compare learner revisions before and after teaching the routine. Such work would need consent, real outcome definitions, and care with private circumstances. Until then, the composite ledger offers a disciplined rehearsal space. A date, a fraction, and a fallback will not guarantee mercy. They will guarantee that the professor receives a decision that can actually be made. In extension email, that answerability is a mature form of politeness.\n\nTeachers can adopt the audit without new materials or extra marking load. Three margin questions, one sorting exercise, and one repair task are enough for a single lesson. Departments can support the same habit by publishing the extension channel beside each assessment brief. Students then spend their English on the proposal rather than on guessing the process. The invented percentages should not be quoted as evidence about real cohorts. Their function is to make contrasts visible during rehearsal. Real evaluation would require consented learner writing and agreed outcome measures. Even without that step, the logic of answerability stands on its own. A request that names its day, remainder, and refusal plan respects the reader before any answer arrives.\n\nThe wider lesson concerns how politeness is taught in English for academic purposes. Formulaic softeners have their place, and greetings should follow local norms. Yet courtesy also lives in calendars, proportions, and contingency plans. A learner who masters those elements can ask for help without surrendering dignity or demanding rescue. A professor who receives such a message can answer quickly and fairly. That mutual ease is worth teaching explicitly, especially to students who did not grow up inside academic conventions. The extension email then becomes more than an emergency message. It becomes practice in professional negotiation, conducted in clear English and bounded by respect for everyone else on the class list.\n\nA last word concerns the moment after sending. The student should keep working toward the fallback while waiting, rather than treating the email as a pause button. If Tuesday is granted, the extra days meet a draft that already exists. If the answer is no, the Friday submission is ready and the relationship remains intact. A short thank-you after the decision closes the exchange without reopening negotiation. That sequence completes the ethical arc of the request. The writer asked clearly, planned for refusal, accepted the answer, and delivered either way. Few academic messages teach so much professional conduct in so few sentences. The date, the remaining fraction, and the fallback are therefore not tricks for extracting mercy. They are habits of respect that remain useful long after the deadline has passed.\n\nThat is why the routine deserves a place beside grammar and vocabulary in English teaching. Learners remember it because each element answers a human question. When will the work arrive? How much is left? What happens if the answer is no? A student who can answer those three questions in calm English has already done half the negotiation. The professor can then spend judgement on the merits, where judgement belongs. Nothing in the routine promises success, and that honesty is part of its value. It promises only a fair hearing for a clearly stated request."
+    }
+  ],
+  "slug": "english-extension-email-new-date-remaining-work-fallback-submission-audit",
+  "tables": [
+    {
+      "caption": "Outcome by decision-aid class in ninety-six invented composite English deadline extension email drafts",
+      "rows": [
+        [
+          "Class",
+          "Decision aids present",
+          "Drafts",
+          "Ready to send",
+          "Needs one edit",
+          "Risky or hard to answer",
+          "Ready share"
+        ],
+        [
+          "A",
+          "Date, remaining fraction, fallback",
+          "24",
+          "18",
+          "5",
+          "1",
+          "75.0%"
+        ],
+        [
+          "B",
+          "Date, remaining fraction",
+          "20",
+          "11",
+          "7",
+          "2",
+          "55.0%"
+        ],
+        [
+          "C",
+          "Date, fallback",
+          "16",
+          "8",
+          "6",
+          "2",
+          "50.0%"
+        ],
+        [
+          "D",
+          "Remaining fraction, fallback",
+          "16",
+          "5",
+          "7",
+          "4",
+          "31.3%"
+        ],
+        [
+          "E",
+          "None of the three aids",
+          "20",
+          "2",
+          "8",
+          "10",
+          "10.0%"
+        ],
+        [
+          "Total",
+          "All classes",
+          "96",
+          "44",
+          "33",
+          "19",
+          "45.8%"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Ready and risky outcomes by presence of each decision aid in the invented composite set",
+      "rows": [
+        [
+          "Feature group",
+          "Drafts",
+          "Ready",
+          "Ready share",
+          "Risky",
+          "Risky share"
+        ],
+        [
+          "Date present",
+          "60",
+          "37",
+          "61.7%",
+          "5",
+          "8.3%"
+        ],
+        [
+          "Date absent",
+          "36",
+          "7",
+          "19.4%",
+          "14",
+          "38.9%"
+        ],
+        [
+          "Remaining fraction present",
+          "60",
+          "34",
+          "56.7%",
+          "7",
+          "11.7%"
+        ],
+        [
+          "Remaining fraction absent",
+          "36",
+          "10",
+          "27.8%",
+          "12",
+          "33.3%"
+        ],
+        [
+          "Fallback present",
+          "56",
+          "31",
+          "55.4%",
+          "7",
+          "12.5%"
+        ],
+        [
+          "Fallback absent",
+          "40",
+          "13",
+          "32.5%",
+          "12",
+          "30.0%"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "A Date, the Remaining Work, and a Fallback: Auditing English Deadline Extension Emails to a Professor"
+}
