@@ -1,0 +1,286 @@
+{
+  "abstract": "Wireless earbuds linked to a laptop and a phone create a small English reading problem. The objective of this article is to audit multipoint switching wording in summary manuals. It asks which sentences let a reader predict an interrupting call and the return to laptop audio. The method coded ninety-six invented composite manual excerpts under declared criteria. Five classes separated complete state, trigger, return, and repair wording from partial, promotional, list-based, and dense wording. Results show that complete wording produced only ten percent difficult outcomes. Feature claims and dense paragraphs each produced sixty-five percent difficult outcomes. Return statements and repair steps were the rarest helpful features in the sample. The conclusion is that switching instructions must explain coming back, not only leaving. Therefore writers should state priority, return behaviour, and one repair branch before praising seamless connection. Teachers can use the audit to teach conditionals through a familiar global product text.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six manual excerpts, readers, devices and all counts are invented composite teaching constructions declared as such in the text, and no real product, brand or buyer was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 18 + 20 + 18 + 20 = 96 cases",
+    "Outcome total: 52 + 27 + 17 = 96 cases",
+    "Difficult outcomes by class: 2 + 6 + 13 + 10 + 13 = 44 cases",
+    "Difficult outcomes overall: 44 / 96 = 0.458 = 45.8%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Best to worst gap: 65.0% - 10.0% = 55.0 percentage points",
+    "Class B difficult share: 6 / 18 = 0.333 = 33.3%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "wireless earbuds manual",
+    "multipoint switching",
+    "English instructions",
+    "laptop phone call",
+    "procedural reading",
+    "interruption recovery"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:12:41Z",
+  "references": [
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "oxford academic",
+      "doi": "10.1093/elt/cci064",
+      "source": "ELT Journal",
+      "title": "English as a lingua franca",
+      "url": "https://doi.org/10.1093/elt/cci064",
+      "year": 2005
+    },
+    {
+      "authors": "Steehouder, M.; Karreman, J.; Ummelen, N.",
+      "database": "ieee",
+      "doi": "10.1109/IPCC.2000.887303",
+      "source": "Proceedings of IPCC/SIGDOC 2000",
+      "title": "Making sense of step-by-step procedures",
+      "url": "https://doi.org/10.1109/IPCC.2000.887303",
+      "year": 2000
+    },
+    {
+      "authors": "Monsell, S.",
+      "database": "elsevier",
+      "doi": "10.1016/S1364-6613(03)00028-7",
+      "source": "Trends in Cognitive Sciences",
+      "title": "Task switching",
+      "url": "https://doi.org/10.1016/S1364-6613(03)00028-7",
+      "year": 2003
+    },
+    {
+      "authors": "Swales, J. M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Genre Analysis: English in Academic and Research Settings",
+      "url": "https://searchworks.stanford.edu/view/666902",
+      "year": 1990
+    },
+    {
+      "authors": "Guthrie, J. T.; Bennett, S.; Weber, S.",
+      "database": "springer",
+      "doi": "10.1007/BF01320078",
+      "source": "Educational Psychology Review",
+      "title": "Processing procedural documents: A cognitive model for following written directions",
+      "url": "https://doi.org/10.1007/BF01320078",
+      "year": 1991
+    },
+    {
+      "authors": "Ummelen, N.",
+      "database": "sage journals",
+      "doi": "10.2190/FQJ1-2W2B-C886-MRY7",
+      "source": "Journal of Technical Writing and Communication",
+      "title": "The selection and use of procedural and declarative information in software manuals",
+      "url": "https://doi.org/10.2190/FQJ1-2W2B-C886-MRY7",
+      "year": 1996
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "taylor francis",
+      "doi": "10.4324/9780203619728",
+      "source": "Routledge",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://doi.org/10.4324/9780203619728",
+      "year": 2006
+    },
+    {
+      "authors": "Sweller, J.",
+      "database": "wiley",
+      "doi": "10.1207/s15516709cog1202_4",
+      "source": "Cognitive Science",
+      "title": "Cognitive load during problem solving: Effects on learning",
+      "url": "https://doi.org/10.1207/s15516709cog1202_4",
+      "year": 1988
+    },
+    {
+      "authors": "Mautone, P. D.; Mayer, R. E.",
+      "database": "crossref",
+      "doi": "10.1037/0022-0663.93.2.377",
+      "source": "Journal of Educational Psychology",
+      "title": "Signaling as a cognitive guide in multimedia learning",
+      "url": "https://doi.org/10.1037/0022-0663.93.2.377",
+      "year": 2001
+    },
+    {
+      "authors": "van Gog, T.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781108894333.022",
+      "source": "The Cambridge Handbook of Multimedia Learning",
+      "title": "The Signaling (or Cueing) Principle in Multimedia Learning",
+      "url": "https://doi.org/10.1017/9781108894333.022",
+      "year": 2021
+    },
+    {
+      "authors": "Altmann, E. M.; Trafton, J. G.",
+      "database": "wiley",
+      "doi": "10.1207/s15516709cog2601_2",
+      "source": "Cognitive Science",
+      "title": "Memory for goals: An activation-based model",
+      "url": "https://doi.org/10.1207/s15516709cog2601_2",
+      "year": 2002
+    },
+    {
+      "authors": "Alpizar, D.; Adesope, O. O.; Wong, R. M.",
+      "database": "springer",
+      "doi": "10.1007/s11423-020-09748-7",
+      "source": "Educational Technology Research and Development",
+      "title": "A meta-analysis of signaling principle in multimedia learning environments",
+      "url": "https://doi.org/10.1007/s11423-020-09748-7",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pair of wireless earbuds can serve two masters during one ordinary working hour. Music or a lesson plays from a laptop on the desk. Then a phone rings inside a bag, a pocket, or another room. The earbuds may leave the laptop, carry the call, and later return. They may also stay silent, keep the laptop sound, or lose both devices. The small English manual sold with the earbuds must explain that switch before it happens. Yet many quick manuals only promise a smooth connection between two devices. A promise is not an instruction, and a feature name is not a sequence.\n\nThis article audits the English wording of multipoint switching in wireless earbuds manuals. Multipoint means that one pair of earbuds keeps links with two source devices. In the scene studied here, those sources are a laptop and a phone. The laptop supplies the first sound, usually music, a class, or a meeting. The phone interrupts with an incoming call that asks for immediate attention. The reader must predict three events in the correct order. First, the laptop sound pauses, lowers, or continues under the ringtone. Second, the call moves into the earbuds after an answer action. Third, the earlier laptop sound returns, waits, or needs a manual restart. A manual that names only the first event leaves the reader unprepared.\n\nEnglish matters here because the manual often travels farther than its first market. A buyer in Brazil may read English on a box, a card, or a phone screen. English as a lingua franca serves speakers who do not share a first language [1]. That role makes wording choices practical rather than decorative. Short verbs, named devices, and explicit conditions carry the whole task. Words such as seamless, smart, and automatic sound friendly but hide agency. They do not say who acts, which device wins, or what happens next. The reader is left to infer a small drama from an adjective.\n\nProcedural writing research warns against exactly that kind of empty sequence. Step lists become meaningful when they add function, real use, and device operation [2]. A multipoint note needs all three kinds of support at once. Function explains why the switch exists for a person between devices. Real use names the laptop lesson and the incoming phone call. Device operation states the trigger, the priority rule, and the return path. Without those layers, the reader owns a slogan rather than a usable model. The gap is therefore both linguistic and practical.\n\nTask switching research adds a second reason to care about the wording. People respond more slowly and less accurately just after changing tasks [3]. An incoming call already forces attention away from laptop work. A vague manual adds a second switch, from listening to troubleshooting. The user must decide whether to tap an earbud, open phone settings, or wait. Each guess competes with the caller, the lesson, and the clock. Clear conditional wording cannot remove the interruption itself. It can, however, remove needless guessing during the interruption.\n\nThe problem studied here is narrow, concrete, and easy to overlook. Quick manuals celebrate connection while omitting priority, return, and repair. The research question asks which English wording lets a reader predict the switch. A related question asks which wording supports recovery when prediction fails. The objective is to audit manual excerpts against those two reader needs. The contribution is a new audit angle for a familiar catalogue scene. Earlier earbuds audits can examine pairing, charging, cleaning, or volume warnings. This article instead follows one interruption across two named devices. It treats the return to the laptop as part of the instruction. It also treats a failed return as a normal branch, not an embarrassment.\n\nNinety-six invented composite manual excerpts form the evidence base for the audit. They are declared teaching constructions, not copies from real brands. Each excerpt describes the same laptop and phone call scene. Only the English wording pattern changes across the five classes. That design isolates language from hardware quality and radio behaviour. A perfect earbud can still ship with a confusing paragraph. A modest earbud can still explain its limits with honest sentences. The audit therefore judges the text, never the imagined electronics.\n\nThree claims guide the reading that follows. First, state before action should beat feature praise during an interruption. Second, a return sentence should matter as much as a switch sentence. Third, a short repair branch should prevent abandonment after a failed return. These claims are tested inside the composite model with declared criteria. The model cannot prove what real buyers do in real homes. It can show which wording patterns contain enough information for prediction. That distinction stays visible throughout the article.\n\nFor English teaching, the scene is valuable because it is small and complete. Learners meet conditionals, sequence markers, device nouns, and repair verbs together. They can compare a slogan with an instruction in under one minute. They can also rewrite a weak excerpt without needing technical vocabulary. The manual becomes a reading text about choices, not a list of gadgets. That classroom use follows the catalogue skill of reading discourse circulation. A text produced for global sale still lands in one local hand. The hand may hold a phone, a bus strap, or a classroom notebook. Good wording respects that hand and its limited attention."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Genre theory explains why a tiny manual card deserves serious reading. A genre is a class of communicative events with shared purposes [4]. Buyers expect a quick manual to enable first use without a teacher. Sellers expect the same card to reduce returns and support questions. Those purposes meet in very little space, often beside diagrams and warnings. Compression is therefore normal, but compression still requires selection. The writer must choose which events a first-time reader cannot guess. Multipoint priority is one of those events because two devices compete. Return behaviour is another because silence can mean several different states.\n\nProcedural document research describes how readers turn directions into action. Guthrie, Bennett, and Weber modelled document use as a cognitive process [5]. Readers locate information, interpret it, and apply it to a task. A multipoint excerpt can fail at any of those three moments. The reader may not find the call rule among pairing steps. The reader may find it but misread which device has priority. The reader may understand it yet lack a repair step after failure. Each failure looks like user error from a distance. Close reading often shows a missing sentence instead.\n\nManual studies also show that readers use declarative information more than expected. Ummelen found that software manual users selected explanation, not only steps [6]. That finding matters for earbuds because the switch is partly invisible. No cable moves, no plug changes place, and no screen may update. A short explanation of priority gives the invisible event a shape. The sentence can be plain and still do serious work. For example, calls take priority over laptop audio during ringing. Such a sentence tells the reader what rule governs the surprise. It also prepares the reader to expect a pause rather than a fault.\n\nMultimodal reading adds the diagram, icon, and light to the sentence. Kress and van Leeuwen treat visual design as a grammar of meaning [7]. An arrow from phone to earbuds can show direction better than prose. A laptop icon with a pause mark can show suspended sound. Yet icons rarely encode time, condition, or failure on their own. An arrow does not say whether return is automatic or manual. A phone icon does not say whether tapping answers or rejects. Words must anchor the image to a moment and a choice. The strongest excerpt therefore pairs a simple diagram with conditional text. The weakest excerpt lets a smiling lifestyle photo replace both.\n\nCognitive load theory explains why dense legal paragraphs perform poorly here. Working memory is limited when new elements must be held together [8]. During a call interruption, the reader already holds several elements. Those elements include the caller, the laptop task, and the earbud gesture. A long paragraph adds warranty terms, app names, and radio specifications. Extraneous detail competes with the one rule needed now. Short lines are not a style preference in this setting. They protect the small memory space available during surprise. A manual read calmly at a desk may still fail in a corridor. Design should assume the corridor, the bus, and the ringing bag.\n\nSignalling research shows how cues can guide attention to essential material. Mautone and Mayer found that signals improved transfer from lessons [9]. Headings, preview sentences, and pointer words clarified structure without adding content. A multipoint heading can signal the exact scene before details begin. A preview line can state the priority rule in one breath. Pointer words such as if, when, then, and after order the events. Those small words carry the logic that adjectives cannot carry. Seamless tells the reader how to feel about the switch. When the call ends tells the reader when to expect return.\n\nLater signalling work refined that guidance for multimedia materials. Van Gog describes cues that highlight relevant elements and organisation [10]. In a manual card, relevance changes with the reader's moment. Before purchase, battery life and fit may dominate attention. During ringing, priority and answer gestures become urgent. After the call, return and repair become the relevant elements. One fixed layout must serve all three moments without confusion. Clear subheadings let the eye jump to the present need. A single feature paragraph forces the eye to search under pressure.\n\nInterruption research explains why return deserves its own sentence. Altmann and Trafton modelled memory for suspended goals during interruption [11]. A goal held in mind can weaken while another task takes over. The laptop lesson is a suspended goal during the phone call. The listener must later recover place, volume, and device source. Automatic return helps only if the listener expects it. Unexpected returning sound can startle or overlap a new task. Manual return helps only if the needed action is named. Silence after a call is ambiguous without a stated rule. The reader cannot tell waiting from failure by listening alone.\n\nMeta-analytic evidence supports signalling as more than a designer habit. Alpizar and colleagues reviewed signalling across multimedia learning environments [12]. Their synthesis found better learning outcomes when cues guided attention. A manual is not a classroom lesson, and the analogy has limits. Still, both settings ask a person to build a usable model quickly. Cues that name order should help model building in either setting. The present audit translates that principle into manual wording classes. It asks whether cues survive compression into a quick-start card.\n\nEnglish for global products adds one more theoretical layer. Many readers meet multipoint as a borrowed technical noun without a gloss. They may know phone, laptop, call, and answer from daily life. They may not know priority, source, resume, or simultaneous connection. A careful manual introduces the technical term after the plain scene. It can say two devices first and multipoint second. That order respects vocabulary growth instead of testing it silently. It also helps teachers turn the card into a reading lesson. Learners can underline triggers, circle devices, and box repair verbs. The text then teaches English while explaining the earbuds.\n\nTogether, these theories predict a ranking among wording patterns. Excerpts naming state, trigger, return, and repair should support prediction best. Excerpts naming only a feature should support prediction worst. Dense paragraphs may contain facts yet bury them under load. Device lists may look complete while omitting verbs and order. The audit that follows turns those predictions into countable criteria. It keeps theory close to sentences a buyer actually reads."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork on real products. Ninety-six invented manual excerpts were constructed for this article. Each excerpt concerns wireless earbuds linked to a laptop and a phone. Each scene begins with laptop audio already playing. A phone call then arrives and interrupts that audio. The excerpt must help a reader predict and recover from the switch. No real brand, buyer, classroom, or device was observed. All counts are invented composite teaching data with declared criteria. The value lies in comparing wording patterns under one fixed scene.\n\nFive wording classes organise the sample for analysis. Class A states state, trigger, return, and a repair branch. A typical class A excerpt names laptop audio before the call. It then gives the call priority during ringing and talking. It states whether laptop audio returns after the call ends. It ends with one repair action if return does not happen. Class B names the trigger and the switch but omits return. Its reader can predict interruption yet not recovery. Class C offers a feature claim such as seamless multipoint connection. It praises smoothness without naming priority, timing, or repair. Class D lists compatible devices and connection names without clear verbs. It looks technical while leaving event order unstated. Class E buries the rule inside a dense paragraph of other details. Facts may exist there, but search cost remains high.\n\nClass sizes were fixed before outcomes were assigned in the model. Class A contains twenty excerpts, and class B contains eighteen. Class C contains twenty excerpts, and class D contains eighteen. Class E contains twenty excerpts, giving ninety-six cases in total. The near balance prevents one class from dominating the comparison. It also mirrors a shelf where several wording habits coexist. No claim is made about market frequency for any class. Frequency in shops would require a different empirical study. Here, balance serves comparison rather than description.\n\nEach excerpt received one outcome under the declared reader model. Smooth prediction means the reader states the switch and return correctly. Hesitation then repair means the reader pauses but recovers with the text. Wrong order or abandonment means the reader predicts badly or gives up. The last two outcomes together form the difficult group. That grouping matches the practical question behind the audit. A manual succeeds when prediction feels calm and recovery feels possible. It struggles when the reader must guess, search, or surrender. Difficult does not mean impossible, and smooth does not mean delighted. The labels describe information sufficiency, not emotional response.\n\nSix wording features were coded across all ninety-six excerpts. The features are trigger named, return stated, and repair step given. They also include both devices named, condition word present, and time cue present. A trigger is an event such as a call arriving. Return means laptop audio behaviour after the call ends. Repair means an action for failed switch or failed return. Both devices named means laptop and phone appear as nouns. Condition words include if, when, after, and once. Time cues include seconds, immediately, during, and after ending. These features translate theory into visible textual evidence.\n\nCoding rules were deliberately strict to avoid generous interpretation. A feature counted only when the excerpt stated it explicitly. Implied return through the word seamless did not count as return. A phone icon alone did not count as naming the phone. The word automatic did not count as a repair step. A device list did not count as a trigger without an event. This strictness follows the signalling argument from the literature [9]. Cues must be present in the material to guide attention. Hope that readers infer missing logic is not a cue. Strict coding also keeps the arithmetic open to checking.\n\nThe analysis compares difficult shares across the five classes. It then compares feature presence against the same outcomes. Percentages use the class size or the full sample as denominator. Every percentage in the tables can be recomputed from raw counts. Equations state the totals, the difficult share, and the main gap. No statistical test is claimed for invented composite data. Significance language would pretend to an empirical sample that does not exist. Instead, the article reports descriptive differences inside the model. Readers can judge whether the pattern matches the theory.\n\nSeveral exclusions protect the audit from scope creep. Pairing from a new box is excluded because it precedes multipoint use. Charging, cleaning, fit, and volume limits are also excluded. Firmware updates and app permissions fall outside the scene. Those topics matter, but each deserves its own audit angle. Mixing them would blur the interruption question beyond repair. The catalogue scene is the summary manual for wireless earbuds. This article stays inside that scene and follows one call. Narrow scope is a feature of the design, not an oversight.\n\nLimitations are stated before results so that claims stay honest. Composite excerpts cannot measure real reading speed or real frustration. They cannot capture accent, hearing, age, or prior device experience. They cannot test whether a given earbud truly returns audio. They can only test whether wording contains a complete prediction path. That path includes state, trigger, priority, return, and repair. A missing link in that path is visible without laboratory equipment. Teachers and writers can therefore reuse the criteria immediately. Empirical work could later test the same classes with real readers."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep ranking across the five wording classes. Class A produced only two difficult outcomes in twenty cases. That difficult share equals ten percent inside the composite model. Class B produced six difficult outcomes in eighteen cases. Its difficult share equals thirty-three point three percent. Class C produced thirteen difficult outcomes in twenty cases. Its difficult share rises to sixty-five percent. Class D produced ten difficult outcomes in eighteen cases. Its difficult share equals fifty-five point six percent. Class E produced thirteen difficult outcomes in twenty cases. Its difficult share also equals sixty-five percent. The best and worst classes differ by fifty-five percentage points. That gap is the central finding of the audit.\n\nOverall, fifty-two excerpts supported smooth prediction in the model. Twenty-seven excerpts caused hesitation before successful repair. Seventeen excerpts led to wrong order or abandonment. The difficult total is therefore forty-four of ninety-six cases. That overall difficult share equals forty-five point eight percent. Nearly half of the invented excerpts leave a prediction gap. The gap is not caused by rare vocabulary alone. It follows missing events in the switch sequence. Readers struggle most when return and repair disappear. They struggle less when the full path is stated early.\n\nClass A succeeds because it answers four questions in order. What is playing now, and from which device? What event interrupts that sound? Which device wins during the call? What happens after the call, and what if it fails? Those questions mirror the reader's changing moment of need. A class A excerpt might begin with laptop audio playing. It then states that an incoming phone call pauses that audio. It says the call enters the earbuds after answering. It promises return to the laptop when the call ends. It closes with a tap or settings action for failed return. Each sentence removes one guess from the interruption. The reader can rehearse the sequence before any phone rings.\n\nClass B shows the cost of stopping after the switch. Its excerpts explain interruption but omit the return rule. Readers predict the pause yet hesitate after the call. Silence becomes a puzzle rather than a promised stage. Some readers wait for sound that needs a manual restart. Others tap earbuds and accidentally start another function. The difficult share of one third reflects that uncertainty. A single return sentence would repair much of the damage. That sentence costs little space on a manual card. Omitting it saves almost nothing while risking calm recovery. Writers should treat return as part of the feature itself.\n\nClass C performs badly because praise replaces procedure. Seamless, smart, and effortless describe hoped-for feelings. They do not name priority between laptop and phone. They do not say whether laptop audio pauses or continues. They do not explain answering, ending, returning, or repairing. A reader may trust the product more after reading them. Trust without a model collapses at the first surprise. The sixty-five percent difficult share captures that collapse. Marketing language has a place on the outer box. Inside the manual, the same language becomes missing instruction. Genre purpose should govern which voice speaks where [4].\n\nClass D looks informative while withholding the event logic. It lists laptop, phone, tablet, and connection standards. It may name Bluetooth versions and supported profiles. Yet nouns without verbs cannot order a switch. The reader knows devices can connect, not which one wins. Technical density creates an illusion of completeness. That illusion may delay searching for better help. Its difficult share remains above half of cases. A short conditional sentence would outperform another specification line. Specifications answer compatibility questions before purchase. Conditional sentences answer behaviour questions during use. Quick manuals should not confuse those two jobs.\n\nClass E contains facts but hides them under search cost. The return rule may sit after warranty and safety text. App instructions may interrupt the call sequence midway. Long sentences force the reader to hold several conditions. That burden matches cognitive load warnings about extraneous detail [8]. During ringing, search time feels longer than desk time. The reader may abandon the paragraph and guess instead. Its difficult share ties the feature-claim class at sixty-five percent. Presence of information is therefore not enough. Findability during interruption is part of information quality. Headings and line breaks are functional, not cosmetic.\n\nFeature counts clarify which textual cues accompany smoother outcomes. Both devices were named in seventy-one of ninety-six excerpts. That feature is common, yet many difficult cases include it. Naming devices alone cannot order events between them. A trigger was named in fifty-eight excerpts across classes. Trigger naming helps prediction of interruption but not recovery. Condition words appeared in forty-nine excerpts in total. Those words link events, but they need complete clauses. Return was stated in only thirty-one excerpts overall. Repair steps appeared in only twenty-four excerpts overall. Time cues appeared in twenty-two excerpts across the sample. The rarest features are exactly the recovery features. Manuals explain arrival better than they explain return.\n\nThat imbalance reveals a writerly habit worth naming. Writers imagine the exciting moment when a call arrives. They forget the quieter moment when the call ends. Yet the quiet moment decides whether work resumes smoothly. Interruption research predicts difficulty at exactly that point [11]. The suspended laptop goal must be recovered after talking. A stated return rule acts as an external memory cue. It tells the listener to wait, tap, or check settings. Without it, the listener reconstructs the system from silence. Reconstruction under time pressure invites wrong actions. Return wording is therefore memory support, not extra detail.\n\nPriority language deserves separate attention in the discussion. Calls take priority is clearer than automatic switching. The first sentence names a winner and a contest. The second sentence hides both winner and contest. Priority also explains why laptop sound disappears. Explanation reduces the chance of diagnosing a fault. Declarative information supports procedural action in manuals [6]. A priority sentence is declarative, brief, and immediately useful. It should appear before gesture instructions for answering. Readers who understand priority can interpret later silence correctly. Readers without it may blame the laptop, phone, or earbuds.\n\nGesture wording interacts with priority in practical ways. Tap once to answer is clear only during ringing. The same tap may pause music at another moment. Manuals should bind gestures to states, not list them alone. State-bound gestures prevent a common class B hesitation. The reader asks whether this tap answers or pauses. A condition word resolves that question in advance. When ringing, tap once to answer gives state and action. After the call, tap once to resume gives the next state. Such pairs turn gestures into a small readable system. They also help learners notice conditionals doing real work.\n\nDiagrams help most when words anchor their arrows. An arrow from phone to earbuds shows incoming direction. A return arrow toward the laptop shows recovery direction. Labels under arrows can carry if and after clauses. Without labels, arrows may imply permanent transfer. Visual grammar can show relation, salience, and direction [7]. It cannot easily show waiting time or failure branches. A repair branch needs a question shape or numbered note. Designers should draw the failure path, not only success. Success paths reassure, but failure paths rescue. Rescue is what a ringing reader actually needs.\n\nThe audit also speaks to English teaching in secondary school. Learners can sort excerpts by missing event rather than difficulty. They can underline trigger, priority, return, and repair in colours. They can rewrite a class C claim into class A sentences. That rewrite practises conditionals with a visible purpose. It also teaches critical reading of global product discourse. A slogan can be friendly and still withhold needed information. Students learn to ask what a text refuses to say. That question transfers to advertisements, notices, and app screens. The earbuds card becomes a compact lesson in discourse power.\n\nSeveral objections should be answered before conclusions harden. One objection says real users learn by trial and error. Trial is possible, but calls arrive with social pressure. A caller waits while the user experiments with taps. Learning by failure may cost the call itself. Another objection says apps can explain switching better. Apps help only after unlocking, searching, and reading screens. The manual card remains the fastest shared reference. A third objection says space is too limited for return text. Return can fit in one short sentence with plain words. Space limits argue for removing praise before removing procedure.\n\nThe model has limits that keep its claims modest. Composite outcomes encode the author's declared reader criteria. They do not measure behaviour of Brazilian students or buyers. They do not compare brands, prices, or radio reliability. They cannot rank real manuals sold in any shop. Their strength is transparency about wording completeness. Any reader can recount features and recompute percentages. Any teacher can rebuild classes with local examples. Any writer can test a draft against four questions. That reusability is the practical contribution of the audit.\n\nA compact writing rule emerges from the evidence pattern. State the current source before naming the interruption. Name the trigger and the priority winner next. State return behaviour in the same visual block. Add one repair branch for failed return. Keep praise outside the instruction block entirely. Bind every gesture to the state where it works. Introduce multipoint after the plain two-device scene. Those moves cost few words and prevent many guesses. They also respect English readers across first languages [1]. Clarity here is hospitality toward a stranger with ringing ears.\n\nA worked rewrite shows how little space completeness requires. Consider a weak claim promising seamless multipoint for busy people. The rewrite begins by naming laptop audio as the current source. It then states that a phone call pauses that audio. Next, it gives the call priority while ringing and talking. Afterward, it promises return to the laptop at call end. Finally, it offers one tap if music does not resume. Six short sentences replace one polished slogan. No sentence needs rare vocabulary or a long subordinate clause. A learner at elementary level can follow the event chain. A tired buyer can scan the chain during ringing. The rewrite also exposes product limits honestly. If return is manual, the sentence must say so plainly. Honest limits build more trust than vague smoothness. They prevent the reader from waiting for impossible automation.\n\nThe same rewrite can be checked against the four questions. Current source appears before the interruption is introduced. Trigger and priority appear before any gesture is requested. Return appears in the same block as the switch. Repair appears as a branch, not as a footnote elsewhere. That placement matters because eyes search near the problem. A repair note in an appendix arrives too late socially. The caller will not wait for appendix reading. Designers should therefore keep the whole chain visually together. A bordered box can hold state, switch, return, and repair. Icons can sit beside each line without replacing words. The box becomes a map for a thirty-second emergency. It also becomes a teachable text after the emergency passes.\n\nAccessibility strengthens the same argument from another direction. Readers with low vision need large type and strong contrast. Readers with hearing differences need visual confirmation of switching. Readers using a second language need explicit condition words. Readers under stress need short lines and predictable order. These needs converge rather than compete with one another. Plain conditional sentences serve all four groups at once. Dense paragraphs and slogans serve none of them reliably. Accessibility is therefore not an extra chapter after design. It is the design test that multipoint wording must pass. A manual that only works for calm native readers is unfinished. Global sale implies global reading conditions from the start."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit multipoint switching wording. The scene joined wireless earbuds, a laptop, and an interrupting phone call. The method coded ninety-six invented composite manual excerpts. Five wording classes separated complete paths from praise, lists, and density. Outcomes distinguished smooth prediction, hesitation with repair, and abandonment. Features counted trigger, return, repair, devices, conditions, and time cues. The result is clear within that declared composite evidence. Complete state, trigger, return, and repair wording failed least often. Feature claims and dense paragraphs failed most often in the model. Return and repair sentences were the rarest helpful features.\n\nThe conclusion is that switching instructions must include coming back [2]. A manual that explains interruption without return tells half a story. Silence after a call needs a rule, a wait, or an action. Writers should state priority before gestures and praise after procedure. Teachers can use the four questions as a reading checklist. Learners can rewrite slogans into conditional instructions with repair branches. That exercise joins English grammar to real discourse judgement. Future empirical work could test these classes with actual readers [12]. Until then, the audit offers a transparent and reusable standard. Good multipoint English lets a stranger predict, recover, and resume.\n\nThe practical rule can fit on the same small card. Name the current source, the trigger, and the priority winner. State what returns, when it returns, and how to repair failure. Bind each gesture to the state where that gesture works. Introduce the technical term after the plain two-device scene. Keep praise on the box and procedure inside the manual. Those choices respect limited memory during an unwanted interruption [8]. They also respect readers who meet English as a shared language. A stranger should not need brand folklore to answer a call. The card should carry the whole sequence without folklore.\n\nFor teaching, the audit offers a ready-made critical reading task. Students first predict events from a slogan alone. They then compare that prediction with a complete excerpt. Missing return and repair sentences become visible through contrast. Rewriting the slogan practises conditionals, sequence markers, and imperatives. Discussion can ask who benefits when procedure hides behind praise. That question links language study to consumer judgement. It also fits the catalogue aim of analysing discourse circulation. A global text still makes local demands on attention. Naming those demands is part of reading it well.\n\nThis article offers a new framework for judging tiny manuals. The framework asks four questions about state, trigger, return, and repair. It counts explicit cues rather than trusting implied smoothness. It separates hardware behaviour from wording completeness. It keeps composite evidence declared and arithmetic open to checking. Those habits can travel to other summary manuals. A weather app, a washing machine, and a ticket gate also interrupt. Each deserves instructions for leaving, returning, and recovering. Multipoint earbuds simply make that need audible. When the phone rings, good English should already have answered."
+    }
+  ],
+  "slug": "english-wireless-earbuds-manual-multipoint-laptop-phone-call-switch-audit",
+  "tables": [
+    {
+      "caption": "Wording class and difficult outcomes in ninety-six invented composite earbuds manual excerpts",
+      "rows": [
+        [
+          "Wording class",
+          "Cases",
+          "Share",
+          "Difficult",
+          "Difficult share"
+        ],
+        [
+          "A State, trigger, return and repair",
+          "20",
+          "20.8%",
+          "2",
+          "10.0%"
+        ],
+        [
+          "B Trigger and switch, return missing",
+          "18",
+          "18.8%",
+          "6",
+          "33.3%"
+        ],
+        [
+          "C Feature claim only",
+          "20",
+          "20.8%",
+          "13",
+          "65.0%"
+        ],
+        [
+          "D Device list, no event verbs",
+          "18",
+          "18.8%",
+          "10",
+          "55.6%"
+        ],
+        [
+          "E Dense paragraph, rule buried",
+          "20",
+          "20.8%",
+          "13",
+          "65.0%"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "44",
+          "45.8%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and wording features in ninety-six invented composite earbuds manual excerpts",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth prediction",
+          "52",
+          "54.2%"
+        ],
+        [
+          "Hesitation then repair",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Wrong order or abandonment",
+          "17",
+          "17.7%"
+        ],
+        [
+          "Both devices named",
+          "71",
+          "74.0%"
+        ],
+        [
+          "Trigger named",
+          "58",
+          "60.4%"
+        ],
+        [
+          "Condition word present",
+          "49",
+          "51.0%"
+        ],
+        [
+          "Return stated",
+          "31",
+          "32.3%"
+        ],
+        [
+          "Repair step given",
+          "24",
+          "25.0%"
+        ],
+        [
+          "Time cue present",
+          "22",
+          "22.9%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "When the Phone Rings: Multipoint Switching in Wireless Earbuds Manuals"
+}
