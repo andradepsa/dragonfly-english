@@ -1,0 +1,316 @@
+{
+  "abstract": "A caller spells a surname once, the agent types it once, and a ticket, a parcel or a medical record quietly acquires the wrong name. The objective of this article is to audit how English call-centre surname spelling succeeds or fails when agents use phonetic alphabet code words, improvised example words, bare letter names or simple repetition. It asks which wording lets a listener with a different accent write the name correctly the first time. The method coded ninety-six invented composite surname-spelling exchanges with declared criteria. Each exchange was classed by spelling device, chunked readback, letter count, diacritic note and confusable-pair check. The results show that code words joined to a chunked readback were read most reliably. Improvised example words helped only when the example itself was familiar. Bare letters invited confident errors between pairs such as B and D or M and N. Repeating the whole surname louder solved almost nothing. The conclusion is that surname spelling is a small safety protocol, not a test of accent. A fixed code word, a letter count and a readback protect both caller and agent.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG401",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six call-centre surname-spelling exchanges, agents, callers, surnames and all counts are invented composite teaching constructions declared as such in the text, and no real call or record was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 18 + 20 + 18 + 20 = 96 cases",
+    "Outcome total: 48 + 30 + 18 = 96 cases",
+    "Difficult outcomes by class: 2 + 6 + 11 + 13 + 16 = 48 cases",
+    "Difficult outcomes overall: 48 / 96 = 0.500 = 50.0%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 16 / 20 = 0.800 = 80.0%",
+    "Best to worst gap: 80.0% - 10.0% = 70.0 percentage points",
+    "Fixed code word share: 38 / 96 = 0.396 = 39.6%",
+    "Chunked readback share: 24 / 96 = 0.250 = 25.0%",
+    "Answerable share: 48 / 96 = 0.500 = 50.0%",
+    "Example complete spelling: eight letters, Bravo Alfa November, readback confirmed"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English call centre surname spelling",
+    "phonetic alphabet code words",
+    "accent intelligibility comprehensibility",
+    "English as a lingua franca",
+    "readback repair telephone English",
+    "accent bias customer service"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:24:56Z",
+  "references": [
+    {
+      "authors": "Friginal, E.",
+      "database": "wiley",
+      "doi": "10.1111/j.1467-971X.2007.00512.x",
+      "source": "World Englishes",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Outsourced call centers and English in the Philippines",
+      "url": "https://doi.org/10.1111/j.1467-971X.2007.00512.x",
+      "year": 2007
+    },
+    {
+      "authors": "Forey, G.; Lockwood, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.esp.2006.09.005",
+      "source": "English for Specific Purposes",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "I'd love to put someone in jail for this: An initial investigation of English in the business processing outsourcing (BPO) industry",
+      "url": "https://doi.org/10.1016/j.esp.2006.09.005",
+      "year": 2007
+    },
+    {
+      "authors": "Munro, M. J.; Derwing, T. M.",
+      "database": "wiley",
+      "doi": "10.1111/j.1467-1770.1995.tb00963.x",
+      "source": "Language Learning",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Foreign Accent, Comprehensibility, and Intelligibility in the Speech of Second Language Learners",
+      "url": "https://doi.org/10.1111/j.1467-1770.1995.tb00963.x",
+      "year": 1995
+    },
+    {
+      "authors": "Jenkins, J.",
+      "database": "oxford academic",
+      "doi": "10.1093/applin/23.1.83",
+      "source": "Applied Linguistics",
+      "source_site": "https://academic.oup.com/",
+      "title": "A sociolinguistically based, empirically researched pronunciation syllabus for English as an international language",
+      "url": "https://doi.org/10.1093/applin/23.1.83",
+      "year": 2002
+    },
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "wiley",
+      "doi": "10.1111/1473-4192.00011",
+      "source": "International Journal of Applied Linguistics",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Closing a conceptual gap: The case for a description of English as a lingua franca",
+      "url": "https://doi.org/10.1111/1473-4192.00011",
+      "year": 2001
+    },
+    {
+      "authors": "Pickering, L.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0267190506000110",
+      "source": "Annual Review of Applied Linguistics",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Current research on intelligibility in English as a lingua franca",
+      "url": "https://doi.org/10.1017/S0267190506000110",
+      "year": 2006
+    },
+    {
+      "authors": "Levis, J. M.",
+      "database": "wiley",
+      "doi": "10.2307/3588485",
+      "source": "TESOL Quarterly",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Changing Contexts and Shifting Paradigms in Pronunciation Teaching",
+      "url": "https://doi.org/10.2307/3588485",
+      "year": 2005
+    },
+    {
+      "authors": "Derwing, T. M.; Munro, M. J.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S026144480800551X",
+      "source": "Language Teaching",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Putting accent in its place: Rethinking obstacles to communication",
+      "url": "https://doi.org/10.1017/S026144480800551X",
+      "year": 2009
+    },
+    {
+      "authors": "Bent, T.; Bradlow, A. R.",
+      "database": "pubmed",
+      "doi": "10.1121/1.1603234",
+      "source": "Journal of the Acoustical Society of America",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "The interlanguage speech intelligibility benefit",
+      "url": "https://doi.org/10.1121/1.1603234",
+      "year": 2003
+    },
+    {
+      "authors": "Bradlow, A. R.; Bent, T.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cognition.2007.04.005",
+      "source": "Cognition",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Perceptual adaptation to non-native speech",
+      "url": "https://doi.org/10.1016/j.cognition.2007.04.005",
+      "year": 2008
+    },
+    {
+      "authors": "Gluszek, A.; Dovidio, J. F.",
+      "database": "sage journals",
+      "doi": "10.1177/1088868309359288",
+      "source": "Personality and Social Psychology Review",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The Way They Speak: A Social Psychological Perspective on the Stigma of Nonnative Accents in Communication",
+      "url": "https://doi.org/10.1177/1088868309359288",
+      "year": 2010
+    },
+    {
+      "authors": "Fuertes, J. N.; Gottdiener, W. H.; Martin, H.; Gilbert, T. C.; Giles, H.",
+      "database": "wiley",
+      "doi": "10.1002/ejsp.862",
+      "source": "European Journal of Social Psychology",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A meta-analysis of the effects of speakers' accents on interpersonal evaluations",
+      "url": "https://doi.org/10.1002/ejsp.862",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The call begins well. The agent greets the caller in clear English, asks for the booking reference, and finds the record in seconds. Then comes the small question that decides whether the rest of the call is built on the right person. The agent asks how the surname is spelled. The caller says the name once, at natural speed, with the stress pattern of a lifetime. The agent hears a familiar shape and types a familiar spelling. Both people move on, satisfied, and neither knows that one letter is already wrong.\n\nThat single letter can travel far. A misspelled surname can split a loyalty account into two records. It can make a parcel wait at a depot under a name nobody claims. It can separate a test result from the patient who is waiting for it. It can turn a simple refund into a week of messages, screenshots and identity checks. The error looks clerical, but its cost is paid in time, trust and sometimes safety. Surname spelling is therefore not decoration around the real conversation. In many service calls, it is the hinge on which the real conversation turns.\n\nCall centres are a demanding place to study this hinge. Agents and callers often meet without a shared first language, without a shared accent and without any visual support. Research on outsourced call centres shows that English proficiency alone explains only part of transaction success, because product knowledge, interaction skill and service judgement also matter [1]. Studies of call-centre discourse likewise show that breakdowns grow from the structure of the exchange, not only from vocabulary gaps [2]. A spelling sequence is exactly such a structure. It has turns, checks, repairs and a moment where both sides agree that the written form is settled.\n\nThe spelling moment is also where accent becomes visible. A caller may pronounce every letter correctly in one variety of English and still be misheard in another. The letter names themselves are short, similar and easily masked by a poor line. B, D, E, G, P, T and V rhyme in many accents. M and N differ by a small nasal gesture that a phone connection can flatten. F and S can merge into hiss. Research separating accent, comprehensibility and intelligibility shows that sounding different is not the same as being misunderstood [3]. Yet a spelling error is often blamed on the accent of the person who spoke, even when the procedure gave that person no fair chance.\n\nAgents usually reach for one of four devices. Some use the fixed phonetic alphabet, saying Bravo, Alfa, November and so on. Some improvise an example word, saying B as in banana or M as in mother. Some simply name the bare letters, one after another, at whatever speed the queue allows. Others repeat the whole surname, slower or louder, as if volume could reveal its letters. Each device feels helpful in the moment. The question is which device actually carries the spelling across accents, noise and haste.\n\nThis article audits those four devices in ninety-six invented composite surname-spelling exchanges. The cases are declared teaching constructions, not recordings of real calls. They combine features that service training, applied linguistics and everyday telephone experience make plausible. The audit asks three questions. First, which spelling device produces a written surname that needs no further question? Second, which device invites a confident wrong spelling, the most dangerous outcome because nobody repairs it? Third, which small additions, such as a letter count, a chunked readback or a note about a diacritic, change the result?\n\nThe argument developed here is simple. Surname spelling should be treated as a shared protocol rather than as a pronunciation test. A fixed code word gives each letter a longer, more distinct sound shape. A letter count tells the listener when the sequence is complete. A chunked readback lets the caller catch an error while repair is still cheap. A diacritic note protects names whose written identity includes marks that English keyboards often drop. None of these steps requires the agent or the caller to sound like a native speaker. They require only a procedure that respects how listening actually works [1][2][3].\n\nA surname also differs from most service data because the caller is the authority on it. The agent may know the product, the timetable and the refund rule better than the caller. Nobody knows the spelling of the caller's name better than the caller. A good spelling sequence therefore reverses the usual direction of expertise for a few seconds. The caller supplies the letters, the agent supplies the checking procedure, and both confirm the result together. When that reversal is handled gracefully, the caller feels recognised. When it is handled badly, the caller must defend the most basic fact in the conversation, which is who they are [2][3].\n\nThe stakes are rising as service moves between voice, chat and automated systems. A name typed wrongly during a call can be copied into messages, labels and follow-up surveys without ever being questioned again. Each copy makes the error look more official. Later correction then requires the customer to prove that the official-looking version is wrong. Preventing the first wrong letter is far cheaper than unwinding its copies. That simple arithmetic is the practical heart of this audit, and it applies whether the voice on the line is human or recorded [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "English in international service work is usually English between people who learned it in different places. Jenkins argued that pronunciation teaching should serve intelligibility for international listeners rather than imitation of one native model [4]. That argument matters at the spelling desk. The caller in Lisbon, the agent in Manila and the supervisor in Toronto do not need identical accents. They need a spelling sequence that survives the journey between their accents. A fixed code word is one answer to that need, because Bravo remains recognisable even when its vowels are coloured differently.\n\nThe wider idea of English as a lingua franca supports the same point. Seidlhofer called for a description of English as it is used between speakers of different first languages, rather than only as it is prescribed in native-speaker norms [5]. In a call centre, that description would include repair moves, confirmation checks and spelling devices. These are not signs of failure. They are the ordinary machinery by which lingua franca speakers make meaning stable enough to act on. A readback is therefore skilled behaviour, not an admission of weak English.\n\nIntelligibility research gives the audit its central distinction. Pickering reviewed how intelligibility in lingua franca settings depends on listener, speaker and context together [6]. A surname spoken once, without context, is a hard listening task. The listener cannot use meaning to repair a missed letter, because surnames are arbitrary strings. Context usually rescues ordinary words, since the sentence predicts them. Nothing predicts whether the third letter is M or N. Spelling therefore needs more redundancy than ordinary talk, not less.\n\nLevis contrasted the nativeness principle with the intelligibility principle in pronunciation teaching [7]. The nativeness principle asks how close speech sounds to a native model. The intelligibility principle asks whether the listener understood. Applied to surname spelling, the contrast is sharp. An agent may judge a caller by accent and still type the wrong name. Another agent may sound strongly local and still transmit every letter correctly. Quality systems that score accent instead of spelling accuracy measure the wrong thing. They also punish the very speakers who may be using the clearest protocol.\n\nDerwing and Munro placed accent beside identity, social evaluation and discrimination [8]. Their warning is relevant because spelling trouble is easily moralised. The caller who must repeat a name three times can feel that the name itself is being treated as a problem. The agent who asks for a third repetition can fear sounding incompetent. Both may rush the repair to escape embarrassment. A standard protocol removes that personal charge. When every surname receives the same code words and the same readback, repetition becomes routine rather than blame.\n\nListener background also shapes what is heard. Bent and Bradlow found an interlanguage speech intelligibility benefit, in which non-native listeners could understand high-proficiency non-native talkers as well as native talkers [9]. Bradlow and Bent further showed that listeners adapt perceptually to non-native speech with exposure [10]. These findings cut against a simple hierarchy in which one accent is always clearest. They suggest that familiarity, attention and procedure matter. A spelling protocol that slows the sequence into chunks gives adaptation time to work instead of demanding instant recognition.\n\nThe social cost of getting this wrong is documented in accent research. Gluszek and Dovidio reviewed the stigma attached to nonnative accents in communication [11]. Fuertes and colleagues found, across many studies, that standard-accented speakers receive more favourable interpersonal evaluations than non-standard-accented speakers [12]. A caller whose surname is repeatedly misspelled may therefore hear more than a clerical error. The caller may hear that people like them are hard to serve. An agent whose spelling checks are scored as slowness may learn to skip the very step that protects the record.\n\nThe phonetic alphabet itself was designed for exactly this pressure. Fixed code words lengthen each letter into a distinct word with its own stress pattern. Bravo and Delta differ in far more than one consonant. Mike and November cannot be confused as easily as M and N. The code also removes the need to invent an example under time pressure. Improvised examples carry hidden risks, because the example word may be unfamiliar, misheard or spelled differently across varieties. B as in banana works only if banana is heard correctly, and it adds a second spelling problem inside the first [4][6].\n\nDiacritics add a further layer. Many surnames carry marks such as a cedilla, a tilde or an acute accent. English-language systems often store a plain-letter version for searching, while identity documents preserve the marked version. A careful spelling sequence separates those two facts. It can say that the name has eight letters, that the fourth letter carries a cedilla in the passport, and that the booking system will store the plain letter. Without that note, the caller may later be told that the name on the ticket does not match the document. The mismatch was created by silence, not by the caller [5][8].\n\nTaken together, the literature predicts a clear ranking. Fixed code words should outperform improvised examples, because they are shared in advance. Improvised examples should outperform bare letters, because they add sound material. Bare letters should outperform whole-name repetition, because they at least expose the sequence. Readback should improve every device, because it closes the loop. The audit that follows tests whether that ranking holds inside a declared set of composite cases, and where it breaks [3][7][9].\n\nRepair theory adds one more idea. In ordinary conversation, speakers prefer to fix their own errors, and listeners usually give them room to do so. Surname spelling reverses that preference in a useful way. The listener who reads the spelling back invites correction before the error hardens into a record. That invitation is not rude when it is routine. It signals that accuracy matters more than speed and that the caller's name deserves the same care as the payment details. Call-centre studies show that such interactional moves shape whether customers experience a call as competent [2][12].\n\nMemory also matters. A listener holding eight unrelated letters must store them while typing, listening and planning the next question. Chunking reduces that load by turning a long string into small confirmed groups. The letter count provides a frame that tells memory when the task is complete. Code words give each item a richer sound, which is easier to retain than a single short syllable. These are modest cognitive supports, but modest supports are exactly what a busy agent needs at the end of a long shift [6][10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The ninety-six cases in this audit are invented composite teaching constructions. No real call was recorded, no real customer was studied and no company system was inspected. Each case combines a surname type, a spelling device, a listening condition and an outcome. The surnames are plausible service names with features that commonly cause trouble. They include confusable letters, double letters, silent letters, hyphens and diacritics. The point of invention is control. Real call archives mix privacy risk with uneven recording quality, while composites let each device be compared on similar names.\n\nFive classes organise the cases. Class A joins fixed phonetic alphabet code words to a chunked readback and, where relevant, a diacritic note. Class B uses fixed code words without the chunked readback. Class C uses an improvised example word for each difficult letter. Class D names bare letters only. Class E repeats the whole surname slower or louder without spelling it. The classes follow the ranking predicted by intelligibility research, from the most redundant protocol to the least [4][6][7].\n\nEach case received one of three outcomes. An answerable outcome means the written surname could be accepted without another question. A clarification outcome means the listener noticed uncertainty and asked again, so repair remained possible. A confident wrong outcome means the listener wrote a plausible but incorrect spelling and moved on. The second and third outcomes together count as difficult. They are not equally bad. Clarification costs seconds, while confident error can cost days. The audit therefore reports both the difficult total and the confident wrong share.\n\nCoding criteria were fixed before outcomes were assigned. A chunked readback means the agent repeats the spelling in groups of two or three letters and pauses for confirmation. A letter count means somebody states how many letters the surname contains. A confusable-pair check means the agent explicitly separates pairs such as B and D, M and N or F and S. A diacritic note means the marked letter and its plain stored form are both named. A double-letter or hyphen note means repeated letters and joins are stated rather than assumed.\n\nThe surname set was balanced so that no class received only easy names. Short names with confusable letters appeared in every class. Long names with double letters appeared in every class. Names with diacritics appeared in every class, although only some agents mentioned the mark. Hyphenated names appeared in every class. This balance matters because a device should not win merely by receiving simpler material. It also mirrors service reality, where the queue does not sort callers by spelling difficulty [1][2].\n\nListening conditions were varied in a declared way. Some cases assumed a clean line and a quiet room. Others assumed street noise, a weak mobile signal or a headset with flattened consonants. The audit did not treat noise as an excuse that erased procedure. Instead, noise was the test that procedure had to pass. Research on perceptual adaptation suggests that listeners improve with exposure, but a single surname gives little exposure [9][10]. The protocol must therefore supply in seconds what familiarity would supply over minutes.\n\nAccent pairing was also varied. In some cases the agent and caller shared a first language. In others they did not. In some cases one speaker used a variety close to the spelling conventions of the system, while the other did not. The audit did not score any accent as correct or incorrect. It scored only whether the written surname matched the intended surname. That choice follows the intelligibility principle rather than the nativeness principle [3][7]. It also avoids repeating the stigma that accent research warns against [11][12].\n\nTwo tables summarise the coding. The first table reports cases, share and difficult outcomes by class. The second table reports outcomes and reporting features across all ninety-six cases. Equations in the article state the arithmetic behind the totals and the main contrasts. Every percentage can be checked from the counts shown. Because the cases are invented, the numbers illustrate a mechanism rather than estimate a population rate. They should be read as a structured argument about procedure, not as a claim about any real call centre.\n\nThree limits must be kept in view. First, composite cases cannot capture the full creativity of real repair, where callers spell with places, relatives and jokes. Second, the audit treats the written surname as the goal, although some systems also need a matching date of birth or reference number. Third, the classes simplify training reality, where an agent may begin with bare letters and switch to code words after trouble. These limits argue for field testing, not for ignoring the ranking. A protocol that wins under controlled comparison deserves a trial under live conditions [2][5].\n\nOutcome assignment followed a conservative rule. If a case contained any moment where the listener noticed doubt, it could not count as confident wrong, even when the final spelling was incorrect. That rule protects the most serious category from inflation. Confident wrong was reserved for cases where both sides believed the spelling was settled. Clarification covered every case where repair was still alive. Answerable covered only cases where the written form matched the intended form without another question. The rule mirrors how harm unfolds in real systems, where noticed doubt is cheap and unnoticed error is expensive [2][3].\n\nFeature coding was equally strict. A code word counted only when the fixed word was actually spoken, not when the agent merely intended to use it. A readback counted only when the agent repeated the spelling and paused, not when the agent repeated the whole surname as a greeting. A diacritic note counted only when both the marked letter and the stored plain form were mentioned. These strict rules prevent the audit from crediting good intentions. Service quality lives in what the caller hears, not in what the script hoped would happen [1][7].\n\nThe composite method also allowed one controlled comparison that real archives rarely permit. The same surname shapes could appear under different devices, so the device rather than the name carried the difference. A name with a double letter and a confusable pair could be spelled with code words in one case and bare letters in another. That pairing makes the ranking easier to interpret. It also keeps the argument honest, because the reader can see that difficult names were not hidden inside the weakest class [4][6]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The clearest result is the distance between the full protocol and every shortcut. Class A, with code words, chunked readback and a diacritic note where needed, produced difficult outcomes in only two of twenty cases. Class E, repeating the whole surname louder, produced difficult outcomes in sixteen of twenty cases. The gap is seventy percentage points. That distance is too large to explain by politeness or effort. The agents in class E were trying. They simply used a device that cannot reveal letters. Volume adds force, not information [3][6].\n\nClass B shows what code words alone can and cannot do. Fixed code words without chunked readback produced difficult outcomes in six of eighteen cases. That is far better than bare letters, yet clearly worse than the full protocol. The reason is instructive. A code word protects the letter while it is being spoken. It does not prove that the listener typed the letter that was spoken. Only the readback closes that loop. Transmission without confirmation is a hope, while transmission with confirmation is a check [4][7].\n\nClass C, the improvised example word, sits in the middle with difficult outcomes in eleven of twenty cases. Its failures are the most interesting, because the device feels friendly. B as in banana sounds warm and human. Trouble begins when the example word is itself uncertain. A caller may hear the example through a different vowel system and wonder which letter it was meant to prove. Place names can mislead when the listener knows a different place with a similar name. Food words can mislead when the food is unknown. The example adds a second message that must also survive the line [5][6].\n\nClass D, bare letter names, produced difficult outcomes in thirteen of eighteen cases. The failures cluster exactly where phonetics predicts. Rhyming letter names collapse under noise. Short nasal letters lose their place of articulation. The listener fills the gap with the most familiar surname shape, which is why confident wrong spellings are common here. A familiar shape feels like understanding. In surname spelling, familiarity is often the enemy, because the correct name may be the less familiar one [9][10].\n\nAcross all ninety-six cases, forty-eight were answerable without another question. Thirty needed clarification, and eighteen invited a confident wrong spelling. The confident wrong group deserves the most attention from managers. Clarification is visible in call recordings and can be coached. Confident error is invisible until a parcel, ticket or record fails somewhere else. A quality system that counts only call length will reward the agent who creates that invisible error quickly. A quality system that counts spelling accuracy will reward the readback that prevents it [1][2].\n\nReporting features show how rarely the protective steps appear together. Fixed code words appeared in thirty-eight cases. A chunked readback appeared in only twenty-four. A letter count appeared in thirty-one. A diacritic note appeared in nineteen, although more names carried marks. A confusable-pair check appeared in twenty-seven. Each feature helps, but the audit suggests that they help most as a bundle. The letter count tells the listener when to stop expecting letters. The chunking gives memory a place to rest. The readback turns private hearing into shared evidence [6][7].\n\nThe letter count deserves special praise because it costs almost nothing. Saying that a surname has eight letters creates a frame before the sequence begins. If the listener writes seven letters, the mismatch is obvious. If the listener writes nine, the extra letter must be found. Without a count, a missing double letter can hide inside a plausible name. With a count, double letters become a question that must be answered. Training often treats the count as a courtesy. The audit treats it as a checksum [4].\n\nDiacritic handling shows a different kind of failure. In several composite cases the plain letters were correct and the record still failed later. The booking stored the plain form, the passport showed the marked form, and a later agent treated the difference as a different person. A short note prevents that chain. The agent can confirm the marked letter for identity and the plain letter for the system. That sentence respects the name while explaining the machine. It also avoids forcing the caller to choose between a correct name and a working booking [5][8].\n\nAccent apology appeared in thirty-five cases and helped less than agents expected. Saying sorry for my accent may soften the moment, but it does not add a single letter of information. Worse, it can invite the listener to judge the voice instead of checking the spelling. Research on accent stigma suggests that such framing can activate the very evaluations that make service unequal [11][12]. A better sentence replaces apology with protocol. The agent can say that names matter, so the spelling will be checked in parts. That sentence gives dignity to both speakers.\n\nThe results also challenge a common training shortcut. Many scripts teach agents to ask the caller to spell the name, then move on. The audit suggests that the request is only the first move. The agent must also control the pace, chunk the sequence, state the count and read the result back. Callers cannot be expected to know which letters the system finds confusable. Agents, who hear surnames all day, are better placed to know where errors hide. Skill lies in designing the exchange, not in hoping the caller performs it perfectly [1][2].\n\nThere is a fairness point for agents as well. Outsourced call-centre research shows that language scores can dominate evaluation even when transaction success depends on wider skill [1]. If an agent is scored on accent while spelling accuracy goes unmeasured, training will chase accent. If the same agent is scored on correct records, training will teach protocol. The second target is kinder and more useful. It can be learned in an afternoon, practised in pairs and checked in recordings without judging anybody's identity [8][11].\n\nA practical script follows from the audit. The agent first asks for the surname and its letter count. The agent then spells or invites spelling with fixed code words, in chunks of two or three letters. After each chunk, the agent pauses. At the end, the agent reads the whole spelling back and names any double letter, hyphen or diacritic. Only then does the agent confirm the plain stored form if the system requires one. The script takes seconds. It saves the far longer repair that begins when a customer discovers the error at an airport desk or a clinic window [4][6].\n\nSceptics may object that code words sound military or cold. The composite cases suggest the opposite when the framing is right. Bravo and November can sound careful rather than cold, especially when the agent explains that the check protects the caller's name. Improvised examples can remain as a friendly supplement after the code word, not as a replacement for it. Warmth and precision are not rivals. The warmest service is the service that gets the name right [7][12].\n\nThe audit also speaks to classroom English. Learners are often taught the alphabet as a song and then left alone with real spelling tasks. A better lesson teaches the code words, the confusable pairs and the readback as one routine. Students can practise with surnames from many languages, including names with diacritics. They can learn that asking for a repetition is a professional move. Such teaching follows the intelligibility principle and prepares learners for the English they will actually use with other international speakers [4][5][7].\n\nFinally, the mechanism generalises beyond surnames. Booking codes, email addresses, street names and medicine names share the same structure. They are arbitrary strings where context cannot rescue a missed character. Each deserves a count, a code and a confirmation. The surname is simply the most human case, because a name carries identity as well as data. Getting it right tells the caller that the system sees a person, not an approximate sound [8][11].\n\nOne further pattern concerns who initiates the spelling. In the strongest composite cases, the agent offered the protocol before trouble appeared. The offer sounded like care, because it arrived before any failure. In weaker cases, spelling began only after the caller had already repeated the name twice. By then, both sides were slightly defensive, and the repair carried a hint of blame. Timing therefore matters as much as wording. A protocol offered early is hospitality. The same protocol demanded late can feel like an accusation [8][11].\n\nSupervisors can use the audit without new software. A simple observation sheet can record whether the agent stated a letter count, used fixed code words, chunked the sequence and read it back. Those four boxes predict the outcome better than a general impression of accent. Coaching can then target one missing habit at a time. An agent who already uses code words may only need the readback. An agent who reads back faithfully may only need the letter count. Small, observable habits are easier to improve than a voice [1][12].\n\nCustomers can be taught the same routine from the other side. A caller who knows the code words can offer them without waiting to be asked. A caller with a diacritic in the surname can name the mark and the plain stored form in one sentence. Public guidance for travel, banking and health services could print that routine beside the phone number. Such guidance would quietly equalise the exchange. It would tell every caller, whatever their accent, exactly how to protect their name [5][7].\n\nThe argument also resists a tempting technological shortcut. Automatic speech recognition may one day type surnames from voice alone, but rare names, mixed accents and poor lines will still produce plausible errors. The audit suggests where automation should help and where it should hesitate. A system can propose a spelling, state its letter count and ask for confirmation in chunks. It should not silently accept the most familiar shape. The protocol that protects human agents can also discipline machines [6][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Surname spelling in English call centres is a small exchange with large consequences. The audit of ninety-six invented composite cases shows a clear ranking of devices. Fixed phonetic alphabet code words joined to a chunked readback performed best. Code words alone helped but left the loop open. Improvised example words helped only when the example was shared. Bare letters invited confident error, and repeating the whole name louder solved almost nothing [3][4][6].\n\nThe deeper conclusion concerns what counts as good English in service work. Good English here is not the accent closest to a native model. It is the procedure that lets two people with different accents agree on the same written name. That view follows the intelligibility principle, respects English as a lingua franca and refuses to turn accent into blame [5][7][8]. It also gives managers a fair measure. Count correct records, not familiar voices [11][12].\n\nThree habits carry the whole protocol. State the letter count before the sequence begins. Spell with fixed code words in small chunks. Read the spelling back, naming double letters, hyphens and diacritics, before the call moves on. Those habits cost seconds and protect tickets, parcels, accounts and medical records. They also protect the dignity of the caller whose name is being written and the agent whose skill is being judged [1][2].\n\nBravo is not banana, and that is the point. Banana is a friendly word that must itself be heard correctly. Bravo is a shared signal built for noise, distance and difference. When a surname matters, shared signals beat improvised kindness. The name on the record should be the name the person actually carries, letter by letter, confirmed out loud [9][10].\n\nThe contribution of this article is to move surname spelling from the margins of service talk to the centre of service quality. It offers a new approach for training and evaluation alike. Train the protocol, measure the protocol and reward the protocol. Accent will remain part of every voice, as it should. Error does not have to remain part of every record. That distinction is the practical advance that managers, teachers and agents can use on the next call [7][8].\n\nFuture work should test the ranking with consented recordings and real outcome data. Researchers could compare spelling accuracy before and after protocol training in one service team. They could also examine chat and voice together, since many customers now spell names by typing after speaking. Such studies would refine the percentages reported here. They are unlikely to reverse the direction, because the mechanism is plain. Redundant signals, checked in chunks, survive noise better than single short sounds [3][9].\n\nFor the individual agent, the lesson fits on a sticky note. Count the letters. Use the code words. Pause between chunks. Read it back. Name the mark. Five short habits turn a fragile moment into a shared achievement. The caller hears a name treated with respect. The agent finishes the call with a record that will still be correct tomorrow. Few service improvements are so cheap, so teachable and so human [1][4].\n\nA name is the first piece of data and the last piece of identity in a service call. Treating its spelling as a shared protocol honours both facts at once. The caller leaves with a record that matches the document in their pocket. The agent leaves with work that will not return as a complaint. Between those two quiet successes stands a handful of code words, spoken slowly enough to be checked and kindly enough to be trusted [2][12]."
+    }
+  ],
+  "slug": "english-call-centre-surname-phonetic-alphabet-example-word-audit",
+  "tables": [
+    {
+      "caption": "Spelling class and difficult outcomes in ninety-six invented composite call-centre surname exchanges",
+      "rows": [
+        [
+          "Spelling class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Code words chunked readback diacritic note",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Fixed code words without readback",
+          "18",
+          "18.8%",
+          "6"
+        ],
+        [
+          "C Improvised example word per letter",
+          "20",
+          "20.8%",
+          "11"
+        ],
+        [
+          "D Bare letter names only",
+          "18",
+          "18.8%",
+          "13"
+        ],
+        [
+          "E Whole surname repeated louder",
+          "20",
+          "20.8%",
+          "16"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "48"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and reporting features in ninety-six invented composite call-centre surname exchanges",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Answerable without another question",
+          "48",
+          "50.0%"
+        ],
+        [
+          "Clarification question needed",
+          "30",
+          "31.3%"
+        ],
+        [
+          "Confident wrong spelling invited",
+          "18",
+          "18.8%"
+        ],
+        [
+          "Fixed code word stated",
+          "38",
+          "39.6%"
+        ],
+        [
+          "Chunked readback stated",
+          "24",
+          "25.0%"
+        ],
+        [
+          "Letter count stated",
+          "31",
+          "32.3%"
+        ],
+        [
+          "Diacritic note stated",
+          "19",
+          "19.8%"
+        ],
+        [
+          "Confusable pair check stated",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Double letter or hyphen note stated",
+          "22",
+          "22.9%"
+        ],
+        [
+          "Improvised example word stated",
+          "20",
+          "20.8%"
+        ],
+        [
+          "Bare letters only",
+          "18",
+          "18.8%"
+        ],
+        [
+          "Whole surname repeated louder",
+          "20",
+          "20.8%"
+        ],
+        [
+          "Agent apology for accent stated",
+          "35",
+          "36.5%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Bravo Is Not Banana: English Call-Centre Surname Spelling, Phonetic Alphabet Code Words and Readback"
+}
