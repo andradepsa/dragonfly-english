@@ -1,0 +1,344 @@
+{
+  "abstract": "A recipe thread can call an ingredient nutty, creamy or natural and still leave the allergic reader without the one word that matters. The objective of this article is to examine how English recipe forum posts help or hinder readers when allergens hide behind nicknames, free-from claims and trace warnings. The method codes one hundred invented composite forum threads into five classes, from a full allergen line with an edited summary to reassurance alone, using fifteen stated anchors. The result shows difficult outcomes rising from two of twenty-four fully explicit threads to nine of eleven reassurance-only threads, while trace lines, cross-contact notes and edited summaries remain rare. The conclusion is a short posting routine for amateur cooks: name the allergen plainly, decode every nickname, copy the trace warning, state the utensil history and edit a summary at the top. The routine uses ordinary English clauses, so intermediate learners can write it before anyone starts cooking.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred forum threads, cooks, dishes, packet names, replies and all counts are invented composite teaching constructions declared as such in the text, no real forum or patient was studied, and no medical or allergy advice for a specific person is offered.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Thread total: 24 + 27 + 23 + 15 + 11 = 100 threads",
+    "Outcome total: 58 + 27 + 15 = 100 threads",
+    "Difficult outcomes by class: 2 + 7 + 13 + 11 + 9 = 42 threads",
+    "Difficult outcomes overall: 42 / 100 = 0.420 = 42.0%",
+    "Class A difficult share: 2 / 24 = 0.083 = 8.3%",
+    "Class B difficult share: 7 / 27 = 0.259 = 25.9%",
+    "Class C difficult share: 13 / 23 = 0.565 = 56.5%",
+    "Class D difficult share: 11 / 15 = 0.733 = 73.3%",
+    "Class E difficult share: 9 / 11 = 0.818 = 81.8%",
+    "Best to worst gap: 81.8% - 8.3% = 73.5 percentage points",
+    "Nickname decoded: 46 / 100 = 0.460 = 46.0%",
+    "Trace warning copied: 39 / 100 = 0.390 = 39.0%",
+    "Edited summary at the top: 29 / 100 = 0.290 = 29.0%",
+    "Clear answer share: 58 / 100 = 0.580 = 58.0%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English recipe forum allergen warning",
+    "hidden allergen nickname decoding",
+    "precautionary allergen labelling trace line",
+    "free-from claim forum correction",
+    "English lingua franca cooking forum",
+    "cross-contact utensil history recipe"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:17:36Z",
+  "references": [
+    {
+      "authors": "Blackburn, K. G.; Hontanosas, J.; Nahas, K.; Bajaj, K.; Thompson, R.; Monaco, A.; Campos, Y.; Tran, T. A.; Obregon, S.; Wetchler, E.",
+      "database": "crossref",
+      "doi": "10.5210/fm.v25i12.10863",
+      "source": "First Monday",
+      "source_site": "https://doi.org/",
+      "title": "Food foraging online: Exploring how we choose which recipes to search and share",
+      "url": "https://doi.org/10.5210/fm.v25i12.10863",
+      "year": 2020
+    },
+    {
+      "authors": "Holleman, B. C.; van Os-Medendorp, H.; van den Bergh, H.; van Dijk, L. M.; Linders, Y. F. M.; Blom, W. M.; Verhoeckx, K. C. M.; Michelsen-Huisman, A.; Houben, G. F.; Knulst, A. C.; Lentz, L. R.",
+      "database": "europe pmc",
+      "doi": "10.1111/cea.13975",
+      "source": "Clinical and Experimental Allergy",
+      "source_site": "https://doi.org/",
+      "title": "Poor understanding of allergen labelling by allergic and non-allergic consumers",
+      "url": "https://doi.org/10.1111/cea.13975",
+      "year": 2021
+    },
+    {
+      "authors": "Turner, P. J.; Bognanni, A.; Arasi, S.; Ansotegui, I. J.; Schnadt, S.; La Vieille, S.; Hourihane, J. O.; Zuberbier, T.; Eigenmann, P.; Ebisawa, M.; Morais-Almeida, M.; Barnett, J.; Martin, B.; Monaci, L.; Roberts, G.; Wong, G.; Gupta, R.; Tsabouri, S.; Mills, C.; Brooke-Taylor, S.; Bartra, J.; Levin, M.; Groetch, M.; Tanno, L.; Hossny, E.; Weber, B. B.; Fierro, V.; Remington, B.; Gerdts, J.; Gowland, M. H.; Chu, D.; Van Ravenhorst, M.; Koplin, J.; Fiocchi, A.",
+      "database": "europe pmc",
+      "doi": "10.1016/j.waojou.2024.100972",
+      "source": "World Allergy Organization Journal",
+      "source_site": "https://doi.org/",
+      "title": "Time to ACT-UP: Update on precautionary allergen labelling (PAL)",
+      "url": "https://doi.org/10.1016/j.waojou.2024.100972",
+      "year": 2024
+    },
+    {
+      "authors": "Ke, I.-C.; Cahyani, H.",
+      "database": "crossref",
+      "doi": "10.1016/j.system.2014.07.008",
+      "source": "System",
+      "source_site": "https://doi.org/",
+      "title": "Learning to become users of English as a Lingua Franca (ELF): How ELF online communication affects Taiwanese learners' beliefs of English",
+      "url": "https://doi.org/10.1016/j.system.2014.07.008",
+      "year": 2014
+    },
+    {
+      "authors": "Blom, W. M.; van Dijk, L. M.; Michelsen-Huisman, A.; Houben, G. F.; Knulst, A. C.; Linders, Y. F. M.; Verhoeckx, K. C. M.; Holleman, B. C.; Lentz, L. R.",
+      "database": "europe pmc",
+      "doi": "10.1111/cea.13830",
+      "source": "Clinical and Experimental Allergy",
+      "source_site": "https://doi.org/",
+      "title": "Allergen labelling: Current practice and improvement from a communication perspective",
+      "url": "https://doi.org/10.1111/cea.13830",
+      "year": 2021
+    },
+    {
+      "authors": "Camargo, A. M. de; Botelho, A. M.",
+      "database": "crossref",
+      "doi": "10.1108/BFJ-07-2023-0607",
+      "source": "British Food Journal",
+      "source_site": "https://doi.org/",
+      "title": "Cooking using social media: young Brazilian adults' interaction and practices",
+      "url": "https://doi.org/10.1108/BFJ-07-2023-0607",
+      "year": 2024
+    },
+    {
+      "authors": "DunnGalvin, A.; Roberts, G.; Schnadt, S.; Astley, S.; Austin, M.; Blom, W. M.; Baumert, J.; Chan, C. H.; Crevel, R. W. R.; Grimshaw, K. E. C.; Kruizinga, A. G.; Regent, L.; Taylor, S.; Walker, M.; Mills, E. N. C.",
+      "database": "europe pmc",
+      "doi": "10.1111/cea.13464",
+      "source": "Clinical and Experimental Allergy",
+      "source_site": "https://doi.org/",
+      "title": "Evidence-based approaches to the application of precautionary allergen labelling: Report from two iFAAM workshops",
+      "url": "https://doi.org/10.1111/cea.13464",
+      "year": 2019
+    },
+    {
+      "authors": "Zurzolo, G. A.; Peters, R. L.; Koplin, J. J.; de Courten, M.; Mathai, M. L.; Allen, K. J.",
+      "database": "europe pmc",
+      "doi": "10.1186/s13223-017-0214-9",
+      "source": "Allergy, Asthma and Clinical Immunology",
+      "source_site": "https://doi.org/",
+      "title": "Are food allergic consumers ready for informative precautionary allergen labelling?",
+      "url": "https://doi.org/10.1186/s13223-017-0214-9",
+      "year": 2017
+    },
+    {
+      "authors": "Graham, F.; Waserman, S.; Gerdts, J.; Povolo, B.; Bonvalot, Y.; La Vieille, S.",
+      "database": "europe pmc",
+      "doi": "10.3390/nu17091556",
+      "source": "Nutrients",
+      "source_site": "https://doi.org/",
+      "title": "A Survey of Allergic Consumers and Allergists on Precautionary Allergen Labelling: Where Do We Go from Here?",
+      "url": "https://doi.org/10.3390/nu17091556",
+      "year": 2025
+    },
+    {
+      "authors": "Ontiveros, N.; Gallardo, J. A.; Arámburo-Gálvez, J. G.; Beltrán-Cárdenas, C. E.; Figueroa-Salcido, O. G.; Mora-Melgem, J. A.; Granda-Restrepo, D. M.; Rodríguez-Bellegarrigue, C. I.; Vergara-Jiménez, M. J.; Cárdenas-Torres, F. I.; Gracia-Valenzuela, M. H.; Cabrera-Chávez, F.",
+      "database": "europe pmc",
+      "doi": "10.3390/nu12092698",
+      "source": "Nutrients",
+      "source_site": "https://doi.org/",
+      "title": "Characteristics of Allergen Labelling and Precautionary Allergen Labelling in Packaged Food Products Available in Latin America",
+      "url": "https://doi.org/10.3390/nu12092698",
+      "year": 2020
+    },
+    {
+      "authors": "Maíz-Arévalo, C.",
+      "database": "crossref",
+      "doi": "10.1515/ip-2014-0009",
+      "source": "Intercultural Pragmatics",
+      "source_site": "https://doi.org/",
+      "title": "Expressing disagreement in English as a lingua franca: Whose pragmatic rules?",
+      "url": "https://doi.org/10.1515/ip-2014-0009",
+      "year": 2014
+    },
+    {
+      "authors": "Eysenbach, G.",
+      "database": "europe pmc",
+      "doi": "10.2196/jmir.1030",
+      "source": "Journal of Medical Internet Research",
+      "source_site": "https://doi.org/",
+      "title": "Medicine 2.0: Social Networking, Collaboration, Participation, Apomediation, and Openness",
+      "url": "https://doi.org/10.2196/jmir.1030",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A home cook posts a cake that worked on Sunday. The title promises a light, nutty crumb and no fuss at all. A reader asks whether the spread is safe for a child with peanut allergy. The reply says the jar is natural, the family eats it often and nobody has complained. Nothing in that exchange names peanut, tree nut, milk or sesame in plain words. Nothing copies the small trace warning printed under the ingredient list on the jar. The thread feels friendly, experienced and complete, yet the allergic reader still cannot decide. That gap between warmth and usable warning is the problem examined here.\n\nOnline recipe sharing is now a normal place to learn cooking, compare substitutions and borrow confidence from strangers [1]. Readers search, save and share recipes, and the comments often carry the practical detail that the ingredient list omits [1]. A forum thread is therefore not only a recipe. It is also a small, uneven safety document written by people who may never meet the reader. When the question concerns taste, an approximate answer costs little. When the question concerns an allergen, approximation changes its moral weight. The same casual sentence that helps one cook can mislead another cook who reads it months later, in another country, with a different jar in hand.\n\nAllergen labelling research shows that even printed labels are often misunderstood by allergic and non-allergic consumers alike [2]. If a regulated label can confuse, an affectionate nickname in a forum deserves still closer attention. Precautionary allergen labelling, the may-contain line, exists because traces can enter food during manufacture despite careful recipes [3]. Forum posts rarely reproduce that line. They describe the ingredient the cook intended to add, not the factory history of the packet the cook opened. A reader who trusts the post may therefore treat an unexamined packet as if it had been examined. Silence about traces quietly becomes, in the reader's mind, evidence of absence.\n\nThe language problem is sharper for learners using English as a shared second language. Online English exchange can build confidence and shift attention from perfect grammar toward getting meaning across [4]. That shift is healthy for conversation, but allergen talk needs a special kind of precision. Words such as nutty, creamy, whey, tahini, marzipan and praline carry hidden ingredient information. A learner may know cake, spoon and oven long before knowing that whey comes from milk. Another learner may translate a local spread name word by word and lose the allergen inside it. The forum then rewards fluency of tone while the decisive noun stays invisible.\n\nThis article makes a novel contribution by treating the recipe thread, rather than the packet alone, as the unit of allergen communication. It proposes a new framework that separates five things posters often merge: the intended ingredient, the nickname, the packet trace warning, the kitchen cross-contact history and the edited summary. The framework is deliberately plain. It asks what a careful reader can verify from the thread itself, without private messages, local knowledge or hopeful inference. A thread scores well only when the allergen is named, the nickname is decoded, the trace line is copied or honestly marked unknown, and later corrections are moved where a new reader will see them first.\n\nSearch and saving habits deepen the problem. A thread is rarely read once, from the top, by a calm reader with the packet already in hand. It is found through a search box, saved into a list, shared into a family chat and reopened beside a shopping basket. Each move strips context. The saved title travels without the correction. The screenshot travels without the edit timestamp. The copied ingredient list travels without the reply that decoded the nickname. Recipe sharing research shows how actively readers select and circulate this material [1]. Circulation is a virtue for cooking knowledge. For allergen knowledge, circulation without the warning anchors multiplies the original omission.\n\nThe title deserves special suspicion because it is written for attraction, not for triage. Light, natural, clean, safe and free-from are marketing adjectives before they are medical statements. A title that says nut-free may mean that the cook added no nuts, that the packet carried no trace warning, or merely that the flavour is mild. The reader cannot tell which meaning was intended. Labelling studies show that consumers already struggle to interpret precautionary wording on packets [2][5]. A forum title adds a second, looser label on top of the regulated one. When the two labels disagree in tone, the warmer one usually wins.\n\nFor the English classroom, this material is unusually rich. Learners meet real reasons to repeat a noun, keep a qualifier, quote exactly and place a correction first. Those are discourse skills, not decoration. Online English exchange is known to shift learners toward meaning and confidence [4]. The allergen thread shows where that shift must stop. Meaning is not achieved when the tone is friendly. Meaning is achieved when the allergic reader can name the risk, locate the trace line and see what the poster did not check. Precision becomes a form of hospitality.\n\nThe setting is invented and declared as such from the start. One hundred composite forum threads were constructed for teaching and analysis, with invented cooks, dishes, brands and replies. No real forum was scraped, no real patient was studied and no medical advice is offered for any person. The counts show how the coding rules behave across contrasting thread types. They do not estimate how often real forums fail, and they must not be read as allergy guidance. What they can do is make a familiar reading experience visible. Once the missing anchors are counted, the friendly thread and the safe thread stop looking like the same achievement."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Recipe platforms turn private kitchen knowledge into public, searchable text. Blackburn and colleagues studied how people choose recipes to search and share on large online platforms [1]. Their work reminds us that a recipe is selected, framed and discussed, not merely transmitted. Titles promise ease, health, tradition or indulgence before the reader reaches any ingredient. Comments then add substitutions, warnings, family stories and corrections. In an allergen thread, that order matters. A reassuring title can settle the reader's judgement before a cautious comment appears forty replies below. The most visible text is often the least examined text, and the correction with the highest value may have the lowest position on the page.\n\nCooking content on social media also mixes recreation with intentional problem solving. Camargo and Botelho found that young Brazilian adults browsed cooking content for pleasure and also searched deliberately when a cooking occasion created a need [6]. A forum reader with an allergy question is usually in the second mode, even when the surrounding thread is playful. That mismatch of modes explains part of the friction. The poster writes for people who want dinner ideas. The allergic reader reads for permission or refusal. Jokes, family anecdotes and praise for texture answer the first audience well. They answer the second audience hardly at all, however kindly they are meant.\n\nAllergen communication begins with a distinction between ingredient and trace. An ingredient is added on purpose and belongs in the recipe. A trace may arrive through shared equipment, transport, storage or a supplier's factory. Precautionary allergen labelling addresses that second, less visible route [3]. Turner and colleagues describe continuing international work to make such labelling more consistent and evidence based [3]. DunnGalvin and colleagues likewise argue that precautionary labelling should rest on assessed risk rather than habit or fear [7]. A forum poster cannot perform that assessment for a factory. The honest forum move is therefore modest: copy the packet line exactly, name the packet version, or say clearly that the trace status is unknown.\n\nConsumers do not always read even careful labels as their writers intend. Holleman and colleagues report poor understanding of allergen labelling among allergic and non-allergic consumers [2]. Blom and colleagues examine allergen labelling from a communication perspective and point to current practice that can be improved [5]. Those findings matter here because forum language adds another layer of interpretation on top of the label. The poster paraphrases, abbreviates and sometimes translates. Each step can drop a qualifier. May contain traces of sesame becomes probably fine. Made in a facility that also handles milk becomes the cook did not add milk. The grammar stays simple while the meaning changes completely.\n\nWhether consumers want more informative precautionary labels has also been studied directly. Zurzolo and colleagues asked whether food allergic consumers were ready for more informative precautionary allergen labelling [8]. Graham and colleagues later surveyed allergic consumers and allergists about where precautionary labelling should go next [9]. The shared lesson for a forum is not that more words always help. It is that readers need information they can act on, presented where the decision is made. A trace warning buried under praise for the crumb is present in a technical sense only. For the reader deciding whether to bake, position is part of meaning.\n\nRegional labelling practice adds a further complication for international threads. Ontiveros and colleagues characterised allergen and precautionary labelling on packaged foods available in Latin America [10]. A poster in one country may describe a packet whose warning, language and legal categories differ from the same brand sold elsewhere. English then becomes the bridge language, but the bridge carries local assumptions silently. The reader sees one familiar brand name and assumes one familiar factory. A careful thread therefore states country, packet size or version when the trace line is copied. Without that anchor, a correct quotation from one packet can become a false promise about another.\n\nNicknames create a second, purely linguistic hiding place. Some are sensory, such as nutty, buttery or creamy. Some are traditional dish or ingredient names, such as marzipan, tahini, praline or frangipane. Some are technical fragments, such as whey, casein, albumin or lecithin with an unstated source. Each nickname is useful among cooks who already share the knowledge. Each one excludes the reader who most needs the plain noun. Decoding is therefore not pedantry. Writing tahini, a sesame paste, costs four words and changes who can use the recipe. Writing whey powder, from milk, does the same work for a different allergen.\n\nDisagreement in English as a lingua franca is often softened to protect the relationship between speakers. Maíz-Arévalo studied how multicultural students expressed disagreement in online forum work in English [11]. Mitigation, hedges and explanations were common strategies in that setting. In a recipe thread, the same politeness can blur a safety correction. A reply that begins with praise and ends with a vague maybe may be read as agreement. The allergic reader needs the correction to survive its polite wrapping. Plain structure helps: thank the poster, name the allergen, quote the trace line, and state what remains unknown. Courtesy and clarity are not rivals when the sentence order is deliberate.\n\nOnline peer exchange can support health-related learning, but it also spreads untested reassurance at the same speed. Eysenbach described Medicine 2.0 as web services built on social networking, participation, apomediation, openness and collaboration [12]. Apomediation is the useful idea here: peers and tools guide readers toward information instead of a single gatekeeper controlling it. A recipe forum guides well when experienced members model exact allergen language and moderators pin corrections. It guides badly when the most liked reply is an anecdote about one family's tolerance. Popularity measures warmth and confidence. It does not measure whether the trace line was ever read.\n\nFree-from claims form a genre of their own, with grammar that invites overreading. The pattern no X, X-free and free from X sounds absolute even when the writer means something narrow. A cake can be free from added milk while its chocolate carries a milk trace warning. A sauce can be peanut-free in the recipe while the shared blender held peanut sauce an hour earlier. Precautionary labelling exists precisely for the gap between recipe intention and production reality [3][7]. Forum English needs the same gap marked in words. The honest claim names its scope: no milk added, packet trace warning copied below, utensils washed after cheese.\n\nSubstitution advice creates a moving target. Each swap removes one risk and may import another, while the thread title stays fixed. Butter becomes nut spread, wheat flour becomes almond flour, milk becomes soy drink and egg becomes a seed gel. Every version is a different allergen document wearing the same name. Surveys of allergic consumers show that people want precautionary information they can act on at the moment of choice [8][9]. In a thread, that moment recurs with every suggested swap. The allergen line therefore belongs beside the substitution, not only in the opening post that the substitution quietly replaces.\n\nRepeat-back, borrowed from other safety settings, fits the forum surprisingly well. A final summary that restates the allergen, the trace status and the unknown items lets the next reader check the whole thread in seconds. It also lets the original poster confirm or correct the summary in public. Peer guidance works best when the community can see and repair its own guidance [12]. The summary is that repair made visible. Without it, each new reader must rebuild the conclusion from scattered replies, and each rebuild is a fresh chance to drop the one qualifier that mattered.\n\nModeration is the quiet infrastructure behind good threads. A pinned correction, a requested summary and a title edit are small acts with long reach. They also protect the original poster from being misquoted by later readers. Disagreement research in English forums shows how carefully speakers soften correction to preserve relationships [11]. Moderators can lower that cost by normalising the form: thank, name, quote, state the unknown, summarise. When the form is routine, correction stops feeling like accusation. The thread becomes a place where exactness is expected and therefore easier to offer."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a transparent coding exercise on invented material. One hundred composite English recipe forum threads were constructed for this article. Each thread contains a title, an ingredient list, at least one allergen question and at least one reply. The cooks, dishes, packet names, countries and family stories are invented composites. No thread copies a real post, and no count estimates a real forum. The sample was built to contrast communication forms, not to imitate the frequency of those forms online. That design follows the caution in allergen labelling research that wording and placement change what consumers understand [2][5].\n\nThe first step assigned each thread to one of five classes. Class A gives a full allergen line, decodes nicknames, copies the trace warning, states utensil history and edits a summary at the top. Class B lists ingredients plainly and decodes the nickname in a reply, but omits trace or cross-contact detail. Class C relies on a nickname or technical fragment without a plain allergen noun. Class D puts a free-from claim in the title while the trace warning appears late, partially or not at all. Class E answers the allergen question with reassurance, anecdote or popularity alone.\n\nThe selection criteria were stated before counting. A thread entered the sample only if an allergic reader could reasonably ask whether to cook the dish. Threads about taste preference, diet fashion or general nutrition were excluded. Each included thread had one main allergen at stake, chosen from peanut, tree nut, milk, egg, sesame, soy or wheat. Secondary allergens could appear in replies, but the coding followed the main question. This rule keeps the analysis readable for learners. It also mirrors the practical moment in a forum, where one question usually drives the decision to bake or walk away.\n\nFifteen anchors were coded as present or absent in every thread. The anchors are plain allergen named, ingredient amount given, nickname decoded, trace warning copied, packet version stated, cross-contact utensil history, substitution tested, substitution ratio given, edited summary at the top, edit timestamp shown, question answered directly, uncertainty admitted, professional advice signposted, local name glossed and final repeat-back summary. The list separates cooking usefulness from allergen usefulness. A thread can score well on amounts and substitutions while failing every warning anchor. That separation is the heart of the protocol, because friendly completeness often hides the missing safety line.\n\nOutcomes were coded from the allergic reader's position. A clear answer means the thread lets that reader decide without guessing the allergen, trace status or correction position. A partial answer names the main allergen but leaves trace, packet version or cross-contact unresolved. No safe answer means the reader must rely on anecdote, nickname or a free-from title. Difficult outcomes combine partial and no safe answers for the class comparison. The labels judge the thread as a document, never the poster's kindness or cooking skill. A generous cook can still leave an unusable record for the next reader.\n\nThe analysis compares classes, anchors and outcomes with simple counts and percentages. No statistical test is claimed, because the threads are invented and the class sizes are teaching choices. Percentages are shown so that classes of different sizes can be compared honestly. Equations state every total used in the discussion. Tables repeat the same counts in a form a teacher can project or print. This restraint matters. Precautionary labelling debates show how easily a number can look more certain than the judgement behind it [3][7]. Here the arithmetic is exact and the material is declared invented, so the reader knows precisely what kind of evidence is on offer.\n\nTwo coding rules deserve emphasis because they decide hard cases. First, a trace warning counted only when the thread copied it or explicitly marked it unknown. Saying that the cook added no sesame did not count, because manufacture and kitchen history remain separate routes. Second, a correction counted as visible only when it was edited into the opening post or pinned in a summary. A correct reply on page three improved the thread for patient readers, but it did not repair the title that search engines and hurried cooks meet first. Position was treated as part of the message, following the communication perspective on labelling [5].\n\nThe procedure also recorded the English forms that carried each anchor. Plain nouns, short clauses, quoted packet lines and repeat-back summaries were noted beside the counts. This qualitative layer matters for language teaching. Learners do not need rare vocabulary to write a safer thread. They need a small set of reliable sentence frames, used in the right order, with the allergen noun repeated rather than replaced by a pronoun. The review of forms therefore supports the final routine. It shows which English structures did the protective work and which polite structures, however natural, let the warning dissolve [11].\n\nA worked example shows how the coding treats a borderline thread. Suppose a poster shares sesame noodles, calls tahini a creamy seed paste and answers questions warmly. A reply later adds that tahini is sesame, and another reply quotes a may-contain peanut line from the noodle packet. The opening post is never edited. This thread is coded class C moving toward repair, not class A, because the plain allergen noun and the trace line arrive late and stay buried. Nickname decoded and trace warning copied both count as present. Edited summary and repeat-back count as absent. The outcome is partial, because a patient reader can decide but a hurried reader probably will not.\n\nBorderline rules were fixed to keep the coding reproducible. A free-from title with a copied trace line in the opening post could still reach class A if every other anchor was present. A thread with a full allergen line but no summary was class B, however careful its replies were. Reassurance counted as class E only when it was the whole answer to the allergen question. Anecdotes beside exact information did not lower a class. These rules favour the document over the intention. They ask what the next reader receives, which is the only thing a forum can actually guarantee.\n\nThe coding sheet can be reused by a teacher without any specialist software. Students receive a printed thread, underline the plain allergen noun, circle the nickname, box the trace line and mark where a correction sits. They then rewrite the opening post with a dated summary. The exercise takes one lesson and produces visible before-and-after texts. It also gives learners a reason to practise quotation, hedging and direct answers in English [4][11]. Assessment follows the anchors, so feedback stays concrete. A student can see exactly which missing line kept the reader from deciding.\n\nLimitations are plain and should stay attached to the counts. The threads are invented, the classes are teaching contrasts and the percentages describe the construction, not the internet. Real forums differ by language, moderation, platform design and the allergens most discussed. Packet warnings differ by country and change over time [10]. Nothing here estimates reaction risk, and nothing replaces the reader's own medical plan. The value of the exercise is narrower and still useful. It shows which English habits make a thread decidable, and how rarely warmth alone achieves that result."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a steep gradient across the five classes. Difficult outcomes appear in two of twenty-four class A threads, seven of twenty-seven class B threads and thirteen of twenty-three class C threads. They rise to eleven of fifteen class D threads and nine of eleven class E threads. In percentage terms, the difficult share moves from 8.3 percent in the fully explicit class to 81.8 percent in the reassurance-only class. The gap is 73.5 percentage points. The finding shows that the form of the answer, not the warmth of the forum, decides whether the allergic reader can act.\n\nClass B is the most instructive middle case. These threads usually name ingredients plainly and decode the nickname when asked. Yet seven of twenty-seven still leave the reader with a partial or unsafe answer. The missing pieces are usually the trace line, the packet version or the utensil history. That pattern matches the labelling literature, where consumers struggle when information is present in one place and absent in another [2][5]. A plain ingredient list answers what the cook added. It does not answer what the factory handled or what the shared spoon touched earlier. Readers who treat the list as a complete warning are not careless. The thread has taught them to stop asking.\n\nClass C shows the cost of the nickname. Thirteen of twenty-three nickname-led threads end in difficult outcomes. The typical failure is quiet. Nobody writes a false sentence; the allergen simply never receives its plain name. Tahini stays tahini, whey stays whey and the nutty spread stays nutty. Experienced cooks fill the gap from memory and may not notice that they have done so. Learners and allergic readers cannot fill it safely. The evidence demonstrates that decoding is a small act with large reach. Four added words, a sesame paste or from milk, convert insider shorthand into public information.\n\nClass D is more dangerous than its friendly titles suggest. Eleven of fifteen free-from title threads produce difficult outcomes. The title makes a promise that the body of the thread does not fully support. Sometimes the recipe truly excludes the named ingredient while the packet carries a trace warning. Sometimes the claim covers one allergen while the reader asked about another. Sometimes a later reply corrects the title, but the title still travels into search results and saved lists. Zurzolo and colleagues and Graham and colleagues both show readers asking for precautionary information they can use at the decision point [8][9]. A free-from title is a decision point, so it must carry the qualifier with it.\n\nClass E, reassurance alone, fails most often and most predictably. Nine of eleven such threads leave no safe basis for decision. The replies are often affectionate: a grandmother served it, a toddler loved it, nobody at the picnic complained. Those sentences report one kitchen, one packet and one set of bodies. They cannot transfer to another reader. Eysenbach's account of peer guidance helps explain why such replies spread [12]. Peers guide attention, and a confident story guides it strongly. The forum's task is to guide attention toward the trace line and the plain noun, not toward the most comforting anecdote.\n\nThe anchor counts show which protective habits are rare. Ingredient amounts appear in eighty-eight threads and plain allergen names in eighty-one, so basic recipe writing is strong. Nickname decoding appears in only forty-six threads, and the trace warning is copied in thirty-nine. Packet version is stated in thirty-three, utensil history in thirty-one and an edited summary at the top in twenty-nine. The final repeat-back summary appears in twenty-eight threads. The pattern is consistent: cooks document the dish they made far better than the risks they did not intend. The missing anchors are precisely the ones an allergic stranger needs.\n\nSubstitution talk is common but unevenly safe. A tested substitution appears in fifty-two threads and a substitution ratio in forty-eight. Those anchors help the reader cook, yet they can introduce a new allergen while removing the old one. Swapping butter for a nut spread, or milk for a soy drink, changes the warning as well as the texture. Threads rarely restate the allergen line after proposing the swap. The result is a recipe that becomes safer for one reader and riskier for another, with no signpost at the turning. A careful reply therefore names the new allergen in the same sentence as the substitution.\n\nUncertainty is admitted in only thirty-seven threads, and professional advice is signposted in twenty-two. That scarcity matters because honest uncertainty is often the correct forum answer. A poster who did not read the trace line can still help by saying so plainly. The sentence I did not check the packet warning protects the reader better than a confident guess. Turner and colleagues describe precautionary labelling as an area still being standardised internationally [3]. Forum members cannot settle that science in a comment. They can, however, mark the boundary of what they know, and that boundary is itself useful information.\n\nLocal names add a translation layer that the counts only partly capture. A local name gloss appears in forty-one threads. Where it is missing, the reader must guess whether a familiar-looking word names a nut, a seed, a milk product or a harmless flavouring. Ontiveros and colleagues show that labelling practice varies across Latin American packaged foods [10]. International English threads inherit that variation and then flatten it into one brand name or one translated noun. Stating the country and packet version beside the copied trace line is therefore not bureaucratic detail. It is the anchor that stops a correct quotation from becoming a false generalisation.\n\nPoliteness shapes whether corrections survive. In the invented threads, the clearest corrections thank the poster, name the allergen, quote the packet and state the unknown. The weakest corrections praise the dish, hedge twice and end with a personal habit. That contrast echoes Maíz-Arévalo's findings on mitigated disagreement in English forum work [11]. Mitigation protects relationships, but stacked hedges can erase the warning. Teachers can use this contrast directly. Learners practise two versions of the same correction and ask which one a tired reader would understand at midnight. The exercise teaches pragmatics and safety in the same sentence.\n\nThe edited summary is the single most repairable weakness. Only twenty-nine threads place a summary at the top, and twenty-six show an edit timestamp. Yet the summary is where a corrected title, decoded nickname and copied trace line can meet the next reader first. Blackburn and colleagues show that recipes are chosen and shared through visible framing [1]. A summary edits that framing after learning has happened. It also respects the original poster, whose first version remains part of the thread history. Moderators can request it with one kind sentence. Posters can add it in two minutes. Few safety improvements in a forum cost so little.\n\nTaken together, the results support a short posting routine rather than a long rulebook. Name the allergen in plain words in the title or first lines. Decode every nickname where it first appears. Copy the trace warning exactly, with packet version, or mark it unknown. State the utensil and surface history when cross-contact is plausible. Restate the allergen line after any substitution. Edit a dated summary at the top when replies change the picture. Each step uses ordinary English. Together they convert a friendly thread into a document a stranger can trust enough to decide, including the decision not to cook.\n\nEven class A is not perfect, and its two difficult outcomes are instructive. In one, the copied trace line belonged to an earlier packet version, so exact quotation still misled. In the other, the summary named the main allergen but a substitution reply introduced a second allergen without restating the warning. The lesson is that anchors decay. Packets change, recipes branch and summaries age. A dated summary with packet version slows that decay, but no thread stays current forever. Readers should treat old threads as historical documents and check the packet in hand. Posters who return to update a popular thread perform a genuine public service.\n\nAnchor pairs matter more than single anchors. Nickname decoding without the trace line still leaves manufacture unexamined. The trace line without packet version still leaves the reader guessing which product was quoted. An edited summary without a timestamp still leaves doubt about whether it predates the correction. The strongest threads combine decoding, quotation, version and dated summary in the opening post. That combination is rare in the invented sample, which is why class A holds only twenty-four threads. Teaching should therefore present the anchors as a bundle, not as optional extras. Partial bundles produce the partial answers that fill class B.\n\nThe contrast between title and summary is where platform design could help most. Titles attract clicks and travel into search results, saved lists and screenshots. Summaries stay inside the thread and depend on the poster's goodwill. A forum that required an allergen line before a free-from title could be published would prevent many class D failures at birth. A prompt asking whether the trace warning was copied would do similar work. Such design follows the communication perspective on labelling: improve the message at the point where the decision is made [5]. Until platforms act, moderators and regulars carry that design burden by hand.\n\nSentence frames make the routine teachable at intermediate level. This recipe contains sesame, because tahini is a sesame paste. The packet says may contain peanut; I copied that line on this date. I did not check the trace warning, so please read your own packet. I washed the blender after making peanut sauce. If you swap butter for almond spread, the dish then contains tree nut. Each frame is short, repeatable and hard to misunderstand. Learners can memorise the frames before they can discuss allergen science. That order is correct. The forum needs the frame at the moment of posting, not a lecture afterwards.\n\nWhat posters should stop doing is equally clear. Stop answering an allergen question with a family anecdote. Stop translating a local ingredient name without a gloss. Stop letting a free-from title outrun the packet. Stop burying a correction where only the most patient reader will find it. None of these habits comes from malice. They come from writing for friends when the audience is strangers. Cooking content online already mixes pleasure with deliberate searching [6]. The allergen reply belongs to the deliberate mode, even when the thread around it is playful. Matching the mode to the question is the whole skill."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A recipe forum thread is a promise made to strangers who will cook later, elsewhere, with different packets. This article has shown, through one hundred invented composite threads, that the promise holds only when the allergen receives its plain name. Nicknames, free-from titles and warm anecdotes each fail in a characteristic way. The fully explicit class left two difficult outcomes in twenty-four threads. The reassurance-only class left nine in eleven. Between those poles, the missing anchors were consistent: the copied trace warning, the packet version, the utensil history and the edited summary at the top [2][3].\n\nThe practical conclusion is a routine short enough for amateur cooks and intermediate English learners. Name the allergen plainly, decode the nickname, copy the trace line or mark it unknown, state the cross-contact history, restate the warning after substitutions and edit a dated summary where new readers land first. None of these steps requires medical knowledge, and none replaces professional advice for a person with food allergy [9][12]. They require only the discipline to write for the reader who was not in the kitchen. That reader is the forum's real audience, however friendly the regulars may be.\n\nThe claim is modest, and its modesty is the point. No poster can certify a factory, a packet in another country or another person's medical risk [3][10]. Every poster can name the allergen, decode the nickname, quote or disown the trace line and place the correction first. Those acts are within ordinary English and ordinary kindness. A forum that normalises them does not become a clinic. It becomes a kitchen table where the allergic guest is told, clearly and in time, what is in the food and what nobody checked.\n\nFor language teaching, the thread offers a humane lesson in precision. Learners discover that grammar serves care when a noun is repeated instead of hidden, a qualifier is kept instead of dropped and a correction is placed where it will be seen [4][11]. Future work could test the routine with real classroom writing, comparing drafts before and after the anchors are taught. Real forum research would need consent, moderation partnership and clinical review. Until then, the invented evidence here makes one claim with confidence. Nutty is a flavour. It is not a warning, and a careful English thread should never ask it to be one."
+    }
+  ],
+  "slug": "english-recipe-forum-hidden-allergen-nickname-trace-warning-audit",
+  "tables": [
+    {
+      "caption": "Thread class and difficult outcomes in one hundred invented composite English recipe forum threads",
+      "rows": [
+        [
+          "Thread class",
+          "Threads",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Full allergen line, trace copied, edited summary",
+          "24",
+          "24.0%",
+          "2"
+        ],
+        [
+          "B Plain ingredients, nickname decoded in reply",
+          "27",
+          "27.0%",
+          "7"
+        ],
+        [
+          "C Nickname or technical fragment only",
+          "23",
+          "23.0%",
+          "13"
+        ],
+        [
+          "D Free-from title, trace late or absent",
+          "15",
+          "15.0%",
+          "11"
+        ],
+        [
+          "E Reassurance or anecdote only",
+          "11",
+          "11.0%",
+          "9"
+        ],
+        [
+          "All threads",
+          "100",
+          "100.0%",
+          "42"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and stated allergen anchors in one hundred invented composite English recipe forum threads",
+      "rows": [
+        [
+          "Measure",
+          "Threads",
+          "Share"
+        ],
+        [
+          "Clear answer",
+          "58",
+          "58.0%"
+        ],
+        [
+          "Partial answer",
+          "27",
+          "27.0%"
+        ],
+        [
+          "No safe answer",
+          "15",
+          "15.0%"
+        ],
+        [
+          "Ingredient amount given",
+          "88",
+          "88.0%"
+        ],
+        [
+          "Plain allergen named",
+          "81",
+          "81.0%"
+        ],
+        [
+          "Question answered directly",
+          "64",
+          "64.0%"
+        ],
+        [
+          "Substitution tested",
+          "52",
+          "52.0%"
+        ],
+        [
+          "Substitution ratio given",
+          "48",
+          "48.0%"
+        ],
+        [
+          "Nickname decoded",
+          "46",
+          "46.0%"
+        ],
+        [
+          "Local name glossed",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Trace warning copied",
+          "39",
+          "39.0%"
+        ],
+        [
+          "Uncertainty admitted",
+          "37",
+          "37.0%"
+        ],
+        [
+          "Packet version stated",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Cross-contact utensil history",
+          "31",
+          "31.0%"
+        ],
+        [
+          "Edited summary at the top",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Final repeat-back summary",
+          "28",
+          "28.0%"
+        ],
+        [
+          "Edit timestamp shown",
+          "26",
+          "26.0%"
+        ],
+        [
+          "Professional advice signposted",
+          "22",
+          "22.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Nutty Is Not a Warning: English Recipe Forums, Hidden Allergen Nicknames and the Trace Line"
+}
