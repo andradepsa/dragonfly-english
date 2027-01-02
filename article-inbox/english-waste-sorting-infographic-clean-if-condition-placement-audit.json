@@ -1,0 +1,306 @@
+{
+  "abstract": "The objective of this article is to examine how the placement of a clean and dry condition changes decisions at an English waste sorting infographic. The problem concerns borderline tubs, trays and cartons whose residue makes permission conditional. The method is a theoretical audit of one hundred invented composite encounters, coded by condition position, type size, distance, fallback wording and outcome. The result shows difficult outcomes rising from 8.3 percent when the condition comes first at headline size to 80.0 percent when the condition is absent. The conclusion proposes a conditional instruction rule: state the condition before or beside the verb, keep it at readable size, and name the fallback bin for dirty items. Hesitation should count beside wrong sorting when panels are judged, because confused readers pay a real cost. The framework gives designers and English teachers a cheap editorial test for multimodal public texts. Designers can apply the rule at the next reprint without new bins, new technology or longer panels, by treating the conditional clause as primary text rather than decoration.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG103",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred encounters, readers, panels, bins and outcomes are invented composites declared in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Composite total: 24 + 22 + 21 + 18 + 15 = 100 encounters",
+    "Outcome total: 63 + 21 + 16 = 100 encounters",
+    "Difficult outcomes: 21 + 16 = 37 encounters",
+    "Difficult outcomes by class: 2 + 4 + 8 + 11 + 12 = 37 encounters",
+    "Class A difficult share: 2 / 24 = 8.3 percent",
+    "Class E difficult share: 12 / 15 = 80.0 percent"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "waste sorting infographic",
+    "conditional instruction",
+    "clean and dry",
+    "recycling contamination",
+    "icon and text",
+    "English public information"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:17:43Z",
+  "references": [
+    {
+      "authors": "Wu, D. W.-L.; Lenkic, P. J.; DiGiacomo, A.; Cech, P.; Zhao, J.; Kingstone, A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jenvp.2018.07.009",
+      "source": "Journal of Environmental Psychology",
+      "source_site": "https://doi.org/",
+      "title": "How does the design of waste disposal signage influence waste disposal behavior?",
+      "url": "https://doi.org/10.1016/j.jenvp.2018.07.009",
+      "year": 2018
+    },
+    {
+      "authors": "Cao, G.; Cao, R.; Liu, P.",
+      "database": "europe pmc",
+      "doi": "10.7717/peerj.16597",
+      "source": "PeerJ",
+      "source_site": "https://doi.org/",
+      "title": "How does abstract and concrete garbage classification signage influence waste sorting behavior?",
+      "url": "https://doi.org/10.7717/peerj.16597",
+      "year": 2023
+    },
+    {
+      "authors": "Cakanlar, A.; Hunter, M.; Nenkov, G. Y.",
+      "database": "springer",
+      "doi": "10.1007/s11747-024-01058-1",
+      "source": "Journal of the Academy of Marketing Science",
+      "source_site": "https://doi.org/",
+      "title": "Recycle right: How to decrease recycling contamination with informational point-of-disposal signage",
+      "url": "https://doi.org/10.1007/s11747-024-01058-1",
+      "year": 2025
+    },
+    {
+      "authors": "Catlin, J. R.; Leonhardt, J. M.; Wang, Y.; Manuel, R. J.",
+      "database": "wiley",
+      "doi": "10.1002/jcpy.1216",
+      "source": "Journal of Consumer Psychology",
+      "source_site": "https://doi.org/",
+      "title": "Landfill or recycle? Pro-environmental receptacle labeling increases recycling contamination",
+      "url": "https://doi.org/10.1002/jcpy.1216",
+      "year": 2021
+    },
+    {
+      "authors": "Allison, A. L.; Baitanu, A.; Purkiss, D.; Lorencatto, F.; Michie, S.; Miodownik, M.",
+      "database": "frontiers",
+      "doi": "10.3389/frsus.2024.1376519",
+      "source": "Frontiers in Sustainability",
+      "source_site": "https://doi.org/",
+      "title": "Enabling desired disposal of compostable plastic packaging: an evaluation of disposal instruction labels",
+      "url": "https://doi.org/10.3389/frsus.2024.1376519",
+      "year": 2024
+    },
+    {
+      "authors": "Lotti, L.; Barile, L.; Manfredi, G.",
+      "database": "nature",
+      "doi": "10.1038/s41598-023-37019-x",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/",
+      "title": "Improving recycling sorting behaviour with human eye nudges",
+      "url": "https://doi.org/10.1038/s41598-023-37019-x",
+      "year": 2023
+    },
+    {
+      "authors": "Majooni, A.; Masood, M.; Akhavan, A.",
+      "database": "sage journals",
+      "doi": "10.1177/1473871617701971",
+      "source": "Information Visualization",
+      "source_site": "https://doi.org/",
+      "title": "An eye-tracking study on the effect of infographic structures on viewer's comprehension and cognitive load",
+      "url": "https://doi.org/10.1177/1473871617701971",
+      "year": 2017
+    },
+    {
+      "authors": "Brinton, A.; Warner, L. A.; Townsend, T. G.",
+      "database": "emerald",
+      "doi": "10.1108/IJSHE-03-2022-0069",
+      "source": "International Journal of Sustainability in Higher Education",
+      "source_site": "https://doi.org/",
+      "title": "At the moment of disposal: how messaging techniques at university public outdoor waste receptacles can improve the solid waste stream",
+      "url": "https://doi.org/10.1108/IJSHE-03-2022-0069",
+      "year": 2023
+    },
+    {
+      "authors": "Atkinson, R.; Simonds, K.; Parry-Cruwys, D.; Wilson, J.; MacDonald, J.",
+      "database": "apa",
+      "doi": "10.1037/bar0000250",
+      "source": "Behavior Analysis: Research and Practice",
+      "source_site": "https://doi.org/",
+      "title": "An evaluation of environmental arrangement on recycling and contamination rate on a college campus",
+      "url": "https://doi.org/10.1037/bar0000250",
+      "year": 2023
+    },
+    {
+      "authors": "Rivette, M.",
+      "database": "louisiana state university",
+      "doi": "10.31390/gradschool_theses.5790",
+      "source": "LSU Master's Theses",
+      "source_site": "https://doi.org/",
+      "title": "Reducing Recycling Contamination Using an Information Nudge",
+      "url": "https://doi.org/10.31390/gradschool_theses.5790",
+      "year": 2023
+    },
+    {
+      "authors": "Lam, V. S.; Nguyen, T. H. T.; Tran, B. C.; Nguyen, Q. C.; Nguyen, L. T. V.; Nguyen Cap, H. M.; Nguyen, X. C.",
+      "database": "sage journals",
+      "doi": "10.1177/0734242X251366841",
+      "source": "Waste Management and Research",
+      "source_site": "https://doi.org/",
+      "title": "Decoding plastic recycling in Vietnam: Packaging design, consumer recognition and model-based exploration",
+      "url": "https://doi.org/10.1177/0734242X251366841",
+      "year": 2026
+    },
+    {
+      "authors": "Liva, G.; Mariani, I.; Negrini, M.; Rodes, C.; Schmittinger, F.; Tolino, U.; Wiese, J.",
+      "database": "european commission",
+      "doi": "10.2760/3720322",
+      "source": "JRC Publications Repository",
+      "source_site": "https://doi.org/",
+      "title": "Interim Report 1: EU study to develop harmonised, evidence-based waste sorting labels for packaging and receptacles",
+      "url": "https://doi.org/10.2760/3720322",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A resident stands in a school corridor holding a yoghurt tub. The tub is empty, yet a white film still coats its inner wall. Above the bins, an English waste sorting infographic shows coloured panels and neat icons. One panel says recycle plastic tubs in large friendly letters. Beneath the tub icon, in much smaller type, three quiet words add a condition. The condition says only if clean and dry. The resident must decide within seconds, while other people wait behind. This invented opening scene states the problem examined in this article. The question is not whether the condition exists somewhere on the panel. The question is whether its position lets a hurried reader use it. A condition printed after the permission may arrive too late. It can function as decoration rather than as part of the instruction [1].\n\nWaste sorting looks simple because the physical act is brief. A hand moves, a lid opens, and an object disappears from sight. Yet the decision before that movement can involve material, shape, residue, local rules and doubt. Signs at the point of disposal therefore carry a heavy communicative load. Experiments show that icons or pictures of permitted items improve sorting. Words alone performed worse in the waste disposal signage experiments reported by Wu and colleagues [1]. That finding is often read as a licence to shrink the words. The present article argues for a narrower and more careful reading. Icons may identify the object class quickly and reliably. They rarely state the state that the object must be in. A tub icon cannot show whether a film of yoghurt matters. Only language can carry that conditional part of the rule.\n\nConcrete signs also help because they name familiar objects rather than abstract streams. Cao, Cao and Liu found faster responses to concrete garbage classification signs. Their concrete signs named materials and items such as paper, plastic and glass. Abstract signs named broader categories and demanded more cognitive work [2]. A waste sorting infographic in English benefits from that concreteness. It can show a bottle, a can, a carton and a tub. Still, concreteness about the object does not settle concreteness about its condition. The phrase plastic tubs is concrete about material and shape. It says nothing about food residue, liquid, grease or a loose lid. The missing condition is exactly where many borderline objects live. Most people rarely hesitate over a clean dry bottle. They hesitate over the container that is almost acceptable.\n\nPoint of disposal signage can also push behaviour in the wrong direction. Cakanlar, Hunter and Nenkov studied informational recycling signage and contamination. Prescriptive messages that simply said recycle these items did not reduce contamination. Such messages could even encourage over-recycling by activating a broad recycling schema. Proscriptive messages, by contrast, prompted more effortful item by item processing [3]. That result matters for conditional wording on an infographic. A large permission followed by a tiny condition resembles a prescriptive message. The eye receives the invitation first and the limit later, if at all. A condition placed first interrupts the schema before the hand moves. It asks the reader to inspect the object before granting permission. The order of words thus becomes a behavioural design choice.\n\nThe contribution of this article is a new framework for conditional instruction placement. It separates five placements of the clean and dry condition on English panels. The placements range from condition first at full size to condition absent. Between those poles lie same line conditions, small print and distant footnotes. One hundred invented composite encounters are coded against these five classes. The composites are declared as invented throughout the article and tables. They are not observations of real residents, pupils or visitors. Their purpose is theoretical: they make a design gradient visible and countable. The framework lets designers compare wording order, type size and distance. It also gives teachers a precise English example for classroom discussion. Pupils can see how a small word such as if changes action.\n\nThree claims organise the argument that follows in this article. First, a conditional instruction is one instruction, not a headline plus a footnote. Splitting it across sizes and distances breaks its grammar in use. Second, hesitation is a real cost even when the final bin is correct. A reader who stops, rereads and asks a neighbour has paid in time. Third, the remedy is mostly editorial rather than technological. Moving the condition before the verb costs almost nothing. Keeping it at readable size costs a little panel space. Naming the fallback bin for dirty items costs one short line. These small moves protect both recycling quality and reader confidence. They also respect readers who meet English as an additional language.\n\nA further scene shows the same panel from the cleaner's side. At the end of the day, bags are lifted and checked. One bag smells of yoghurt and leaks through a torn corner. The whole load may now be rejected by the collector. Nobody can trace that rejection back to one small footnote. Yet the chain began with a reader who never saw the condition. That reader acted in good faith and followed the headline. The system then punishes the load for the panel's design. This article treats that chain as a communication failure first. Better wording will not solve every waste problem in a building. It can, however, remove one predictable cause of failure. Cheap causes deserve attention before expensive machinery is discussed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Public information in English often compresses rules into noun phrases. Panels say plastic, paper, glass, food waste and general waste. Such labels name streams, but they do not state complete actions. A complete sorting instruction needs a verb, an object and any condition. Recycle clean dry tubs contains all three elements in four words. Recycle tubs, with clean and dry hidden below, contains them only formally. The reader must assemble the rule from pieces of unequal prominence. That assembly task falls hardest on the person with least time. It also falls hardest on the reader with least English. Conditional clauses are grammatically small but pragmatically decisive here. The word if reverses the permission for a whole class of objects. Treating it as small print misjudges its logical weight [4].\n\nContamination research shows why that logical weight matters in practice. Catlin and colleagues studied pro-environmental receptacle labelling and recycling contamination. Labels that encouraged recycling without accurate guidance increased overinclusive recycling. People placed non-recyclable items into recycling when the message stressed virtue. The wish to do the right thing outran knowledge of the rule [4]. A conditional panel can produce a similar imbalance in miniature. The large verb recycle supplies the virtuous invitation to act. The small condition supplies the accuracy that should restrain action. When invitation and restraint have unequal visual weight, invitation usually wins. The resulting error is not carelessness in any simple sense. It is a predictable response to an unbalanced message design.\n\nDisposal instruction labels have been tested directly on packaging. Allison and colleagues evaluated labels for compostable plastic packaging in the United Kingdom. Clear direct wording improved correct disposal into the intended bin. Participants valued simple unambiguous symbols and instructive wording over associative logos. Items without instructions followed intuitive habits rather than correct rules [5]. The lesson transfers to infographic panels above shared bins. Directness is not only a matter of choosing simple vocabulary. It also concerns where the decisive words sit in the reading path. A direct condition buried under an icon is no longer direct. It becomes a test of eyesight, patience and prior knowledge. Good labelling should not require detective work from the reader.\n\nAttention can be guided, but guidance without information can mislead. Lotti, Barile and Manfredi tested human eye nudges above recycling instructions. Eyes combined with existing instructions reduced sorting errors substantially. Eyes alone, however, increased errors for mixed recycling and food waste. Attention needed usable information to act upon [6]. The same pairing principle applies to colour and icons on infographics. A bright panel draws the eye toward the permission headline. If the condition is faint, attention lands on an incomplete rule. Designers sometimes treat salience as an unqualified good in signage. The evidence suggests salience must be assigned to the whole instruction. Making only the permissive part salient can worsen the outcome.\n\nInfographic layout shapes comprehension and cognitive load for viewers. Majooni, Masood and Akhavan used eye tracking to compare infographic structures. A predictable zigzag layout produced higher comprehension with lower cognitive load. Readers followed the intended path more steadily in that structure [7]. A waste panel also proposes a reading path, whether designed or not. Headline, icon, colour block and footnote imply an order of importance. Readers reasonably assume that large early elements matter most. They also assume that tiny late elements are secondary details. When the tiny element carries the condition, the layout lies about importance. The layout promises that the headline is the rule. The footnote then quietly withdraws part of that promise.\n\nMessaging at the moment of disposal has measurable effects on waste streams. Brinton, Warner and Townsend tested signage at outdoor university receptacles. Signage raised recycling diversion and lowered contamination in recycling receptacles. Negative concrete messaging performed better than positive abstract messaging there [8]. Concrete negative wording names what must not enter the bin. A condition can do related work in a gentler grammatical form. Only if clean and dry implies that dirty tubs belong elsewhere. The implication strengthens when the fallback bin is named explicitly. Dirty tubs go to general waste completes the decision path. Without that line, the reader must invent the alternative alone. Many readers then choose the hopeful option instead of the correct one.\n\nBin arrangement and nearby options also shape contamination outcomes. Atkinson and colleagues evaluated environmental arrangements on a college campus. Signs, bin placement and specialised lids or food and liquid bins were examined. Contamination rate proved an underused but important measure of success [9]. Their work warns against judging a panel by diversion alone. A panel can fill the recycling bin while quietly lowering its quality. Conditional wording should therefore be judged by two outcomes together. The first outcome is correct acceptance of clean dry items. The second outcome is correct refusal of dirty or wet items. A design that raises acceptance by hiding the condition fails the second test. Both outcomes belong in any honest audit of infographic quality.\n\nEnglish adds a further layer for multilingual readers of public panels. Short conditionals such as if clean are elliptical and compressed. The missing subject and verb must be supplied by the reader. A fuller form, recycle tubs only if they are clean and dry, is clearer. It is also longer, so designers often cut it down. Compression is reasonable when the shortened form stays prominent. It becomes risky when compression combines with small type and distance. The reader must then notice, decode and apply the condition quickly. Each step adds a chance of failure under time pressure. Plain English guidance would keep the condition attached to the verb. It would also repeat the condition for each affected item group.\n\nColour and icons remain valuable within this argument, not enemies of it. Colour helps readers find the right panel from a distance. Icons help readers match the object in hand to a category. Words must then do what colour and icons cannot do. They must state conditions, exceptions and fallback destinations precisely. Redundancy across channels is therefore a strength, not clutter. The icon says tub, the colour says recycling stream, the words say if clean. Each channel answers a different part of the sorting question. Trouble begins when one channel silently overrides another channel. A green panel and a smiling tub icon can imply unconditional welcome. The condition must be strong enough to qualify that welcome. Balance among channels is the theoretical heart of this article.\n\nExceptions deserve the same treatment as main conditions in design. Greasy card, wet paper and food-soiled film are classic borderline cases. A panel that shows only pristine examples teaches an incomplete category. Readers meet the exception while holding the messy object itself. They need the exception rule at that exact moment of decision. An exception strip beside the main panel can carry that rule. It should use the same size hierarchy as other decisive wording. Burying exceptions in a leaflet or website helps almost nobody. The decision happens at the bin, not later at a desk. Point of disposal information must therefore be complete at the bin. Completeness includes the condition, the exception and the fallback.\n\nReading order in English also interacts with panel geography in corridors. Readers approach bins from one side, often carrying bags or trays. The first panel they reach may not be the correct stream. They scan sideways while walking, catching headlines before details. A condition placed low on the panel enters vision late. By then the hand may already be moving toward a lid. Designers should imagine the approach path, not only the final stance. Panels are read in motion by people with full hands. That physical reality strengthens the case for condition first wording. The earliest readable words should carry the decisive restriction. Later words can then name items, exceptions and fallback routes.\n\nTrust is another theoretical element behind conditional panel design. Readers who discover a hidden condition feel slightly deceived by it. They may then distrust other panels in the same building. Distrust spreads from one footnote to the whole sorting system. People begin to say that the rules change without warning. In fact the rule was present but practically invisible to them. Perceived fairness therefore depends on prominence, not only accuracy. A prominent condition feels like honest guidance from the institution. A hidden condition feels like a trap set for the careless. Institutions that want cooperation should avoid that feeling entirely. Honest prominence is part of the ethics of public information."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of one hundred invented composite encounters. Each composite joins a reader, a borderline object and an English infographic panel. The objects are tubs, trays, cartons and bottles with some residue. Every composite is invented, and no real person was observed or recorded. This declaration matters because the counts illustrate a framework, not field data. The audit compares five classes of conditional instruction placement. Class A places the condition first at full headline size. Class B keeps the condition on the same line as the permission. Class C prints the condition in small type beneath the icon. Class D moves the condition to a footnote at the panel bottom. Class E omits the condition and relies on icon and colour.\n\nThe selection criteria for composites were fixed before any counting began. Each composite had to involve an object with visible or felt residue. Each panel had to use English wording with colour and icons. Each encounter had to end in a coded outcome for analysis. Outcomes were clear, uncertain or wrong next step in this protocol. A clear outcome means the reader sorted the object correctly without help. An uncertain outcome means the reader hesitated, reread or asked someone. A wrong next step means the object entered the wrong bin. Uncertain and wrong outcomes together form the difficult outcomes measure. This measure counts hesitation beside error, following the argument above. The sample is a structured thought experiment, not a survey.\n\nStep one of the procedure defined the five placement classes precisely. Step two assigned each composite to exactly one placement class. Step three coded the outcome from the stated composite description. Step four recorded which boundary features each panel displayed. Boundary features included condition position, type size and fallback wording. They also included exception strips, repeated conditions and bin proximity. The analysis then compared difficult outcome shares across the five classes. It also compared feature presence across all one hundred composites. This compare step keeps the framework honest about its own construction. A reader can rebuild every count from the tables given. No hidden data source stands behind the numbers in this article.\n\nThe coding protocol borrows discipline from signage and contamination studies. Rivette tested explicit signage listing common contaminants at a university. Signage with explicit instructions reduced contamination in that nudge experiment [10]. Explicitness is therefore coded here as a feature, not assumed. Lam and colleagues studied plastic recycling symbols and consumer recognition in Vietnam. Many shoppers confused waste disposal symbols with recyclability itself [11]. Symbol confusion justifies coding icon only panels as a separate class. A recent European study of harmonised waste sorting labels is also relevant. It found text most effective for sorting accuracy, especially clear instructions. Material identifiers and component pictograms also supported correct sorting there [12]. These sources ground the criteria without supplying the composite counts.\n\nSeveral safeguards limit what the audit claims from its invented data. First, the gradient across classes is built into the composites deliberately. It demonstrates the framework rather than proving a field effect size. Second, local rules differ, so clean and dry is an example condition. Some systems accept rinsed items, others accept scraped items only. The framework concerns placement, not one universal cleanliness standard. Third, readers differ in English proficiency, vision and prior habits. The composites simplify that variety into three outcome categories. Fourth, bin design and collection quality sit outside the panel audit. A perfect panel cannot rescue a missing general waste bin nearby. These limits are stated so the conclusion stays proportionate.\n\nFor classroom use, the method can be repeated with real panels. Pupils can photograph English infographics in public places, with permission. They can code condition position, size, distance and fallback wording. They can then rewrite one panel with the condition moved first. Comparing the two versions teaches grammar as practical design. The conditional clause stops being an abstract exercise in a textbook. It becomes the difference between a clean load and contamination. Teachers should stress that invented composites are not evidence of behaviour. They are a rehearsal space for noticing how wording works. Real claims would need observation, consent and careful measurement. The present article stays within its theoretical article type throughout.\n\nA second coding pass checked each composite against the class definitions. Borderline composites were assigned by the condition's distance from the verb. Same line conditions stayed in class B even when bold. Small print under the icon stayed in class C always. Footnotes stayed in class D even when an asterisk helped. This rule prevented generous reclassification of weak placements during analysis. It also kept the five classes mutually exclusive for counting. Outcome coding followed the composite description without adding new motives. Hesitation counted as uncertain even when the bin was correct. Wrong bin choices counted as wrong even when quickly corrected later. The protocol thus measures the first decision at the panel."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result shows a steep gradient across the five placement classes. Class A, condition first at full size, had 24 composites. Only 2 of those composites ended in difficult outcomes. That share is 8.3 percent of the class A total. Class B, condition on the same line, had 22 composites. Four of those ended difficult, a share of 18.2 percent. Class C, small print beneath the icon, had 21 composites. Eight ended difficult, a share of 38.1 percent there. Class D, footnote at the panel bottom, had 18 composites. Eleven ended difficult, a share of 61.1 percent there. Class E, no condition at all, had 15 composites. Twelve ended difficult, a share of 80.0 percent there. The finding demonstrates how placement alone reorganises the decision [1].\n\nAcross all classes, 63 composites ended with a clear outcome. Another 21 composites ended uncertain, with hesitation or asking for help. The remaining 16 composites ended in a wrong next step. Difficult outcomes therefore total 37 of the one hundred composites. The evidence shows hesitation forming the larger part of difficulty. That pattern matters because hesitation is usually invisible in bin audits. A contaminated load is counted, but a confused reader is not. Yet confusion at the panel predicts tomorrow's contamination elsewhere. It also teaches readers that sorting rules are unknowable in practice. People who feel rules are unknowable stop trying to follow them. Counting uncertainty protects the human side of the system [9].\n\nThe gradient should not be read as a measured field effect. The composites were constructed to display the framework clearly. Their value lies in separating variables that real panels mix together. Position, size and distance change together across the five classes. A field study would need to vary each factor separately. It would also need real readers, real objects and consent procedures. Still, the direction of the gradient matches published signage research. Icons help identification, while explicit wording restrains overinclusive recycling [1][3]. Concrete wording speeds decisions compared with abstract category labels [2]. Attention without usable information can increase sorting errors instead [6]. The framework aligns those findings around one grammatical element. That element is the small conditional clause on the panel.\n\nClass A panels read as a single instruction from the first word. If clean and dry, recycle tubs and trays here. The reader checks the object before reaching the permission verb. Inspection happens while the object is still in the hand. The fallback line then handles the dirty case without drama. If not, use general waste beside this bin. That second sentence completes the decision tree in plain English. It also removes the shame that sometimes attaches to general waste. The reader is not failing the planet by refusing a dirty tub. The reader is following the rule exactly as written. Clear refusal routes protect recycling quality and reader morale together [5].\n\nClass B panels keep the condition visible but grammatically trailing. Recycle tubs and trays, only if clean and dry. The permission arrives first, yet the condition shares the line. Most readers in the composites still applied the condition correctly. Difficult outcomes stayed below one fifth of the class. The trailing position costs something, but proximity repays much of it. Same size type also signals that the condition truly matters. Designers who dislike condition first wording can use this compromise. They must resist shrinking the trailing clause in later revisions. Layout drift often begins with a harmless looking size reduction. Each reduction moves the panel quietly toward class C behaviour.\n\nClass C is where the infographic starts to mislead politely. The headline and icon promise that tubs belong in recycling. Small print beneath the icon adds the clean and dry condition. Readers must bend closer, slow down and decode compressed English. Many composite readers simply never reached that line in time. Others read it after already opening the recycling lid. The condition then feels like a trap rather than guidance. This is the placement most likely to be defended as complete. After all, the words are technically present on the panel. Presence, however, is not the same as communicative availability. A rule that hurried readers cannot use is functionally absent [7].\n\nClass D footnotes perform worse because distance breaks the reading path. The condition sits below unrelated panels about glass and paper. Readers must guess which footnote belongs to which item group. Asterisks and numbers add a second decoding task for everyone. Multilingual readers face that task in an additional language too. In the composites, difficult outcomes passed three fifths of the class. The footnote also invites a legalistic defence of the panel. Designers can claim the condition was disclosed to the public. Disclosure without usability serves the institution, not the reader. Public information should be judged at the point of action. By that standard, the footnote condition largely fails its purpose [8].\n\nClass E removes the condition and trusts icon, colour and goodwill. The panel shows a tub, a green background and the word recycle. Nothing tells the reader that residue changes the answer. Wishful recycling then fills the silence with hope instead. Difficult outcomes reached four fifths of this smallest class. This pattern echoes overinclusive recycling under encouraging labels [4]. It also echoes symbol confusion found among shoppers in Vietnam [11]. An icon can be recognised while its rule is misunderstood. Recognition feels like understanding, which makes the error confident. Confident errors rarely trigger the rereading that uncertain readers do. Silence about conditions is therefore an active design choice. It chooses hope as the sorting principle for borderline objects.\n\nBoundary features in the second table sharpen the practical lesson. Condition at headline size appeared in 46 composites overall. A named fallback bin appeared in only 38 composites. An exception strip for greasy or wet items appeared in 29. The condition repeated for each item group appeared in 33. A scrape or rinse verb appeared in 41 composites. Bin proximity, with general waste beside recycling, appeared in 57. Each feature answers a question the reader actually asks. Can this go here, what if it is dirty, where else. Panels that answer all three questions leave little to guesswork. Panels that answer only the first invite hopeful guessing instead. The audit shows completeness is a set of small editorial decisions.\n\nVerbs deserve special attention in conditional panel wording. Clean is an adjective that readers must judge for themselves. Scrape, empty and rinse are actions that readers can perform. A panel saying scrape food into food waste gives a path. It turns a dirty tub into an acceptable tub through action. That path must match local rules, which vary between systems. Some systems want items empty but not washed with water. Others accept a quick rinse where facilities exist nearby. The infographic should state the local verb, not a generic virtue. Explicit contaminant lists reduced contamination in Rivette's signage experiment [10]. Explicit preparation verbs can do similar work for borderline items. They replace judgement calls with doable steps at the bin.\n\nTeachers of English can use these panels as rich classroom material. Pupils can underline the verb, object and condition in each version. They can move the condition and discuss how meaning changes. They can translate the condition and notice what compression removes. They can design a panel for the school canteen bins. That design task joins grammar, design and civic responsibility together. It also fits the study of languages in multimodal texts. Colour, icon and wording each carry part of the message. Pupils learn to ask whether the parts agree with each other. A green panel with a hidden condition does not agree. Spotting that disagreement is critical reading in everyday dress.\n\nDesigners should also test panels with the readers who struggle most. New residents, visitors and pupils may read English as an additional language. Older readers may struggle with small print and low contrast. Colour vision differences can weaken colour only distinctions between streams. A condition carried by words at full size helps all three groups. It does not depend on colour perception or icon familiarity. It can be read aloud by a companion when needed. It survives photocopying, fading and poor corridor lighting better. Accessibility here is not an extra feature added later. It is the same decision as placing the condition prominently. One editorial move serves accuracy, inclusion and confidence together [12].\n\nMaintenance decides whether a good panel stays good over time. Panels fade, stickers peel and replacement bins arrive with new colours. A condition printed on a separate sticker can vanish first. Updates to local rules may change the condition itself. Someone must own the panel text as a living instruction. That owner should check condition position at every reprint. Small layout changes during reprints often shrink secondary text. The condition must be classified as primary text in the template. Templates should lock its size relative to the headline. They should also lock the fallback line beside the condition. Governance of templates prevents slow drift toward footnote behaviour.\n\nThe framework also clarifies what success should look like in measurement. Diversion weight alone can reward contamination and wishful recycling. Contamination rate alone can reward refusing everything recyclable. Hesitation counts add the reader experience to both measures. A balanced audit records clear, uncertain and wrong outcomes together. It also records which placement class each panel belongs to. Over time, panels can move from class D toward class A. That movement is cheap, visible and easy to verify. It gives managers a target that does not require new bins. It gives teachers a before and after text for discussion. It gives readers rules they can actually follow at speed.\n\nConsider a canteen tray return during a busy lunch break. Pupils carry trays, cups, tubs and napkins in both hands. They have seconds to separate items while the queue presses forward. A condition first panel lets them sort while still walking. Dirty tubs go one way, clean cups go another way. A footnote panel forces them to stop and search for details. The queue then stalls, and staff begin waving people through. Speed pressure quietly overrides the hidden rule for everyone. Design that ignores queue pressure will fail at peak times. Peak times are exactly when contamination volumes are largest. The panel must work for the busiest minute, not the quietest.\n\nConsider also a visitor who reads English well but knows different rules. At home, rinsed tubs are accepted in the recycling stream. In this building, only scraped dry tubs are accepted instead. The visitor's prior knowledge confidently supplies the wrong condition. A prominent local condition can override that imported habit. A hidden condition cannot compete with years of home practice. This is why local rule dates appeared in the audit. A dated panel signals that rules here may differ from elsewhere. It invites the visitor to read rather than assume. Prominence and dating together respect mobile readers and their habits.\n\nThe cost argument also deserves a direct answer in discussion. Moving words on a panel costs design time, not new infrastructure. Reprinting a panel costs far less than rejecting contaminated loads. Staff time spent resorting bags also carries a real cost. So does the morale cost when careful readers feel tricked. Against those costs, larger condition type is remarkably cheap. The main sacrifice is a little space for decorative elements. Decorative space should yield to decisive wording every time. A panel is an instruction first and a poster second. Beauty can support clarity, but it must not bury conditions."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that condition placement is part of the instruction. An English waste sorting infographic should state its condition prominently. If clean and dry belongs before or beside the permission verb. It should share the headline size and the reading path. The fallback bin for dirty items should be named beside it. Exception strips should handle greasy, wet and soiled borderline items. These moves follow the evidence on signage, labels and attention [1][3][5]. That prominence also helps readers who meet English as an additional language. A complete rule at the bin beats a disclosed rule in footnotes. Presence on the panel is not enough for public information.\n\nThe invented composites show the gradient in countable form. Difficult outcomes rose from 8.3 percent in class A. They reached 80.0 percent when the condition was absent. Those numbers illustrate the framework rather than measure a city. Their honesty depends on the declaration that composites are invented. Future field work could test placement with real readers and consent. It should vary position, size and distance one factor at a time. It should count hesitation beside contamination and diversion together. Until then, designers need not wait for perfect evidence. Moving a condition costs almost nothing and risks very little. The burden of proof should fall on hiding decisive wording.\n\nFor schools, the panel becomes a lesson in how English works. The small word if carries the weight of the whole rule. Pupils who see that weight read public texts more critically. They also write instructions that other people can actually follow. That is a civic skill as much as a language skill. The next panel a reader meets may concern safety or health. Conditional wording there deserves the same prominence and care. Designers, teachers and bin managers share one simple standard. Say the condition where the decision happens, in readable words. Then the infographic finally keeps the promise its colours make [12].\n\nOne practical test can be applied to any existing panel today. Cover everything except the headline and read what remains aloud. If the headline alone gives unconditional permission, redesign is needed. Then cover the headline and read only the condition aloud. If the condition cannot stand alone, it is probably too weak. Finally, ask where a dirty item should go instead. If the panel does not answer, add the fallback line. These three checks take minutes and need no special equipment. They turn the framework into a habit for managers and teachers. Repeated habits, applied at every reprint, keep conditions prominent.\n\nManagers can begin with the panels nearest food and drink. Those panels meet the messiest objects and the longest queues. A short walk with a notebook can classify each panel quickly. Condition first panels need only routine checks at reprint time. Small print and footnote panels should be redesigned first there. The fallback line should be added during the same redesign. Staff who empty the bins should be asked what confuses people. Their answers often name the exact borderline objects that matter. That local knowledge can choose the exception strip examples wisely. Redesign then answers real confusion rather than imagined confusion alone.\n\nThe wider lesson reaches beyond waste sorting into public English generally. Conditions govern medicine labels, safety notices, tickets and school rules too. Wherever a permission depends on a condition, prominence is honesty. Readers should not need perfect eyesight or unlimited time to comply. They need the decisive words where their eyes naturally land. Designers who honour that need make institutions easier to trust. Teachers who explain it give pupils a durable reading skill. Both effects begin with one small clause moved into view. If clean and dry deserves the headline, not the footnote. The panel should say so, clearly, before the hand moves [2]."
+    }
+  ],
+  "slug": "english-waste-sorting-infographic-clean-if-condition-placement-audit",
+  "tables": [
+    {
+      "caption": "Condition placement class and difficult outcomes in one hundred invented composite English waste sorting infographic encounters",
+      "rows": [
+        [
+          "Placement class",
+          "Encounters",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Condition first, headline size, fallback named",
+          "24",
+          "24.0%",
+          "2"
+        ],
+        [
+          "B Condition same line as permission",
+          "22",
+          "22.0%",
+          "4"
+        ],
+        [
+          "C Condition small print beneath icon",
+          "21",
+          "21.0%",
+          "8"
+        ],
+        [
+          "D Condition footnote at panel bottom",
+          "18",
+          "18.0%",
+          "11"
+        ],
+        [
+          "E No condition, icon and colour only",
+          "15",
+          "15.0%",
+          "12"
+        ],
+        [
+          "All composites",
+          "100",
+          "100.0%",
+          "37"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and boundary features in one hundred invented composite English waste sorting infographic encounters",
+      "rows": [
+        [
+          "Measure",
+          "Encounters",
+          "Share"
+        ],
+        [
+          "Clear outcome",
+          "63",
+          "63.0%"
+        ],
+        [
+          "Uncertain outcome",
+          "21",
+          "21.0%"
+        ],
+        [
+          "Wrong-next-step outcome",
+          "16",
+          "16.0%"
+        ],
+        [
+          "Condition at headline size",
+          "46",
+          "46.0%"
+        ],
+        [
+          "Named fallback bin",
+          "38",
+          "38.0%"
+        ],
+        [
+          "Exception strip for greasy or wet items",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Condition repeated per item group",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Scrape, empty or rinse verb stated",
+          "41",
+          "41.0%"
+        ],
+        [
+          "General waste beside recycling",
+          "57",
+          "57.0%"
+        ],
+        [
+          "Icon beside item name",
+          "72",
+          "72.0%"
+        ],
+        [
+          "Colour stream block",
+          "81",
+          "81.0%"
+        ],
+        [
+          "Local rule date stated",
+          "26",
+          "26.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "If Clean Comes Last: Conditional Wording on English Waste-Sorting Infographics"
+}
