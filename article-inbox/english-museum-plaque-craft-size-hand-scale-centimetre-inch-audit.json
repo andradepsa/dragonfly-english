@@ -1,0 +1,311 @@
+{
+  "abstract": "The objective of this article is to examine how English museum plaques for local craft state object size through part names, centimetres, inches, and hand references. The method is a theoretical audit of one hundred invented composite plaques, coded in five clarity classes with twelve binary features. The result shows difficult outcomes rising from 10.0 percent in the fullest bundle to 87.5 percent in the weakest bundle. Missing part names, single unit systems, and absent body references produced the most uncertain and wrong size pictures. The conclusion is that a short size line naming the part, giving both units, adding an approximate hand phrase, and sitting early on the plaque helps global visitors picture craft at human scale. Part naming prevented wrong pictures, dual units removed forced conversion, and the hand phrase supplied the missing image. Early placement protected all three supports from being missed during a brief gallery reading. The article offers a repair order that small museums and school exhibitions can apply plaque by plaque.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred museum plaques, objects, makers and outcomes are invented composites declared in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Composite total: 20 + 24 + 22 + 18 + 16 = 100 plaques",
+    "Outcome total: 57 + 27 + 16 = 100 plaques",
+    "Difficult outcomes: 27 + 16 = 43 plaques",
+    "Difficult outcomes by class: 2 + 6 + 9 + 12 + 14 = 43 plaques",
+    "Class A difficult share: 2 / 20 = 10.0 percent",
+    "Class E difficult share: 14 / 16 = 87.5 percent"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "museum plaque",
+    "local craft",
+    "object size",
+    "hand scale",
+    "centimetres and inches",
+    "English label"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:03:53Z",
+  "references": [
+    {
+      "authors": "Reitstätter, L.; Galter, K.; Bakondi, F.",
+      "database": "crossref",
+      "doi": "10.1080/10645578.2021.2018251",
+      "source": "Visitor Studies",
+      "source_site": "https://doi.org/",
+      "title": "Looking to Read: How Visitors Use Exhibit Labels in the Art Museum",
+      "url": "https://doi.org/10.1080/10645578.2021.2018251",
+      "year": 2022
+    },
+    {
+      "authors": "Johnstone, E.; Liao, M.-H.",
+      "database": "crossref",
+      "doi": "10.60923/issn.1974-4382/22573",
+      "source": "mediAzioni",
+      "source_site": "https://doi.org/",
+      "title": "Translation and Curiosity in the Museum: A comparative study of Theme and Concurrence in source- and target-language museum labels",
+      "url": "https://doi.org/10.60923/issn.1974-4382/22573",
+      "year": 2026
+    },
+    {
+      "authors": "Kjeldsen, A. K.; Jensen, M. N.",
+      "database": "crossref",
+      "doi": "10.5617/nm.3002",
+      "source": "Nordisk Museologi",
+      "source_site": "https://doi.org/",
+      "title": "When words of wisdom are not wise. A study of accessibility in museum exhibition texts",
+      "url": "https://doi.org/10.5617/nm.3002",
+      "year": 2015
+    },
+    {
+      "authors": "Castellotti, S.; D'Agostino, O.; Mencarini, A.; Fabozzi, M.; Varano, R.; Mastandrea, S.; Baldriga, I.; Del Viva, M. M.",
+      "database": "crossref",
+      "doi": "10.1371/journal.pone.0284149",
+      "source": "PLoS ONE",
+      "source_site": "https://doi.org/",
+      "title": "Psychophysiological and behavioral responses to descriptive labels in modern art museums",
+      "url": "https://doi.org/10.1371/journal.pone.0284149",
+      "year": 2023
+    },
+    {
+      "authors": "Miglietta, A. M.; Pace, R.; Boero, F.",
+      "database": "crossref",
+      "doi": "10.1080/10645578.2011.608022",
+      "source": "Visitor Studies",
+      "source_site": "https://doi.org/",
+      "title": "Evaluating Students' Comprehension of Messages on Panels",
+      "url": "https://doi.org/10.1080/10645578.2011.608022",
+      "year": 2011
+    },
+    {
+      "authors": "Bitgood, S. C.; Patterson, D. D.",
+      "database": "crossref",
+      "doi": "10.1177/0013916593256006",
+      "source": "Environment and Behavior",
+      "source_site": "https://doi.org/",
+      "title": "The effects of gallery changes on visitor reading and object viewing time",
+      "url": "https://doi.org/10.1177/0013916593256006",
+      "year": 1993
+    },
+    {
+      "authors": "Turgay Zıraman, A.; Imamoğlu, Ç.",
+      "database": "crossref",
+      "doi": "10.1177/0013916518804017",
+      "source": "Environment and Behavior",
+      "source_site": "https://doi.org/",
+      "title": "Visitor Attention in Exhibitions: The Impact of Exhibit Objects' Ordinal Position, Relative Size, and Proximity to Larger Objects",
+      "url": "https://doi.org/10.1177/0013916518804017",
+      "year": 2020
+    },
+    {
+      "authors": "Maltz, M. V.; Stubbs, K. M.; Quinlan, D. J.; Rzepka, A. M.; Martin, J. R.; Culham, J. C.",
+      "database": "crossref",
+      "doi": "10.1167/jov.21.10.21",
+      "source": "Journal of Vision",
+      "source_site": "https://doi.org/",
+      "title": "Familiar size affects the perceived size and distance of real objects even with binocular vision",
+      "url": "https://doi.org/10.1167/jov.21.10.21",
+      "year": 2021
+    },
+    {
+      "authors": "Fisher, C.; Sperandio, I.",
+      "database": "crossref",
+      "doi": "10.1037/xhp0000543",
+      "source": "Journal of Experimental Psychology: Human Perception and Performance",
+      "source_site": "https://doi.org/",
+      "title": "Familiar size effects on reaction time: When congruent is better",
+      "url": "https://doi.org/10.1037/xhp0000543",
+      "year": 2018
+    },
+    {
+      "authors": "Jones, M. G.; Forrester, J. H.; Gardner, G. E.; Andre, T.; Taylor, A. R.",
+      "database": "crossref",
+      "doi": "10.1111/j.1949-8594.2011.00130.x",
+      "source": "School Science and Mathematics",
+      "source_site": "https://doi.org/",
+      "title": "Students' Accuracy of Measurement Estimation: Context, Units, and Logical Thinking",
+      "url": "https://doi.org/10.1111/j.1949-8594.2011.00130.x",
+      "year": 2012
+    },
+    {
+      "authors": "Kotsopoulos, D.; Makosz, S.; Zambrzycka, J.",
+      "database": "crossref",
+      "doi": "10.1080/10409289.2015.1060801",
+      "source": "Early Education and Development",
+      "source_site": "https://doi.org/",
+      "title": "Number knowledge and young children's ability to measure length",
+      "url": "https://doi.org/10.1080/10409289.2015.1060801",
+      "year": 2017
+    },
+    {
+      "authors": "Wilson, P. F.; Stott, J.; Warnett, J. M.; Attridge, A.; Smith, M. P.; Williams, M. A.",
+      "database": "crossref",
+      "doi": "10.1111/cura.12244",
+      "source": "Curator: The Museum Journal",
+      "source_site": "https://doi.org/",
+      "title": "Evaluation of touchable 3D-printed replicas in museums",
+      "url": "https://doi.org/10.1111/cura.12244",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A visitor stops before a small woven basket behind glass. The English plaque says that the basket is thirty-eight centimetres wide. The visitor reads the number, looks at the basket, and still cannot picture its size. Glass, distance, and a raised shelf remove the usual clues from touch. A number alone does not tell the hand how wide the rim would feel. This small failure matters because craft objects were made to be held, carried, filled, or worn. Size is part of their meaning, not a decorative detail. When English serves as a shared language for visitors from many countries, the plaque must carry that size across different habits of measurement. Some readers think first in centimetres. Others think first in inches. Others trust a hand, a forearm, or a familiar bottle more than any unit.\n\nResearch on exhibit labels shows that visitors do read, but they read selectively and in movement. Eye tracking and questionnaire work found that labels guide the path between looking at an object and looking back at text [1]. A size line therefore competes with the object itself for a few seconds of attention. If the line needs mental arithmetic, many readers will skip it. If the line gives a quick bodily comparison, the eye can return to the object with a better sense of scale. The question is not whether a plaque should be exact. The question is how exactness can become readable before the visitor walks away.\n\nTranslated labels add a second layer to this problem. Work on source and target language museum labels shows that shifts in wording can support or disturb the link between curiosity and the displayed object [2]. A dimension line is easy to translate word by word. It is harder to translate as an experience of size. The words height, width, diameter, and depth may be known, yet their order can still confuse. A reader may not know which number belongs to the opening and which belongs to the base. Accessibility research on museum texts likewise warns that jargon, dense compounds, and official phrasing reduce comprehension even when a text looks short [3]. Numbers can hide the same kind of density.\n\nThis article examines English museum plaques for local craft through one narrow lens: how size is stated. The audit asks whether a reader can predict three things from the plaque alone. First, can the reader say roughly how large the object is in the hand or on the body? Second, can the reader tell which measurement belongs to which part? Third, can the reader compare the object with a neighbouring piece without converting units in silence? These three predictions turn a polite dimension line into a testable reading task. They also expose failures that a general praise of clarity would miss.\n\nThe contribution of this article is a novel size reading framework for short English craft plaques. The new framework separates unit choice, part naming, bodily reference, and visual scale support. It treats a hand comparison not as a charming extra but as a measurement bridge. It also treats the order of numbers as part of grammar, because first position often reads as the main size. The framework is deliberately small enough for a school exhibition or a small museum. A curator can apply it to one plaque in minutes. A teacher can use it to show students how English, number, and the body meet in public writing.\n\nThe scenario is invented and declared as such. One hundred composite plaques were constructed for baskets, clay vessels, carved figures, woven cloth, wooden tools, and beaded ornaments. No real museum, maker, visitor, or object is reported. The counts are a theoretical coding exercise, not field data. This honesty matters because the aim is to test wording, not to claim a survey. The article therefore speaks about predicted reading difficulty inside the composites. It does not claim that real visitors behaved in these proportions. That limit is stated now and kept throughout the discussion.\n\nConsider three versions of the same size line. The first says only thirty-eight by twenty-four. The second says rim width thirty-eight centimetres, height twenty-four centimetres. The third adds about fifteen inches across the rim, about two open hands. Only the third version lets a stranger act out the size silently. The first version is a record for staff who already know the object. The second version is correct but still abstract for many readers. The third version joins correctness to imagination. This article argues that the third version should be the normal aim for English craft plaques. It also shows, through the audit, how often each support was missing inside the composites."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Museum label research gives the first reason to take a short size line seriously. Visitors differ in reading affinity, yet even brief readers use labels to decide where to look next [1]. A dimension placed after a long story may never be reached. A dimension placed early, beside the object name, can frame the first look. Position is therefore part of meaning. The same number can help at the top of a plaque and fail at the bottom. This point is simple, but it changes design choices. It argues against hiding measurements in a credit line with accession numbers and donor names. Those lines serve records. A size line serves perception.\n\nDescriptive labels can also deepen inspection when they point to visible features. Experimental work with essential and descriptive labels found longer looking and stronger engagement after detailed description [4]. A good size phrase works in that descriptive way. It tells the visitor to notice the rim, the shoulder, the handle, or the fall of cloth. It gives the eye a task with a measurable edge. By contrast, a bare pair of numbers asks the eye to do arithmetic without a target. The difference is not length alone. The difference is whether words send attention back to a part that can be seen.\n\nComprehension studies of museum panels add a warning about assumed knowledge. Students tested on panel messages showed that readability and message design affect what is acquired in a short visit [5]. A plaque writer may assume that every reader knows centimetres, inches, diameter, and the order height by width by depth. That assumption is unsafe in a global English setting. Some readers know the unit but not the part word. Some know the part word but not the unit. Some know both and still cannot picture the result. Each gap needs a different repair, so a single instruction to write clearly is too weak.\n\nGallery studies have long shown that words per label, letter size, and label location influence reading [6]. Size wording inherits all three constraints. A conversion in smaller type may be present but functionally absent. A hand comparison placed on a second card may be missed. A long parenthesis after the main number can break the line at the exact point where the eye needs rest. Design and language cannot be separated here. The audit therefore codes not only what a plaque says but where the size help sits. Help that is hard to find counts as weak help.\n\nRelative size also shapes attention inside an exhibition. Research on ordinal position and relative object size found that larger objects attract and hold more attention, with effects on neighbours [7]. A small craft piece beside a large textile or vessel can look smaller than it is. The plaque then has to correct a visual impression created by the display. This correction is harder when the number uses an unfamiliar unit. A bodily reference can counter the neighbour effect because the hand does not change when the next object grows. The reference is stable even when the gallery arrangement is not.\n\nFamiliar size research explains why a hand comparison can work so quickly. Studies of real objects show that familiar size affects perceived size and distance even when binocular cues are available [8]. People bring stored expectations about how big known things should be. A plaque can borrow that stored knowledge by naming a hand span, a forearm, or two cupped hands. The comparison is approximate, and the plaque should say so. Approximation is not a defect when the exact number stands beside it. The pair gives both precision and a picture. Either one alone gives only half of the task.\n\nReaction time work on familiar size adds a further caution. Prior knowledge of object size can help or interfere depending on viewing conditions and congruence [9]. A misleading comparison is therefore worse than no comparison. Saying that a vessel is about as tall as a bottle fails if bottles vary widely in the reader's home. Saying that a basket fits across two open hands is safer because the reader owns the reference. Body based references travel with the visitor. Product based references depend on markets, brands, and habits. The audit rewards the first kind and treats the second kind with suspicion.\n\nMeasurement estimation research shows that unit familiarity changes accuracy. Students estimating lengths were less accurate in metric units than in English or novel units in one study, and accuracy depended on task context [10]. The lesson is not that one system is better. The lesson is that the reader's history with a unit matters. A plaque for global visitors cannot know that history. Giving centimetres and inches together removes one forced conversion. It does not remove the need to picture the result. Dual units solve the symbol problem, while a hand reference solves the image problem. Strong plaques do both.\n\nWork on young children's length measurement shows a related point about standard and nonstandard units. Children may prefer standard units, yet number knowledge and unit understanding develop together [11]. Adult visitors are not children, but the pairing still holds. A standard unit gives shared precision. A nonstandard body unit gives immediate scale. Museums often treat the second as informal and therefore unworthy. That judgement confuses formality with usefulness. A hand span is not a replacement for centimetres. It is a bridge that lets the standard number land in perception before the visitor moves on.\n\nTouchable replicas and handling research complete the background. Evaluation of touchable printed replicas in museums found enthusiasm and potential educational benefit when visitors could handle a copy [12]. Most craft originals cannot be handled, and many should not be. The plaque must then do in words part of what the hand would do in seconds. It must suggest grip, span, weight bearing, and reach without inviting touch. Phrases such as fits in one hand, spans two hands, or reaches the elbow carry that suggestion. They also respect conservation because the body is imagined, not applied to the object.\n\nThese strands lead to a clear theoretical expectation. Plaques that name the part, give both unit systems, add a body reference, and place the help early should produce fewer difficult readings. Plaques that give one number, one unfamiliar unit, no part name, and no reference should produce many difficult readings. The middle cases are the interesting ones. They show which single repair helps most when space is tight. A small museum may not rewrite every plaque at once. It needs to know whether to add inches, name the rim, or add a hand phrase first. The audit is built to answer that practical ordering question.\n\nA further theoretical point concerns the order in which size words arrive. English often places the part before the number, as in rim width thirty-eight centimetres. That order gives the reader a hook before the value lands. Reversing the order forces the reader to hold a bare number in memory. Memory then has to wait for a label that may come late or never. Short term memory in a gallery is already busy with companions, directions, and the next room. A plaque should not spend that memory on avoidable suspense. Part first, number second, bridge third is therefore a grammar of care. It respects the sequence in which perception actually happens.\n\nThe distinction between diameter, width, and length deserves special attention. Diameter belongs to round openings and round bases. Width belongs to the widest span across a front view. Length belongs to the longest span, often along cloth or a tool. Mixing these words creates a false geometry in the reader's mind. A round basket described by length sounds oval. A flat cloth described by diameter sounds round. English learners may know each word alone yet miss the shape each word implies. A careful plaque chooses the word that matches the visible shape. It may even add top opening or widest point as a gloss."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of one hundred invented composite English plaques for local craft objects. Each composite was written as a short plaque with a title, a maker line, a material line, and a size line. The objects were baskets, vessels, figures, cloth, tools, and ornaments. Sizes ranged from a bead strand that fits in a palm to a cloth that reaches across both arms. The sample is a constructed data source, not a collection of real museum texts. This declaration follows the label research caution that reading behaviour depends on setting and design [1][6]. No claim about a named institution is made.\n\nThe first step in the protocol was to define twelve binary features for the size line. The features were part named, height and width order stated, centimetres given, inches given, both units together, hand reference, arm or body reference, familiar object reference, approximation word such as about, scale drawing or silhouette, size line placed early, and a comparison with a neighbouring object. Each feature was coded as present or absent. The criteria were written before the composites were sorted into classes. This order matters because it prevents the classes from being invented after the outcomes were known.\n\nThe second step was selection of five clarity classes, labelled A to E. Class A plaques named the part, gave both units, added a body reference, and placed the size early. Class B plaques gave both units and named the part but lacked a body reference. Class C plaques gave one unit with a part name or a weak object comparison. Class D plaques gave one unit, unclear part order, and no useful reference. Class E plaques omitted the size, buried it in a record line, or gave a number without a unit. The classes form a ladder from full support to almost no support.\n\nThe third step was outcome coding for each composite. A clear outcome meant that the three reading predictions could be made from the plaque alone. An uncertain outcome meant that one prediction needed guessing or conversion. A wrong next step outcome meant that the wording invited a false picture, such as reading diameter as height. Difficult outcomes combine the uncertain and wrong next step groups. The analysis compares difficult shares across classes and counts feature presence across all composites. The procedure is a structured review of invented cases, so percentages describe the coding exercise only.\n\nTwo safeguards shaped the analysis. First, every composite kept the same basic plaque length, so class differences would not simply reflect longer text. This responds to evidence that text length and placement affect reading [4][6]. Second, object types were spread across classes, so baskets did not cluster in the clear group. A basket in class E and a basket in class A differ in wording, not in kind. The comparison therefore isolates the size line as far as an invented exercise can. Real galleries add lighting, crowding, and companion talk, which the composites do not model.\n\nThe review also checked conversion accuracy inside the composites. One inch equals two point five four centimetres, and rounded pairs had to stay within a sensible tolerance. A plaque that printed thirty-eight centimetres as twenty inches was coded as wrong, not merely weak. This rule matters because dual units help only when they agree. A false conversion damages trust in the whole plaque. It can also make a careful reader doubt the maker line and the material line. Accuracy is therefore a feature, not a background assumption, in this method.\n\nFinally, the audit recorded which single repair would move each difficult composite up one class. Repairs were adding inches, adding centimetres, naming the part, adding a hand phrase, moving the size line early, or adding a silhouette. This step turns description into guidance. It also follows the accessibility warning that recommendations should be operative for practitioners [3]. A finding that class E is weak helps nobody unless the cheapest effective repair is named. The development section therefore reports both the ladder and the repair order that the ladder implies.\n\nThe coding also recorded sentence shape inside the size line. Lines were marked as part first, number first, or record style. Record style meant a string of numbers with multiplication signs and no part words. This extra coding helped explain wrong next step outcomes. It also gave the repair analysis a language target, not only a content target. A plaque can contain the right facts in the wrong order. The method therefore treats order as data. That choice follows the accessibility literature, where sentence structure affects comprehension as much as vocabulary [3].\n\nConsistency checks closed the protocol. Class totals, outcome totals, and feature counts were cross added before interpretation began. Every difficult outcome had to belong to exactly one class. Every composite had to appear once in the outcome split. Conversion pairs were checked against the two point five four relation. These checks sound mechanical, yet they protect the argument. A ladder built on miscounted cases would mislead a curator. The equations and tables in this article let a reader repeat the arithmetic. Transparency is part of the method, not an ornament after it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result shows a steep ladder across the five clarity classes. Difficult outcomes were two of twenty in class A, or ten percent. They rose to six of twenty four in class B, or twenty five percent. Class C reached nine of twenty two, about forty one percent. Class D reached twelve of eighteen, about sixty seven percent. Class E reached fourteen of sixteen, or eighty seven point five percent. The evidence demonstrates that size help is cumulative. Each removed support makes the next weakness harder to repair by guessing. The finding is consistent with label research on selective reading [1] and with panel comprehension work [5].\n\nThe overall outcome split was fifty seven clear, twenty seven uncertain, and sixteen wrong next step. Difficult outcomes therefore totalled forty three of one hundred composites. This result should not be read as a visitor statistic. It is a coding result inside invented cases. Its value lies in comparison, not in prevalence. The comparison shows where wording stops being a minor style choice. Below class C, the reader must supply missing structure from memory. Above class C, the plaque supplies that structure and the reader only has to look. That shift is the practical heart of the audit.\n\nFeature counts help explain the ladder. Part naming appeared in sixty eight composites. Centimetres appeared in seventy four, inches in forty nine, and both units together in forty one. A hand reference appeared in only thirty three composites. An arm or body reference appeared in twenty one. A familiar object reference appeared in twenty six. An approximation word appeared in thirty eight. A silhouette appeared in eighteen. Early placement appeared in fifty five. The evidence shows that the cheapest help, a short hand phrase, was also among the rarest. Writers gave numbers more readily than pictures.\n\nThe gap between centimetres and inches is instructive. Many composites assumed a metric reader and stopped there. That assumption may suit a local audience, yet the plaque was written in English for global visitors. English wording with only metric size sends a mixed signal. It welcomes the reader in one code and tests the reader in another. Measurement estimation research warns that accuracy depends on unit familiarity and context [10]. Dual units are therefore not decoration for tourists. They are part of the welcome that English on the plaque promises. The same logic applies in reverse where inches stand alone.\n\nPart naming was the strongest single feature after dual units. When a plaque said rim width, base width, and height in that order, uncertain outcomes fell sharply. When it printed three numbers separated by multiplication signs, readers had to guess the mapping. The wrong next step outcomes clustered in this pattern. A diameter read as height makes a vessel look tall and narrow. A cloth length read as width makes a wrap look like a scarf. These are not small errors. They change how the object would meet the body, which is exactly what craft size should convey.\n\nThe hand reference showed the clearest repair value. Composites with a hand phrase rarely produced wrong next step outcomes, even when only one unit was given. The phrase did not need to be exact. Wording such as about two open hands across the rim gave a scale that the number then refined. This finding aligns with familiar size research on perceived size [8] and with the caution that congruent references help most [9]. A hand is congruent because the visitor can test it silently. A bottle, a phone, or a coin is less stable across countries and generations.\n\nBody references beyond the hand helped for larger objects. A cloth described as reaching from fingertip to fingertip across outstretched arms was easier to picture than a length alone. A carrying basket described as reaching the hip when held by its handle gave height a human anchor. These phrases also restore use to the object. They remind the reader that size was decided by a maker's body and a user's body. That reminder is culturally important. It prevents the plaque from reducing craft to dimensions in a store room. The number stays, but the body returns beside it.\n\nSilhouettes helped when they included a hand or a human outline at the same scale. A plain rectangle with arrows helped less. The rectangle repeated the numbers in graphic form without adding a reference. A hand outline added the missing bridge. This distinction matters for small museums with limited design budgets. A simple line drawing of a hand beside the object outline costs little to print. It can be reused across a case with only the object shape changed. The evidence suggests that such a drawing is not an illustration extra. It is measurement support in visual form.\n\nEarly placement mattered more than expected. When the size line sat directly under the object name, clear outcomes rose even in class C. When the same line sat after a paragraph about history, uncertain outcomes rose. This result fits gallery findings on label location and reading time [6]. It also fits descriptive label research, where guidance toward visible features deepens looking [4]. A size line is guidance. It should arrive before the visitor has already formed a false scale impression. Correction after the fact is weaker than framing at the start.\n\nApproximation words played a quiet but important role. The word about before a hand comparison signalled honest rounding. Without it, a phrase such as two hands across sounded like a promise. Readers with small or large hands then distrusted the plaque. With about, the same phrase invited a rough test. This is a language point that English teachers can use. Approximation is not vagueness when the exact number stands nearby. It is a marker that separates the bridge from the measurement. The audit coded that separation as a strength, not as a lack of precision.\n\nNeighbour comparison helped only when the neighbour was stable and visible. A plaque that said smaller than the vessel on its left worked while the display stayed fixed. It failed in composites where objects rotated or loans changed. Relative size research shows that neighbours affect attention and impression [7]. A comparison that depends on a neighbour inherits that instability. Body references do not move when a loan leaves. The repair order therefore places neighbour comparison last. It is useful as a supplement, never as the main scale support. Curators who rotate displays should treat such lines as temporary text.\n\nTranslation quality interacted with every feature. Composites that translated a local part word literally, without a gloss, produced uncertain outcomes even with dual units. A rim called by an unfamiliar local term needed a short English gloss such as top opening. This finding echoes work on translated labels and the link between wording and object engagement [2]. Keeping a local term respects the maker community. Adding a gloss respects the visitor. The plaque can do both in a few words. Size wording is a good place to model that double respect because the part can be pointed to.\n\nAccessibility wording also mattered inside the number line. Long compounds and passive phrasing made even short lines hard to parse. A line such as dimensions are constituted by a height measurement of thirty eight centimetres wasted the reader's seconds. A line such as height thirty eight centimetres, about fifteen inches, worked better. This contrast supports accessibility findings on jargon and officialese in museum texts [3]. Plain order is not a dumbing down. It is a way to spend the reader's limited attention on the object rather than on the sentence. The craft deserves that attention.\n\nThe repair analysis gives a practical order for a museum that cannot rewrite everything. First, name the part for every number. Second, add the missing unit system beside the present one. Third, add a hand or body phrase with about. Fourth, move the size line up under the object name. Fifth, add a hand silhouette where printing allows. This order follows the ladder evidence. Part naming prevents wrong pictures. Dual units remove forced conversion. The body phrase supplies the image. Placement protects all three from being missed. Each step is cheap, and each step can be checked by a non specialist.\n\nFor teaching English as a global language, the audit offers a compact classroom task. Students can rewrite one weak plaque in three versions, adding one repair at a time. They can test each version on a partner who must sketch the object size with hands. The sketch makes comprehension visible without a test score. Vocabulary such as rim, base, span, reach, and about gains a real use. Number reading in English also gains a purpose beyond reciting digits. The task joins language, measurement, and respect for makers in one short text that students can revise.\n\nLimits must stay in view. The composites are invented, so the percentages are not visitor data. Real reading depends on light, crowding, language background, eyesight, and companion talk. Handling research shows that touch adds knowledge that words only approximate [12]. A plaque cannot replace that knowledge, and it should not pretend to. Some objects also carry restricted knowledge where size, use, or handling should not be described freely. In such cases the maker community decides what may be said. The framework serves that decision. It does not override it.\n\nA further limit concerns body diversity. Hands and arms differ, and some visitors cannot use a hand reference in the usual way. The exact number therefore remains essential. Dual units remain essential. A silhouette with a scale bar remains useful. The body phrase is a bridge, not a gate. Offering several bridges is the inclusive choice. That choice also protects the plaque when one bridge fails for one reader. Redundancy in a short text is often treated as waste. Here redundancy is access, because each reader arrives with a different body and a different unit history.\n\nThe discussion therefore returns to a simple claim with evidence behind it. Size on an English craft plaque is a reading task, not a record line. When the plaque names the part, gives both units, adds a body bridge, and places the help early, difficult readings fall to a small minority inside the composites. When those supports are absent, difficult readings dominate. The difference is produced by a handful of words. Those words decide whether a global visitor meets the object at human scale or leaves with a number that never became a picture.\n\nThe order coding sharpened the interpretation. Part first lines produced clear outcomes far more often than number first lines. Record style lines produced most of the wrong next step outcomes. This result shows that grammar carries measurement meaning. A reader who meets a number before a part must store the number without a home. By the time the part arrives, the number may attach to the wrong feature. The repair is almost free. Moving two words earlier can prevent a false picture. Few museum improvements offer that ratio of cost to benefit. The finding also gives English teachers a concrete example of word order with visible consequences.\n\nDiameter wording caused a specific cluster of errors. Round vessels and baskets described only by diameter left readers unsure about height. Some pictured a shallow dish. Others pictured a tall jar. The single number could not settle the shape. Adding height beside diameter settled it at once. Adding a hand phrase for the opening settled it even faster. The lesson is that one measurement rarely describes a three dimensional craft object. At least two dimensions, each named, are needed for a mental model. A third dimension helps where depth or thickness changes use.\n\nCloth composites showed a different pattern. Length alone made wraps, runners, and hangings sound similar. Width separated a narrow runner from a wide wrap. A body phrase such as reaches across both arms separated them further. Cloth also folds, drapes, and moves, so a flat measurement understates its presence. Words such as falls to the knee when worn restore that movement. The audit therefore treats worn or draped size as part of craft size. A plaque that only gives flat dimensions tells a storage truth. It misses the truth of use, which is where meaning lives.\n\nTool composites raised the question of grip. A handle length in centimetres meant little without a hand reference. Phrases such as handle fits one closed hand made the tool imaginable. They also suggested the force and skill that use required. This suggestion honours the maker without romantic language. It shows that size was fitted to work. The same point held for carved figures meant to be held during storytelling. Palm size was not a cute detail. It was evidence about how the object entered social life. Size wording can carry that evidence quietly.\n\nOrnament composites tested the smallest scale. Bead strands and earrings needed palm and finger references, not arm references. A strand described as resting across an open palm was clear. A strand described only in centimetres was uncertain for many coded readings. Small objects suffer most from glass and distance. They look larger in photographs and smaller in cases. The plaque must correct both illusions. A finger width reference for a bead, with about, gave a precise kind of smallness. Precision at small scale is still precision, and the hand supplies its units."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to examine how English museum plaques for local craft state object size. The method was a theoretical audit of one hundred invented composite plaques, coded with twelve features and five clarity classes. The result shows difficult outcomes rising from ten percent in the fullest class to eighty seven point five percent in the weakest class. Part naming, dual units, a hand or body reference, and early placement formed the strongest bundle. The conclusion is that a size line should be written as reading help, not as a store room record [1][3].\n\nThe practical message fits on one card. Name the part. Give centimetres and inches together. Add about and a hand phrase. Put the line where the eye starts. Check that conversions agree. These steps cost little and respect both maker and visitor. They also give English a clear job as a shared language. The words do not flatten the craft into a product. They return the object to the scale of hands that made it and hands that used it [8][12].\n\nFuture work should test the framework with real visitors and real plaques, with maker community consent. Such a study could measure sketch accuracy, reading time, and confidence across unit backgrounds. It could also test silhouettes against hand phrases where printing is limited. Until then, the present audit offers a checked starting point rather than a final proof. A plaque that helps a stranger picture size has already done serious cultural work. It has let English carry not only a name and a date, but the reach of a human hand.\n\nOne final caution concerns honesty about approximation. A hand phrase must never replace the measured number. It must sit beside the number and carry the word about. That pairing protects trust when hands differ. It also protects the maker, whose work deserves exact record as well as human scale. The framework proposed here holds both duties together. Exactness without imagination leaves the visitor outside the object. Imagination without exactness leaves the record weak. A good English plaque refuses that choice and gives the reader both, in a few well ordered words [4][10]."
+    }
+  ],
+  "slug": "english-museum-plaque-craft-size-hand-scale-centimetre-inch-audit",
+  "tables": [
+    {
+      "caption": "Clarity class and difficult outcomes in one hundred invented composite English museum plaques for local craft",
+      "rows": [
+        [
+          "Clarity class",
+          "Plaques",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Part named, both units, body reference, early size line",
+          "20",
+          "20.0%",
+          "2"
+        ],
+        [
+          "B Part named and both units, no body reference",
+          "24",
+          "24.0%",
+          "6"
+        ],
+        [
+          "C One unit with part name or weak object comparison",
+          "22",
+          "22.0%",
+          "9"
+        ],
+        [
+          "D One unit, unclear part order, no useful reference",
+          "18",
+          "18.0%",
+          "12"
+        ],
+        [
+          "E Size omitted, buried, or number without unit",
+          "16",
+          "16.0%",
+          "14"
+        ],
+        [
+          "All composites",
+          "100",
+          "100.0%",
+          "43"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and size wording features in one hundred invented composite English museum plaques for local craft",
+      "rows": [
+        [
+          "Measure",
+          "Plaques",
+          "Share"
+        ],
+        [
+          "Clear outcome",
+          "57",
+          "57.0%"
+        ],
+        [
+          "Uncertain outcome",
+          "27",
+          "27.0%"
+        ],
+        [
+          "Wrong next step outcome",
+          "16",
+          "16.0%"
+        ],
+        [
+          "Part named for each number",
+          "68",
+          "68.0%"
+        ],
+        [
+          "Centimetres given",
+          "74",
+          "74.0%"
+        ],
+        [
+          "Inches given",
+          "49",
+          "49.0%"
+        ],
+        [
+          "Both units together",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Hand reference given",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Arm or body reference given",
+          "21",
+          "21.0%"
+        ],
+        [
+          "Familiar object reference given",
+          "26",
+          "26.0%"
+        ],
+        [
+          "Approximation word given",
+          "38",
+          "38.0%"
+        ],
+        [
+          "Hand silhouette given",
+          "18",
+          "18.0%"
+        ],
+        [
+          "Size line placed early",
+          "55",
+          "55.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Hand Scale, Centimetres and Inches on an English Museum Plaque for Local Craft: A Size Reading Audit"
+}
