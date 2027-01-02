@@ -1,0 +1,311 @@
+{
+  "abstract": "The objective of this article is to examine how English recipe forum instructions declare that a preheated oven is ready for food. The method is a theoretical audit of one hundred invented composite exchanges, coded by ready-signal class, boundary features and outcome. Classes range from thermometer evidence with tolerance to a bare preheat command with no ready event. The result shows a steep gradient in difficult outcomes, from 11.1 percent in the thermometer class to 81.3 percent in the bare-command class. Temperature numbers alone did not remove uncertainty about the insertion moment. The conclusion is that a complete preheat instruction names mode, target, evidence event, margin or tolerance and the authorized next action. This small clause structure reduces guessing across different ovens, dishes and levels of experience. The article also distinguishes a set point from a measurement, a machine signal from uniform heat, and scheduling minutes from authorization to insert food. Its practical contribution is a short rewrite pattern that forum posters can apply without turning a friendly recipe into a manual. The pattern preserves brevity while naming the event that the cook is waiting for.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred exchanges, cooks, ovens, replies and outcomes are invented composites declared in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Composite total: 18 + 22 + 24 + 20 + 16 = 100 exchanges",
+    "Outcome total: 58 + 27 + 15 = 100 exchanges",
+    "Difficult outcomes: 27 + 15 = 42 exchanges",
+    "Difficult outcomes by class: 2 + 5 + 10 + 12 + 13 = 42 exchanges",
+    "Class A difficult share: 2 / 18 = 11.1 percent",
+    "Class E difficult share: 13 / 16 = 81.3 percent"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "recipe forum English",
+    "oven preheat instruction",
+    "ready signal",
+    "oven thermometer placement",
+    "procedural text",
+    "insertion timing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:37:25Z",
+  "references": [
+    {
+      "authors": "Blackburn, K. G.; Hontanosas, J.; Nahas, K.; Bajaj, K.; Thompson, R.; Monaco, A.; Campos, Y.; Tran, T.; Obregon, S.; Wetchler, E.",
+      "database": "crossref",
+      "doi": "10.5210/fm.v25i12.10863",
+      "source": "First Monday",
+      "source_site": "https://doi.org/",
+      "title": "Food foraging online: Exploring how we choose which recipes to search and share",
+      "url": "https://doi.org/10.5210/fm.v25i12.10863",
+      "year": 2020
+    },
+    {
+      "authors": "Ventirozos, F.; Clinch, S.; Batista-Navarro, R.",
+      "database": "crossref",
+      "doi": "10.48550/arXiv.2309.14165",
+      "source": "arXiv",
+      "source_site": "https://doi.org/",
+      "title": "Towards End-User Development for IoT: A Case Study on Semantic Parsing of Cooking Recipes for Programming Kitchen Devices",
+      "url": "https://doi.org/10.48550/arXiv.2309.14165",
+      "year": 2023
+    },
+    {
+      "authors": "Guthrie, J. T.; Bennett, S.; Weber, S.",
+      "database": "crossref",
+      "doi": "10.1007/BF01320078",
+      "source": "Educational Psychology Review",
+      "source_site": "https://doi.org/",
+      "title": "Processing procedural documents: A cognitive model for following written directions",
+      "url": "https://doi.org/10.1007/BF01320078",
+      "year": 1991
+    },
+    {
+      "authors": "Álvarez-Gil, F. J.",
+      "database": "crossref",
+      "doi": "10.17851/2237-2083.33.4.7-32",
+      "source": "Revista de Estudos da Linguagem",
+      "source_site": "https://doi.org/",
+      "title": "Dynamic modality and its relation to politeness in Late Modern English women's instructive writing",
+      "url": "https://doi.org/10.17851/2237-2083.33.4.7-32",
+      "year": 2025
+    },
+    {
+      "authors": "Yang, Z.; Cheng, D.; Su, B.; Ji, C.; Huang, J.; Li, H.; Zhang, K.",
+      "database": "crossref",
+      "doi": "10.1038/s41598-023-39317-w",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/",
+      "title": "Study on the optimization of temperature uniformity in the oven under the forced convection mode",
+      "url": "https://doi.org/10.1038/s41598-023-39317-w",
+      "year": 2023
+    },
+    {
+      "authors": "Ramirez-Laboreo, E.; Sagues, C.; Llorente, S.",
+      "database": "crossref",
+      "doi": "10.1016/j.applthermaleng.2015.10.040",
+      "source": "Applied Thermal Engineering",
+      "source_site": "https://doi.org/",
+      "title": "Dynamic heat and mass transfer model of an electric oven for energy analysis",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2015.10.040",
+      "year": 2016
+    },
+    {
+      "authors": "Isleroglu, H.; Beyhan, S.",
+      "database": "crossref",
+      "doi": "10.1007/s00231-020-02837-6",
+      "source": "Heat and Mass Transfer",
+      "source_site": "https://doi.org/",
+      "title": "Prediction of baking quality using machine learning based intelligent models",
+      "url": "https://doi.org/10.1007/s00231-020-02837-6",
+      "year": 2020
+    },
+    {
+      "authors": "Liu, M.; Vinyard, B. T.; Callahan, J. A.; Solomon, M. B.",
+      "database": "crossref",
+      "doi": "10.1111/j.1745-4573.2009.00140.x",
+      "source": "Journal of Muscle Foods",
+      "source_site": "https://doi.org/",
+      "title": "Accuracy, precision and response time of consumer bimetal and digital thermometers for cooked ground beef patties and chicken breasts",
+      "url": "https://doi.org/10.1111/j.1745-4573.2009.00140.x",
+      "year": 2009
+    },
+    {
+      "authors": "Duong, M.; Shumaker, E. T.; Cates, S. C.; Shelley, L.; Goodson, L.; Bernstein, C.; Lavallee, A.; Kirchner, M.; Goulter, R.; Jaykus, L.-A.; Chapman, B.",
+      "database": "crossref",
+      "doi": "10.4315/JFP-19-594",
+      "source": "Journal of Food Protection",
+      "source_site": "https://doi.org/",
+      "title": "An Observational Study of Thermometer Use by Consumers When Preparing Ground Turkey Patties",
+      "url": "https://doi.org/10.4315/JFP-19-594",
+      "year": 2020
+    },
+    {
+      "authors": "Camargo, A. M. de; Botelho, A. M.",
+      "database": "crossref",
+      "doi": "10.1108/BFJ-07-2023-0607",
+      "source": "British Food Journal",
+      "source_site": "https://doi.org/",
+      "title": "Cooking using social media: young Brazilian adults' interaction and practices",
+      "url": "https://doi.org/10.1108/BFJ-07-2023-0607",
+      "year": 2024
+    },
+    {
+      "authors": "Trattner, C.; Kusmierczyk, T.; Norvag, K.",
+      "database": "crossref",
+      "doi": "10.1016/j.ipm.2018.10.016",
+      "source": "Information Processing & Management",
+      "source_site": "https://doi.org/",
+      "title": "Investigating and predicting online food recipe upload behavior",
+      "url": "https://doi.org/10.1016/j.ipm.2018.10.016",
+      "year": 2019
+    },
+    {
+      "authors": "Park, D. H.; Seo, E. R.; Kwon, M. K.; Park, Y. J.",
+      "database": "crossref",
+      "doi": "10.1007/s12206-018-0141-1",
+      "source": "Journal of Mechanical Science and Technology",
+      "source_site": "https://doi.org/",
+      "title": "The study on the heater usage for better energy efficiency of domestic convection oven",
+      "url": "https://doi.org/10.1007/s12206-018-0141-1",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A recipe posted for strangers often begins with a short command. Preheat the oven to 180 degrees Celsius, it says. The sentence looks complete because a number is present. Yet the cook still faces a practical question. When exactly should the tray go in? One oven beeps after eight minutes. Another shows a small lamp that goes out. A third has only a dial and no signal at all. The number names a target, but it does not name the event that proves arrival. That missing event is the subject of this article.\n\nOnline recipe exchange makes the gap visible. Cooks search, share, question and revise recipes in public threads, and the language of those exchanges carries choices about what counts as enough detail [1]. A poster may write from a kitchen with a fan oven, a heavy baking stone and a thermometer on the middle rack. A reader may answer from a rented flat with a gas oven, a thin tray and no thermometer. Both use the same English words. Their kitchens, however, give those words different stopping rules. The forum thread then becomes a small negotiation about evidence, not only about ingredients.\n\nRecipe instructions are known to omit information that a reader must supply. Work on semantic parsing of cooking recipes found that most natural language instructions are incomplete when they are turned into formal device commands [2]. Human readers fill gaps with habit, and habit is exactly what a global forum cannot assume. Preheat is a good test case because the omitted part is temporal. The verb starts a process, the temperature sets a goal, and the next step quietly assumes that the goal has been reached. Nothing in the grammar forces the writer to say how the cook will know.\n\nFollowing written directions requires transforming words into action in a changing physical setting [3]. That transformation is easy when the text and the kitchen share a signal. It becomes fragile when the signal belongs to one appliance and the reader owns another. A beep, a lamp, a clock and a thermometer are not interchangeable proofs. Each one answers a slightly different question. The beep reports what the control system believes. The lamp reports a heating cycle. The clock reports elapsed time. The thermometer reports air temperature at one place and moment.\n\nThis article offers a new framework for reading preheat instructions as ready-signal claims. The contribution is a five-class audit that separates the target temperature from the evidence used to declare readiness. It also separates readiness from the insertion action that follows. A recipe can state a precise temperature and still leave the decisive moment vague. Conversely, a modest instruction can be safe to follow when it names a signal, a waiting margin and the action that the signal authorizes. Precision, in this view, is a chain rather than a single number.\n\nThe invented composite scenario is simple. One hundred English recipe forum exchanges are imagined, each containing a preheat instruction and at least one reply about timing. The exchanges, cooks, ovens and outcomes are invented composites declared here and in the tables. They are not scraped posts and they are not observations of real people. Their purpose is analytical. By holding the dish family broadly constant, the audit can compare wording classes without pretending to measure the internet. The question is which forms of words leave the insertion moment underdetermined.\n\nThree distinctions organize the argument. First, a set point is not a measurement. Second, a signal is not a guarantee of uniform heat. Third, readiness for one food is not readiness for every food. A tray of biscuits, a sponge cake and a covered casserole tolerate different errors. The same early insertion can be harmless, disappointing or unsafe depending on the dish and the delay. English instruction writing therefore needs a small vocabulary for evidence and tolerance. The forum reply is where that vocabulary usually appears, often after somebody has already baked too early.\n\nThe stakes are modest but real. Energy is wasted when an empty oven waits without purpose. Batter can lose lift while it stands beside a hot door. A cook who opens the door repeatedly to inspect a thermometer changes the very temperature being checked. A novice may blame personal skill for a failure that began as an underspecified sentence. These costs explain why a tiny clause deserves attention. When the oven says ready, the recipe should say who is speaking, what was measured and what the cook may do next.\n\nA further reason to study this clause is translation. Many forum readers meet English recipes through school English, machine translation or a mixture of both. Imperatives travel well because they are short. Conditions travel badly because they depend on local appliance vocabulary. Words such as fan, conventional, ready light and middle rack may be known separately and still not combine into a procedure. The reader can translate every word and miss the stopping rule. Explicit evidence therefore supports language access as well as baking. It gives the reader a visible event to wait for, rather than an idiom of experience to guess. That is a central concern for English used as a global language among amateur cooks."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Procedural language compresses action into steps. Each step usually carries a verb, an object and a condition for moving on. Recipes often hide the condition inside a familiar verb. Preheat, chill, rest and proof all name processes with endpoints that experienced cooks recognize. The endpoint may be sensory, temporal or instrumental. Trouble begins when the writer assumes one endpoint and the reader supplies another. The text remains grammatical. The procedure nevertheless branches into different kitchens at the moment of use.\n\nResearch on procedural documents stresses the work of converting a verbal procedure into behaviour [3]. That conversion depends on goal setting, search, inference and checking. A reader who meets preheat must infer a checking method that the sentence may not provide. Inference is not a defect in ordinary cooking. It is how skilled practice works. The problem for a public recipe is scale. A sentence written for friends travels to readers whose appliances, ingredients and training differ in ways the writer cannot see.\n\nInstructive writing has long balanced command with permission and possibility. A study of dynamic modality in nineteenth-century English instructive prose shows how may and can soften directives and frame options for readers [4]. Modern forum English uses a similar resource in replies. You can put it in when the light goes out, one cook writes. You may need five more minutes with a stone, another adds. The modal verb does quiet but important work. It turns a universal command into a conditional allowance tied to equipment.\n\nThe oven itself is not a single temperature. Temperature uniformity inside a forced convection oven is a design problem, and measured points inside one cavity can differ enough to affect baking quality [5]. That finding matters for language because the definite article can mislead. The oven temperature sounds like one fact. In practice there are temperatures at the sensor, at the rack, near the door and inside the food. A ready signal usually summarizes only one of those places. A careful instruction says where the relevant measurement belongs.\n\nHeat also moves through components over time. A dynamic model of an electric oven distinguishes heaters, cavity, walls and load, and it treats preheating as a stage with its own energy pattern [6]. This distinction explains why first arrival and stable readiness differ. Air near a sensor may reach the set point while walls and racks still absorb heat. Opening the door then drops the air temperature quickly. The recovery depends on stored heat as much as on the number displayed. A signal that marks first arrival should not be read as proof of a settled cavity.\n\nBaking quality responds to the temperature history, not only to the final setting. Modelling of domestic cookie baking at different oven temperatures links surface temperature, moisture and browning to the baking process [7]. Early insertion therefore changes more than the clock. It changes the order in which surfaces set, moisture leaves and colour develops. Extending the bake by the same number of minutes does not always repair the difference. The food has followed another path. Recipe language that treats time as a simple substitute for readiness hides that path dependence.\n\nThermometers help, but they are not magic witnesses. Consumer thermometers vary in accuracy, precision and response time, and recommended insertion times may be too short for a stable reading [8]. An oven thermometer has its own placement and lag problems. It can hang near a wall, sit above a tray or respond slowly after the door opens. Naming a thermometer is thus only the start of a good instruction. The writer still needs a place, a tolerance and a moment for reading. Without those details, the instrument becomes another authority whose evidence cannot be compared.\n\nBehaviour around thermometers also depends on framing and timing. An observational study of consumers preparing ground turkey patties found that a short instructional video increased thermometer use and correct placement [9]. The lesson for recipe writing is not that every cake needs a safety probe. It is that people use instruments better when the instruction arrives at the decision point. A thermometer mentioned in a general introduction is weaker than one named in the preheat clause itself. Placement guidance matters at the second when hands are busy.\n\nSocial media cooking adds another layer. Young Brazilian adults who cook were found to search, compare and share recipes in ways tied to specific cooking occasions and confidence [10]. Forum replies often arrive during the occasion, not before it. A question about the beep may be posted while batter waits in a bowl. The answer must therefore be short, but shortness can remove the condition that makes it true. Wait five minutes is easy to type. Wait five minutes after the second cycle, with the stone inside, is harder. The audit below treats that difference as a wording class, not as a character flaw.\n\nOnline recipe upload behaviour has been studied as a prediction problem in its own right [11]. Posters decide what to include before readers decide what to ask. Many recipes inherit a house style in which preheat appears as a ritual first line. The line signals seriousness and order. It may not have been tested against a cold oven, a different rack or a fan setting. Replies then supply the missing local knowledge. A thread can therefore contain a better instruction than the original post, scattered across comments that later readers may never open.\n\nHeater use during preheating and baking also differs by element and position. Research on domestic convection ovens examined heater usage algorithms and heat flux during preheating and baking [12]. For the cook, the visible result is uneven urgency. The top may brown while the centre remains pale. The fan may make the sensor satisfied before a heavy dish has warmed. Mode words such as fan, conventional, grill and top heat are not decoration. They change what ready can reasonably mean, and they belong beside the temperature rather than in a distant note.\n\nA theoretical account can now be stated plainly. A complete preheat instruction contains four linked parts. It names a target, a mode, an evidence event and an authorized next action. It may also name a tolerance, a waiting margin and an exception for heavy equipment. Missing parts do not make the recipe useless. They transfer judgement to the reader. The transfer is acceptable when the dish is forgiving and the reader is experienced. It is risky when the food is delicate, the oven is unfamiliar or the reply thread shows repeated confusion.\n\nThis account also explains why apparently helpful additions can fail. A precise temperature without a signal still leaves the event open. A signal without a mode can be copied to the wrong setting. A waiting time without a starting event can be counted from switching on, from the beep or from closing the door. A thermometer without placement can produce a confident but local number. Each addition closes one gap while leaving another. The classes in the Approach therefore code combinations, not isolated words. The unit of analysis is the whole ready claim.\n\nGenre expectations complicate the picture. A recipe is expected to be warm, brief and confident. Too many conditions can sound anxious or pedantic. Forum replies, by contrast, are expected to be situated and practical. A reply can mention a stone, a slow gas oven or a cake that sank last winter. The original post carries authority, while the reply carries locality. Readers must decide which voice governs the insertion moment. When the reply is more precise than the post, authority and accuracy separate. Editing the post is one way to reunite them. Another way is to pin or summarize the correction where a new reader will see it before mixing begins.\n\nThe distinction between necessary and sufficient conditions is also useful. Reaching the set point may be necessary for the intended bake. It may not be sufficient when a heavy vessel, a cold tray or a delicate batter enters the cavity. Waiting longer may be sufficient in one kitchen and wasteful in another. English has compact ways to mark these relations. Once, when, after, until and only then do different temporal work. A writer who chooses among them carefully gives the reader a logic, not merely a sequence. The audit classes can be read as failures to mark that logic at the point where heat, time and action meet."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of invented composite exchanges. The sample contains one hundred English recipe forum exchanges, each built around a baked dish and a preheat instruction. Every exchange, cook, oven, reply and outcome is an invented composite declared in this section. No real post was copied, no person was observed and no appliance was tested. The data are coding examples designed to compare wording classes under controlled assumptions. This design follows the article type and keeps the claim at the level of language and procedure.\n\nSelection criteria were fixed before coding. Each composite had to state or imply a target temperature, include a moment at which food could enter the oven and contain at least one reply about timing or readiness. Dishes were limited to cakes, biscuits, breads and tray bakes. Meat safety, reheating and slow cooking were excluded because they raise different endpoint questions. The source for each composite was the coding protocol itself, informed by the literature on procedural reading and oven behaviour [3][5]. Inclusion and exclusion rules were applied in the same order to every case.\n\nThe first step classified the ready claim. Class A named a thermometer, a placement or tolerance and an insertion action. Class B named an appliance signal and an extra waiting margin. Class C named an appliance signal only. Class D gave minutes only, counted from an unclear or stated start. Class E gave a preheat command with a temperature but no ready event. The criteria concern evidence, not politeness or recipe quality. A warm, generous post can still fall in Class E. A terse post can reach Class A.\n\nThe second step coded boundary features. These features included target temperature, fan or conventional mode, rack position, signal type, extra wait, thermometer use, tolerance range, insertion link, door-opening warning and batter waiting limit. Each feature was coded as present or absent. The protocol required the feature to appear in the original instruction or in the first corrective reply. Later jokes, ingredient substitutions and serving suggestions were not counted. This rule mirrors the reading situation of a cook who needs an answer before the batter stands too long.\n\nThe third step assigned an outcome. A clear outcome meant that the composite reader inserted the food at a defensible moment without another question. An uncertain outcome meant delay, repeated door opening or a follow-up question. A wrong-next-step outcome meant insertion at a moment that the composite itself marked as too early or too late for the dish. Difficult outcomes combine uncertain and wrong-next-step cases. The analysis compares difficult shares across classes. It does not estimate real frequencies in any named forum, country or platform.\n\nComparison required discipline about arithmetic. Class counts sum to one hundred. Outcome counts also sum to one hundred. Difficult counts by class sum to the difficult total. Percentages use the class count as the denominator for class shares. Feature shares use all one hundred composites as the denominator. Equations after the tables state the main checks. A review of the coding sheet repeated each total from the class rows rather than copying the summary. This procedure guards against a common audit error, in which a neat total hides inconsistent parts.\n\nThe method also records what it cannot do. It cannot prove that one wording causes better cakes in real kitchens. It cannot rank brands, fuels or national habits. It cannot replace a manufacturer manual or a food safety rule. Its contribution is narrower and, for English instruction, useful. It shows which missing element creates the next question. That result can guide rewriting before any empirical trial. A later study could test the classes with real readers, real ovens and consent. The present article prepares that test by naming the variables cleanly [2][6].\n\nTwo coding examples show the boundary rules in action. A composite saying preheat to 180 degrees for fifteen minutes was placed in Class D, even when a reply later praised the cake. Praise did not supply a ready event. A composite saying wait for the beep, then give the stone ten minutes, was placed in Class B, even without a thermometer. The signal and margin together authorized insertion. Borderline cases were resolved by asking one question. What event, stated in words, permits the cook to open the door and put the food in? If the answer required an unstated habit, the class moved downward. This rule kept the coding tied to text rather than to imagined expertise.\n\nThe review step also checked citation and feature consistency. Every class had to be definable without reference to outcome, so that difficult cases could not define their own category. Every feature count had to be possible within the class counts. Thermometer cases, for example, could not exceed the number of Class A composites. Extra waiting margins could appear in more than one class, but the total still had to remain plausible against the coding sheet. These checks are modest, yet they matter in a theoretical article. Invented composites are legitimate only when their arithmetic and definitions are transparent enough for a reader to challenge."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a steep gradient across the five classes. Class A contains eighteen composites and only two difficult outcomes. Class B contains twenty-two composites and five difficult outcomes. Class C contains twenty-four composites and ten difficult outcomes. Class D contains twenty composites and twelve difficult outcomes. Class E contains sixteen composites and thirteen difficult outcomes. The difficult share rises from 11.1 percent in Class A to 81.3 percent in Class E. This finding shows that the evidence event matters more than the mere presence of a temperature number.\n\nThe gradient should not be read as a law of cooking. It is the outcome of an invented composite audit with declared rules. Its value lies in the ordering and in the reasons attached to each class. Class A succeeds because the reader is told what to measure, roughly where to measure it and what action follows. Class E fails because the reader must invent the stopping rule. Between those poles, signals and clocks help only partly. Evidence in the coding demonstrates that partial help can still leave the decisive ambiguity untouched.\n\nClass A wording is not necessarily long. A compact example is enough. Preheat the fan oven to 180 degrees Celsius, with a thermometer on the middle rack, and put the cake in when it reads 175 to 185 degrees. The sentence names mode, target, instrument, place, tolerance and action. It also avoids pretending that one exact degree is the boundary between success and failure. The tolerance range gives the cook permission to act. That permission is linguistically important. It replaces anxious exactness with a defensible interval.\n\nClass B adds a waiting margin after an appliance signal. Put the tray in five minutes after the beep is better than the beep alone. The margin allows walls, rack and air to settle closer together. It also gives batter a predictable schedule. Yet the class still depends on the meaning of the beep in that oven. Some signals mark first arrival at the sensor. Others mark the end of a programmed preheat cycle. The same English noun therefore hides different machine events. A reply that asks which model the cook owns is not pedantry. It is a request for the missing definition.\n\nClass C is the most socially familiar pattern. The light goes out, the oven beeps, and the cook acts. In the composites, ten of twenty-four such cases became difficult. The problem was rarely disobedience. Readers obeyed the signal and still inserted food into a cavity that recovered slowly after the door opened. Others waited through several lamp cycles because nobody had said whether the first cycle counted. A signal can be clear as an event and unclear as evidence. That distinction is the centre of the new framework proposed here.\n\nClass D replaces evidence with minutes. Preheat for fifteen minutes sounds practical, and sometimes it is. The difficulty is the starting point and the initial state. Fifteen minutes from a cold oven differs from fifteen minutes after a roast, after the door has stood open or after a stone has been added. In the audit, twelve of twenty minute-only cases were difficult. The clock is not useless. It is a planning device. It becomes weak when it is asked to certify temperature. A good instruction can use minutes for scheduling and a signal or thermometer for authorization.\n\nClass E contains the bare command. Preheat the oven to 200 degrees Celsius. Nothing else follows about readiness. Thirteen of sixteen composites in this class were difficult. Readers guessed from habit, from the look of the element or from the time taken to mix batter. Those guesses were sometimes sensible. They were not shared. The forum reply then had to repair the instruction after the food was already waiting. This pattern matches the broader finding that recipe instructions often omit information needed for formal execution [2]. The omission is small in words and large in consequence.\n\nFeature counts sharpen the interpretation. A target temperature appears in ninety-four composites, so temperature alone cannot explain the gradient. Mode is named in only forty-one cases. Rack position appears in thirty-eight. A ready signal is named in sixty-four, an extra wait in forty and a thermometer in eighteen. A tolerance range appears in only eleven. The insertion action is explicitly linked to readiness in fifty-seven cases. These counts show a familiar imbalance. Writers specify the destination more often than the evidence of arrival.\n\nThe door-opening warning appears in nineteen composites. That low count matters because checking can disturb the state being checked. A cook who opens the door to read a dial thermometer lets hot air escape and then reads a changed cavity. The instruction should therefore sequence the check. Read through the glass if possible, open once, insert quickly and close. Such wording is not fussy. It protects the measurement and the food. It also teaches the reader why speed at insertion is part of the recipe, not a matter of personal style.\n\nBatter waiting limits appear in twenty-three composites. Their absence creates a second clock that nobody is watching. A cake mixture with raising agent may tolerate a short wait and suffer from a long one. Biscuit dough may soften while the oven settles. The preheat instruction and the mixing instruction therefore interact. Starting the oven early is not always wise if preparation is fast. Starting it late is not wise if the cavity needs a long soak. A complete recipe coordinates the two clocks. Forum replies often discover this coordination only after a flat cake has been photographed.\n\nMode words deserve more respect than they usually receive. Fan and conventional settings move air differently, and heater use during preheating can change heat distribution [12]. A temperature copied from a fan recipe to a conventional oven may need adjustment. A signal copied across modes may also change meaning. The audit coded mode as present in forty-one cases, which means most composites left the reader to assume a default. Defaults are local. In a global English forum, the default is exactly what cannot be assumed. Naming the mode is a small act of hospitality.\n\nRack position plays a similar role. Temperature uniformity work shows that place inside the cavity matters [5]. A thermometer on the top rack and a cake on the middle rack do not share one simple temperature. A tray near the door experiences another history when the door opens. Recipes often name the rack for baking but not for measuring. The audit suggests joining those two mentions. Put the thermometer where the food will sit, or state the offset if experience supports one. Otherwise the number is precise about the wrong place.\n\nThe outcome split is fifty-eight clear, twenty-seven uncertain and fifteen wrong-next-step cases. Uncertainty is not a harmless middle category. It produces delay, door opening, extra questions and batter standing at room temperature. Those actions can convert a good oven state into a poor one. Wrong-next-step cases are more visible because the food enters too early or too late. Uncertain cases may be more instructive for writers. They show where the reader understood the words but could not authorize the action. A recipe should reduce that hesitation at the correct point.\n\nA possible objection is that experienced cooks do not need such detail. The objection is partly true. Experience supplies signals, margins and exceptions without conscious effort. The forum, however, is not a room of identical experts. It includes beginners, translators, new appliance owners and cooks working in a second language. English as a global medium increases the need for explicit evidence. The point is not to make every recipe legalistic. It is to place one clause where variation is known to bite. Brevity remains a virtue when the omitted part is truly shared.\n\nAnother objection concerns energy. Waiting for a settled cavity can waste power, and preheating itself is an energy stage that deserves analysis [6]. The audit does not recommend endless soaking. It recommends a stated margin tied to dish and equipment. A thin tray of biscuits may need little beyond the signal. A stone, a heavy pot or a delicate sponge may justify more. The same clause that prevents early insertion can also prevent needless waiting. Put it in at the beep is an energy instruction as well as a timing instruction. Clarity serves both quality and thrift.\n\nFood safety should not be confused with baking readiness. Thermometer guidance for meat concerns internal temperature and pathogen control, and placement affects whether the reading means anything [8][9]. A cake ready signal does not certify a chicken. Conversely, a meat thermometer habit does not automatically solve oven air measurement. The shared lesson is narrower. Instruments need placement, response time and an action threshold. Writers should say which temperature they mean. Air, surface and centre are different nouns, and English allows the difference to be marked cheaply.\n\nThe social life of the thread also matters. Recipe sharing online is a dialogue of feedback and suggestion, not only a file transfer [1]. A corrective reply can rescue a weak instruction, but rescue depends on timing and visibility. The first reply may be buried under praise, substitutions or a photograph. Later readers may follow the original post and miss the repair. Editing the original preheat line after a useful reply is therefore an editorial duty. The thread learns, and the recipe should show that it has learned. Otherwise each new reader repeats the same avoidable question.\n\nUpload habits help explain why weak lines persist. Posters may copy a template, translate a family note or assume the appliance they own [11]. Social cooking research likewise shows that people compare sources when confidence is low [10]. Comparison can reveal that three recipes for similar cakes give three different ready rules. The reader then needs a principle for choosing. The five classes supply that principle. Prefer the instruction that names evidence and action. Treat minutes as schedule, signals as machine reports and thermometers as placed measurements. That hierarchy is portable across dishes.\n\nThe practical rewrite is short. State the mode and target. Name the evidence event. Add a margin or tolerance when the dish needs it. Link the event to insertion. Mention heavy equipment and batter limits when they change the rule. A model sentence is this. Preheat the conventional oven to 180 degrees Celsius and put the cake on the middle rack five minutes after the ready light first goes out. If a thermometer is available, the sentence can be stronger. The added words are few. The removed guessing is considerable.\n\nLimits remain clear. The composites are invented, the classes are analytical and the percentages are not population estimates. Real ovens differ by fuel, size, sensor position and control logic. Real dishes differ in tolerance. A future empirical study should recruit readers, record appliance type and measure insertion decisions against cavity temperature. It should also test translations, because preheat equivalents may carry different defaults. Until then, the contribution is a disciplined way to read and revise English instructions. The evidence demonstrates a wording problem with a practical remedy, not a universal baking rule.\n\nA final implication concerns recipe templates. Many posting forms separate ingredients, method, time and temperature into boxes. The form itself can hide the ready event because no box asks for it. A small prompt could change behaviour. What tells the cook that the oven is ready? The answer might be a beep, a lamp, a thermometer or a stated margin. Platforms need not enforce one answer. They only need to make the question visible before publication. That design change would respect local equipment while reducing silent assumptions. It would also give translators a stable phrase to carry across languages, because the evidence event would no longer be buried in a comment thread.\n\nTeachers of English can use the same material without turning a cooking lesson into physics. Learners can compare five preheat sentences and ask what each one authorizes. They can rewrite a bare command for a fan oven, a gas oven and an oven with no signal. The exercise teaches imperatives, conditionals, modal verbs and measurement nouns in a real procedural setting. It also teaches respect for variation. A classmate whose oven has no ready light is not wrong. The sentence is incomplete for that kitchen. That insight is linguistic, practical and social at once, which is why the small clause deserves a full article."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to examine how English recipe forum wording declares that an oven is ready. The audit separated target temperature from evidence, signal, margin and insertion action. That separation is the contribution. A number can be exact while the moment remains vague. A signal can be audible while its meaning remains local. A clock can organize preparation without certifying heat. Good instruction joins the parts that the cook must join in action.\n\nThe method used one hundred invented composite exchanges and five ready-signal classes. The result was a clear gradient in difficult outcomes, from Class A with thermometer and tolerance to Class E with a bare command. The finding is analytical rather than statistical. It shows where questions arise and which clause prevents them. It also respects the literature on incomplete recipe instructions, procedural reading and uneven oven heat [2][3][5]. The remedy is modest enough for ordinary recipe writing.\n\nWriters should name mode, target, evidence and next action in one place. They should add a waiting margin or tolerance when the dish or equipment requires it. They should treat replies as repairs to be folded back into the original instruction. Readers should ask what event authorizes insertion when a recipe gives only a temperature or only minutes. That single question can prevent a flat cake, a wasted preheat and an unfair loss of confidence.\n\nEnglish travels farther than any one kitchen. Its recipe imperatives must therefore carry a little more of their context with them. When the oven says ready, the text should say what spoke, what was measured and what may happen next. That is not verbosity. It is the difference between a command that sounds complete and an instruction that can be followed.\n\nThe broader lesson extends beyond ovens. Any English instruction that starts a process should name the evidence that the process has finished. Chill until firm, proof until doubled and rest before slicing all contain hidden tests. Some tests are sensory and some are instrumental. The writer should say which test governs the next step. Readers, in turn, should treat a missing test as a question to ask, not as a personal failure. That habit improves recipes, manuals and classroom procedures alike. It also honours the intelligence of the person standing in another kitchen, with another appliance, reading the same hopeful sentence and waiting for a sign that the text forgot to name."
+    }
+  ],
+  "slug": "english-recipe-forum-preheat-oven-ready-signal-thermometer-insertion-audit",
+  "tables": [
+    {
+      "caption": "Ready-signal class and difficult outcomes in one hundred invented composite English recipe forum exchanges",
+      "rows": [
+        [
+          "Ready-signal class",
+          "Exchanges",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Thermometer, placement or tolerance, insertion linked",
+          "18",
+          "18.0%",
+          "2"
+        ],
+        [
+          "B Appliance signal plus extra waiting margin",
+          "22",
+          "22.0%",
+          "5"
+        ],
+        [
+          "C Appliance signal only",
+          "24",
+          "24.0%",
+          "10"
+        ],
+        [
+          "D Minutes only",
+          "20",
+          "20.0%",
+          "12"
+        ],
+        [
+          "E Preheat command, no ready event",
+          "16",
+          "16.0%",
+          "13"
+        ],
+        [
+          "All composites",
+          "100",
+          "100.0%",
+          "42"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and boundary features in one hundred invented composite English recipe forum exchanges",
+      "rows": [
+        [
+          "Measure",
+          "Exchanges",
+          "Share"
+        ],
+        [
+          "Clear outcome",
+          "58",
+          "58.0%"
+        ],
+        [
+          "Uncertain outcome",
+          "27",
+          "27.0%"
+        ],
+        [
+          "Wrong-next-step outcome",
+          "15",
+          "15.0%"
+        ],
+        [
+          "Target temperature stated",
+          "94",
+          "94.0%"
+        ],
+        [
+          "Fan or conventional mode named",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Rack position named",
+          "38",
+          "38.0%"
+        ],
+        [
+          "Ready signal named",
+          "64",
+          "64.0%"
+        ],
+        [
+          "Extra waiting margin stated",
+          "40",
+          "40.0%"
+        ],
+        [
+          "Thermometer named",
+          "18",
+          "18.0%"
+        ],
+        [
+          "Tolerance range stated",
+          "11",
+          "11.0%"
+        ],
+        [
+          "Insertion linked to readiness",
+          "57",
+          "57.0%"
+        ],
+        [
+          "Door-opening warning stated",
+          "19",
+          "19.0%"
+        ],
+        [
+          "Batter waiting limit stated",
+          "23",
+          "23.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "When the Oven Says Ready: Preheat Signals in English Recipe Forum Exchanges"
+}
