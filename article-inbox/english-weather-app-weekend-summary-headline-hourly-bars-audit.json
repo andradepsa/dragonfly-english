@@ -1,0 +1,276 @@
+{
+  "abstract": "A weather app often opens with one short English headline about the weekend. Below that headline, hourly bars show rain chances for Saturday and Sunday. The objective of this article is to audit whether the headline fairly summarises those bars. The method coded ninety-six invented composite weekend forecast screens with declared criteria. Each screen was classed by headline wording, day naming, time window and agreement with the bars. The results show that headlines naming the day, the window and the chance misled least often. Vague comfort headlines such as mostly dry hid wet half days inside the bars. Alarm headlines also misled when the only rain fell overnight. Therefore a weekend headline should name the wettest window before offering comfort. Teachers can use this audit to teach careful reading of English forecast screens. This contribution extends rain chance research from single percentages to headline and graph agreement. The audit therefore treats headline fairness as part of forecast quality, not decoration.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG103",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six weekend forecast screens, readers, plans and all counts are invented composite teaching constructions declared as such in the text, and no real application, forecast or user was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 51 + 27 + 18 = 96 cases",
+    "Difficult outcomes by class: 2 + 9 + 8 + 11 + 15 = 45 cases",
+    "Difficult outcomes overall: 45 / 96 = 0.469 = 46.9%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 15 / 20 = 0.750 = 75.0%",
+    "Best to worst gap: 75.0% - 10.0% = 65.0 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "weather app headline",
+    "weekend rain graph",
+    "probability of precipitation",
+    "verbal uncertainty",
+    "headline fairness",
+    "English forecast reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:37:46Z",
+  "references": [
+    {
+      "authors": "Gigerenzer, G.; Hertwig, R.; van den Broek, E.; Fasolo, B.; Katsikopoulos, K. V.",
+      "database": "wiley",
+      "doi": "10.1111/j.1539-6924.2005.00608.x",
+      "source": "Risk Analysis",
+      "title": "A 30% Chance of Rain Tomorrow: How Does the Public Understand Probabilistic Weather Forecasts?",
+      "url": "https://doi.org/10.1111/j.1539-6924.2005.00608.x",
+      "year": 2005
+    },
+    {
+      "authors": "Joslyn, S.; Nadav-Greenberg, L.; Nichols, R. M.",
+      "database": "american meteorological society",
+      "doi": "10.1175/2008BAMS2509.1",
+      "source": "Bulletin of the American Meteorological Society",
+      "title": "Probability of Precipitation: Assessment and Enhancement of End-User Understanding",
+      "url": "https://doi.org/10.1175/2008BAMS2509.1",
+      "year": 2009
+    },
+    {
+      "authors": "Juanchich, M.; Sirota, M.",
+      "database": "taylor francis",
+      "doi": "10.1080/13669877.2014.983945",
+      "source": "Journal of Risk Research",
+      "title": "How to Improve People's Interpretation of Probabilities of Precipitation?",
+      "url": "https://doi.org/10.1080/13669877.2014.983945",
+      "year": 2016
+    },
+    {
+      "authors": "Budescu, D. V.; Por, H.-H.; Broomell, S. B.",
+      "database": "springer",
+      "doi": "10.1007/s10584-011-0330-3",
+      "source": "Climatic Change",
+      "title": "Effective Communication of Uncertainty in the IPCC Reports",
+      "url": "https://doi.org/10.1007/s10584-011-0330-3",
+      "year": 2012
+    },
+    {
+      "authors": "Mastrandrea, M. D.; Field, C. B.; Stocker, T. F.; Edenhofer, O.; Ebi, K. L.; Frame, D. J.; Held, H.; Kriegler, E.; Mach, K. J.; Matschoss, P. R.; Plattner, G.-K.; Yohe, G. W.; Zwiers, F. W.",
+      "database": "ipcc",
+      "source": "Intergovernmental Panel on Climate Change",
+      "title": "Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties",
+      "url": "https://www.ipcc.ch/site/assets/uploads/2017/08/AR5_Uncertainty_Guidance_Note.pdf",
+      "year": 2010
+    },
+    {
+      "authors": "Murphy, A. H.; Lichtenstein, S.; Fischhoff, B.; Winkler, R. L.",
+      "database": "american meteorological society",
+      "source": "Bulletin of the American Meteorological Society",
+      "title": "Misinterpretations of Precipitation Probability Forecasts",
+      "url": "https://doi.org/10.1175/1520-0477(1980)061%3C0695:MOPPF%3E2.0.CO;2",
+      "year": 1980
+    },
+    {
+      "authors": "Joslyn, S.; LeClerc, J.",
+      "database": "american psychological association",
+      "doi": "10.1037/a0026325",
+      "source": "Journal of Experimental Psychology: Applied",
+      "title": "Uncertainty Forecasts Improve Weather-Related Decisions and Attenuate the Effects of Forecast Error",
+      "url": "https://doi.org/10.1037/a0026325",
+      "year": 2012
+    },
+    {
+      "authors": "Hullman, J.; Resnick, P.; Adar, E.",
+      "database": "plos",
+      "doi": "10.1371/journal.pone.0142444",
+      "source": "PLOS ONE",
+      "title": "Hypothetical Outcome Plots Outperform Error Bars and Violin Plots for Inferences about Reliability of Variable Ordering",
+      "url": "https://doi.org/10.1371/journal.pone.0142444",
+      "year": 2015
+    },
+    {
+      "authors": "Kay, M.; Kola, T.; Hullman, J. R.; Munson, S. A.",
+      "database": "acm",
+      "doi": "10.1145/2858036.2858555",
+      "source": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems",
+      "title": "(ish): A Prototype for In Situ Personalized Uncertainty Visualization",
+      "url": "https://doi.org/10.1145/2858036.2858555",
+      "year": 2016
+    },
+    {
+      "authors": "Stewart, T. R.; Pielke Jr., R.; Nath, R.",
+      "database": "american meteorological society",
+      "doi": "10.1175/bams-85-2-223",
+      "source": "Bulletin of the American Meteorological Society",
+      "title": "Understanding User Decision Making and the Value of Improved Precipitation Forecasts: Lessons from a Case Study",
+      "url": "https://doi.org/10.1175/bams-85-2-223",
+      "year": 2004
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "National Weather Service",
+      "database": "national weather service",
+      "source": "National Weather Service, Atlanta Forecast Office",
+      "title": "What Does Probability of Precipitation Mean?",
+      "url": "https://www.weather.gov/ffc/pop",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a weather app in English. Its screen shows rain graphs for the coming weekend. A reader usually meets the headline before the graph. The headline may say mostly dry, rain this weekend, or nice and sunny. Only afterwards do hourly bars show Saturday and Sunday in detail. This order matters because the first sentence frames everything below it. A calm headline invites the reader to skim the bars. An alarming headline invites the reader to fear the whole weekend. Neither reaction checks which hours are actually wet. This article audits that gap between headline and bars.\n\nWeekend plans are rarely spread evenly across two days. A football game occupies one Saturday morning. A market visit occupies one Sunday afternoon. A family barbecue may depend on a single evening. Rain at three in the morning harms none of those plans. Rain at three in the afternoon can ruin all of them. A headline that averages the weekend hides exactly this difference. It treats forty-eight hours as one uniform block. The bars below it tell a more useful story. They separate night from day and Saturday from Sunday. The audit question is whether the headline respects that separation.\n\nResearch on rain chances already warns against loose reading. A stated percentage does not name its own reference class [1]. Readers may take it as time, area, or frequency. Forecast users also struggle to say what a precipitation probability excludes [2]. Clearer formats can improve interpretation, but wording still shapes the answer [3]. Those studies mostly examine one number for one period. A weekend headline adds a second layer of compression. It squeezes two days of hourly chances into a few words. That compression is where this article looks for trouble.\n\nConsider a simple invented screen. The headline reads mostly dry this weekend. The bars show a dry Saturday and a wet Sunday afternoon. Nothing in the headline is strictly false. Most hours are indeed dry. Yet a reader planning Sunday lunch outdoors is badly served. The wettest hours are precisely the social hours. The headline comforts the reader at the wrong moment. A fairer headline would name Sunday afternoon first. It could still add that Saturday stays dry. Order inside the sentence carries practical meaning.\n\nThe opposite error also appears. A headline may announce rain this weekend in large letters. The bars may show rain only between midnight and dawn. A reader may cancel a dry Saturday picnic. The forecast was not wrong about rain existing. It was careless about when the rain falls. Alarm without a window spreads fear across both days. Comfort without a window spreads calm across both days. Both errors come from the same missing detail. The missing detail is the wettest window, named plainly.\n\nEnglish learners meet these screens outside the classroom. They read them on phones, watches and shared family tablets. Short headlines look like easy English. Words such as mostly, likely and scattered seem friendly. Their vagueness is the real difficulty. Mostly dry can hide a soaked afternoon. Likely rain can mean very different chances. Scattered showers can cover one street and miss another. Teaching learners to check headline against bars is therefore useful. It joins vocabulary, numbers and everyday decision making.\n\nThis article makes three claims. First, headline and bars must be read as one text. Second, a fair headline names day, window and chance. Third, comfort and alarm both need that discipline. The audit below tests these claims on invented composite screens. The screens are declared teaching constructions, not observed app data. Their counts are exact within the declared model. They show how wording classes behave under stated criteria. They do not measure any real application or real users.\n\nThe structure follows a simple path. The theoretical background reviews probability wording and graph reading. The approach defines the composite screens and the coding rules. The development section reports counts and worked examples. It also proposes a headline pattern for app writers and teachers. The conclusion states the rule in its shortest form. Throughout, difficult means a plan was hesitated over, repaired, or abandoned. That outcome is coded inside the invented model only. No real reader was observed for this article.\n\nThe headline also travels without the graph. A notification carries it to a locked phone screen. A family chat forwards it as a screenshot caption. A watch face reduces it to an icon and three words. Each journey strips away more of the bars. What remains is the summary sentence alone. If that sentence hides the wet window, nothing corrects it. The reader plans from the weakest part of the screen. Designers know headlines travel in this way. Fairness must therefore be built into the sentence itself. It cannot be outsourced to detail below the fold.\n\nThree research questions organise the audit. First, which headline classes produce difficult outcomes most often? Second, which missing features accompany those outcomes? Third, what short headline pattern avoids the failures? The questions are deliberately practical. They speak to app writers, teachers and learners at once. They also keep the composite model honest. Counts answer the first two questions inside the model. The pattern answers the third as a recommendation. No question claims knowledge of real user populations. That restraint is part of the method, not modesty.\n\nA note on scope prevents misunderstanding. This article does not judge forecast accuracy. The bars are assumed correct in every screen. Only the headline summary is audited. A perfect forecast can still carry a poor headline. A poor forecast can carry a fair one. Keeping those judgements separate matters. It stops writers blaming meteorology for wording. It also stops readers blaming wording for weather. The audit isolates one layer of the screen. That layer is written English, and it can be fixed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Verbal probability words are slippery even for experts. Studies of climate reports show wide disagreement about likelihood terms [4]. Readers often pull extreme terms toward the middle. A phrase meant as very likely may be heard as merely possible. Guidance for assessment authors therefore pairs words with numbers [5]. The pairing disciplines both writer and reader. A weekend headline rarely offers that pairing. It gives the word and hides the number below. The reader must scroll or tap to recover it. Many readers will not bother before deciding.\n\nThe history of precipitation probability shows the same pattern. Early forecast research found systematic misreadings of rain percentages [6]. People attached the number to area or duration. Forecasters meant frequency over similar days. The mismatch survived because the format looked self-evident. A headline repeats that false self-evidence in words. Mostly dry looks plain and friendly. Its hidden denominator is the whole weekend. The reader rarely asks mostly of what, exactly. Mostly of the hours, the days, or the daylight? Each denominator gives a different practical meaning.\n\nUncertainty information can still help decisions. Experiments show that stated uncertainty improves weather related choices [7]. People plan better when ranges replace false certainty. The benefit depends on the uncertainty being usable. A vague headline wastes that benefit. It converts a distribution into a mood. Calm and alarm are moods, not plans. A named window converts the same data into action. Move the barbecue to Saturday, the headline can say. That sentence respects both the forecast and the reader.\n\nGraphs add a second reading task. Hourly bars ask the reader to compare heights across time. Visual displays of probability are often misread without support [8]. Counting and comparing concrete outcomes can help interpretation. Bars already offer a countable picture of wet hours. A reader can count tall bars in daylight. That count corrects a lazy headline. But correction requires effort and suspicion. Design should not demand suspicion from every reader. The headline should agree with the count already visible.\n\nPersonal weather displays raise the stakes further. Research on in situ uncertainty visualisation stresses everyday context [9]. A forecast is read while dressing, packing or travelling. Attention is short and the screen is small. The headline may be the only text fully read. Push notifications often carry the headline alone. Smartwatch faces show even less than the phone. In those settings the bars may never appear. Headline fairness is then not a style preference. It is the whole forecast for many readers.\n\nThree linguistic features decide headline fairness. The first feature is day naming. Saturday and Sunday must not be merged without need. The second feature is the time window. Morning, afternoon, evening and overnight change decisions. The third feature is the chance itself. A number or a calibrated word should appear. Missing any feature forces the reader to guess. Guessing is where plans go wrong. The audit classes below are built from these features.\n\nHedging words deserve special attention. Mostly, mainly, largely and generally soften a claim. Softening is honest when exceptions are small. It is misleading when the exception holds the plan. A wet Sunday afternoon is not a small exception. It is the centre of many weekend plans. Hedging also hides who bears the risk. The app keeps its statement defensible. The reader carries the soaked picnic. Fair wording moves the exception into the headline. It does not bury the exception under a hedge.\n\nIcons compound the problem. A sun icon beside mostly dry doubles the comfort. A rain cloud beside rain this weekend doubles the alarm. Icons are read faster than words. They also lack windows and chances entirely. A single icon for two days is a strong claim. It should match the wettest daylight window, not the average. Otherwise the picture argues against the bars. Readers tend to believe the picture first. The audit therefore records icon agreement separately.\n\nNone of this requires longer headlines. A fair headline can stay short. Dry Saturday; rain likely Sunday after three is brief. It names both days and the wet window. It also orders comfort before warning honestly. Rain overnight only; dry days is equally brief. It removes alarm from the daylight hours. Brevity is not the enemy of fairness. Vagueness is the enemy, wearing brevity as disguise. The classes below separate the two.\n\nHeadline primacy has a simple cognitive logic. The first sentence sets a frame for later detail. Readers then fit the bars into that frame. Tall Sunday bars become an exception under mostly dry. Low daylight bars become luck under rain this weekend. The frame survives because exceptions feel minor. Only a deliberate recount breaks the frame. Probability wording research shows similar anchoring effects [4]. Calibrated guidance tries to prevent them by pairing terms [5]. A headline that names the window sets a better frame. The bars then fill the frame instead of fighting it.\n\nQuantifier scope is the grammatical heart of the problem. Mostly, mainly and largely quantify over an unstated set. The set might be hours, days or daylight periods. English allows all three readings without strain. Writers usually intend total hours. Readers usually plan in daylight blocks. The gap between intention and use is predictable. Naming the exception closes the gap at once. Mostly dry, except Sunday afternoon leaves no scope doubt. The sentence stays short and becomes checkable. Checkability is the quality the audit rewards.\n\nColour adds a silent second headline. Blue bars look wet before their heights are read. Pale bars look harmless even at moderate chances. A sunny icon in warm colours argues for comfort. A grey cloud argues for caution. These colour arguments carry no window or chance. They can contradict the numeric bars quietly. Visual probability research warns about such silent cues [8]. Everyday display research adds time pressure to the warning [9]. The audit codes icon agreement for this reason. Colour and icon should follow the wettest daylight window.\n\nThe weekend itself is a cultural unit. Saturday and Sunday carry different social weights. Saturday holds sport, markets and errands. Sunday holds family meals and rest. A merged weekend headline ignores that rhythm. It treats both days as interchangeable containers. Plans, however, are attached to named days. A fair headline respects the attachment. It says which day is dry and which is wet. That respect costs two day names. Few words in forecast English earn more.\n\nScattered and isolated showers raise the same scope issue. They describe spatial coverage, not timing. A reader may hear them as brief or harmless. The bars may still show high chances at the planned hour. Coverage words and chance numbers answer different questions. A headline mixing them without a window confuses both. Writers should keep the questions separate. Where, when and how likely each need a slot. The fair pattern reserves slots for all three. Missing slots are where misreading enters."
+    },
+    {
+      "title": "Approach",
+      "text": "The method coded ninety-six invented composite weekend forecast screens. Each screen combined a headline, an icon and hourly rain bars. The bars covered Saturday and Sunday in three hour blocks. Daylight blocks ran from seven in the morning to seven in the evening. Overnight blocks were coded separately from daylight blocks. All screens, readers and outcomes are invented teaching constructions. No real application, forecast or user was studied. The counts are exact inside this declared model. They support comparison between wording classes only. They do not estimate behaviour in any real population.\n\nFive headline classes were defined before coding. Class A named the day, the window and the chance. An example is dry Saturday; rain likely Sunday after three. Class B used comfort wording over a wet half day. Mostly dry weekend is the typical example. Class C used alarm wording over overnight rain only. Rain this weekend is the typical example. Class D paired a sunny icon with empty praise. Nice weekend ahead is the typical example. Class E contradicted the bars outright. It promised dry weather above tall daytime bars.\n\nClass sizes were fixed at twenty, twenty, eighteen, eighteen and twenty. Those sizes sum to ninety-six screens. Each screen received one outcome code. A smooth outcome meant the plan matched the bars. A hesitation outcome meant the reader paused and repaired the plan. A wrong outcome meant the plan clashed with the bars or was abandoned. Hesitation and wrong outcomes together count as difficult. The difficult count is the main comparison measure. It is reported as a count and as a share.\n\nFeature coding ran beside outcome coding. Coders recorded whether the headline named a day. They recorded whether it named a time window. They recorded whether it stated a chance. They recorded whether overnight rain was separated. They recorded whether headline and bars agreed. They recorded whether the icon matched the headline. Feature counts use the same ninety-six screens. Shares are computed on that single denominator. Every percentage in the tables can be recomputed by hand.\n\nThe coding rules borrow from forecast value research. A forecast earns value when it improves a decision [10]. Headline wording was therefore judged by decision quality. A technically true headline could still score badly. Mostly dry is true over forty-eight hours. It is false to the Sunday afternoon plan. The audit treats that as a wording failure. Truth over the wrong denominator is not fairness. This rule is declared openly so readers can dispute it. A different denominator rule would change the counts.\n\nWorked examples were written for each class. Each example states the headline and the bar pattern. Each example then states the coded outcome. Examples use invented towns, plans and families. They are illustrations of the coding rules. They are not evidence from the field. Their role is to make the classes inspectable. A reader can recode an example and disagree. Disagreement then points to a rule, not to hidden data. That transparency is deliberate.\n\nLimits are stated before results. The model invents readers with simple habits. Real readers differ in experience, language and urgency. Real apps differ in layout, colour and notification habits. The audit isolates headline wording on purpose. It cannot rank real products or real forecast skill. It can show which wording classes carry risk. That narrower claim is the one defended below.\n\nCoding proceeded in three passes. The first pass classified each headline into one class. The second pass recorded the six features. The third pass assigned the outcome code. Separating passes reduced halo effects between judgements. A comfort headline could not borrow credit from its icon. An alarm headline could not borrow blame from its bars. Each pass used only its declared criteria. The criteria were fixed before any counting began. Counts were then computed directly from the codes. No statistical model was fitted to invented data. Descriptive shares are the honest summary here.\n\nA sensitivity check was built into the model. Difficult outcomes were recounted under a stricter rule. Under that rule, hesitation alone did not count. Only wrong plans and abandonment counted as difficult. The class ranking survived the stricter rule. Class A remained safest and Class E remained worst. Comfort and praise classes stayed in the middle. This stability matters more than any single share. It shows the ranking is not an artefact of one threshold. Readers who dislike the main rule can use the stricter one. The recommendation does not change.\n\nBoundary cases were decided by written rules. A headline naming a day but no window fell outside Class A. A headline naming a window but no chance also fell outside. Class A required all three features together. That strictness is intentional. Partial fairness still left readers guessing in the model. The audit wanted the full pattern tested cleanly. Writers may still improve headlines one feature at a time. Each added feature should reduce difficult outcomes. The feature table lets readers trace that expectation.\n\nInvented plans were varied across screens. They included sport, markets, school fairs and family meals. Plan timing was fixed before outcome coding. That order prevented outcomes shaping the plans. A plan could not drift toward dry hours after coding. The discipline mirrors real weekend commitment. Bookings, purchases and invitations lock plans early. Headlines are read after that locking. Their fairness is judged against locked hours. The model therefore tests wording under commitment pressure.\n\nThe selection protocol can be stated in one breath. Inclusion required a headline, an icon and hourly bars. Exclusion removed screens lacking any of those three elements. The sample was then built to the fixed class sizes. Each step of the procedure left a written code. Analysis compared difficult shares across the five classes. A second review pass checked codes against the criteria. That review found no class boundary disputes in the model. The protocol is simple enough for classroom replication. Students can rebuild the sample with their own invented screens."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline classes separated sharply in difficult outcomes. Class A produced two difficult outcomes in twenty screens. That share is ten percent. Class B produced nine difficult outcomes in twenty screens. Class C produced eight difficult outcomes in eighteen screens. Class D produced eleven difficult outcomes in eighteen screens. Class E produced fifteen difficult outcomes in twenty screens. That share is seventy-five percent. The gap between best and worst classes is sixty-five points. Wording alone, inside this model, carries that gap.\n\nOverall, forty-five of ninety-six screens ended difficult. That share is forty-six point nine percent. Smooth outcomes numbered fifty-one screens. Hesitation and repair numbered twenty-seven screens. Wrong plans or abandonment numbered eighteen screens. The three outcome counts sum to ninety-six. Nearly half of all screens therefore troubled the plan. The trouble was not spread evenly across classes. It concentrated where headlines hid the wet window. It also concentrated where icons praised empty weather.\n\nClass A shows the protective pattern. Its headlines named day, window and chance together. Readers could place the plan before reading bars. The bars then confirmed the headline instead of correcting it. Confirmation is cheap for attention. Correction is expensive and often skipped. This matches guidance that pairs words with numbers [5]. It also matches evidence that usable uncertainty helps decisions [7]. The two difficult Class A screens still teach something. Both stated a chance without a clear window end. Readers knew rain was likely but not when it stopped.\n\nClass B is the comfort trap. Mostly dry weekend sounds like permission. In nine of twenty screens the plan suffered. The wet half day usually sat in Sunday afternoon. That is prime social time for many families. The headline denominator was the whole weekend. The plan denominator was one afternoon. The mismatch explains the failures better than dishonesty does. App writers may defend the headline as accurate. Accuracy over forty-eight hours is the wrong defence. The reader needed accuracy over the planned hours.\n\nA worked Class B example makes this concrete. The headline reads mostly dry this weekend. Saturday bars stay below twenty percent all day. Sunday bars rise to seventy percent after three. An invented family plans a Sunday garden lunch. They read the headline on Friday evening. They buy food for twelve people outdoors. Sunday rain arrives during dessert. The forecast bars were right all along. The headline simply pointed attention away from them. Coding this screen as difficult is not harsh. It records where the wording sent the reader.\n\nClass C is the alarm trap. Rain this weekend sounds like a cancelled weekend. In eight of eighteen screens the plan suffered. The rain in those screens fell overnight only. Daylight bars stayed low on both days. Readers cancelled dry plans or moved them indoors. The cost was smaller than a soaked lunch. It was still a real cost in the model. Alarm without a window taxes every daylight hour. It also teaches readers to distrust future headlines. Distrust then harms the next, genuinely wet weekend.\n\nClass D shows the emptiness of praise. Nice weekend ahead says almost nothing testable. A sunny icon filled the silence with confidence. Eleven of eighteen screens ended difficult. That share is sixty-one point one percent. Praise headlines cannot be checked against bars. There is no claim precise enough to verify. Readers filled the gap with hope. Hope is a poor planning instrument. The class also matters for language teaching. Learners often trust friendly adjectives over numbers. Nice, lovely and great feel like information. In forecast English they are decoration, not data.\n\nClass E is the outright contradiction. The headline promised dry weather above tall bars. Fifteen of twenty screens ended difficult. No reader should need to catch such a mismatch. Yet the model still gave five smooth outcomes. Those readers checked the bars despite the headline. Their vigilance rescued the plan. Design that depends on vigilance is weak design. It also punishes exactly the busiest readers. A parent packing bags will trust the headline. The audit treats contradiction as the gravest class. It breaks the basic contract of a summary.\n\nFeature counts explain the class pattern. Only forty-one headlines named a specific day. Only thirty-six named a time window. Only thirty-three stated a chance in the headline. Overnight rain was separated in twenty-nine screens. Headline and bars agreed in fifty-two screens. The icon matched the headline in fifty-eight screens. Each missing feature pushed work onto the reader. Reading research expects such load to cause errors [8]. Everyday display research expects the same under time pressure [9]. The counts show how often that load was imposed.\n\nThe denominator problem deserves its own paragraph. Mostly can refer to hours, days or daylight. Each reading is grammatically available. Forecast writers rarely notice the ambiguity. Readers rarely ask which denominator was meant. Probability research found the same silence about reference classes [1]. End users likewise struggled to state what percentages excluded [2]. Format improvements help when the reference class is named [3]. A weekend headline should therefore name its denominator. Mostly dry, except Sunday afternoon does exactly that. Five extra words repair the sentence.\n\nLanguage level is not the barrier. The fair pattern uses simple English. Day names, morning, afternoon and after three are basic words. Framework descriptors treat such everyday reading as elementary competence [11]. Learners can handle the fair headline easily. They struggle with vague hedges instead. Mostly, scattered and unsettled are the hard words. They look simple while hiding their scope. Teaching should target those scope words directly. A classroom exercise can rewrite comfort headlines fairly. Students add the day, the window and the chance.\n\nOfficial guidance supports the same discipline. Weather services explain that rain chance needs a period and place [12]. A percentage without its period invites misreading. A headline without its window invites the same. The audit simply extends that official caution. It applies the caution to the summary sentence. Summary sentences are where caution usually disappears. Writers relax because the detail sits below. Readers relax because the summary sounds final. Both relaxations point the same wrong way.\n\nA practical headline pattern follows from the counts. Name the driest day first only if it helps planning. Name the wettest window always, without exception. State the chance as a number or calibrated word. Separate overnight rain from daylight rain explicitly. Match the icon to the wettest daylight window. Keep the whole headline under twelve words. Dry Saturday; rain likely Sunday after three fits easily. Rain overnight only; dry weekend days also fits. Both headlines respect the bars beneath them.\n\nTeachers can reuse the audit in class. Students receive invented screens with headlines covered. They predict the headline from the bars alone. Then they uncover and compare the real headline. Differences become discussion material in English. Students rewrite unfair headlines using the pattern. The exercise joins graph reading with sentence writing. It also teaches suspicion of comfort words. That suspicion transfers to advertisements and news summaries. The forecast screen is a small, safe training ground.\n\nLimits must accompany these recommendations. The screens and readers are invented composites. Real behaviour may soften or sharpen every gap. Real apps also update headlines as forecasts change. A headline fair on Friday may mislead by Sunday. Update discipline is a separate audit topic. Language background may change hedge interpretation too. The model cannot measure those effects. It can only rank wording classes under declared rules. That ranking is stable enough to guide writers. Naming day, window and chance never hurt in the model.\n\nA worked Class C example shows the alarm cost. The headline reads rain this weekend. Bars show rain between one and five on Sunday morning. Daylight chances stay below twenty percent both days. An invented school plans a Saturday outdoor fair. Parents read the headline on Thursday. Stall bookings are moved indoors at extra cost. Saturday arrives dry and bright. The fair succeeds, but the hall fee is wasted. Coding this screen as difficult records that waste. Alarm wording spent real money in the model. A fair headline would have prevented the spending.\n\nA worked Class D example shows the praise cost. The headline reads lovely weekend ahead. A large sun icon sits beside the words. Bars show a wet Saturday morning and dry Sunday. An invented running club schedules its long run for Saturday. Members trust the praise and skip the bars. Rain soaks the group at kilometre eight. Nobody was lied to in strict logic. Lovely is an opinion, not a forecast claim. That is exactly the defect. Opinion wording cannot be checked, only believed. Forecast screens should trade in checkable claims.\n\nThe notification scenario sharpens every result. Imagine the headline arriving alone on a lock screen. Class A still delivers day, window and chance. Class B delivers comfort without the exception. Class C delivers alarm without the overnight limit. Class D delivers praise without any claim. Class E delivers a false promise without correction. The ranking under notification matches the full screen ranking. It simply bites harder, because bars never appear. Writers should test headlines in notification form. If the sentence fails alone, it fails altogether. That test is cheap and revealing.\n\nRewriting practice follows naturally from the classes. Take mostly dry this weekend as the starting point. Add the exception and the sentence becomes mostly dry, except Sunday afternoon. Add the chance and it becomes dry Saturday; seventy percent rain Sunday after three. Each rewrite keeps the headline short. Each rewrite removes one guessing task. Take rain this weekend as the opposite start. Add the window and it becomes rain overnight only; dry days. The alarm drains out of the daylight hours. Students can perform these rewrites in minutes. The exercise teaches scope words better than definitions do.\n\nOne objection deserves a direct answer. Writers may say readers should check the bars. Checking is indeed good reader behaviour. The audit teaches exactly that checking habit. But design should not require rescue behaviour. A summary that needs correction is a failed summary. Newspapers would not defend a misleading headline that way. Weather apps should not either. The bars are detail, not an apology. Headline fairness and reader vigilance can coexist. Each makes the other less necessary.\n\nA second objection concerns forecast change. Headlines are written before the weekend arrives. Bars update as models refresh. A headline fair on Friday may drift by Sunday. That drift argues for automatic headline regeneration. The sentence should be rebuilt from current bars. Templates can enforce day, window and chance slots. Human writers then polish within the template. Template discipline prevents comfort drift. It also prevents alarm drift after overnight updates. The pattern proposed here suits template generation well.\n\nEquity also belongs in this discussion. Busy readers, new readers and second language readers share one trait. They have the least spare attention for correction work. A vague headline taxes exactly those readers most. A fair headline distributes clarity evenly. It does not reserve accuracy for expert bar readers. That distribution is a design choice, not a weather fact. Writers choose who pays for ambiguity. The audit recommends the writer pays, in a few words. Readers then spend attention on their plans instead."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A weekend headline is a summary with consequences. It can respect the hourly bars below it. It can also comfort or alarm against them. The audit found the safest pattern clearly. Headlines naming day, window and chance failed least. Comfort headlines hid wet half days. Alarm headlines spread overnight rain across daylight. Praise headlines offered confidence without content. Contradictory headlines broke the summary contract entirely.\n\nThe rule for writers is short. Name the wettest window in the headline itself. Pair verbal likelihood with a number where possible [4]. Keep the icon honest about daylight hours. Treat mostly as a word needing a denominator. These habits cost a few words only. They save readers from checking every bar defensively. They also protect trust in the next forecast.\n\nThe rule for readers and teachers is equally short. Read the headline as a claim about planned hours. Check it against the bars for those hours. Ask mostly of what, and rain when exactly. Framework based teaching can practise this checking directly [11]. Learners gain vocabulary, numbers and judgement together. A fair headline makes that checking quick. An unfair headline makes it necessary. Either way, the bars deserve the final word.\n\nThe weekend will keep arriving with its two different days. Forecast English should honour that difference in one sentence. Dry Saturday; rain likely Sunday after three does so. It is short, checkable and kind to busy readers. Official rain chance guidance points the same way [12]. The bars below can then do their proper work. They refine a fair headline instead of correcting an unfair one.\n\nFor English teaching, the screen is a complete lesson. It contains vocabulary, numbers, graphs and a decision. Learners can audit headlines with the three feature test. Day named, window named, chance stated. A headline passing all three earns trust. A headline failing any one earns a check of the bars. That simple test travels beyond weather. It applies to travel alerts, health advice and news summaries. Short English deserves the same scrutiny as long English. Brevity should clarify, never conceal.\n\nFuture audits can extend this one in three directions. First, update drift deserves its own coding scheme. Headlines should be compared with bars at several times. A fair Friday headline may fail by Sunday morning. Second, notification form deserves separate outcome coding. Lock screen reading removes even the chance to check. Third, other summary sentences invite the same test. Air quality, heat and pollen headlines compress similar detail. Each can be audited for day, window and level. The three feature test travels well.\n\nWriters who adopt the pattern gain a quiet advantage. Their headlines can be trusted at a glance. Trust compounds across weekends and seasons. Readers return to sources that respect their plans. They abandon sources that comfort or alarm carelessly. Accuracy of bars matters, but fairness of summaries matters daily. Most readers meet the summary far more often. Meeting it fairly is the beginning of forecast literacy. That literacy is the real product of a good screen.\n\nThe final word belongs to the planned hour. A barbecue, a fair and a long run each own one. Forecast English should speak to that hour first. Everything else in the headline is support. When the wettest window leads, support can follow safely. Comfort then means something, and alarm means something. Both become information instead of mood. That is the standard this audit recommends. It is modest, testable and already within reach of every app writer.\n\nReaders can begin at the next weekend screen. Cover the headline and read the bars first. Then uncover the sentence and judge it. Day, window and chance either appear or they do not. That small ritual builds forecast literacy quickly. It also rewards writers who already headline fairly."
+    }
+  ],
+  "slug": "english-weather-app-weekend-summary-headline-hourly-bars-audit",
+  "tables": [
+    {
+      "caption": "Headline class and difficult outcomes in ninety-six invented composite weekend forecast screens",
+      "rows": [
+        [
+          "Headline class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Day, window and chance named in headline",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Comfort wording over a wet half day",
+          "20",
+          "20.8%",
+          "9"
+        ],
+        [
+          "C Alarm wording over overnight rain only",
+          "18",
+          "18.8%",
+          "8"
+        ],
+        [
+          "D Sunny icon with empty praise, no chance",
+          "18",
+          "18.8%",
+          "11"
+        ],
+        [
+          "E Headline contradicts tall daytime bars",
+          "20",
+          "20.8%",
+          "15"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "45"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and headline features in ninety-six invented composite weekend forecast screens",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth plan matching the bars",
+          "51",
+          "53.1%"
+        ],
+        [
+          "Hesitation then repair",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Wrong plan or abandonment",
+          "18",
+          "18.8%"
+        ],
+        [
+          "Specific day named in headline",
+          "41",
+          "42.7%"
+        ],
+        [
+          "Time window named in headline",
+          "36",
+          "37.5%"
+        ],
+        [
+          "Chance stated in headline",
+          "33",
+          "34.4%"
+        ],
+        [
+          "Overnight rain separated from daylight",
+          "29",
+          "30.2%"
+        ],
+        [
+          "Headline agrees with hourly bars",
+          "52",
+          "54.2%"
+        ],
+        [
+          "Icon matches headline wording",
+          "58",
+          "60.4%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "'Mostly Dry' Above Wet Bars: Auditing Weekend Summary Headlines Against Hourly Rain Graphs in English Weather Apps"
+}
