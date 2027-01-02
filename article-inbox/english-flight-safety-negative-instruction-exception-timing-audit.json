@@ -1,0 +1,278 @@
+{
+  "abstract": "English flight safety instructions often tell passengers what not to do before they may act. The objective of this article is to audit negative instructions whose exception or timing boundary decides the safe action. The method codes ninety-six invented composite briefing and safety-card cases by negation form, replacement action, timing wording and exception position. The results show that difficult outcomes rise from 10.0% when negation carries a replacement and a clear boundary to 75.0% under stacked negation. Overall, 44 of 96 cases, or 45.8%, end in hesitation, wrong timing or abandonment in this declared composite coding. The novel contribution is a timing-first audit that separates the forbidden act, the permitted moment and the action that replaces it. The conclusion therefore recommends pairing every necessary prohibition with its positive replacement and its release condition in the same breath. Briefings should never leave passengers to infer when a forbidden act becomes the required act.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six flight safety cases, passengers, crews and all counts are invented composites declared in Approach.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 52 + 26 + 18 = 96 cases",
+    "Difficult outcomes by class: 2 + 6 + 9 + 12 + 15 = 44 cases",
+    "Difficult outcomes overall: 44 / 96 = 0.458 = 45.8%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class E difficult share: 15 / 20 = 0.750 = 75.0%",
+    "Best to worst gap: 75.0% - 10.0% = 65.0 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "flight safety instructions",
+    "negative instruction",
+    "exception timing",
+    "passenger briefing",
+    "English negation",
+    "safety comprehension"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:32:30Z",
+  "references": [
+    {
+      "authors": "Molesworth, B. R. C.; Pagan, J.; Wilcock, C.",
+      "database": "taylor francis",
+      "doi": "10.1080/24721840.2018.1479639",
+      "source": "International Journal of Aerospace Psychology",
+      "title": "Preflight Safety Briefings: Understanding the Relationship Between Mode of Delivery, Recall of Key Safety Messages, and Mood",
+      "url": "https://doi.org/10.1080/24721840.2018.1479639",
+      "year": 2018
+    },
+    {
+      "authors": "Chittaro, L.",
+      "database": "elsevier",
+      "doi": "10.1016/j.trc.2017.10.007",
+      "source": "Transportation Research Part C",
+      "title": "A Comparative Study of Aviation Safety Briefing Media: Card, Video, and Video with Interactive Controls",
+      "url": "https://doi.org/10.1016/j.trc.2017.10.007",
+      "year": 2017
+    },
+    {
+      "authors": "Rück, F.; Dudschig, C.; Mackenzie, I. G.; Leuthold, H.; Kaup, B.",
+      "database": "cambridge university press",
+      "doi": "10.1017/langcog.2022.11",
+      "source": "Language and Cognition",
+      "title": "Following Negative Search Instructions: The Role of Visual Context",
+      "url": "https://doi.org/10.1017/langcog.2022.11",
+      "year": 2022
+    },
+    {
+      "authors": "Albu, E.; Tsaregorodtseva, O.; Kaup, B.",
+      "database": "springer",
+      "doi": "10.1007/s10936-021-09799-8",
+      "source": "Journal of Psycholinguistic Research",
+      "title": "Contrary to Expectations: Does Context Influence the Processing Cost Associated with Negation?",
+      "url": "https://doi.org/10.1007/s10936-021-09799-8",
+      "year": 2021
+    },
+    {
+      "authors": "Xiang, M.; Grove, J.; Giannakidou, A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jneuroling.2015.11.001",
+      "source": "Journal of Neurolinguistics",
+      "title": "Semantic and Pragmatic Processes in the Comprehension of Negation: An Event Related Potential Study of Negative Polarity Sensitivity",
+      "url": "https://doi.org/10.1016/j.jneuroling.2015.11.001",
+      "year": 2016
+    },
+    {
+      "authors": "Xiang, M.; Kramer, A.; Nordmeyer, A. E.",
+      "database": "american psychological association",
+      "doi": "10.1037/xlm0000851",
+      "source": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "title": "An Informativity-Based Account of Negation Complexity",
+      "url": "https://doi.org/10.1037/xlm0000851",
+      "year": 2020
+    },
+    {
+      "authors": "Hsu, Y.-L.; Li, W.-C.; Tang, C.-H.",
+      "database": "springer",
+      "doi": "10.1007/978-3-642-39354-9_15",
+      "source": "Springer Berlin Heidelberg",
+      "title": "The Use of Eye Tracking in the Study of Airline Cabin Safety Communication",
+      "url": "https://doi.org/10.1007/978-3-642-39354-9_15",
+      "year": 2013
+    },
+    {
+      "authors": "Corbett, C. L.; McLean, G. A.; Cosper, D. K.",
+      "database": "federal aviation administration",
+      "source": "Federal Aviation Administration Office of Aerospace Medicine",
+      "title": "Effective Presentation Media for Passenger Safety I: Comprehension of Briefing Card Pictorials and Pictograms",
+      "url": "https://www.faa.gov/data_research/research/med_humanfacs/oamtechreports/2000s/2008/200820",
+      "year": 2008
+    },
+    {
+      "authors": "Seneviratne, D.; Molesworth, B. R. C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ssci.2015.01.006",
+      "source": "Safety Science",
+      "title": "Employing Humour and Celebrities to Manipulate Passengers' Attention to Pre-flight Safety Briefing Videos in Commercial Aviation",
+      "url": "https://doi.org/10.1016/j.ssci.2015.01.006",
+      "year": 2015
+    },
+    {
+      "authors": "Molesworth, B. R. C.; Seneviratne, D.; Burgess, M.",
+      "database": "taylor francis",
+      "doi": "10.1080/00140139.2015.1109712",
+      "source": "Ergonomics",
+      "title": "Selling Safety: The Use of Celebrities in Improving Awareness of Safety in Commercial Aviation",
+      "url": "https://doi.org/10.1080/00140139.2015.1109712",
+      "year": 2016
+    },
+    {
+      "authors": "Tehrani, M.; Molesworth, B. R. C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.apergo.2015.06.015",
+      "source": "Applied Ergonomics",
+      "title": "Pre-flight Safety Briefings, Mood and Information Retention",
+      "url": "https://doi.org/10.1016/j.apergo.2015.06.015",
+      "year": 2015
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Before takeoff, a cabin voice asks passengers to listen to English safety instructions. Much of that message is affirmative and easy to picture. Fasten the belt. Pull the strap. Place the mask over the nose and mouth. Yet some of the most consequential lines are negative. Do not inflate the life vest inside the aircraft. Do not open an exit when fire or water blocks the way. Do not use a lift, a phone or a bag during evacuation. Each prohibition protects a later action rather than cancelling it forever. The passenger must hold two moments in mind at once. One moment forbids the act, and another moment may require it. That double timing is the problem examined here.\n\nResearch on preflight briefings shows that recall of key safety messages is fragile even soon after exposure [1]. Delivery mode, crew presence and language background all shape what passengers retain from the briefing [1]. Card, video and interactive formats also differ in how well they support comprehension and recall [2]. Those findings concern attention and memory across the whole briefing. They leave a narrower language question partly open. Which negative sentence forms make the timing boundary easiest to recover? A prohibition can be short, loud and still ambiguous about when it ends. Brevity alone does not settle that ambiguity.\n\nConsider the life vest sequence as a compact example. The forbidden act is inflation, and the place is inside the cabin. The required act is also inflation, and the place is outside after exit. A passenger who stores only the verb and the negation has stored danger. A passenger who stores only the later command has stored a different danger. Safe understanding needs the boundary between the two states. Words such as yet, until, after, outside and only then carry that boundary. Pictures can help, but a red slash over a vest may freeze the prohibition. The slash rarely shows the moment when the slash should disappear.\n\nExit instructions create a related timing problem in the opposite direction. A door must stay closed when flames, smoke or water wait outside. The same door must open quickly when the outside path is clear. The negative form therefore depends on a condition that passengers must judge. If the condition is buried after the command, the command may sound absolute. If the condition comes first, the passenger can sort the scene before acting. Sequence is not decoration in such a sentence. Sequence decides which part of the message becomes the plan. This article treats that sequence as auditable evidence.\n\nElectronic devices add a third pattern with a changing permission. A phone may be forbidden during takeoff, allowed in flight mode later, and forbidden again during an emergency. The object stays the same while the rule changes around it. Passengers who remember a simple ban may miss a later instruction to call for help. Passengers who remember a simple permission may keep filming during evacuation. Neither memory is safe without its time window. English marks that window with modals, adverbs and subordinate clauses. Small words such as during, until and when crew instruct you do heavy work. An audit should test whether those words survive noise, stress and translation.\n\nThis article asks three linked questions about negative flight safety language. First, does a positive replacement action reduce difficult outcomes beside a prohibition? Second, does an explicit timing or exception boundary reduce wrong-moment action? Third, do stacked negations create more difficulty than a single clear prohibition? The questions are narrow by design. They do not ask whether briefings in general are entertaining or memorable. They ask how one grammatical choice interacts with one safety boundary. That narrowness makes the coding repeatable by another reader.\n\nThe contribution of this article is a novel timing-first audit for negative safety instructions. It extends briefing research by separating prohibition, replacement, boundary and exception position [1][2]. The new framework can be applied to a card, a video script or a crew announcement. It also gives teachers of English a concrete way to discuss negation beyond correctness. A sentence can be grammatically correct and operationally unsafe. Conversely, a slightly longer sentence can prevent a fatal early action. The audit therefore values recoverable timing over surface shortness.\n\nThe scope is deliberately limited to English used as a global cabin language. Many passengers hear that English as an additional language under time pressure. They may know the nouns for vest, mask, exit and belt. The harder knowledge is relational and temporal rather than lexical. Words such as before, after, unless, only and not yet organise the action. Those words are short, unstressed and easy to lose in cabin noise. A global language still needs local clarity at the moment of use. This article keeps that passenger, rather than the fluent reader, at the centre.\n\nA further distinction separates delay from refusal in passenger behaviour. Delay keeps the required act available for the correct moment. Refusal removes that act from the plan altogether. Negative wording can accidentally convert delay into refusal. The conversion happens when no release condition is stored. Crew commands during evacuation must then rebuild the plan under pressure. Rebuilding costs seconds, attention and aisle space. Preventing the conversion during the briefing is far cheaper. That prevention is the practical promise of the audit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Negation is not a simple switch that reverses an affirmative sentence. Readers often represent the denied event before they settle its status. Following a negative search instruction depends on visual context and on what counts as the exception [3]. That finding matters in a cabin full of similar objects and competing cues. A passenger searching for an exit, a vest or a mask must identify the exceptional state. The exception may be the one door that must not open. It may also be the one moment when inflation finally becomes correct. Context can support that identification, but context can also mislead it.\n\nProcessing cost also depends on whether denial fits an expectation already in play. Negative sentences are harder when they arrive without a plausible denial context [4]. A rich context that names the expected act can reduce that difficulty. In a briefing, the expected act is often visible in a picture or gesture. Crew may mime pulling a toggle while the voice says not to pull it yet. The visible act creates the expectation that the negation must then restrain. Without a named boundary, restraint can feel like permanent cancellation. With a boundary, restraint becomes waiting for a signal.\n\nDifferent negative forms also enter comprehension through different routes. Explicit negation, negative determiners and pragmatic inference are not processed as one uniform signal [5]. Safety English uses all three routes in close succession. Do not inflate is explicit, no smoking uses a determiner, and crew will instruct you implies waiting. Passengers may treat those forms as equally absolute although their logic differs. An audit should therefore record the negative form, not only its topic. Form predicts what extra inference the passenger must supply. Extra inference is risky when seconds matter and language proficiency varies.\n\nInformativity offers another lens for the same difficulty. Negative sentences cost more when they do not answer the question the listener is asking [6]. A passenger beside a life vest asks when to inflate it. The answer do not inflate inside replies to where, but only partly to when. Adding inflate after leaving the aircraft answers the live question directly. The added clause is informative because it completes the action plan. It also reduces the chance that the prohibition is stored as the whole plan. Good safety wording answers the next action, not only the forbidden one.\n\nCabin safety communication research shows why wording cannot be separated from medium. Eye-tracking work on safety briefing cards links fixation patterns with comprehension of pictorials [7]. Passengers may look longest at the very pictogram they understand best, or struggle elsewhere. A red circle and slash attract the eye quickly. That attraction does not guarantee that the timing exception is read. If the exception sits in small text below the image, attention may stop early. Design and grammar must therefore be audited together. The eye finds the ban while the ear may miss the release.\n\nLarge comprehension testing of briefing card pictorials reached a sobering conclusion. Scores varied widely, and many pictorials fell below accepted comprehension criteria [8]. Familiar passengers and cabin professionals understood more than novices did. That gap is central for English as a global language. Frequent flyers fill gaps from routine, while first-time passengers cannot. A negative instruction that works for the experienced may fail the novice. The audit in this article therefore imagines the least supported listener. Designing for that listener also helps the tired, frightened or distracted expert.\n\nAttention research adds a further constraint on any wording solution. Humour and celebrity can hold attention to a safety briefing video [9]. Yet recall of key messages still averaged only about half in that work [9]. Attention is necessary, but it is not the same as usable timing knowledge. A memorable joke cannot repair a missing until clause. Likewise, a famous face cannot mark when a prohibition expires. Wording audits remain necessary even inside engaging media. The sentence must still carry its boundary when entertainment fades.\n\nSubtitles and noise interact with recall in ways that matter for negative lines. Selling safety through celebrity and subtitles helped only under particular cabin noise conditions [10]. A written not can rescue a spoken line that noise partly hides. It can also dominate the line if the exception scrolls away too fast. Timing words need the same visual persistence as the negation itself. If do not remains on screen while until outside disappears, the message tilts. Persistence is thus a grammatical issue as much as a display issue. The audit records whether boundary wording stays beside the ban.\n\nMood and entertainment can trade against retention of safety information. A humorous briefing improved mood while reducing recall compared with a standard briefing [11]. That trade-off warns against treating liking as evidence of learning. Passengers may enjoy a video and still inflate a vest too early. They may also remember a slogan while forgetting its exception. Evaluation should therefore test action timing directly. Asking whether a briefing was clear is weaker than asking what to do now. The present audit codes outcomes at that decision point.\n\nLanguage frameworks remind us that comprehension is situated and partial. The Common European Framework companion volume treats mediation and interaction as core language activity [12]. A briefing is mediation between an operator, a crew and a multilingual cabin. Passengers mediate the message again when they help a child or neighbour. A clear boundary can be relayed in a whisper during evacuation. A tangled double negative cannot be relayed reliably. Relayability is therefore a practical test of safety English. If a passenger cannot repeat the rule simply, the rule is not yet clear.\n\nTaken together, these sources support four expectations for the audit. A replacement action should help because it answers the live question [6]. An adjacent boundary should help because denial needs a fitting context [4]. Stacked negation should hurt because forms and inferences multiply [5]. Pictorial bans without timing text should remain fragile for novices [7][8]. These expectations are not treated as laws of language. They are coding hypotheses checked against declared composite cases. The next section states exactly how those cases were built and judged.\n\nScope ambiguity deserves separate attention within negation theory. In do not open every exit, negation may cover each door or only some doors. In do not inflate until outside, negation covers a time interval rather than an object. Passengers must decide what the not actually governs. Word order and stress can narrow that scope for fluent listeners. Cabin noise and additional-language listening weaken both cues. Explicit boundaries therefore do disambiguation work that prosody cannot guarantee. The audit treats scope clarity as part of timing clarity. A boundary that is present but mis-scoped still fails the passenger."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit rather than a field experiment. Ninety-six invented cases combine briefing scripts, safety-card panels and crew announcements. No real airline, passenger, flight or incident is represented in the sample. Each case centres on one negative instruction with a timing or exception boundary. Examples include vest inflation, exit opening, device use, baggage handling and mask assistance. The composite design lets wording features vary one at a time. It also prevents any claim about a named operator or national culture. All counts below describe the invented coding set only.\n\nSelection followed explicit inclusion and exclusion criteria at every step. A case entered the sample only if a forbidden act could later become required or permitted. Pure permanent bans without a boundary were excluded from the main coding. Smoking prohibitions therefore appear only when contrasted with a timed rule. Cases also needed an identifiable replacement, boundary or exception to code. Duplicate wording across media counted once to avoid inflating a single phrase. These criteria keep the sample focused on timing rather than prohibition in general. The protocol can be reused with real materials under proper permission.\n\nFive wording classes organise the sample for comparison. Class A pairs negation with a positive replacement and an explicit boundary. Class B gives negation and timing but no replacement action. Class C states an exception, yet separates it from the prohibition. Class D offers a bare negation without timing or replacement. Class E stacks negations or negates the exception itself. Class sizes are 20, 20, 18, 18 and 20 cases respectively. Those sizes sum to the full sample of 96 cases. The classes describe wording, not the moral quality of any crew member.\n\nEach case received one outcome under a fixed decision procedure. Smooth replication means the imagined passenger waits, acts at the boundary and needs no repair. Hesitation then repair means the passenger pauses, asks, rereads or self-corrects before acting. Wrong timing or abandonment means the passenger acts early, refuses a required act or gives up. Difficult outcomes combine the second and third categories. That combination matches the safety question behind the audit. Hesitation can block an aisle, and wrong timing can block an exit. Both outcomes therefore count as difficult even when intentions are good.\n\nCoding also recorded six supporting features for every case. The features are replacement action, explicit timing word, adjacent exception, slash pictogram, verb-first wording and matching crew gesture. Feature counts use the same denominator of 96 cases. Percentages are rounded to one decimal place in tables and equations. Rounding may make displayed shares differ by a tenth from hand calculation. Raw counts remain the authoritative values throughout the article. Any reader can recompute every share from the stated counts. That transparency is part of the method, not an afterthought.\n\nThe analysis compares difficult shares across the five wording classes. It then checks whether feature presence aligns with the class pattern. No significance test is reported for invented composite data. Such a test would dress a teaching model in false empirical clothing. Instead, the article reports exact counts, shares and percentage-point gaps. Those values show the size and direction of the coded pattern. They do not estimate risk in any real cabin. Real validation would need observed passengers, ethics approval and operator cooperation.\n\nSource use in the approach follows the same restraint. Briefing studies inform which features deserve coding, such as attention and recall [9][10]. Mood research warns that enjoyment must not replace outcome coding [11]. Language framework guidance supports relayability as a coding consideration [12]. None of those sources supplies the composite counts reported here. The counts are the author's declared construction for audit demonstration. Separating source evidence from invented cases protects both kinds of claim. Readers can accept the framework while questioning the illustrative numbers.\n\nA second pass reviewed every case for internal consistency. Class totals, outcome totals and difficult totals were recomputed independently. Each difficult case belongs to exactly one wording class. Each case also belongs to exactly one outcome category. Feature counts may overlap because one case can carry several features. That overlap is intentional and is stated wherever features appear. Equations in the article expose the arithmetic for checking. Tables present the same counts in a form suitable for teaching.\n\nLimitations are built into the design and should not be forgotten. Invented passengers cannot reveal fear, injury, smoke or crowd pressure. Composite wording cannot capture every accent, translation or cabin layout. The audit also treats English as the message language throughout. Multilingual briefings may repair or complicate a negative line in another language. Those limits narrow the claim rather than cancelling it. The claim concerns wording recoverability under stated conditions. Stronger claims would require a different study design and real participants.\n\nWorked examples were checked against the class definitions before counting. A vest line with replacement and boundary entered Class A. The same line without the replacement entered Class B. Moving its exception to a later panel moved it to Class C. Removing timing and replacement left a Class D bare ban. Rewriting the exception with another negation created a Class E case. This ladder shows that classes differ by wording operations alone. Topic, object and danger stayed constant across the ladder. The comparison therefore isolates form rather than subject matter."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear gradient across the five wording classes. Class A, with replacement and boundary together, produced only 2 difficult outcomes in 20 cases. That share is 10.0%, the lowest value in the audit. Class B, with timing but no replacement, produced 6 difficult outcomes in 20 cases. Its difficult share is 30.0%, three times the Class A share. Timing alone therefore helps, but it leaves the next action underspecified. Passengers know when not to act, yet still search for what to do. That search becomes hesitation at exactly the wrong moment.\n\nClass C shows the cost of separating the exception from the ban. Nine of its 18 cases ended difficult, a share of 50.0%. The exception existed in the material, so the information was technically present. Presence did not equal recoverability under the coding procedure. A footnote, a later panel or a delayed subtitle arrived too late. Passengers acted on the first complete instruction they could form. That instruction was usually the prohibition without its release. Adjacency thus matters as much as content in negative safety wording.\n\nClass D, the bare negation, produced 12 difficult outcomes in 18 cases. The difficult share reaches 66.7% in that class. Shortness did not protect passengers from wrong timing or abandonment. A bare ban gives the memory a strong verb and a strong not. It gives no competing plan for the moment after the boundary. When the required act arrives, the stored ban may still govern behaviour. Refusing to inflate, open or move can look like obedience. In an evacuation, obedient delay and confused delay have similar effects.\n\nClass E produced the weakest pattern in the whole sample. Fifteen of 20 stacked-negation cases ended difficult, or 75.0%. Examples include not opening unless conditions are not unsafe. Another pattern forbids failing to wait for an instruction that may not come. Each extra negation adds a scope decision for the listener. Scope decisions are hard in quiet reading and harder in noise. The gap between Class E and Class A is 65.0 percentage points. That gap is the central quantitative finding of the composite audit.\n\nAcross all classes, 44 of 96 cases ended difficult. The overall difficult share is 45.8% of the sample. Smooth replication accounts for 52 cases, or 54.2%. Hesitation then repair accounts for 26 cases, or 27.1%. Wrong timing or abandonment accounts for 18 cases, or 18.8%. Those outcome counts sum exactly to 96 cases. The pattern is therefore neither total failure nor reassuring success. Almost half the coded encounters need repair or go wrong. Wording class explains much of that split within the model.\n\nFeature counts help explain why the gradient appears. A positive replacement action appears in only 34 of 96 cases. That is 35.4% of the sample, leaving most bans without a next step. An explicit timing word appears in 41 cases, or 42.7%. An adjacent exception appears in just 23 cases, or 24.0%. By contrast, a slash pictogram appears in 57 cases, or 59.4%. The visual ban is common while the verbal release is rare. That imbalance mirrors the danger identified in the introduction.\n\nVerb-first wording appears in 63 cases, or 65.6% of the sample. Direct verbs help passengers identify the act under discussion. They do not by themselves identify the permitted moment. Matching crew gesture appears in only 29 cases, or 30.2%. Gesture can show waiting, pointing outside or holding a toggle still. When gesture contradicts timing, however, it may strengthen the forbidden act. Mimicking inflation while saying do not inflate yet is risky. The hands should mime waiting first and inflation only at the boundary. Embodied sequence should match verbal sequence.\n\nThe vest example shows how a Class A rewrite changes the plan. A weak version says only do not inflate your life vest inside. A stronger version adds inflate it after you leave the aircraft. The replacement is the same act moved to its safe place and time. The boundary words after and outside do the decisive work. Passengers can repeat the rule as wait inside, inflate outside. That relayable pair survives translation better than a lone prohibition. It also gives crew a short correction during evacuation. Shout outside first, then inflate, and the timing returns.\n\nExit wording benefits from condition-first ordering in the same way. A weak version says do not open the exit if fire is outside. A stronger version begins by checking outside for fire, smoke or water. It then states the two branches in parallel form. If the way is clear, open the exit and leave bags behind. If fire or water blocks the way, keep it closed and move to another exit. Parallel branches reduce the chance that one branch swallows the other. The passenger judges the scene before choosing the verb. That order respects how evacuation decisions actually unfold.\n\nDevice rules need a visible time window rather than a single ban. A weak version says do not use phones during the flight. That sentence becomes false when flight mode is later permitted. False absolutes teach passengers to discount later instructions. A stronger version names takeoff, cruise permission and emergency prohibition separately. Each phase receives its own short sentence and icon state. The rule changes, so the message should show the change. Consistency across phases matters more than one memorable slogan. Passengers trust a rule that admits its own boundary.\n\nBaggage instructions reveal a replacement problem during evacuation. Do not take bags is clear as a prohibition but incomplete as a plan. Passengers still need hands free, shoes suitable and a path to follow. A stronger version pairs leave bags with move to the nearest usable exit. It may add follow crew commands and keep hands free for the slide. The replacement competes with the instinct to reach overhead. Without that competition, the ban fights habit alone. Habit often wins when fear rises and language thins.\n\nMask assistance shows why exception position matters for helpers. Put your own mask first is affirmative, yet it implies a temporary prohibition. Do not help others before your own mask is secure states the ban directly. The boundary is secure fit and flowing oxygen, not a clock time. A stronger version names that observable boundary explicitly. Secure your mask, breathe normally, then help the person beside you. Sequence words carry the ethics of the instruction without blame. Helpers need permission to act after the boundary, not only restraint before it. Delayed help that arrives is better than immediate help that collapses.\n\nThese examples align with the theoretical expectations stated earlier. Replacement answers the live question that negation alone leaves open [6]. Adjacent boundaries give denial a context that supports processing [4]. Single negation avoids the extra scope work of stacked forms [5]. Pictorial bans need timing text because novices read cards unevenly [7][8]. Attention devices cannot substitute for those grammatical repairs [9][11]. The composite gradient is therefore interpretable, not merely numerical. Each step down the gradient removes a support the theory predicts. Each removal raises difficult outcomes in the coded sample.\n\nTeaching English through this audit has a practical classroom use. Learners can sort safety sentences by prohibition, replacement and boundary. They can then rewrite bare bans into timed pairs. The exercise teaches until, unless, after, before and only then in context. It also teaches that correctness includes consequence, not only grammar. A learner who produces a clear boundary has mediated safety for others [12]. That mediation is a real language outcome beyond the classroom. It fits English as a global communication tool rather than a display subject.\n\nOperators could apply the same audit before recording a briefing. Script writers would list every negative instruction in the text. Each line would then need its replacement and release condition beside it. Designers would check that subtitles keep boundary words on screen. Crew trainers would align gesture order with verbal order. Safety-card editors would place exception text inside the same panel. None of these steps requires new technology or longer briefings. They require treating timing words as safety equipment. Small words deserve the same checking as exit signs.\n\nSeveral objections deserve a direct answer within the stated limits. One objection says passengers ignore briefings, so wording hardly matters. Inattention makes recoverable wording more important, not less [1][9]. Another objection says pictures already solve the problem across languages. Card comprehension research shows that pictures alone remain uneven [8]. A third objection says longer sentences burden memory. The audit favours paired short sentences, not one long sentence. Wait inside is short, and inflate outside is short. Together they carry more usable information than one bare ban.\n\nTranslation raises a further design question for multilingual cabins. A boundary word dropped in one language version creates unequal safety. Audits should therefore compare negative lines across every briefing language. The comparison should check replacement and boundary, not only topic coverage. Back-translation can reveal whether until became a vague later. It can also reveal whether unless turned into a double negative. Equal information means equal timing, not merely equal nouns. That standard is demanding but measurable before publication.\n\nThe composite nature of the data limits every conclusion drawn here. Real passengers may behave better because crew shout, push and guide. They may behave worse because smoke, pain and panic narrow attention. Either direction would change the percentages without changing the wording logic. The audit should therefore be read as a design screen. It flags lines that need repair before expensive human testing. Human testing can then focus on the repaired and unrepaired contrast. That sequence saves participants from obviously tangled wording.\n\nScope examples from the composite set reinforce the class gradient. Do not open every exit left passengers unsure whether some exits remained usable. Do not use any device until instructed hid who would give the instruction. Do not leave without crew permission blurred evacuation with ordinary disembarkation. Each sentence sounded firm while leaving its governing condition vague. Firmness is not clarity when scope remains undecided. Rewrites named the usable exit, the instructing crew member and the emergency state. Those names converted a firm ban into a conditional plan. Conditional plans are what evacuation decisions require.\n\nThe feature pattern also suggests a cheap editorial priority order. First, add the replacement action beside every timed prohibition. Second, move the exception into the same sentence or panel. Third, remove stacked negations wherever a positive branch exists. Fourth, align gesture and subtitle persistence with the boundary words. This order attacks the largest coded gaps before cosmetic changes. It needs no celebrity, humour or new display technology. It can be checked on paper before any recording session. Editorial discipline, rather than production budget, is the limiting factor.\n\nA final check concerns consistency between card, video and crew voice. If the card shows a slash while the voice gives the release, media must agree. If the video subtitle drops the boundary, agreement breaks silently. Consistency audits should compare the same line across every medium. The comparison list is short because negative timed lines are few. Few lines carry disproportionate safety weight in each briefing. Checking them together costs little and catches silent divergence. Divergence, once found, is usually simple to repair."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article audited negative English flight safety instructions through their timing boundaries. The objective was to separate the forbidden act from its permitted moment. The method coded ninety-six invented composite cases across five wording classes. Results show difficult outcomes rising from 10.0% to 75.0% across those classes. The overall difficult share was 45.8%, or 44 of 96 cases. Replacement actions and adjacent boundaries marked the strongest wording pattern. Bare and stacked negations marked the weakest pattern in the sample.\n\nThe novel contribution is a timing-first framework for checking safety negation. It extends briefing research from attention and recall toward action timing [1][2]. It also connects negation processing with a concrete cabin decision [3][4]. Teachers, script writers and card designers can apply the same three questions. What act is forbidden, what action replaces it, and when does the ban end? A line that cannot answer all three needs revision. That test is short enough for routine editorial use.\n\nTherefore, briefings should pair every necessary prohibition with its release condition. Say wait inside and inflate outside, not only do not inflate. Check outside first, then open or keep closed by branch. Name the device window for each phase of flight. Leave bags, keep hands free and move to a usable exit. Secure your own mask, breathe, then help beside you. Each pair gives memory a plan instead of a lone refusal.\n\nFuture work should test repaired wording with real multilingual passengers. Such testing needs ethics approval, operator partnership and careful outcome measures. It should measure action timing, not only liking or recall. It should also compare languages for equal boundary information. Until then, the composite audit offers a transparent design screen. Its numbers are declared constructions, while its wording logic is testable. Clear timing is a small linguistic choice with large safety reach. English serves passengers best when its smallest words carry the boundary.\n\nThe audit also leaves a clear record for later comparison. Class definitions, outcome rules and feature counts are fully stated. Another reader can apply them to real scripts with permission. Disagreement can then focus on specific coded lines. That focus is healthier than debating whether a briefing feels clear. Feelings matter for attention, but timing decides action. A briefing earns trust when its prohibitions expire visibly. Passengers should hear both the waiting and the release.\n\nFor the passenger, the benefit can be stated very simply. A timed prohibition tells the body what to do while waiting. Hold the vest, keep hands free, watch the crew and check outside. Waiting then becomes an action rather than an empty pause. When the boundary arrives, the next act is already prepared. Preparation shortens the dangerous gap between permission and movement. It also reduces conflict between neighbouring passengers with different memories. Shared timing supports shared movement in a crowded aisle.\n\nFor English teaching, the same lines offer honest material. Learners meet negation as a tool for safety, not only as grammar. They practise until, unless, after and only then with real consequences. They also learn to mediate a rule for someone beside them. That mediation is exactly what global English must do in a cabin. A clear boundary spoken calmly can move a whole row. Few classroom sentences carry a clearer test of success. The rule works when the listener acts at the right moment."
+    }
+  ],
+  "slug": "english-flight-safety-negative-instruction-exception-timing-audit",
+  "tables": [
+    {
+      "caption": "Negative-instruction wording class and difficult outcomes in ninety-six invented composite flight safety cases",
+      "rows": [
+        [
+          "Wording class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Negation with replacement action and explicit timing boundary",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Negation with timing wording but no replacement action",
+          "20",
+          "20.8%",
+          "6"
+        ],
+        [
+          "C Negation with exception separated from the prohibition",
+          "18",
+          "18.8%",
+          "9"
+        ],
+        [
+          "D Bare negation without timing or replacement",
+          "18",
+          "18.8%",
+          "12"
+        ],
+        [
+          "E Stacked negation or negated exception",
+          "20",
+          "20.8%",
+          "15"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "44"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and wording features in ninety-six invented composite flight safety cases",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth replication",
+          "52",
+          "54.2%"
+        ],
+        [
+          "Hesitation then repair",
+          "26",
+          "27.1%"
+        ],
+        [
+          "Wrong timing or abandonment",
+          "18",
+          "18.8%"
+        ],
+        [
+          "Positive replacement action present",
+          "34",
+          "35.4%"
+        ],
+        [
+          "Explicit timing word present",
+          "41",
+          "42.7%"
+        ],
+        [
+          "Exception adjacent to prohibition",
+          "23",
+          "24.0%"
+        ],
+        [
+          "Slash pictogram present",
+          "57",
+          "59.4%"
+        ],
+        [
+          "Verb-first wording",
+          "63",
+          "65.6%"
+        ],
+        [
+          "Matching crew gesture",
+          "29",
+          "30.2%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Do Not Inflate Yet: Negative Instructions and Exception Timing in English Flight Safety Briefings"
+}
