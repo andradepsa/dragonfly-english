@@ -1,0 +1,322 @@
+{
+  "abstract": "A viewer who cannot find one ingredient often asks a foreign cooking creator for a substitute in English. The objective of this article is to examine how such comments state timestamp, ingredient, quantity, reason and proposed substitute before asking for help. The method codes one hundred invented composite comments by class, outcome and fifteen anchors, including polite modal form, allergy or dietary restriction and follow-up report. The result shows that complete and polite comments rarely left a difficult outcome, while vague, demanding or allergy-guarantee comments usually did. The conclusion is that a short anchor checklist helps learners write courteous, precise and answerable English comments without needing perfect grammar. The article separates social warmth, procedural information and safety risk, so teachers can show learners exactly which line to add before posting. It also gives creators a brief reply pattern that restates the step, judges the substitute and warns about seasoning, moisture or texture. The invented scenario is declared throughout, and no real comment, viewer or channel was studied.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG402",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred cooking video comments, viewers, creators and all counts are invented composite teaching constructions declared as such in the text, and no real comment was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 24 + 27 + 23 + 16 + 10 = 100 cases",
+    "Outcome total: 57 + 26 + 17 = 100 cases",
+    "Difficult outcomes by class: 2 + 7 + 12 + 13 + 9 = 43 cases",
+    "Difficult outcomes overall: 43 / 100 = 0.430 = 43.0%",
+    "Class A difficult share: 2 / 24 = 0.083 = 8.3%",
+    "Class E difficult share: 9 / 10 = 0.900 = 90.0%",
+    "Best to worst gap: 90.0% - 8.3% = 81.7 percentage points",
+    "Timestamp stated: 38 / 100 = 0.380 = 38.0%",
+    "Quantity with unit stated: 44 / 100 = 0.440 = 44.0%",
+    "Proposed substitute amount stated: 29 / 100 = 0.290 = 29.0%",
+    "Thanks or praise stated: 68 / 100 = 0.680 = 68.0%",
+    "Clear answer share: 57 / 100 = 0.570 = 57.0%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English cooking video comment substitution",
+    "ingredient substitute quantity timestamp anchor",
+    "polite request modal could instead",
+    "English as lingua franca food comment",
+    "recipe video common ground politeness",
+    "allergy substitution comment caution"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:48:13Z",
+  "references": [
+    {
+      "authors": "Válková, S.; Kořínková, J.",
+      "database": "crossref",
+      "doi": "10.5817/BSE2020-2-4",
+      "source": "Brno Studies in English",
+      "source_site": "https://doi.org/",
+      "title": "Strategies of positive evaluation in computer-mediated communication",
+      "url": "https://doi.org/10.5817/BSE2020-2-4",
+      "year": 2020
+    },
+    {
+      "authors": "Teng, C.-Y.; Lin, Y.-R.; Adamic, L. A.",
+      "database": "crossref",
+      "doi": "10.1145/2380718.2380757",
+      "source": "Proceedings of the 4th Annual ACM Web Science Conference",
+      "source_site": "https://doi.org/",
+      "title": "Recipe recommendation using ingredient networks",
+      "url": "https://doi.org/10.1145/2380718.2380757",
+      "year": 2012
+    },
+    {
+      "authors": "Seidlhofer, B.",
+      "database": "oxford academic",
+      "doi": "10.1093/elt/cci064",
+      "source": "ELT Journal",
+      "source_site": "https://doi.org/",
+      "title": "English as a Lingua Franca",
+      "url": "https://doi.org/10.1093/elt/cci064",
+      "year": 2005
+    },
+    {
+      "authors": "Clark, H. H.; Brennan, S. E.",
+      "database": "crossref",
+      "doi": "10.1037/10096-006",
+      "source": "Perspectives on socially shared cognition",
+      "source_site": "https://doi.org/",
+      "title": "Grounding in communication",
+      "url": "https://doi.org/10.1037/10096-006",
+      "year": 1991
+    },
+    {
+      "authors": "Culpeper, J.; Hardaker, C.",
+      "database": "crossref",
+      "doi": "10.1057/978-1-137-57185-4_31",
+      "source": "English Language",
+      "source_site": "https://doi.org/",
+      "title": "Politeness in Interaction",
+      "url": "https://doi.org/10.1057/978-1-137-57185-4_31",
+      "year": 2018
+    },
+    {
+      "authors": "Ganier, F.",
+      "database": "crossref",
+      "doi": "10.1075/idj.10.2.12gan",
+      "source": "Information Design Journal",
+      "source_site": "https://doi.org/",
+      "title": "Processing text and pictures in procedural instructions",
+      "url": "https://doi.org/10.1075/idj.10.2.12gan",
+      "year": 2001
+    },
+    {
+      "authors": "Wardoyo, C.",
+      "database": "crossref",
+      "doi": "10.18860/prdg.v2i2.7752",
+      "source": "PARADIGM: Journal of Language and Literary Studies",
+      "source_site": "https://doi.org/",
+      "title": "Contagiousness of Politeness on Youtube",
+      "url": "https://doi.org/10.18860/prdg.v2i2.7752",
+      "year": 2019
+    },
+    {
+      "authors": "Gomes, G. S.",
+      "database": "crossref",
+      "doi": "10.15448/2178-3640.2019.2.34747",
+      "source": "BELT - Brazilian English Language Teaching Journal",
+      "source_site": "https://doi.org/",
+      "title": "Help the newbie! Bringing politeness theory and netiquette together in the EAL classroom",
+      "url": "https://doi.org/10.15448/2178-3640.2019.2.34747",
+      "year": 2019
+    },
+    {
+      "authors": "Nishimura, T.; Hashimoto, A.; Yamakata, Y.; Mori, S.",
+      "database": "crossref",
+      "doi": "10.1145/3326458.3326928",
+      "source": "Proceedings of the 11th Workshop on Multimedia for Cooking and Eating Activities",
+      "source_site": "https://doi.org/",
+      "title": "Frame Selection for Producing Recipe with Pictures from an Execution Video of a Recipe",
+      "url": "https://doi.org/10.1145/3326458.3326928",
+      "year": 2019
+    },
+    {
+      "authors": "Yamanishi, R.; Shino, N.; Nishihara, Y.; Fukumoto, J.; Kaizaki, A.",
+      "database": "crossref",
+      "doi": "10.1016/j.procs.2015.08.138",
+      "source": "Procedia Computer Science",
+      "source_site": "https://doi.org/",
+      "title": "Alternative-ingredient Recommendation Based on Co-occurrence Relation on Recipe Database",
+      "url": "https://doi.org/10.1016/j.procs.2015.08.138",
+      "year": 2015
+    },
+    {
+      "authors": "Pellegrini, C.; Özsoy, E.; Wintergerst, M.; Groh, G.",
+      "database": "crossref",
+      "doi": "10.5220/0010202000670077",
+      "source": "Proceedings of the 14th International Joint Conference on Biomedical Engineering Systems and Technologies",
+      "source_site": "https://doi.org/",
+      "title": "Exploiting Food Embeddings for Ingredient Substitution",
+      "url": "https://doi.org/10.5220/0010202000670077",
+      "year": 2021
+    },
+    {
+      "authors": "Diedrichsen, E.",
+      "database": "crossref",
+      "doi": "10.1515/9783110766752-006",
+      "source": "Common Ground in First Language and Intercultural Interaction",
+      "source_site": "https://doi.org/",
+      "title": "Grounding emergent common ground: Detecting markers of emergent common ground in a YouTube discussion thread",
+      "url": "https://doi.org/10.1515/9783110766752-006",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cooking video can look simple until one ingredient is missing from the viewer's kitchen. The viewer opens the comment box and writes in English to a creator in another country. The question sounds small: can this cheese, flour, herb or sauce be replaced by something local? Yet a useful answer needs much more than a yes or a no. It needs the exact ingredient, the amount, the stage of the recipe and the reason for the change. Without those anchors, the creator must guess, ask another question or give a risky general answer. This article examines that small comment as a serious act of intercultural communication. It treats the comment not as casual chat, but as a request for procedural help across languages, shops and food habits.\n\nPositive evaluation often opens such comments, because viewers praise the dish before asking for help [1]. Recipe sites and comment threads also store practical knowledge about replacing ingredients [2]. In English as a lingua franca, clarity matters more than sounding like a native speaker [3]. These three facts meet in one short message under a cooking video. The viewer must be friendly, precise and brief at the same time. The creator must answer a stranger whose kitchen, budget, allergies and local shops are unknown. A comment that only says that an ingredient is unavailable gives almost nothing to work with. A comment that names the minute, amount and proposed substitute gives the creator a fair chance to help.\n\nConsider an invented example that shows the problem in miniature. One viewer writes: \"I do not have feta. What can I use?\" The creator does not know whether the feta is crumbled on top at the end. It might also be baked inside the dish, mixed into a sauce or used for salt. Another viewer writes with anchors: \"At 04:32 you add 200 grams of feta to the hot sauce.\" That viewer continues: \"I cannot buy feta here. Could I use 150 grams of fresh white cheese instead?\" The second comment also thanks the creator and says the sauce looks wonderful. The difference is not grammar perfection. The difference is that the second message makes the recipe situation visible to another person.\n\nThe objective of this article is to audit how English comments ask about ingredient substitution. The audit focuses on quantity, timestamp, reason, proposed substitute and polite request form. It also asks which comments can receive a clear and safe answer. The setting is an invented composite set of one hundred comments under foreign cooking videos. No real comment, creator, viewer or channel was studied. The cases were constructed for teaching and analysis, and every count is declared as invented. This declaration matters because the article does not claim to measure a real platform. It builds a clear model that teachers and learners can test against real comments later.\n\nThe contribution of this article is a novel anchor framework for substitution comments. The framework separates social warmth from procedural information. A warm comment can still be unanswerable, and a precise comment can still sound demanding. Good comments join both sides: they recognise the creator's work and state the cooking problem exactly. The framework also separates a taste substitution from an allergy substitution. That distinction is central, because a flavour preference and a medical restriction do not carry the same risk. A creator can suggest a similar cheese for taste with modest caution. The same creator should not promise that a substitute is safe for an allergic viewer.\n\nThis article therefore reads the comment box as a tiny classroom for global English. Learners practise modal verbs, units, numbers, food words and polite openings in one real task. They also learn that translation alone does not solve a recipe problem. An ingredient name may travel across borders while the product itself changes. Fresh white cheese in one country may be salty, firm and dry. In another country it may be soft, wet and almost sweet. The English words can be correct while the cooking result still fails. The sections that follow explain the theory, state the method and discuss the invented audit results.\n\nThe problem becomes sharper when the missing ingredient carries a cultural name. A viewer may know the English word but not the product sold under that word at home. Cream can mean a pouring liquid, a thick spoonable product or a sweetened topping. White cheese can be brined, fresh, smoked or spreadable. Flour can differ in protein and therefore in dough strength. Herbs can be fresh, dried, frozen or mixed with salt. A comment that only translates the name may hide those differences. A comment that describes texture, amount and use gives the creator more to judge. That description is not advanced vocabulary; it is careful observation in simple English.\n\nThere is also a question of respect for the dish itself. Some recipes are family dishes, festival foods or regional specialities with strong meanings. A substitution request can sound like a claim that any local product is just as good. A careful viewer avoids that claim. The viewer names the limit honestly, admires the original and asks whether an adaptation is acceptable. That stance protects the creator's knowledge and the viewer's need at the same time. It also models a valuable form of global English. The language is used not to flatten differences between kitchens, but to negotiate them with courtesy and precision [3].\n\nA last introductory distinction separates asking from ordering. The imperative \"Tell me the substitute\" may be short, but it assigns work without courtesy. The question \"Could I use this instead?\" leaves the creator free to answer, qualify or decline. That freedom is not a weakness in the request. It is the social condition that makes a helpful answer more likely. Learners sometimes fear that modal verbs make them sound uncertain. In this genre, the modal shows respect while the anchors show competence. The combination is stronger than either part alone, and it can be learned as a stable pattern [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Communication succeeds when people build enough common ground for the next action [4]. In a comment thread, common ground is thin and must be built in writing. The creator knows the recipe, the pan, the heat and the intended texture. The viewer knows the local shop, the missing ingredient and the people who will eat. Neither side sees the other's kitchen. Grounding therefore depends on explicit anchors rather than shared presence. A timestamp points to a moment in the video that both sides can revisit. A quantity tells both sides how much of the ingredient matters. A reason explains whether the problem is price, availability, taste, religion or allergy.\n\nPoliteness in interaction is not decoration added after the real message [5]. It manages the relationship while a request asks another person for time and knowledge. A compliment can show that the viewer watched with attention. Thanks can recognise that an answer is a gift, not a duty. Modal forms such as could and would soften a request without hiding it. At the same time, excessive apology can bury the actual question. The strongest comments are warm but still easy to scan. They place praise, problem and question in a clear order. That order respects the creator and also respects other viewers who may read the answer later.\n\nEnglish as a lingua franca rewards intelligibility, accommodation and repair [3]. A learner does not need a perfect accent in a written comment. The learner needs stable spelling for the ingredient, a clear number and a simple sentence structure. Short sentences help readers who also use English as an additional language. Idioms about food can confuse even fluent readers from another region. Words such as swap, replace and instead are useful because they name the action directly. The phrase \"Can I use X instead of Y?\" is a strong basic pattern. It becomes stronger when X and Y carry amounts and when the recipe stage is named.\n\nProcedural instructions depend on the relation between words, pictures and sequence [6]. A cooking video adds movement, colour and sound to the written recipe. Viewers can see when a sauce thickens or when dough leaves the bowl. However, video speed can hide exact quantities and brief additions. A spoon of salt may appear for one second and never be spoken aloud. A timestamp in a comment repairs that weakness by pointing to the visible step. Research on recipe video frames also shows that text carries time and quantity precisely. The comment therefore joins two modes: the moving image and the written anchor.\n\nOnline politeness can spread through a comment section and shape later replies [7]. When early comments thank the creator and ask clear questions, later viewers often copy that style. When early comments demand answers or mock an accent, the thread can become hostile. Positive evaluation in online comments has its own patterns and social functions [1]. In cooking threads, praise also signals that the viewer values the dish before changing it. That signal matters because substitution can sound like criticism of a traditional recipe. A respectful comment says, in effect, that the original dish is admired. It then explains a local limit and asks whether an adaptation remains faithful.\n\nNetiquette teaching can connect politeness theory with everyday online writing [8]. The cooking comment is a good classroom example because the stakes are visible. A vague question wastes the creator's time and may receive no answer. A demanding question may receive an answer but damage the relationship. A precise and kind question teaches other readers as well. Future viewers with the same missing ingredient can find the exchange. The answer then becomes a small public note attached to the recipe. In that sense, one learner's comment can help many later kitchens. Recipe video frames likewise help viewers locate the exact step being discussed [9].\n\nIngredient substitution is also a knowledge problem, not only a language problem. Recipe networks show that substitutes form communities of functionally similar ingredients [2]. Alternative ingredient recommendation research begins from the fact that listed ingredients may be unusable [10]. Food embedding research likewise treats substitution as a relation shaped by context [11]. A substitute must do the same job in the dish. It may provide salt, fat, acid, moisture, binding, colour, heat or aroma. Two ingredients with a similar name may do different jobs. Two ingredients with different names may do the same job well. The comment should therefore state the job when the viewer knows it. If the viewer does not know the job, the timestamp helps the creator infer it.\n\nCommon ground in a video discussion thread can emerge through markers and replies [12]. A creator reply such as \"Yes, but use less salt\" confirms one part of the plan. A follow-up from the viewer can confirm the result after cooking. That follow-up closes the loop and adds evidence for later readers. Without follow-up, the thread keeps a suggestion but no outcome. With follow-up, the thread records whether the sauce split, the cake sank or the flavour worked. The theoretical point is simple: a good substitution comment begins a small shared experiment. It should state the starting conditions clearly enough for the result to mean something.\n\nUnits are a quiet source of misunderstanding in recipe comments. A cup of flour does not weigh the same as a cup of sugar or cocoa. A spoon can be a teaspoon, a tablespoon or a serving spoon in casual speech. A packet, a tin and a bunch vary across countries and shops. Grams and millilitres travel more safely than local container words. When the video uses cups, the viewer can repeat the cup amount and add grams if known. When the viewer proposes a substitute, the amount should use the same system. Mixed units force the creator to convert while also judging flavour and texture. Clear units are therefore part of politeness, because they reduce unpaid work for the answerer.\n\nThe function of an ingredient can be described with a small set of verbs. An ingredient can bind, thicken, leaven, enrich, moisten, crisp, colour or perfume a dish. Egg may bind a filling, lift a cake or glaze a pastry. Butter may shorten pastry, fry onions or finish a sauce. Lemon may add acid, brighten herbs or stop fruit from browning. If the viewer names the function, the creator can suggest a different route to the same effect. If the function stays hidden, similar-looking products may fail. Procedural understanding grows when words are tied to visible change in the pan [6].\n\nA further theoretical point concerns who else reads the exchange. The comment is addressed to the creator, but it is also published for strangers. Later viewers may search the thread before buying ingredients. They benefit when the question contains the timestamp and amount in plain text. They benefit again when the follow-up reports success or failure. The thread then becomes a modest public archive of adaptation. That archive can preserve the original recipe while recording local variation. It should not present one adaptation as the authentic version. The distinction between original and adaptation is itself a form of respect."
+    },
+    {
+      "title": "Approach",
+      "text": "The method codes one hundred invented composite English comments on foreign cooking videos. Each case is a constructed teaching example, not a copied real comment. The sample was built to include clear, partial, vague, demanding and unsafe requests. The selection criteria required every case to ask about replacing one ingredient. Cases about cooking time alone were excluded from the sample. Cases that only praised the video were also excluded. This selection keeps the audit focused on substitution as a communicative task. The data source is the declared composite set, and all counts can be checked in the tables.\n\nThe protocol uses five reply classes, labelled A to E. Class A comments state the timestamp, ingredient, quantity, reason and proposed substitute. They also use a polite question and usually open with thanks or praise. Class B comments are polite and mostly clear, but one important anchor is missing. Class C comments ask a general substitution question with little recipe detail. Class D comments demand an answer, criticise the creator or ignore stated limits. Class E comments create risk, for example by asking for allergy guarantees. Class E also includes comments that propose a dangerous or clearly unsuitable replacement. The classes describe comment quality, not the worth of the person writing.\n\nFifteen anchors were coded for every case in the composite sample. The anchors are timestamp, exact ingredient name and quantity with unit. They also include reason for change, proposed substitute and proposed amount. Further anchors are recipe stage, compliment or thanks and polite modal form. The list continues with direct question form and local availability context. It also includes allergy or dietary restriction and checking the description or pinned comment. The final anchors are follow-up report and restating the plan for confirmation. These criteria turn a vague impression of a good comment into observable features. A teacher can use the same list to mark learner drafts.\n\nThe analysis compares comment class with outcome class. Outcomes are clear answer, partial answer or clarification needed, and no safe answer. A clear answer means the creator could reply without guessing the recipe situation. A partial outcome means the creator would need one more question first. No safe answer means the comment asks for a promise that should not be given. Difficult outcomes combine partial outcomes and no safe answer outcomes. This definition is stated before the results so the arithmetic remains transparent. The review also compares anchor frequency across the full sample.\n\nEach step of the procedure was applied in the same order. First, the comment was read for its social opening and request form. Second, the ingredient, amount, stage and substitute were extracted. Third, the reason and any allergy or dietary limit were marked. Fourth, the case was placed in one class from A to E. Fifth, the likely outcome was coded from the information present. This method does not predict what a real creator would do. It judges whether the comment gives enough information for a responsible answer. That limit is important and is repeated in the discussion.\n\nThe invented scenario is declared in the abstract, tables and declarations. No platform was scraped and no personal data were used. Ingredient examples are common foods such as feta, butter, eggs, flour and herbs. Quantities are realistic teaching examples, not instructions for a specific real dish. Allergy cases are used to test caution in wording, not to give medical advice. The article does not tell any reader that a substitute is safe. Readers with allergies must rely on labels, medical guidance and their own knowledge. The method therefore protects both research honesty and reader safety.\n\nThree invented examples show how the coding rules were applied. A Class A example reads: \"Thank you, the pie looks crisp. At 06:10 you add 300 grams of spinach. I only have frozen spinach. Could I use 300 grams after squeezing it dry?\" The comment gives time, amount, limit, substitute and a polite modal question. A Class C example reads: \"What can I use instead of spinach?\" It is grammatical, but it gives no stage, amount or reason. A Class E example reads: \"My son has a severe allergy. Promise me this substitute is safe.\" That request asks for a guarantee that no creator should give. The examples are teaching constructions and are not quotations from any platform. Recipe video research supports using the timestamp as a locating device [9]. Substitution research supports coding the proposed replacement and its amount separately [10][11].\n\nReliability in this audit means consistency of the stated rules, not agreement between real coders. Each anchor was coded as present only when the words were explicit. A compliment was not inferred from an emoji alone. A reason was not inferred from the proposed substitute. Allergy was coded only when the comment stated a restriction. This strict rule may undercount meaning that a human reader could guess. It is still the safer rule for teaching, because creators should not need to guess. The analysis therefore rewards explicitness. It also leaves room for future work with real comments, consent, privacy protection and independent coders.\n\nThe coding also recorded whether the comment could be understood without opening the video. That test is stricter than real creator behaviour, because creators know their own recipes. It is still useful for later readers who arrive from search. A comment that names the ingredient and amount remains useful even if the video title changes. A comment that only says \"that white thing\" ages badly. Explicit anchors therefore serve memory as well as immediate communication. They help the creator today, the viewer tomorrow and the stranger next year. This triple audience is a defining feature of public comment writing [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result shows a strong relation between anchors and answerability in the composite audit. Class A contains 24 cases, and only 2 of them have a difficult outcome. Class B contains 27 cases, with 7 difficult outcomes. Class C contains 23 cases, with 12 difficult outcomes. Class D contains 16 cases, with 13 difficult outcomes. Class E contains 10 cases, with 9 difficult outcomes. Across the sample, 57 cases allow a clear answer. Another 26 cases need a partial answer or clarification. The remaining 17 cases allow no safe answer as written. The evidence demonstrates that warmth alone does not make a comment answerable.\n\nThe finding is clearest when Class A and Class E are compared. In Class A, the difficult share is 8.3 percent. In Class E, the difficult share is 90.0 percent. The gap between best and worst classes is 81.7 percentage points. This gap is invented, because the cases are invented, but the mechanism is instructive. Class A comments give the creator a complete small problem. Class E comments often ask the creator to carry risk that belongs elsewhere. A question such as \"Will this be safe for my child?\" cannot be answered from a video. The creator does not know the child's allergy, the product label or cross-contact in the kitchen.\n\nAnchor frequency shows which details learners most often remember in the composite set. Thanks or praise appears in 68 cases, the highest anchor count. A direct question appears in 71 cases. The exact ingredient name appears in 61 cases. By contrast, a timestamp appears in only 38 cases. Quantity with unit appears in 44 cases. A proposed substitute appears in 52 cases, but its amount appears in only 29 cases. This pattern shows a common imbalance. Viewers remember to be friendly and to ask a question. They less often state the minute, the amount and the amount of the substitute.\n\nThe timestamp anchor deserves special attention in teaching. A timestamp does three jobs at once in a cooking comment. It identifies the recipe stage, shows that the viewer watched carefully and saves the creator time. \"At 04:32\" is more useful than \"in the middle part\". The creator can open the exact moment and see the pan, texture and order of additions. However, a timestamp alone is not enough when several ingredients enter together. The comment should still name the ingredient and amount. The strongest pattern is timestamp plus ingredient plus quantity. That pattern turns a general worry into a located cooking decision.\n\nQuantity is the second anchor that changes the quality of an answer. Replacing 200 grams of salty cheese is different from replacing one spoon on top. Replacing butter in a cake is different from replacing butter for greasing a pan. Amount tells the creator whether the ingredient is structural or decorative. It also helps with salt, fat, liquid and sweetness balance. A proposed substitute without an amount leaves another guess. \"Could I use yogurt?\" is weaker than \"Could I use 100 grams of thick yogurt?\" The second version lets the creator judge moisture and acidity. It also lets other readers repeat the adaptation with less confusion.\n\nReason for change is the third anchor that protects both sides. Availability, price, taste, fasting, vegetarian practice and allergy lead to different answers. If feta is unavailable, a local salty cheese may work well. If the viewer dislikes strong cheese, a milder cheese may be better. If the viewer cannot eat dairy, the whole function of the ingredient changes. If allergy is involved, the creator should avoid safety promises. Only 39 cases state a reason, and only 21 mention allergy or dietary restriction. The audit therefore shows a teaching need: state why the change is needed. The reason is not private confession; it is part of the cooking problem.\n\nPoliteness results are more subtle than a simple call for more thanks. Polite modal forms appear in 47 cases. Thanks or praise appears much more often, in 68 cases. Some Class D comments begin with praise and then become demanding. An invented example is: \"Great video. Answer me now, what replaces eggs?\" The praise does not repair the command that follows. Other comments apologise repeatedly but never state the ingredient amount. Those comments are kind in tone and weak in information. The framework therefore treats politeness as order and respect, not as quantity of sweet words. A short thanks, a clear problem and a modal question usually suffice.\n\nClass B is the most hopeful group for teaching. These 27 comments are already polite and mostly clear. Seven of them still produce a difficult outcome because one anchor is missing. A learner in Class B does not need a new personality or advanced grammar. The learner needs a checklist before posting. Add the timestamp, check the unit, state the reason or give the substitute amount. One added line can move the comment toward Class A. This is encouraging for language teaching. Small, visible revisions produce a large gain in answerability. The checklist is easier to teach than abstract advice to write better English.\n\nClass C comments show the cost of general questions. A typical invented Class C comment asks: \"What can I use instead of cream?\" The creator must ask which recipe stage, how much cream and why it must change. Cream may whip, enrich a sauce, soften acidity or finish a soup. Each job suggests a different substitute. The comment is not rude, and the English may be correct. Its weakness is missing context. In a busy comment section, such questions are easy to skip. The viewer may then conclude that the creator ignores foreign viewers. The real problem may be that the question gave no fair basis for an answer.\n\nFollow-up reports are rare in the composite set, appearing in 24 cases. That rarity wastes the learning value of the thread. A follow-up such as \"I used 150 grams and the sauce stayed smooth\" helps later viewers. It also thanks the creator with evidence, not only with words. Restating the plan appears in 22 cases. That anchor is useful before cooking, because the creator can correct a misunderstanding. Checking the description or pinned comment appears in only 18 cases. Many substitution answers may already be posted there. A comment that says \"I checked the pinned comment\" shows respect for prior work. It also prevents repeated questions that exhaust creators.\n\nThe discussion must keep its limits in view. The cases are invented, so the percentages do not describe YouTube or any other platform. The classes simplify real comments, which can be funny, multilingual or partly visual. Emoji, photographs and replies from other viewers can add information. A creator may also answer from memory without opening the timestamp. None of those possibilities removes the value of anchors. They show that the framework is a teaching model, not a law of online behaviour. A future study could code real public comments with permission and privacy care. Until then, the honest claim is narrower: complete anchors make a responsible answer easier to give.\n\nThe results also suggest a useful reply pattern for creators. A short creator reply can restate the anchor before answering. For example: \"At 04:32, with 200 grams of feta, 150 grams of fresh cheese should work, but add less salt.\" That reply confirms the step, accepts the substitute and warns about seasoning. It also models positive evaluation for later readers [1][7]. Recipe networks suggest that the accepted substitute may help similar viewers [2]. It teaches later readers how to read the exchange. A reply that only says \"yes\" leaves the amount and salt question open. A reply that only says \"no\" may protect the recipe but teach nothing. The best replies are brief, located and conditional. They say what should work, what may change and what to watch during cooking.\n\nEgg substitution shows why function and stage must travel together. In an invented cake comment, a viewer asks about replacing two eggs in the batter. In another, a viewer asks about replacing one egg wash on pastry. The same ingredient name hides two different jobs. Batter eggs affect structure, moisture and rise. Egg wash mainly affects colour and shine. A substitute that works for shine may fail in batter. The timestamp separates those cases at once. Quantity separates them further. This example shows that a substitution question is never only about two ingredient names. It is about a named ingredient doing a job at a moment in a process.\n\nHerb and spice comments reveal a different weakness. Viewers often propose a dried herb for a fresh herb without stating the amount. Dried herbs can be stronger by volume and different in aroma. A comment that gives both amounts lets the creator judge intensity. The same point holds for chilli, garlic, lemon juice and vinegar. Small amounts can dominate a dish, so precision matters more, not less. Learners sometimes think that a pinch needs no number. In substitution, the pinch is exactly where balance can be lost. The anchor checklist therefore applies to garnish and seasoning as well as to main ingredients.\n\nThe audit finally warns against treating answerability as a measure of cultural worth. A Class C comment may come from a viewer with limited English, limited time or a small phone screen. The class describes the message, not the person. Teaching should therefore offer sentence frames rather than shame. Frames such as \"At [time], you add [amount] of [ingredient]\" lower the barrier. Frames such as \"I cannot buy it here. Could I use [amount] of [substitute] instead?\" complete the request. With those frames, a beginner can write a Class A comment. That is the practical promise of the framework: dignity and precision can be taught together."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article has examined the English substitution comment as a small but demanding genre. The comment must praise without flattery, ask without demanding and specify without becoming long. The invented audit of one hundred cases supports a clear teaching conclusion. Comments with timestamp, ingredient, quantity, reason and proposed substitute are easiest to answer. Comments that ask for allergy guarantees or omit the recipe situation are hardest to answer safely. The novel contribution is the anchor framework that separates warmth, information and risk. That separation helps learners revise a comment before posting it.\n\nTeachers can turn the framework into a five-line classroom routine. First, thank the creator or praise one specific detail. Second, give the timestamp and the ingredient with its quantity. Third, state the reason for the change in one short clause. Fourth, propose a substitute with an amount and ask with could. Fifth, return after cooking and report the result. This routine uses ordinary English and respects the creator's time. It also builds common ground for later readers [4]. Positive evaluation opens the exchange, but anchors carry the answer [1].\n\nThe conclusion is not that learners must write perfect English. A comment with a small article error can still be excellent. What matters is whether another cook can locate the step and judge the change. English as a lingua franca succeeds through clarity, accommodation and repair [3]. In the cooking comment, repair begins before posting, through a checklist. The viewer who writes \"At 04:32, could I use 150 grams instead?\" has already done half the work. That viewer is not merely practising English. That viewer is joining a global kitchen with courtesy, precision and care.\n\nA final classroom task can make the routine memorable. Learners first write the vague comment they might naturally post. They then revise it with the five anchors and compare the two versions. The class discusses what a creator could answer from each version. That comparison shows progress more clearly than a grammar score alone. It also shows that courtesy is not separate from information. Thanks opens the door, anchors carry the question and follow-up completes the exchange. In that small sequence, English becomes a tool for cooking across borders without erasing the differences between kitchens.\n\nThe framework can also guide creators who pin a substitution note under a video. Such a note can invite viewers to state time, amount and reason. It can warn that allergy safety cannot be promised in comments. It can ask viewers to report results after cooking. Those three lines would improve the thread before questions begin. They would also reduce repeated vague questions. A pinned note is not a substitute for kind replies. It is a signpost that teaches the local norm of the channel. When the norm is clear, new viewers can join without guessing how to ask.\n\nFor learners, the deepest lesson is that precision is a form of kindness. Numbers, timestamps and reasons save another person's time. Thanks and modal verbs protect the relationship while the question is asked. Follow-up returns value to the community that helped. None of this requires native-like English. It requires attention to the other cook's situation. That attention is the heart of intercultural communication in a recipe thread. The comment box, often treated as noise, can therefore become a place where global English is practised with purpose, courtesy and care."
+    }
+  ],
+  "slug": "english-cooking-video-comment-substitution-quantity-timestamp-reply-audit",
+  "tables": [
+    {
+      "caption": "Comment class and difficult outcomes in one hundred invented composite English cooking video substitution comments",
+      "rows": [
+        [
+          "Comment class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Complete anchors, polite question",
+          "24",
+          "24.0%",
+          "2"
+        ],
+        [
+          "B Polite and clear, one anchor missing",
+          "27",
+          "27.0%",
+          "7"
+        ],
+        [
+          "C General substitution question only",
+          "23",
+          "23.0%",
+          "12"
+        ],
+        [
+          "D Demanding or dismissive request",
+          "16",
+          "16.0%",
+          "13"
+        ],
+        [
+          "E Risky or allergy guarantee request",
+          "10",
+          "10.0%",
+          "9"
+        ],
+        [
+          "All cases",
+          "100",
+          "100.0%",
+          "43"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and stated anchors in one hundred invented composite English cooking video substitution comments",
+      "rows": [
+        [
+          "Measure",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Clear answer",
+          "57",
+          "57.0%"
+        ],
+        [
+          "Partial answer or clarification",
+          "26",
+          "26.0%"
+        ],
+        [
+          "No safe answer",
+          "17",
+          "17.0%"
+        ],
+        [
+          "Direct question",
+          "71",
+          "71.0%"
+        ],
+        [
+          "Thanks or praise",
+          "68",
+          "68.0%"
+        ],
+        [
+          "Exact ingredient name",
+          "61",
+          "61.0%"
+        ],
+        [
+          "Proposed substitute",
+          "52",
+          "52.0%"
+        ],
+        [
+          "Polite modal form",
+          "47",
+          "47.0%"
+        ],
+        [
+          "Quantity with unit",
+          "44",
+          "44.0%"
+        ],
+        [
+          "Reason for change",
+          "39",
+          "39.0%"
+        ],
+        [
+          "Timestamp",
+          "38",
+          "38.0%"
+        ],
+        [
+          "Proposed substitute amount",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Follow-up report",
+          "24",
+          "24.0%"
+        ],
+        [
+          "Allergy or dietary restriction",
+          "21",
+          "21.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Can I Swap It at 04:32? English Cooking Video Comments, Ingredient Substitution, Quantity and Timestamp Anchors"
+}
