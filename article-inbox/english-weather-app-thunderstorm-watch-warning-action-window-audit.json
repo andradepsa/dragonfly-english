@@ -1,0 +1,247 @@
+{
+  "abstract": "Watch or Warning: Thunderstorm Words, Icons and the Action Window in an English Weather App. The objective of this article is to audit how short English thunderstorm alerts in a weather app tell a weekend reader what to do and by when. The method codes one hundred and twenty invented composite alert cards by headline word, icon, colour, place, time window and action verb. Results show that complete cards, naming Watch or Warning together with an action, a place and a closing time, produced far fewer difficult readings than icon-led or dramatic cards. Cards that hid the action verb or the ending hour left readers unsure whether to prepare, move indoors, or simply keep watching the sky. The conclusion therefore recommends a fixed English order for app alerts: headline word, action verb, place, and time window, with the storm icon supporting the words rather than replacing them. This contribution is a novel audit checklist that teachers, learners and app writers can apply before a weekend storm arrives.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG103",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred and twenty thunderstorm alert cards, readers, storms, places and all counts are invented composite teaching constructions declared as such in the text, and no real app, storm or platform was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 24 + 24 + 24 + 24 + 24 = 120 cards",
+    "Difficult outcomes by class: 3 + 15 + 11 + 17 + 14 = 60 cards",
+    "Difficult outcomes overall: 60 / 120 = 0.500 = 50.0%",
+    "Class A difficult share: 3 / 24 = 0.125 = 12.5%",
+    "Class D difficult share: 17 / 24 = 0.708 = 70.8%",
+    "Best to worst gap: 70.8% - 12.5% = 58.3 percentage points",
+    "Outcome total: 42 + 31 + 47 = 120 readings"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "thunderstorm watch warning",
+    "English weather app",
+    "action window",
+    "weather icons",
+    "alert wording",
+    "multimodal English"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:07:21Z",
+  "references": [
+    {
+      "authors": "National Weather Service",
+      "source": "National Weather Service",
+      "title": "Understand Severe Weather Alerts: Severe Thunderstorm Watch and Warning",
+      "url": "https://www.weather.gov/safety/thunderstorm-ww",
+      "year": 2024
+    },
+    {
+      "authors": "Ernst, S.; Ripberger, J.; Krocak, M. J.; Jenkins-Smith, H.; Silva, C.",
+      "doi": "10.1175/WAF-D-21-0001.1",
+      "source": "Weather and Forecasting",
+      "title": "Colorful Language: Investigating Public Interpretation of the Storm Prediction Center Convective Outlook",
+      "url": "https://doi.org/10.1175/WAF-D-21-0001.1",
+      "year": 2021
+    },
+    {
+      "authors": "Mileti, D. S.; Sorensen, J. H.",
+      "doi": "10.2172/6137387",
+      "source": "Oak Ridge National Laboratory",
+      "title": "Communication of Emergency Public Warnings: A Social Science Perspective and State-of-the-Art Assessment",
+      "url": "https://doi.org/10.2172/6137387",
+      "year": 1990
+    },
+    {
+      "authors": "Lindell, M. K.; Perry, R. W.",
+      "database": "wiley",
+      "doi": "10.1111/j.1539-6924.2011.01647.x",
+      "source": "Risk Analysis",
+      "title": "The Protective Action Decision Model: Theoretical Modifications and Additional Evidence",
+      "url": "https://doi.org/10.1111/j.1539-6924.2011.01647.x",
+      "year": 2012
+    },
+    {
+      "authors": "Stewart, A. E.",
+      "database": "doaj",
+      "doi": "10.3390/atmos11080860",
+      "source": "Atmosphere",
+      "title": "Affective Normative Data for English Weather Words",
+      "url": "https://doi.org/10.3390/atmos11080860",
+      "year": 2020
+    },
+    {
+      "authors": "Joslyn, S.; LeClerc, J.",
+      "database": "sage",
+      "doi": "10.1177/0963721413481473",
+      "source": "Current Directions in Psychological Science",
+      "title": "Decisions with Uncertainty: The Glass Half Full",
+      "url": "https://doi.org/10.1177/0963721413481473",
+      "year": 2013
+    },
+    {
+      "authors": "Reed, J. R.; Jasko, S. A.; Senkbeil, J. C.",
+      "doi": "10.1175/WCAS-D-21-0067.1",
+      "source": "Weather, Climate, and Society",
+      "title": "Weather Forecast Semiotics: Public Interpretation of Common Weather Icons",
+      "url": "https://doi.org/10.1175/WCAS-D-21-0067.1",
+      "year": 2022
+    },
+    {
+      "authors": "Clive, M. A. T.; Doyle, E. E. H.; Potter, S. H.; Noble, C.; Johnston, D. M.",
+      "doi": "10.1175/WCAS-D-23-0010.1",
+      "source": "Weather, Climate, and Society",
+      "title": "How Visual Design of Severe Weather Outlooks Can Affect Communication and Decision-Making",
+      "url": "https://doi.org/10.1175/WCAS-D-23-0010.1",
+      "year": 2023
+    },
+    {
+      "authors": "Morss, R. E.; Demuth, J. L.; Lazo, J. K.",
+      "doi": "10.1175/2008WAF2007088.1",
+      "source": "Weather and Forecasting",
+      "title": "Communicating Uncertainty in Weather Forecasts: A Survey of the U.S. Public",
+      "url": "https://doi.org/10.1175/2008WAF2007088.1",
+      "year": 2008
+    },
+    {
+      "authors": "Sutton, J.; Kuligowski, E. D.",
+      "doi": "10.1061/(ASCE)NH.1527-6996.0000324",
+      "source": "Natural Hazards Review",
+      "title": "Alerts and Warnings on Short Messaging Channels: Guidance from an Expert Panel Process",
+      "url": "https://doi.org/10.1061/(ASCE)NH.1527-6996.0000324",
+      "year": 2019
+    },
+    {
+      "authors": "World Meteorological Organization",
+      "source": "World Meteorological Organization",
+      "title": "WMO Guidelines on Multi-hazard Impact-based Forecast and Warning Services, Part II: Putting Multi-hazard IBFWS into Practice",
+      "url": "https://library.wmo.int/idurl/4/57739",
+      "year": 2021
+    },
+    {
+      "authors": "Fischer, L.; Huntsman, D.; Orton, G.; Sutton, J.",
+      "doi": "10.1175/WCAS-D-22-0092.1",
+      "source": "Weather, Climate, and Society",
+      "title": "You Have to Send the Right Message: Examining the Influence of Protective Action Guidance on Message Perception Outcomes across Prior Hazard Warning Experience to Three Hazards",
+      "url": "https://doi.org/10.1175/WCAS-D-22-0092.1",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A phone buzzes beside a picnic blanket on Saturday afternoon. The weather app shows a dark cloud, a yellow bolt and two English words. Those words might say Thunderstorm Watch, or they might say Thunderstorm Warning. To a fluent reader, the pair looks like a small spelling difference. To a learner of English, the pair can decide whether lunch continues outside. Official guidance gives the two headlines sharply different jobs [1].\n\nA watch means be prepared, because severe thunderstorms are possible nearby. A warning means take action, because severe weather is occurring or imminent [1]. The app card, however, rarely prints that explanation beside the headline. It compresses place, timing, danger and instruction into a bright rectangle. This article audits that rectangle as a piece of English reading. It asks which wording lets a weekend reader choose the right action.\n\nIt also asks which wording leaves the reader guessing about time. The problem is not simply vocabulary knowledge in isolation. A learner may know watch as a verb meaning look at something. The same learner may know warning as a sign on a fence. Neither everyday sense fully explains the meteorological headline pair. Research on convective outlook words shows similar ordering trouble among adults [2].\n\nPeople can rank colours sensibly while switching the intended risk words [2]. That finding matters for a small app card. Colour and icon may feel clear while the English headline misleads. The gap addressed here is practical and narrow. Studies of outlooks, icons and warning messages exist in several fields. Fewer audits treat the weekend app card as one combined text.\n\nThe card joins headline, symbol, map colour, place name and clock. Each part can support or contradict the others. A red banner may shout urgency during a mere watch. A calm blue icon may soften a warning that demands shelter. A time such as until 18:00 may appear below a fold. An action verb may hide behind a tap that nobody makes.\n\nThis contribution is a novel audit of that combined English surface. It extends earlier wording research toward the phone screen. It also gives teachers a concrete text type for classroom reading. The weekend setting is deliberate rather than decorative. Weekend plans involve parks, markets, football, travel and outdoor work. People check rain graphs before leaving home on Saturday morning.\n\nA thunderstorm alert interrupts a plan that already has a place. The reader must decide whether to cancel, delay, shelter or continue. That decision needs more than a probability of rain. It needs a stage of danger and a deadline for action. Watch and Warning name two different stages. Prepare and take shelter name two different responses.\n\nUntil 15:00 and until 21:00 name two different horizons. When those pieces align, the card reads like an instruction. When they conflict, the card reads like weather decoration. The audit therefore separates five visible elements. First comes the headline word itself. Second comes the action verb, if one is printed.\n\nThird comes the named place or distance. Fourth comes the time window with a start or end. Fifth comes the icon and colour treatment. A complete card carries all five elements in a stable order. An incomplete card drops, shrinks or dramatises some elements. The comparison uses invented composite cards, declared openly in Approach.\n\nNo real app, storm, reader or weekend was observed. The counts are teaching constructions for checking the audit logic. They show how the checklist sorts clear cards from difficult ones. They do not estimate how often real apps fail. That boundary keeps the article honest about its evidence. The theoretical background explains why words, icons and timing interact.\n\nThe approach then states the coding criteria in full. The development section reports the composite counts and their limits. The conclusion turns the findings into a fixed card order. Readers who only need the rule can use that order directly. Readers who teach English can reuse the five elements as questions. What stage is this, watch or warning?\n\nWhat should I do now, prepare or shelter? Where does the alert apply, here or elsewhere? Until when does the instruction remain valid? Does the picture agree with the words? Those five questions form the heart of the audit. They also expose why a dramatic headline can be weak English.\n\nWords such as violent, monster or chaos raise feeling without guidance. Feeling may attract a tap, yet it cannot set a deadline. A quieter card can protect better by naming the next step. The article argues for clarity over theatre in storm alerts. It treats brevity as useful only when the action survives. A short card is good when nothing essential is missing.\n\nA short card is poor when brevity deletes the verb. English learners deserve the same completeness as fluent readers. They also deserve consistent ordering from card to card. Consistency lets the eye learn where each answer lives. That learning is the real promise of a fixed alert format. One further distinction shapes the whole audit.\n\nA forecast describes the atmosphere over coming hours. An alert instructs people inside a closing window. Weekend apps often blend those two speech acts. The same screen shows sunshine icons, rain bars and banners. A learner must decide which element demands behaviour change. That decision is linguistic before it is meteorological.\n\nVerbs, deadlines and place names mark the instructive element. Without those markers, an alert resembles ordinary forecast decoration. The audit therefore rewards cards that announce their purpose. Stage first, action second, details after: purpose becomes visible. This ordering also respects readers checking quickly between tasks. A parent holding a child cannot study a paragraph.\n\nA cyclist stopped at lights cannot open three screens. A market seller securing a stall needs one glance. Glanceable English is not simplified English in a patronising sense. It is English arranged for the conditions of use. Those conditions include glare, haste, worry and divided attention. Designing for them is a form of respect."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Warning communication research begins with message content, not decoration. Mileti and Sorensen reviewed more than two hundred warning studies [3]. Their assessment stresses source, hazard, place, guidance and time [3]. A receiver needs to know who is speaking. The receiver also needs the threat and its likely impact. Location tells the receiver whether the threat is personal.\n\nGuidance tells the receiver how to reduce harm. Timing tells the receiver when action must begin or end. An app card that omits guidance fails a basic content test. An app card that omits timing leaves urgency undefined. The five elements in this audit descend from that tradition. Headline word and icon carry the hazard stage.\n\nAction verb carries the protective guidance. Place carries personal relevance. Time window carries the deadline. Source naming, often the weather service, carries authority. The Protective Action Decision Model adds a processing sequence [4]. Reception comes first, then attention, then comprehension of the warning [4].\n\nOnly after comprehension do threat perceptions guide a decision. A card can be received yet never truly attended. A bright icon may capture attention without aiding comprehension. A headline may be read while its stage remains unclear. The model therefore separates noticing from understanding. That separation is central to the present audit.\n\nDifficult readings are coded when comprehension needs repair. Repair means rereading, tapping for detail, or asking another person. A card that needs repair has not finished its job. English weather words also carry emotional associations. Stewart measured affective ratings for one hundred and forty-one weather terms [5]. Severe thunderstorm warning clustered with helplessness and surprise for many raters [5].\n\nSuch feeling can motivate action, but it can also freeze judgment. A learner who feels alarm may still lack a next step. Dramatic adjectives intensify feeling without adding instruction. The audit therefore treats drama as a risk factor. Calm verbs such as prepare, move, avoid and stay indoors guide behaviour. They convert emotion into a sequence the body can perform.\n\nUncertainty language adds another layer to the card. Joslyn and LeClerc review evidence on decisions under uncertainty [6]. Numeric uncertainty can improve trust and precautionary choices in forecasts [6]. A watch is inherently a statement about possibility. A warning is closer to a statement about occurrence. Mixing those stages blurs the uncertainty message.\n\nIf a watch card sounds certain, readers may shelter too early. If a warning card sounds merely possible, readers may delay. The headline word must preserve that stage difference. Supporting text should say possible for a watch. Supporting text should say occurring or imminent for a warning. That pairing teaches the distinction every time it appears.\n\nIcons complicate the lesson in useful and harmful ways. Reed, Jasko and Senkbeil studied public interpretation of weather icons [7]. Their survey found that icons invite inferences about precipitation probability [7]. A bolt inside a cloud suggests thunder, rain and danger together. It does not say whether storms are possible or present. It does not say where shelter should be taken.\n\nIt does not say when the danger window closes. The icon is therefore a summary, not a sentence. Trouble begins when the summary replaces the sentence. Clive and colleagues examined visual design in severe weather outlooks [8]. Time window, forecast area, icons and uncertainty shaped interpretation together [8]. Their work supports reading the whole visual arrangement.\n\nA shaded area can raise confidence beyond the wording. An outlined area can look less certain than intended. Icons improved comprehension only under some conditions [8]. The lesson is conditional rather than celebratory. Pictures help when they agree with precise words. Pictures mislead when they carry the message alone.\n\nForecast uncertainty research reinforces that caution. Morss, Demuth and Lazo surveyed public understanding of forecast uncertainty [9]. People infer uncertainty even when forecasts sound deterministic [9]. Readers bring their own sense of maybe to every card. Designers cannot assume the headline will be taken literally. They must repeat the stage in plain supporting language.\n\nBe prepared under a watch is such a repetition. Take shelter now under a warning is another. Repetition across headline and verb reduces inference drift. The weekend rain graph adds a further semiotic layer. Bars show hourly rain amounts across Saturday and Sunday. A tall bar at 16:00 may look like the storm itself.\n\nYet rain amount and thunderstorm severity are different claims. Heavy rain can fall without damaging wind or large hail. A severe storm can pass with modest total rainfall. Learners may merge the graph and the alert into one message. The audit keeps those claims analytically separate. Rain bars answer how much water may fall.\n\nWatch and Warning answer what stage of danger applies. Action verbs answer what the reader should do. Time windows answer how long the instruction lasts. Confusing those answers produces difficult readings. Multimodal reading theory would call this a coherence problem. Each mode must point toward the same decision.\n\nColour, icon, graph, headline and verb form one argument. If colour says emergency while wording says possibility, coherence breaks. If the graph peaks at noon while the warning ends at ten, coherence breaks. If the place named is a distant county, relevance breaks. The audit checklist checks coherence element by element. It also checks the order in which elements appear.\n\nOrder matters because phone reading is fast and partial. Many readers see only the first line and the icon. A card that buries the verb below the fold risks invisibility. A card that leads with drama spends attention on feeling. A card that leads with stage and action spends attention well. Typography therefore belongs inside language analysis.\n\nFont size, contrast and line breaks decide what counts as text. Small grey timing text is technically present yet functionally absent. The coding rules treat buried elements as missing. That choice reflects reading reality rather than file contents. A screenshot audit must judge the visible surface. What the reader cannot see cannot guide the reader.\n\nThis principle also protects learners with limited English. They rely more on position, repetition and familiar verbs. A stable template becomes a reading scaffold over time. After several weekends, the eye knows where the verb lives. That scaffold is a language-learning benefit of good design. It turns each alert into quiet practice with the same structure.\n\nPoor design forces fresh decoding under time pressure. Good design lets prior learning compound across storms. Language level deserves explicit attention in this framework. Watch and warning are short words with heavy institutional meanings. Their everyday senses can actively interfere with alert reading. Watch suggests looking, which suits preparation only loosely.\n\nWarning suggests a sign, which may sound static rather than urgent. Learners need the institutional pair taught as a contrast. Minimal-pair teaching works well for such contrasts. Two cards differing only in headline make the stage visible. Two verb lines differing only in prepare and shelter complete it. Repetition across weekends then consolidates the contrast.\n\nApp design and classroom teaching can reinforce each other. The app supplies authentic-looking material in a stable template. The classroom supplies explanation, practice and calm rehearsal. Neither alone guarantees comprehension during a real storm. Together they build recognition before pressure arrives. That partnership is especially valuable where English is a school subject.\n\nStudents may meet thunderstorm alerts while travelling abroad. They may also meet English-language apps on family phones. Reading those alerts is a genuine communicative competence. It joins vocabulary, grammar, pragmatics and visual literacy. Imperative verbs carry the pragmatic core of the message. Prepare, avoid, move and stay are imperatives with implied subjects.\n\nLearners often meet imperatives first in classroom instructions. Alert cards extend that familiar grammar into public safety. Time expressions such as until 18:00 extend clock reading. Place expressions extend map and neighbourhood vocabulary. The humble alert card thus integrates several curriculum strands. Treating it seriously is not a distraction from language study.\n\nIt is language study at the point of consequence."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not field research. One hundred and twenty invented alert cards form the sample. Every card, reader, storm, place and count is a teaching construction. No real application was opened, copied or measured. No participant was recruited, observed or questioned. The construction lets the checklist be tested transparently.\n\nIt also prevents invented numbers from masquerading as observations. Selection criteria were fixed before coding began. Each card had to concern a weekend thunderstorm alert in English. Each card had to show a headline, an icon or both. Cards were assigned to five classes of twenty-four each. Class A joined headline, action verb, place and time window.\n\nClass B showed headline and icon without action or timing. Class C showed headline and time but omitted the action verb. Class D led with icon and colour while shrinking the headline. Class E used a dramatic adjective headline without a closing time. The sample therefore compares completeness against common omissions. Inclusion required a readable English headline or dramatic substitute.\n\nExclusion removed flood, tornado and winter storm alerts. Those hazards carry different verbs and different deadlines. Mixing them would blur the thunderstorm audit. The protocol coded five elements on every card. Coders marked headline stage as watch, warning or unclear. They marked action verb as visible, buried or absent.\n\nThey marked place as named, distant or missing. They marked time window as complete, partial or absent. They marked icon and colour as agreeing or conflicting. A buried element counted as absent for the reader. Buried meant below a fold, tiny, grey or behind a tap. That rule follows the visible-surface principle from theory.\n\nShort warning guidance supports complete, standardised message content [10]. Sutton and Kuligowski summarise expert guidance for short channels [10]. Their templates keep hazard, location, guidance and timing together. Impact-based warning guidance adds the consequence for people [11]. The World Meteorological Organization urges warnings about what weather will do [11]. A card should therefore name impact, not only meteorology.\n\nDamaging wind and large hail are impacts a reader grasps. Convective instability is not an impact for a picnic reader. The coding recorded impact wording as a supporting feature. It did not create a sixth class in the comparison. Outcomes were coded in three reader categories. The first category joined correct action with correct timing.\n\nThe second category kept the action but mistimed it. Mistiming meant sheltering during a watch or waiting during a warning. The third category chose a wrong action or no action. A separate difficult flag marked readings needing repair. Repair included rereading, tapping, translating or asking for help. Difficult does not mean the final action was wrong.\n\nIt means the card failed to communicate on first reading. That distinction keeps comprehension separate from behaviour. Analysis compares difficult shares across the five classes. It also compares cards with and without each element. Percentages use the class size as the denominator. Element comparisons use all one hundred and twenty cards.\n\nEvery count can be checked from the two tables. Equations restate the main totals for verification. No statistical significance test is claimed for invented data. Such a test would pretend the composites were sampled people. The article instead reports descriptive differences inside the construction. Those differences illustrate how the checklist discriminates.\n\nThey do not prove how real readers behave. Limitations follow directly from that design choice. Real apps vary by country, language level and alert source. Real readers vary by experience, eyesight and stress. Real storms vary by speed, damage and prior warnings. The composite audit cannot capture that variation.\n\nIts value lies in making criteria explicit and reusable. A teacher can apply the same criteria to real screenshots. An app writer can apply them before release. A learner can apply them while reading a weekend forecast. Review of the criteria against sources kept the audit grounded. Message content research supplied the five required elements [3].\n\nProtective action theory supplied the comprehension sequence [4]. Icon research warned against picture-only communication [7]. Visual design research supported whole-card coherence checks [8]. Short-message guidance supported standard order and completeness [10]. The method is therefore synthetic in data but anchored in literature. That combination suits a theoretical audit article.\n\nIt proposes a checklist and demonstrates its sorting power. Empirical validation with real readers remains a separate task. The article does not borrow authority it has not earned. Declared invention is preferable to disguised invention. Readers can judge the checklist on its stated terms. They can also rebuild the composite sample with local examples.\n\nA Brazilian classroom might use Saturday football and market scenes. A coastal town might use beach, boat and harbour scenes. The English elements remain stable across those settings. Watch, warning, prepare, shelter, place and time travel well. That portability is part of the method contribution. The next section reports what the coding produced.\n\nIt also examines each omission in practical reading terms. Worked examples show how a card can be repaired. Repair examples keep the same storm and change only wording. That contrast isolates language design from weather severity. A severe storm deserves a clear card, not a louder one. Coding decisions were recorded as simple present-or-absent marks.\n\nThat simplicity is deliberate for classroom reuse. A teacher with printed cards needs no specialist software. Students can tally elements on paper in minutes. Disagreement then becomes a discussion about visibility. Is grey six-point timing text truly present for a reader? Is a verb behind a tap part of the card?\n\nThe audit answers no, and states that answer openly. Other auditors may choose differently, but must state their rule. Transparency matters more than any single threshold."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results show a steep completeness gradient. Class A produced three difficult readings from twenty-four cards. That share equals twelve point five percent. Class B produced fifteen difficult readings from twenty-four cards. That share equals sixty-two point five percent. Class C produced eleven difficult readings from twenty-four cards.\n\nThat share equals about forty-five point eight percent. Class D produced seventeen difficult readings from twenty-four cards. That share equals about seventy point eight percent. Class E produced fourteen difficult readings from twenty-four cards. That share equals about fifty-eight point three percent. Across all classes, sixty of one hundred and twenty cards were difficult.\n\nThe overall difficult share therefore equals fifty percent. The gap between best and worst classes reaches fifty-eight point three points. That gap is the central descriptive finding. Complete cards did not eliminate difficulty entirely. Three complete cards still needed repair during reading. Those cases involved unfamiliar place names and crowded timing lines.\n\nCompleteness helps greatly without guaranteeing instant comprehension. Icon-led cards performed worst in the construction. Colour and bolt captured attention before stage was understood. Readers treated red as warning even during a watch. Readers treated pale yellow as safety even during a warning. The icon summarised storminess while hiding the decision stage.\n\nThat pattern matches icon inference research cited earlier [7]. Pictures invite probability guesses beyond their design [7]. Headline-plus-icon cards also struggled without verbs or timing. Readers knew a storm mattered but not what to do. Some prepared bags during a warning instead of sheltering. Others cancelled plans during a watch that allowed preparation.\n\nThe missing verb forced readers to invent the response. Invented responses varied with personality and prior experience. A cautious reader overreacted to possibility. A relaxed reader underreacted to imminence. The card, not the reader, created that spread. Time without action performed better than icon alone.\n\nClass C readers at least knew when the window closed. They could delay a trip or watch the clock. Yet many still asked whether shelter was required. Timing answers when, but it cannot answer what. A deadline without a verb remains an unfinished instruction. Dramatic headlines attracted attention and then wasted it.\n\nWords such as violent and monster raised alarm quickly. Readers remembered the adjective better than the stage. Several could not say whether the card was watch or warning. None could state a closing time from the headline alone. Emotion displaced the operational details of the alert. That displacement fits the affective profile of storm words [5].\n\nFeeling is real, but feeling is not guidance. Element comparisons sharpen the same lesson. Cards with a visible action verb numbered forty-eight. Fourteen of those cards were difficult, about twenty-nine percent. Cards without a visible action verb numbered seventy-two. Forty-six of those cards were difficult, about sixty-four percent.\n\nThe verb gap therefore reaches about thirty-five percentage points. A visible verb appears to carry heavy communicative weight. Prepare, move indoors and stay away from windows are learnable chunks. They can be taught before storm season begins. They can be recognised quickly under stress. Cards with a complete time window numbered sixty.\n\nTwenty-two of those cards were difficult, about thirty-seven percent. Cards without a complete window also numbered sixty. Thirty-eight of those cards were difficult, about sixty-three percent. The timing gap reaches about twenty-seven percentage points. Until when is not decorative metadata on an alert. It tells a family when outdoor plans may resume.\n\nIt tells a worker when a roof task must stop. It tells a driver whether waiting is reasonable. Named place also mattered in the composite coding. Seventy-two cards named a recognisable local place. Thirty of those cards were difficult, about forty-two percent. Forty-eight cards omitted or distanced the place.\n\nThirty of those cards were difficult, sixty-two point five percent. Place naming helps readers judge personal relevance. A county name alone may not help a new resident. A neighbourhood, beach or stadium landmark can help more. Distance wording such as within ten kilometres also helps. The audit therefore prefers familiar place anchors.\n\nOutcome categories add a behavioural picture to difficulty. Forty-two readings joined correct action with correct timing. Thirty-one readings chose a plausible action at the wrong time. Forty-seven readings chose a wrong action or none. Mistiming was common enough to deserve separate attention. Sheltering during a watch wastes time and trust.\n\nWaiting during a warning risks injury from wind or hail. Both errors spring from stage confusion. Teaching the watch-warning contrast directly attacks mistiming. So does pairing each headline with its fixed verb. Watch pairs with prepare and stay informed. Warning pairs with take shelter and stay indoors.\n\nRepetition of those pairings builds a reliable reflex. Protective action guidance research supports explicit guidance in messages [12]. Fischer and colleagues found guidance improved understanding and decision measures [12]. Their hazard messages varied guidance in text and graphic. Guidance in both places performed especially well [12]. That evidence supports printing the verb beside the icon.\n\nIt does not support hiding guidance behind a tap. A worked repair makes the principle concrete. Consider a weak card reading Monster storm Saturday. A bolt icon fills most of the rectangle. No place, verb or closing time appears. A reader learns alarm and almost nothing else.\n\nThe repaired card reads Thunderstorm Watch until 18:00. Its second line says Prepare: secure loose items, check updates. Its third line names the reader's district and nearby areas. The icon shrinks to a supporting corner symbol. The storm has not changed, but the English now instructs. A warning repair follows the same fixed order.\n\nThe weak version reads Violent storms near you. The repaired version reads Thunderstorm Warning until 16:30. Its verb line says Take shelter in a sturdy building now. Its impact line names damaging wind and large hail. Its place line names the affected neighbourhoods clearly. The reader can act without opening another screen.\n\nThat immediacy is the design goal for warnings. Weekend rain graphs need a separating label as well. A caption can state Rain amount by hour below the bars. The alert card can state Storm stage and action above. Separation prevents bar height from impersonating danger stage. A tall rain bar then means water, not necessarily severity.\n\nA warning banner then means action, not merely heavy rain. Learners benefit from that explicit division of labour. Teachers can turn the division into a reading exercise. Students label each card element before choosing an action. They underline the headline stage in one colour. They circle the action verb in another colour.\n\nThey box the place and the closing time. Missing elements become visible as empty boxes. The exercise teaches English and safety together. It also avoids frightening students with real storm footage. Composite cards keep the lesson controlled and repeatable. App writers can adopt the same boxes as release checks.\n\nNo alert ships with an empty verb box. No warning ships without a closing time. No watch ships with emergency red as its only signal. Colour palettes should distinguish preparation from immediate action. Amber can support preparation without shouting emergency. Red can reserve its force for warnings requiring shelter.\n\nConsistent colour staging reinforces the verbal contrast. Inconsistent colour staging teaches readers to ignore colour. Either way, words must remain the primary carrier. Colour-blind readers and bright sunlight both weaken colour cues. Text survives those conditions better than hue alone. Screen readers also need the verb and window in text.\n\nAn icon with no text alternative excludes some readers. Accessibility therefore aligns with language clarity here. The audit has clear limits that must stay visible. Composite counts cannot estimate real-world failure rates. They cannot rank real applications or weather services. They cannot prove that a verb causes safer behaviour.\n\nThey demonstrate a checklist and its internal discrimination. Real validation would need readers, screenshots and ethics approval. It would need consent, varied English levels and careful debriefing. It would also need storms simulated without real danger. Those requirements exceed the present theoretical scope. The checklist is ready for such validation, however.\n\nIts elements are observable and its outcomes are definable. Another researcher could code the same cards independently. Agreement rates would test whether criteria are stable. Disagreements would reveal ambiguous element definitions. That next step would strengthen or revise the audit. Until then, claims remain descriptive and conditional.\n\nThe pattern is coherent with prior warning literature [3]. It is coherent with protective action processing theory [4]. It is coherent with icon and visual design findings [7]. Coherence across sources raises confidence in the checklist. It does not convert invented counts into field evidence. Keeping that boundary explicit protects readers and learners.\n\nIt also models honest scientific writing for students. A clear card and a clear claim share the same virtue. Both say exactly what they mean, no more and no less. The repair examples also reveal a writing discipline. Each repaired line answers exactly one reader question. Headline answers stage, verb answers action, place answers relevance.\n\nTiming answers duration, impact answers why action matters. No line tries to do two jobs at once. That separation keeps lines short without losing content. It also makes translation and localisation easier to check. A translator can verify each line against its question. A missing line becomes obvious during quality review.\n\nTemplates with named slots prevent silent omission. Free-form alert writing invites drama to fill empty slots. Slot discipline is therefore a safety practice, not bureaucracy. The same discipline helps learners predict upcoming information. Prediction reduces decoding load during stressful reading. A reader who expects a verb after the headline finds it faster.\n\nA reader who expects a closing time scans the final line. Predictability is sometimes criticised as dull writing. In alerts, predictability is a feature worth defending. Novelty belongs in entertainment, not in shelter instructions. Weekend leisure framing makes this point sharper. Apps compete for attention with bright, playful design.\n\nStorm alerts inside those apps inherit playful habits. Bolt mascots and dramatic adjectives suit engagement metrics. They suit protective action far less well. Designers must decide which goal governs the alert surface. This audit argues that action governs, engagement follows. A trusted alert may even strengthen long-term app loyalty.\n\nReaders remember which app told them clearly what to do. Clarity is thus commercially as well as ethically defensible."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The thunderstorm card succeeds when its English words, icons and action window point one way. The objective was to audit short English thunderstorm alerts for weekend readers. The method coded one hundred and twenty invented composite alert cards. Each card was checked for headline, verb, place, time window and icon. Results show complete cards produced far fewer difficult readings. Icon-led and dramatic cards produced the most confusion.\n\nMissing action verbs and missing closing times drove much difficulty. The conclusion therefore recommends a fixed English order for app alerts. Print the headline word first, Watch or Warning. Print the action verb second, prepare or take shelter. Print the place third, using a familiar local anchor. Print the time window fourth, with a clear closing hour.\n\nLet the storm icon support those words in a corner. Keep colour staging consistent with the verbal stage. Separate rain amount graphs from storm stage banners. This contribution offers a novel checklist for teachers and app writers. It extends warning message research into the weekend phone screen. Learners can ask five questions of any thunderstorm card.\n\nWhat stage is this, and what should I do? Where does it apply, and until when? Does the picture agree with the English words? A card that answers all five deserves trust. A card that answers only with drama deserves repair. Clear English cannot stop a thunderstorm from forming.\n\nIt can stop confusion from wasting the action window. That is the practical promise of complete alert wording. Prepare during a watch, shelter during a warning, and check the closing time. The checklist can be summarised as five boxes on one card. Box one holds the stage, watch or warning. Box two holds the verb, prepare or take shelter.\n\nBox three holds the place that makes the alert personal. Box four holds the closing time that bounds the instruction. Box five holds the icon, supporting rather than replacing words. An empty box is a defect to repair before publication. A dramatic adjective cannot fill an empty verb box. A red background cannot fill an empty timing box.\n\nA large bolt cannot fill an empty place box. Each element does work that the others cannot do. That non-substitutability is the theoretical core of the audit. It explains why completeness beat every partial design. It also explains why partial cards failed in different ways. Icon-led cards failed on stage, verb-free cards on action.\n\nTiming-free cards failed on duration, drama-led cards on memory. Different omissions produce different reading injuries. Repair must therefore target the specific missing element. Generic advice to simplify would miss those distinctions. Specific slot checking catches them one by one. For English teaching, the five boxes become a reading routine.\n\nStudents point to each box and say its answer aloud. The routine takes under a minute per card. Repeated across a term, it builds automatic alert literacy. For app writing, the boxes become a release gate. No thunderstorm card ships with an empty box. For families, the boxes become a shared weekend habit.\n\nOne person reads the stage, another checks the closing time. Shared reading reduces the chance of a missed verb. It also teaches children the watch-warning contrast early. None of these uses requires new technology or funding. They require only disciplined English in a fixed order. That modesty is deliberate and, hopefully, persuasive.\n\nThe next thunderstorm will not wait for perfect research. It will arrive on a Saturday, over a park or a market. Phones will buzz beside blankets, stalls and football pitches. The words on those phones should already know their jobs. Watch means prepare, warning means shelter, and the clock sets the window [1]. Standardised complete wording keeps that promise on every card [10]."
+    }
+  ],
+  "slug": "english-weather-app-thunderstorm-watch-warning-action-window-audit",
+  "tables": [
+    {
+      "caption": "Alert card class and difficult outcomes in one hundred and twenty invented composite thunderstorm cards",
+      "rows": [
+        [
+          "Card class",
+          "Cards",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Headline, action verb, place and time window",
+          "24",
+          "20.0%",
+          "3"
+        ],
+        [
+          "B Headline and icon only, no action or timing",
+          "24",
+          "20.0%",
+          "15"
+        ],
+        [
+          "C Headline and time window, action verb missing",
+          "24",
+          "20.0%",
+          "11"
+        ],
+        [
+          "D Icon and colour first, headline shrunk",
+          "24",
+          "20.0%",
+          "17"
+        ],
+        [
+          "E Dramatic adjective headline, no closing time",
+          "24",
+          "20.0%",
+          "14"
+        ],
+        [
+          "All classes",
+          "120",
+          "100.0%",
+          "60"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Visible element presence and difficult outcomes across the composite thunderstorm cards",
+      "rows": [
+        [
+          "Element",
+          "Cards with",
+          "Difficult with",
+          "Cards without",
+          "Difficult without"
+        ],
+        [
+          "Visible action verb",
+          "48",
+          "14",
+          "72",
+          "46"
+        ],
+        [
+          "Complete time window",
+          "60",
+          "22",
+          "60",
+          "38"
+        ],
+        [
+          "Named local place",
+          "72",
+          "30",
+          "48",
+          "30"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Watch or Warning: Thunderstorm Words, Icons and the Action Window in an English Weather App"
+}
