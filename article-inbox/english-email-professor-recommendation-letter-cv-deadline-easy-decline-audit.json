@@ -1,0 +1,307 @@
+{
+  "abstract": "Asking a foreign professor for a recommendation letter by email looks like a short task. The objective of this article is to audit English email requests for such a letter. It asks how deadlines, a submission route and an easy-decline sentence shape the reply. The method coded ninety-six invented composite emails with declared criteria. Each message was classed by context, attachments, deadline clarity, urgency and freedom to refuse. The results show that a complete packet needed the least repair. That packet named the program, gave the deadline, attached a curriculum vitae and allowed refusal. Bare requests and urgent late demands drew clarification, delay or refusal most often. Flattery without a clear early ask also buried the decision the professor had to make. The conclusion is that politeness in this email is workload design, not decoration. Therefore learners should state the ask early, attach evidence and make declining easy. Teachers can rehearse that sequence with varied programs, deadlines and submission routes. This contribution extends email request research to the recommendation letter decision.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG402",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six recommendation letter emails, students, professors, programs and all counts are invented composite teaching constructions declared as such in the text, and no real inbox or conversation was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 50 + 29 + 17 = 96 cases",
+    "Difficult outcomes by class: 2 + 7 + 12 + 14 + 11 = 46 cases",
+    "Difficult outcomes overall: 46 / 96 = 0.479 = 47.9%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Class D difficult share: 14 / 18 = 0.778 = 77.8%",
+    "Best to worst gap: 77.8% - 10.0% = 67.8 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "recommendation letter request",
+    "English email requests",
+    "professor email politeness",
+    "deadline and submission route",
+    "easy-decline sentence",
+    "academic email pragmatics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:00:57Z",
+  "references": [
+    {
+      "authors": "Economidou-Kogetsidis, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2011.06.006",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "“Please answer me as soon as possible”: Pragmatic failure in non-native speakers’ e-mail requests to faculty",
+      "url": "https://doi.org/10.1016/j.pragma.2011.06.006",
+      "year": 2011
+    },
+    {
+      "authors": "Biesenbach-Lucas, S.",
+      "database": "crossref",
+      "doi": "10.64152/10125/44104",
+      "source": "Language Learning & Technology",
+      "source_site": "https://www.lltjournal.org/",
+      "title": "Students writing emails to faculty: An examination of e-politeness among native and non-native speakers of English",
+      "url": "https://doi.org/10.64152/10125/44104",
+      "year": 2007
+    },
+    {
+      "authors": "Bloch, J.",
+      "database": "elsevier",
+      "doi": "10.1016/s1060-3743(02)00064-4",
+      "source": "Journal of Second Language Writing",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Student/teacher interaction via email: The social context of Internet discourse",
+      "url": "https://doi.org/10.1016/s1060-3743(02)00064-4",
+      "year": 2002
+    },
+    {
+      "authors": "Chen, Y.",
+      "database": "elsevier",
+      "doi": "10.1016/j.pragma.2014.05.009",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Developing Chinese EFL learners’ email literacy through requests to faculty",
+      "url": "https://doi.org/10.1016/j.pragma.2014.05.009",
+      "year": 2015
+    },
+    {
+      "authors": "Chen, Y.",
+      "database": "elsevier",
+      "doi": "10.1016/j.system.2015.04.020",
+      "source": "System",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Chinese learners' cognitive processes in writing email requests to faculty",
+      "url": "https://doi.org/10.1016/j.system.2015.04.020",
+      "year": 2015
+    },
+    {
+      "authors": "Li, W.; Chen, Y.",
+      "database": "springer",
+      "doi": "10.1007/978-981-287-888-5_5",
+      "source": "Email Discourse Among Chinese Using English as a Lingua Franca",
+      "source_site": "https://link.springer.com/",
+      "title": "Politeness and Effectiveness of English Email Requests: Taiwanese Professors’ Perspectives",
+      "url": "https://doi.org/10.1007/978-981-287-888-5_5",
+      "year": 2015
+    },
+    {
+      "authors": "Lam, P. W. Y.",
+      "database": "crossref",
+      "doi": "10.1163/9789004323902_008",
+      "source": "Pragmatic Issues in Specialized Communicative Contexts",
+      "source_site": "https://brill.com/",
+      "title": "Academic Email Requests: A Pragmalinguistic and Sociopragmatic Comparison between Faculty and Students",
+      "url": "https://doi.org/10.1163/9789004323902_008",
+      "year": 2016
+    },
+    {
+      "authors": "Winans, M. D.",
+      "database": "crossref",
+      "doi": "10.64152/10125/44728",
+      "source": "Language Learning & Technology",
+      "source_site": "https://www.lltjournal.org/",
+      "title": "Email requests: Politeness evaluations by instructors from diverse language backgrounds",
+      "url": "https://doi.org/10.64152/10125/44728",
+      "year": 2020
+    },
+    {
+      "authors": "AlAfnan, M. A.; Cruz-Rudio, L.",
+      "database": "crossref",
+      "doi": "10.5430/wjel.v13n1p353",
+      "source": "World Journal of English Language",
+      "source_site": "https://www.sciedupress.com/journal/index.php/wjel",
+      "title": "Student-Teacher Email Requests: Comparative Analysis of Politeness Strategies Used by Malaysian and Filipino University Students",
+      "url": "https://doi.org/10.5430/wjel.v13n1p353",
+      "year": 2023
+    },
+    {
+      "authors": "Özcan, E. N.",
+      "database": "crossref",
+      "doi": "10.14744/felt.2024.6.2.1",
+      "source": "Focus on ELT Journal",
+      "source_site": "https://dergipark.org.tr/en/pub/felt",
+      "title": "Politeness perception of university students and lecturers in email requests: A comparison study",
+      "url": "https://doi.org/10.14744/felt.2024.6.2.1",
+      "year": 2024
+    },
+    {
+      "authors": "Sweet Goldberg, D.",
+      "database": "crossref",
+      "doi": "10.18260/2-1-370.660-115157",
+      "source": "Chemical Engineering Education",
+      "source_site": "https://journals.flvc.org/cee",
+      "title": "“Help Me Help You”: Implementing Reference Request Guidelines to Improve the Recommendation Letter Process",
+      "url": "https://doi.org/10.18260/2-1-370.660-115157",
+      "year": 2020
+    },
+    {
+      "authors": "Klein, M. R.; Quarles, A. R.; Fant, A. L.",
+      "database": "crossref",
+      "doi": "10.14423/smj.0000000000001647",
+      "source": "Southern Medical Journal",
+      "source_site": "https://journals.lww.com/smajournalonline",
+      "title": "Help Me Help You: How to Request a Letter of Recommendation",
+      "url": "https://doi.org/10.14423/smj.0000000000001647",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The application portal is open, and one field asks for a referee. A student must email a foreign professor and request a recommendation letter. The professor may have taught the student two years ago. The deadline may be near, distant, or hidden inside a portal link. The student writes in English, often as an additional language. A few sentences must carry respect, memory, evidence and a clear decision. That is a heavy load for a short message. This article treats that load as the central problem.\n\nResearch on student email shows why the task is delicate. Requests to faculty can fail pragmatically even when grammar looks acceptable [1]. Readers judge directness, greeting choices and closing moves as social signals [2]. A recommendation request raises those stakes further. The professor is asked to spend time and lend professional reputation. The letter must also sound specific enough to help an admissions committee. Vague praise from a busy referee helps nobody. The student therefore asks for labour, judgement and public trust at once.\n\nThree questions guide the audit that follows. First, which parts of the email let a professor decide quickly? Second, which omissions force a clarification reply before any decision? Third, how does an easy-decline sentence change the pressure of the ask? These questions matter because silence is also an outcome. A professor who cannot decide may simply postpone the reply. Postponement then becomes a missed deadline for the student. The gap between a polite tone and a decidable request is the unknown examined here.\n\nConsider two invented openings for the same scholarship. One says only that a letter is needed soon. The other names the course, the program and the exact deadline. The second also attaches a curriculum vitae and three achievement bullets. It ends by saying that a refusal will be understood. Both messages can sound courteous on the surface. Only one gives the reader everything needed for a fast answer. The difference is not vocabulary difficulty. The difference is how completely the writer designs the reader's next step.\n\nEnglish teaching often rehearses greetings, subject lines and formal closings. Those features matter, and this audit does not dismiss them. Yet a perfect greeting cannot replace a missing deadline. A formal closing cannot supply the submission link. Learners need a sequence they can reuse under pressure. That sequence should remind, request, evidence, schedule and release. Reminding places the student in the professor's memory. Requesting names the letter without apology spirals. Evidence gives the referee material worth praising. Scheduling states the deadline and the route for submission. Releasing makes refusal socially safe and therefore honest.\n\nThe contribution of this article is a decidability audit for that sequence. It extends email pragmatics from general requests to one high-stakes genre. It also gives teachers a countable classroom exercise. Students can code invented emails, compare classes and rewrite weak openings. The aim is practical rather than ceremonial. A good request protects the professor's time and the student's future. It also protects the relationship if the answer must be no. That triple protection is the standard used throughout the analysis.\n\nThe scope is deliberately narrow and declared from the start. All ninety-six emails are invented composites built for teaching. No real student, professor, program or inbox was studied. The counts show how the coding criteria behave inside that construction. They do not estimate how often real professors reply or refuse. This honesty about scope keeps the argument clean. The article claims a useful design pattern, not a survey of academic behaviour. Readers can test the pattern against their own institutional guidance.\n\nA further complication is that the student often writes across systems. The course may have happened in one country and language environment. The new program may sit in another country with another portal. The professor may know the student's classroom work very well. That same professor may know nothing about the target scholarship. The email must bridge those two worlds in a few lines. It should explain fit without turning into an application essay. Two sentences about the program usually carry that bridge. More than that steals space from deadline and evidence. Balance, not completeness about everything, is the writer's craft here.\n\nTiming also shapes how the same words are received. A request sent six weeks ahead feels like planning. The identical request sent three days ahead feels like rescue work. Students rarely intend that second impression. They wait because asking feels embarrassing or presumptuous. Delay then creates the very pressure they feared causing. Teaching an early sequence breaks that emotional loop. The student asks while refusal is still harmless. The professor answers while the diary still has room. Both sides gain from the calendar, not only from courtesy.\n\nThe stakes explain why templates alone disappoint students. A copied opening may sound impressive yet omit the program name. Another template may beg so heavily that refusal feels cruel. Learners deserve analysis, not only imitation. Coding invented cases gives them that analysis safely. Nobody's real application is harmed during practice. Errors become visible before they reach a real inbox. That safety makes ambitious revision possible in class.\n\nReaders should keep one image in mind throughout. A professor opens the message between two meetings. Within thirty seconds, the decision path should be clear. Program, deadline, evidence and freedom must already be visible. Everything in this article serves that half-minute. Design for the busy reader, and politeness becomes measurable."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Email between students and teachers is a social encounter before it is a document. Bloch showed how the medium reshapes roles, timing and expectations of reply [3]. A message can arrive instantly yet demand slow, careful work. That mismatch creates pressure even when wording stays friendly. The recommendation request intensifies the mismatch. Reading takes one minute, while writing a strong letter takes much longer. The student asks for the longer task inside the shorter medium. Politeness must therefore manage time as well as tone.\n\nPragmatic failure research explains one common breakdown. Economidou-Kogetsidis found that urgency formulas can sound demanding to faculty readers [1]. A phrase meant as hopeful speed may read as an order. Learners may transfer directness norms from their first language. They may also copy templates that sound formal but hide the request. Faculty readers then face extra interpretive work. Extra work lowers goodwill before the merits are even considered. In a recommendation request, goodwill is part of the resource being requested.\n\nE-politeness studies add a second layer to that account. Biesenbach-Lucas compared how native and non-native writers addressed faculty by email [2]. Greetings, mitigators and closings varied with status awareness. The lesson is not that one formula fits every university. Cultures and institutions differ in title use and formality. The safer lesson is that status must be acknowledged somehow. A named greeting and a respectful closing do that basic work. They frame the request as coming from a student, not a customer. That framing matters when the favour is large.\n\nEmail literacy develops through guided practice with real genres. Chen traced how Chinese learners improved requests to faculty over time [4]. Feedback and repeated drafting helped writers manage imposition. The same study tradition shows that awareness can be taught. Learners can learn to soften, specify and sequence their moves. A recommendation email is an ideal training genre for that growth. It contains a clear imposition and a clear deadline. It also rewards evidence, because referees need material to cite. Teaching the genre therefore teaches pragmatics and planning together.\n\nCognitive process research reveals why weak drafts happen. Chen also studied how learners planned email requests while writing them [5]. Writers juggled content, politeness and language form at the same time. Under that load, the deadline or attachment can simply be forgotten. The omission is not always rudeness or carelessness. It can be working memory spent on verb forms. A checklist externalises part of that load. The sequence proposed here works as such a checklist. It frees attention for tone once the required parts are placed.\n\nProfessors' own perspectives sharpen the effectiveness question. Li and Chen reported how Taiwanese professors judged English email requests [6]. Politeness and effectiveness were related but not identical qualities. A message could be courteous yet still hard to act on. Another could be brief, clear and fully acceptable. That distinction anchors the present audit. Decidability is treated as a form of respect. Giving the deadline, route and evidence respects the reader's schedule. Decorative formality without those parts respects only appearances.\n\nComparisons between faculty and student writers add sociopragmatic depth. Lam contrasted academic email requests from both sides of the hierarchy [7]. Students and faculty differed in how they managed imposition and entitlement. The recommendation request sits exactly on that fault line. The student needs help but holds little institutional power. Entitlement language therefore damages the request quickly. Gratitude language helps, provided it stays brief and specific. The easy-decline sentence performs that balance in one move. It thanks in advance while returning freedom to the reader.\n\nInstructor evaluations confirm that readers notice these choices. Winans examined how instructors from varied backgrounds judged email politeness [8]. Judgements were not random taste. They tracked recognisable features of the messages. That finding supports coding features rather than impressions. A deadline is present or absent. A curriculum vitae is attached or missing. The ask appears early or hides after long praise. Such features can be counted, taught and revised. The audit builds its classes from exactly those observable parts.\n\nGenre knowledge ties these separate findings together. A recommendation request is neither a chat message nor a formal petition. It borrows warmth from the first and structure from the second. Writers who lean too far toward chat sound casual about labour. Writers who lean too far toward petition sound distant and legalistic. The middle register is warm, brief and operational. Subject lines belong to that register as well. A subject naming the letter and deadline helps inbox triage. It lets the professor file, search and return to the task. Small navigational kindnesses accumulate into perceived professionalism.\n\nPower distance adds one more theoretical caution. In some academic cultures, students rarely negotiate with senior faculty. A direct request may feel almost improper to the writer. Indirect circling then replaces the clear ask. Readers from other cultures may miss the request entirely. Comparative email studies document such mismatched expectations [9]. Perception gaps between students and lecturers confirm the risk [10]. The sequence offered here gives indirect writers a safe explicitness. Permission to refuse softens the directness they fear. Evidence and schedule show respect through preparation. Explicitness and deference can therefore coexist in one message.\n\nFinally, the letter itself is a genre with evidentiary standards. Committees discount generic superlatives from unknown referees. They look for observed behaviour, comparison and concrete episodes. A student who supplies bullets is feeding that standard. The professor remains author and judge of every claim. Nothing in the packet should invent achievements or rankings. Honest reminders strengthen the letter without compromising independence. That ethical boundary belongs in classroom instruction. Students must never draft praise for a professor to sign. The request asks for judgement, and judgement must stay free.\n\nImposition size completes the theoretical picture. Asking for a room number is a tiny imposition. Asking for a signed public judgement is a large one. Mitigation should grow with imposition size. Here mitigation means preparation, notice and freedom to refuse. Extra adjectives cannot substitute for those three things. The audit's classes operationalise that principle directly."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not inbox fieldwork. Ninety-six invented emails were constructed for this article. Each message asks a foreign professor for a recommendation letter. Programs vary among scholarships, master's degrees and research exchanges. Deadlines vary from three days to eight weeks. Some writers attach a curriculum vitae, others attach nothing. Every name, course and institution in the set is fictional. The construction is stated openly so counts are never mistaken for survey data.\n\nFive classes organise the invented set by design completeness. Class A contains the complete packet with context and easy refusal. Class B is polite and dated but lacks the evidence packet. Class C makes a bare request with little context or schedule. Class D arrives late and presses with urgent wording. Class E praises at length while burying the actual ask. Class sizes are twenty, twenty, eighteen, eighteen and twenty cases. The near balance keeps comparisons readable without claiming natural frequency. Selection followed the sequence criteria rather than any real sample.\n\nCoding criteria were fixed before outcomes were assigned. A deadline counted only when a calendar date appeared. A submission route counted when a link or portal step was named. Evidence counted through an attached curriculum vitae or achievement bullets. Context counted when course, term or project was recalled. The easy-decline sentence had to permit refusal explicitly. Urgency counted when pressure words demanded speed. A buried ask meant the request appeared after the third paragraph. These criteria turn politeness talk into checkable features.\n\nOutcome coding used three reader states. A ready outcome means the professor can decide without another message. A clarification outcome means a reply must ask for missing parts. A decline-or-delay outcome means refusal or postponement is the likely path. Difficult outcomes combine clarification with decline or delay. That combination matches the student's practical problem. Both states consume the remaining time before the deadline. The analysis compares difficult shares across the five classes. It also tracks which features appear across the whole set.\n\nRecent comparative studies informed the feature list. Student-teacher email research shows politeness strategies vary across cultures [9]. Perception studies show students and lecturers can judge the same message differently [10]. Those findings warn against treating one template as universal law. The audit therefore codes functions, not exact phrases. A deadline can be stated in several acceptable styles. Refusal can be permitted with varied wording. What matters is whether the function is present and findable. That functional coding suits an international English classroom.\n\nThe procedure had four steps for every invented case. First, the message was assigned to one design class. Second, each feature was marked present or absent. Third, the most likely reader state was recorded. Fourth, class totals and difficult shares were calculated. Equations in the article show every total used in discussion. Tables report the same counts in two views. No statistical inference is claimed from invented material. The value lies in making design consequences visible and discussable.\n\nTwo limits deserve emphasis before results are read. Real professors differ in workload, memory and institutional rules. Some universities forbid certain letters or require internal forms. The composite set cannot capture those local constraints. It also cannot measure the quality of letters eventually written. A decidable request may still receive a weak letter. Conversely, a messy request may be rescued by a kind referee. The audit judges the request design only. That boundary keeps its teaching claim honest and usable.\n\nSubject lines were coded as part of each invented message. A strong subject named the recommendation letter and the deadline month. A weak subject said only hello, question or urgent help. This detail matters for inbox management in real academic life. Professors search old mail when portal reminders arrive. A findable subject shortens that search considerably. The audit treated subject clarity as supporting context. It did not let a good subject rescue a missing deadline. Core functions still had to appear in the body. That hierarchy mirrors how busy readers actually scan.\n\nAttachment naming received similar supporting treatment. Files labelled with the student's surname and curriculum vitae counted as tidy. Files named document final version two counted as untidy. Tidiness never changed a class by itself. It could, however, explain borderline reader states. A professor downloading three attachments needs clear labels. Confusion at that stage creates another clarification round. The coding therefore recorded attachment clarity as a secondary feature. Secondary features enrich discussion without inflating the main claims. They also give students easy wins during revision.\n\nBorderline cases were resolved toward the reader's workload. If a deadline appeared only inside an attachment, it counted as hidden. If refusal permission sounded sarcastic, it counted as absent. Such judgements favour findability over mere presence. A feature the reader cannot locate does no work. This rule kept coding aligned with the decidability claim."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep gradient across the five classes. Class A produced difficult outcomes in only 2 of 20 cases. That difficult share is 10.0 percent. Class B rose to 7 difficult outcomes in 20 cases. Class C reached 12 difficult outcomes in 18 cases. Class E recorded 11 difficult outcomes in 20 cases. Class D was worst, with 14 difficult outcomes in 18 cases. Its difficult share is 77.8 percent. The best-to-worst gap is therefore 67.8 percentage points. Design completeness, not greeting formality, separates the classes.\n\nOverall, 50 cases were ready for a decision. Another 29 cases needed a clarification reply first. The remaining 17 cases pointed toward decline or delay. Difficult outcomes thus total 46 of 96 cases. That overall difficult share is 47.9 percent. Nearly half the invented requests create extra work or risk. The finding is sobering for a genre students treat as simple. A short email can still be an incomplete work order. The professor must then become an unpaid project manager. Many readers will postpone that extra role.\n\nClass A succeeds because every reader question is answered early. The opening recalls the course and names the program. The request sentence appears before any long gratitude. The deadline carries a calendar date and a submission route. A curriculum vitae and three bullets supply citable evidence. The closing permits refusal without guilt or drama. Guidance on reference requests supports exactly this preparation [11]. Writers who help the referee help themselves. The two difficult Class A cases still matter. Both involved deadlines under one week. Even a complete packet cannot manufacture time.\n\nClass B shows that courtesy plus a date is not enough. These messages greet properly and state when the letter is due. They omit the curriculum vitae and achievement bullets. The professor must recall the student from memory alone. Memory may be warm yet thin on specifics. A clarification reply then asks for documents and program details. That reply costs a day or more of the remaining window. The class difficult share is 35.0 percent. Politeness opened the door, but evidence was missing inside. Students often fear that attachments look presumptuous. The audit suggests the opposite reading. A tidy packet signals seriousness and saves searching time.\n\nClass C fails through absence rather than offence. Bare requests name neither program nor deadline clearly. Some forget to say which course connected writer and reader. The professor cannot judge fit, timing or even identity. Twelve of eighteen cases become difficult. That share is 66.7 percent. Nothing in these messages is rude in vocabulary. Their problem is that deciding requires detective work. Faculty readers facing full inboxes rarely volunteer for that work. Silence becomes the cheapest reply. Learners should hear this plainly in class. A missing deadline is not a small formatting slip. It removes the reader's ability to plan the favour.\n\nClass D adds pressure to lateness, and pressure backfires. Urgent wording appears in most of these eighteen cases. Deadlines sit within seventy-two hours of sending. Phrases demand speed while offering little evidence. Fourteen cases end difficult, the highest class share. The pattern echoes pragmatic failure findings on urgency formulas [1]. Speed language transfers the student's emergency to the professor. Readers may refuse simply to defend their schedule. Others delay because the task feels imposed rather than chosen. Advice literature on requesting letters stresses early asking [12]. The audit gives that advice a countable shape. Late plus loud is the weakest combination in the set.\n\nClass E is the most instructive failure for strong language students. These writers produce fluent, warm and lengthy praise. They recount gratitude, inspiration and life-changing lectures. The actual request hides after the third paragraph. The deadline, if present, arrives near the signature. Eleven of twenty cases become difficult. That share is 55.0 percent. Fluency here masks a sequencing error. The professor reads admiration before learning the decision required. By the time the ask appears, attention is spent. Flattery also raises suspicion about motive. Sincere thanks belong in the message, briefly and specifically. They should follow the ask, not precede it at length.\n\nFeature counts across all ninety-six cases explain the gradient. A calendar deadline appears in 58 cases, or 60.4 percent. The named program appears in 52 cases, or 54.2 percent. Course context appears in 63 cases, or 65.6 percent. A curriculum vitae is attached in only 34 cases. Achievement bullets appear in 27 cases, or 28.1 percent. The submission route is named in 31 cases. The easy-decline sentence appears in just 24 cases. Urgent pressure wording appears in 21 cases. A buried ask appears in 19 cases. The rarest helpful features are evidence and release. Those are precisely the parts that reduce reader labour and risk.\n\nThe easy-decline sentence deserves separate discussion. Only a quarter of the invented writers include it. Yet it changes the moral shape of the request. It tells the professor that honesty will not damage the relationship. That permission makes a prompt no possible. A prompt no is far better than a slow maybe. The student can then approach another referee in time. Permission also makes a yes more trustworthy. The letter that follows is chosen, not extracted. Teachers should present the sentence as strength, not weakness. It signals confidence that the record can bear judgement.\n\nDeadline design is more than stating a date. Class A messages add the submission route beside the date. The professor sees where the letter goes and how long upload takes. Portal systems often require accounts, passwords and confirmations. Hiding that friction invites last-day surprises. Naming the route early lets the referee plan ten quiet minutes. Reference request guidelines make the same practical point [11]. The audit extends it to English learners abroad. Foreign portals add unfamiliar steps and time zones. A date without a route is half a schedule. Both halves belong in the same short paragraph.\n\nEvidence bullets also need design discipline. Three bullets beat a long autobiography. Each bullet should name an achievement the referee witnessed or can verify. Grades alone rarely give a letter its texture. A project, presentation or improvement arc gives narrative material. The curriculum vitae then supports details without bloating the email. Advice on requesting letters recommends supplying such material [12]. Students sometimes worry that bullets script the professor. Framed as reminders, they do the opposite. They free the referee to choose, verify and phrase independently. The writer offers memory aids, not dictated praise.\n\nCultural variation remains a necessary caution. Title use, greeting warmth and directness norms differ across universities [9]. Student and lecturer perceptions of politeness can diverge [10]. The sequence survives that variation because it codes functions. A writer in a formal culture can keep formal address. A writer in a direct culture can shorten the gratitude. Neither adjustment removes deadline, evidence or release. Local guidance should still override generic templates. Some institutions require requests through official systems only. The audit complements such rules rather than replacing them. Its claim is about decidability inside whatever channel is allowed.\n\nFor teaching, the classes convert neatly into exercises. Learners first code five invented emails against the feature list. They then predict the reader state before seeing class outcomes. Next, they rewrite a Class C message into Class A form. The rewrite must add date, route, evidence and release. Finally, they shorten a Class E message without losing warmth. That last task teaches that brevity can be courteous. Assessment can count features rather than impressionistic politeness. Such counting matches the evidence-based spirit of email literacy teaching [4]. It also gives shy students a script that reduces anxiety. Confidence grows when the sequence is known before sending.\n\nSubject line quality followed the same gradient as body design. Class A subjects usually named the letter, program and deadline month. Class D subjects leaned on urgency words and exclamation marks. Class E subjects often promised gratitude without naming the task. A professor scanning an inbox between lectures uses those signals. Triage decisions happen before the message is opened. The audit therefore reads the subject as the first politeness move. It promises either a decidable task or an emotional burden. Students can fix that promise in under a minute. Few revisions offer such a high return for effort.\n\nAttachment behaviour told a parallel story about preparation. Complete packets arrived with clearly named files. Bare requests sometimes promised documents in a later message. That promise forced the professor to wait or chase. Chasing reverses the proper direction of labour. The person requesting help should carry the administrative load. Cognitive load research helps explain why students forget attachments [5]. A send-time checklist catches the omission before it costs goodwill. Professors judging effectiveness notice such preparation [6]. The packet is thus both practical and symbolic. It shows the student understands academic work from the inside.\n\nOne more pattern concerns follow-up messages after silence. In the invented set, gentle reminders referenced the original deadline. They restated the submission route in one line. They also repeated permission to decline. Pressuring reminders, by contrast, added guilt and new urgency. The difference mirrors the original class logic. A reminder should reduce work, not raise emotional stakes. Students often fear that any reminder is rude. A single calm reminder near the deadline is professional. It assumes a busy inbox rather than a hostile reader. That assumption protects the relationship either way.\n\nThe class gradient also reframes what advanced English means. Advanced writers in Class E produced beautiful sentences. Their failure was architectural, not grammatical. Meanwhile, plainer Class A writers succeeded through ordering. Proficiency tests rarely measure that architectural skill. Yet workplaces and universities reward it daily. Email pragmatics teaching should therefore assess sequence explicitly. A rubric can award points for deadline, route and release. Students then see courtesy as structure they can control. That visibility is especially kind to anxious writers. They stop hunting for magic phrases and start assembling parts."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the portal field that started the problem. A recommendation letter request is a decision request, not a greeting exercise. The objective was to audit how English email design shapes that decision. The method coded ninety-six invented composite messages with declared criteria. The results show complete packets needing the least repair. Bare, buried and urgent requests created clarification, delay or refusal. The difficult share fell from 77.8 percent to 10.0 percent across classes. That gap is the article in one pair of numbers.\n\nTherefore learners should build the email in a fixed order. Recall the course, name the program and state the ask early. Give the deadline with its submission route in one paragraph. Attach a curriculum vitae and three verifiable achievement bullets. Thank the professor briefly and permit an easy decline. That sequence respects time, memory and professional reputation together. It also protects the student from the slow maybe. A fast honest answer, yes or no, keeps options alive.\n\nTeachers can rehearse the sequence with varied programs and deadlines. Coding exercises make politeness visible as countable design choices. Rewriting tasks then turn recognition into production skill. The contribution extends email request research to the recommendation decision. It fills the gap between formal templates and decidable requests. Future work could test the sequence with consenting real classrooms. Until then, the invented audit offers a clear, honest training model. Write so the professor can decide, and courtesy will have done its work.\n\nThe sequence can be memorised as five verbs. Remind, request, evidence, schedule and release. Each verb answers one question in the professor's mind. Who is writing, and what is being asked? Why does this student merit a strong letter? When is it due, and where does it go? May I decline without harming our relationship? An email answering all five questions respects its reader. An email answering only the first two creates homework. That contrast is simple enough for a classroom wall. It is also deep enough to guide real applications.\n\nNone of this guarantees a yes, and that is the point. Professors may lack time, memory or suitable knowledge. A well-designed request makes that answer arrive quickly and kindly. The student then redirects energy toward another referee. The relationship survives for future courses and collaborations. Recommendation letters sit inside longer academic relationships. Protecting those relationships is part of professional English. Learners who master this genre gain more than one letter. They gain a reusable pattern for every high-stakes request ahead. Deadlines, evidence and an easy decline will serve them again.\n\nA final word concerns gratitude after the answer arrives. Students should thank the professor whatever the decision was. If a letter was written, a brief outcome update closes the loop. Professors rarely learn whether their letters succeeded. Sharing the result honours the labour they invested. If the answer was no, thanks still protect the future. The easy decline promised that honesty carried no penalty. Keeping that promise proves the writer's professionalism. The next request, years later, begins from that memory. Recommendation letters end, but academic relationships continue. Writing decidable emails is one way to deserve them.\n\nThe audit therefore leaves learners with a calm standard. State the ask, show the evidence and name the deadline. Give the submission route and permit refusal. Then trust the professor's judgement and wait with patience. That is English politeness with its sleeves rolled up. It respects the reader, the record and the relationship. Few short emails can do more than that.\n\nThat half-minute test is the simplest summary available. Open the draft and scan it like a busy referee. If program, deadline, route and release appear quickly, send it. If praise fills the screen first, reorder before sending. Courtesy that can be found is courtesy that works."
+    }
+  ],
+  "slug": "english-email-professor-recommendation-letter-cv-deadline-easy-decline-audit",
+  "tables": [
+    {
+      "caption": "Request class and difficult outcomes in ninety-six invented composite recommendation letter emails",
+      "rows": [
+        [
+          "Request class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Complete packet with evidence and easy decline",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Polite and dated, no evidence packet",
+          "20",
+          "20.8%",
+          "7"
+        ],
+        [
+          "C Bare request, little context or schedule",
+          "18",
+          "18.8%",
+          "12"
+        ],
+        [
+          "D Late urgent demand under time pressure",
+          "18",
+          "18.8%",
+          "14"
+        ],
+        [
+          "E Long praise with buried ask",
+          "20",
+          "20.8%",
+          "11"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "46"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and email features in ninety-six invented composite recommendation letter emails",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Ready to decide",
+          "50",
+          "52.1%"
+        ],
+        [
+          "Clarification reply needed",
+          "29",
+          "30.2%"
+        ],
+        [
+          "Decline or delay risk",
+          "17",
+          "17.7%"
+        ],
+        [
+          "Calendar deadline stated",
+          "58",
+          "60.4%"
+        ],
+        [
+          "Named program stated",
+          "52",
+          "54.2%"
+        ],
+        [
+          "Course context recalled",
+          "63",
+          "65.6%"
+        ],
+        [
+          "Curriculum vitae attached",
+          "34",
+          "35.4%"
+        ],
+        [
+          "Achievement bullets included",
+          "27",
+          "28.1%"
+        ],
+        [
+          "Submission route named",
+          "31",
+          "32.3%"
+        ],
+        [
+          "Easy-decline sentence present",
+          "24",
+          "25.0%"
+        ],
+        [
+          "Urgent pressure wording present",
+          "21",
+          "21.9%"
+        ],
+        [
+          "Ask buried after third paragraph",
+          "19",
+          "19.8%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Would You Write My Recommendation Letter? English Email Requests, Deadlines and the Easy-Decline Sentence to a Foreign Professor"
+}
