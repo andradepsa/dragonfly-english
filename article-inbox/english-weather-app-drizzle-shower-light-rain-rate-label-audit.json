@@ -1,0 +1,263 @@
+{
+  "abstract": "English weather-app labels such as drizzle, showers and light rain look like one simple scale. They are not one scale, because drizzle names drop size, light names intensity and showers name an intermittent pattern. The objective of this article is to audit those English labels against stated rain rates. The method is a declared composite audit of 144 invented weekend forecast cards. Each card joins a label, an icon, a rain graph, a percentage chance and, sometimes, a millimetre amount. Results show that only 58 of 96 drizzle and light-rain cards matched the audit rate bands. Showers exceeded the light-rain band in 24 of 48 cards, including seven heavy-rate cases. Difficult cards showed a millimetre amount less often than other cards, 25.8% against 46.3%. The conclusion is that apps and English lessons should separate pattern, intensity, amount, time window and chance. A novel three-part label can keep the familiar word while adding the rate and the pattern in plain English. The audit also shows why percentage chance and icon drops cannot replace a stated amount for the highlighted weekend hour.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG103",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria, rate bands and counts are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the 144 weekend forecast cards, labels, icons, graphs, percentages, amounts and all counts are invented composite teaching constructions declared as such in the text, and no real application, forecast, user or platform was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Card total: 48 + 48 + 48 = 144 cards",
+    "Rain rate: r = depth / time = 1.6 mm / 0.5 h = 3.2 mm/h",
+    "Intensity-label concordance: 58 / 96 = 0.604 = 60.4%",
+    "Intensity-label mismatch: (17 + 21) / 96 = 38 / 96 = 0.396 = 39.6%",
+    "Difficult cards: (17 + 21 + 24) / 144 = 62 / 144 = 0.431 = 43.1%",
+    "Showers above the light band: (17 + 7) / 48 = 24 / 48 = 0.500 = 50.0%",
+    "Millimetre-visibility gap: 46.3% - 25.8% = 20.5 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "weather app English",
+    "drizzle",
+    "light rain",
+    "rain rate labels",
+    "forecast icons",
+    "English reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:47:00Z",
+  "references": [
+    {
+      "authors": "Abraham, S.; Bartlett, R.; Standage, M.; Black, A.; Charlton-Perez, A.; McCloy, R.",
+      "database": "wiley",
+      "doi": "10.1002/met.1487",
+      "source": "Meteorological Applications",
+      "title": "Do Location-Specific Forecasts Pose a New Challenge for Communicating Uncertainty?",
+      "url": "https://doi.org/10.1002/met.1487",
+      "year": 2015
+    },
+    {
+      "authors": "Vaughn, C.; Sherman-Morris, K.; Brown, M.; Gutter, B.",
+      "database": "wiley",
+      "doi": "10.1002/met.2205",
+      "source": "Meteorological Applications",
+      "title": "That's Not What My App Says: Perceptions of Accuracy, Consistency, and Trust in Weather Apps",
+      "url": "https://doi.org/10.1002/met.2205",
+      "year": 2024
+    },
+    {
+      "authors": "Reed, J. R.; Jasko, S. A.; Senkbeil, J. C.",
+      "database": "crossref",
+      "doi": "10.1175/WCAS-D-21-0067.1",
+      "source": "Weather, Climate, and Society",
+      "title": "Weather Forecast Semiotics: Public Interpretation of Common Weather Icons",
+      "url": "https://doi.org/10.1175/WCAS-D-21-0067.1",
+      "year": 2022
+    },
+    {
+      "authors": "Zabini, F.; Grasso, V.; Magno, R.; Meneguzzo, F.; Gozzini, B.",
+      "database": "wiley",
+      "doi": "10.1002/met.1480",
+      "source": "Meteorological Applications",
+      "title": "Communication and Interpretation of Regional Weather Forecasts: A Survey of the Italian Public",
+      "url": "https://doi.org/10.1002/met.1480",
+      "year": 2015
+    },
+    {
+      "authors": "Gigerenzer, G.; Hertwig, R.; van den Broek, E.; Fasolo, B.; Katsikopoulos, K. V.",
+      "database": "wiley",
+      "doi": "10.1111/j.1539-6924.2005.00608.x",
+      "source": "Risk Analysis",
+      "title": "A 30% Chance of Rain Tomorrow: How Does the Public Understand Probabilistic Weather Forecasts?",
+      "url": "https://doi.org/10.1111/j.1539-6924.2005.00608.x",
+      "year": 2005
+    },
+    {
+      "authors": "Budescu, D. V.; Por, H.-H.; Broomell, S. B.",
+      "database": "springer",
+      "doi": "10.1007/s10584-011-0330-3",
+      "source": "Climatic Change",
+      "title": "Effective Communication of Uncertainty in the IPCC Reports",
+      "url": "https://doi.org/10.1007/s10584-011-0330-3",
+      "year": 2012
+    },
+    {
+      "authors": "Pennesi, K.",
+      "database": "crossref",
+      "doi": "10.1175/BAMS-88-7-1033",
+      "source": "Bulletin of the American Meteorological Society",
+      "title": "Improving Forecast Communication: Linguistic and Cultural Considerations",
+      "url": "https://doi.org/10.1175/BAMS-88-7-1033",
+      "year": 2007
+    },
+    {
+      "authors": "Zacchi, V. J.",
+      "database": "scielo",
+      "doi": "10.1590/1984-639820169877",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "title": "Multimodality, Mass Migration and English Language Teaching",
+      "url": "https://doi.org/10.1590/1984-639820169877",
+      "year": 2016
+    },
+    {
+      "authors": "Wang, S.; Lee, C. I.",
+      "database": "frontiers in",
+      "doi": "10.3389/fpsyg.2020.602520",
+      "source": "Frontiers in Psychology",
+      "title": "Multimedia Gloss Presentation: Learners' Preference and the Effects on EFL Vocabulary Learning and Reading Comprehension",
+      "url": "https://doi.org/10.3389/fpsyg.2020.602520",
+      "year": 2021
+    },
+    {
+      "authors": "Türk, E.; Erçetin, G.",
+      "database": "taylor francis",
+      "doi": "10.1080/09588221.2012.692384",
+      "source": "Computer Assisted Language Learning",
+      "title": "Effects of Interactive Versus Simultaneous Display of Multimedia Glosses on L2 Reading Comprehension and Incidental Vocabulary Learning",
+      "url": "https://doi.org/10.1080/09588221.2012.692384",
+      "year": 2014
+    },
+    {
+      "authors": "Esirge, Z.; Beyaz, A.",
+      "database": "scielo",
+      "doi": "10.1590/1678-4324-2022220197",
+      "source": "Brazilian Archives of Biology and Technology",
+      "title": "Rain Intensity Forecast with Microcontroller Based Pluviometer and Machine Learning",
+      "url": "https://doi.org/10.1590/1678-4324-2022220197",
+      "year": 2022
+    },
+    {
+      "authors": "Correll, M.; Broccolo, J.; Bush, D.",
+      "database": "arxiv",
+      "source": "EuroVis 2026 Short Papers",
+      "title": "The Worst Weather in America: Augmenting the Information Design of Extreme Cold Weather Forecasts",
+      "url": "https://arxiv.org/abs/2604.25818",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A weekend rain graph in English often promises a quick decision. A student checks Saturday afternoon before a football game, a market trip or a bus ride. The screen shows a cloud, blue drops, a rising bar and two or three words. Those words may say drizzle, light rain or showers. The choice feels easy because each phrase is short and familiar. Yet the three phrases do not answer the same question. Drizzle mainly describes very small drops. Light describes how fast rain falls. Showers describe rain that starts, stops and returns. A single label can therefore hide three different dimensions of weather.\n\nThat hidden mixture is the problem examined here. A learner of English may read the three labels as steps on one ladder. Drizzle sounds weakest, light rain sounds a little stronger, and showers may sound stronger still. The ladder is understandable, but it is not reliable. A shower can be brief and gentle, or short and violent. Drizzle can wet glasses and pavements for a long time. Light rain can still soak shoes when it lasts for hours. The word alone cannot tell a reader how much water will fall.\n\nResearch on location-specific forecasts already warns against trusting intensity words alone. Abraham and colleagues found that public readings of light, moderate and heavy differed from official readings [1]. Their survey also showed wide variation among members of the public [1]. Weather apps add a second difficulty, because the user interprets the display without a presenter. Vaughn and colleagues found that some app users read precipitation percentages as intensity, totals or duration [2]. That confusion matters here, because a percentage beside drizzle can look like a measure of amount. It is a chance, not a depth of water.\n\nIcons create a third layer of meaning. Reed, Jasko and Senkbeil showed that people infer likelihood, intensity and duration from weather icons [3]. A cloud with three drops may therefore look heavier than a cloud with one drop. The icon may only mark a category chosen by a designer. It may not encode the millimetre rate in the graph below. When word, icon, percentage and bar point in different directions, the reader must repair the message. A confident reader may repair it well. A learner reading English under time pressure may not.\n\nThe gap is specific and practical. Studies of forecast uncertainty often examine probability words and percentages. Studies of icons examine pictures and phrases. English teaching materials often list weather vocabulary as if each item had one stable meaning. Less attention goes to the audit question behind a weekend graph. Does the English label agree with the rain rate printed, graphed or implied beside it? When it disagrees, which extra element helps the reader notice? Is a millimetre amount enough, or must duration and pattern also be stated?\n\nThis article asks three linked questions. First, how often do drizzle and light-rain labels match declared rate bands in a composite set? Second, how wide is the rate range hidden behind the pattern word showers? Third, which visible features accompany difficult cards, especially millimetre amounts and duration wording? The objective is not to rank real apps or accuse real forecasters. No real app, forecast, user or weekend is studied. The cards are invented teaching constructions, declared as such from the start.\n\nThe contribution is a novel audit frame for English reading. It separates drop size, fall rate, temporal pattern, accumulated amount and chance. That separation can advance classroom work with authentic-looking screens. It can also extend app design beyond a single reassuring word. A label such as showers, light at times, 1.2 millimetres in the hour keeps the familiar term. It also tells the reader what kind of rain, how strong, how much and over what period. The percentage can then do its own job as chance.\n\nThe setting follows a simple weekend scene. Each invented card covers one hour on Saturday or Sunday. Some cards show bars for neighbouring hours, as weekend graphs usually do. The audited hour is the highlighted bar. Its label, icon, percentage and amount belong to that same hour. This design prevents a common escape in label criticism. A word cannot be defended by pointing to another hour with different rain. The comparison stays inside one card, one hour and one decision.\n\nThree decisions run through the examples. A cyclist asks whether a jacket is enough. A street seller asks whether books need plastic covers. A student asks whether white shoes will survive the walk. These decisions need amount and duration, not only a category name. They also show why understatement and overstatement both matter. Understatement sends people out unprepared. Overstatement cancels plans, empties stalls and teaches readers to ignore the next forecast. Trust can fall in either direction [2].\n\nThe argument proceeds in four moves. The theoretical background explains verbal uncertainty, icons, multimodal English reading and rain-rate classes. The approach declares the composite cards, bands, coding rules and arithmetic. The development reports the counts and tests the three-part label against difficult cases. The conclusion states what teachers, learners and designers should separate. Throughout, invented numbers are treated as audit examples, never as observations of the real atmosphere.\n\nA final introductory caution concerns translation. A bilingual dictionary can give a correct equivalent and still leave the decision unsupported. The equivalent tells the reader which familiar word to reach for. It does not state the rate band, the pattern or the accumulation window. In a classroom, that missing support can become the lesson itself. Students compare the dictionary line with the graph, the percentage and the icon. They mark which sign answers which question. They then notice where the screen asks one word to do three jobs. That noticing is a reading skill, a vocabulary skill and a civic skill at once."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Forecast language compresses a physical process into a few signs. Compression is necessary on a phone screen, but it is never neutral. Zabini and colleagues found that Italian forecast users attributed uncertainty even to deterministic displays [4]. Their respondents needed graphical and textual uncertainty information, especially for precipitation [4]. A bare label can therefore sound more certain than the forecast behind it. The reader fills gaps with habit, hope or fear. English learners may fill those gaps with a dictionary translation. That translation may carry a different everyday scale.\n\nProbability language shows the same risk in a clearer form. Gigerenzer and colleagues asked what a 30% chance of rain tomorrow means [5]. Many respondents chose readings based on time or area rather than the meteorological reference class [5]. The number looked precise while its object remained unclear. A rain label has the opposite appearance. The word looks ordinary while its scale remains unclear. In both cases, the missing element is the reference. Chance of what, where and when? Light compared with what rate, over what period?\n\nVerbal scales need numerical anchors when decisions depend on them. Budescu, Por and Broomell studied uncertainty words in climate assessment reports [6]. Readers interpreted those words regressively, pulling extreme terms toward the middle [6]. A dual verbal and numerical scale improved differentiation and consistency [6]. The present audit applies that lesson to rain labels. Drizzle and light rain should not float without a rate. Showers should not float without a pattern note. The number does not replace the word. It disciplines the word.\n\nCultural and linguistic context also shapes forecast meaning. Pennesi examined forecast communication through linguistic and cultural considerations in north-east Brazil [7]. Her work warns that technically correct wording can miss local categories and expectations [7]. That warning is central for Brazilian learners reading English screens. A Portuguese speaker may map drizzle to a fine, almost harmless rain. The same reader may map showers to a quick passing rain. Those mappings are plausible starting points, not guarantees. The app may use showers for a convective burst with a high hourly rate.\n\nMultimodality makes the screen richer and riskier at once. Zacchi discusses English teaching through images, headlines and other modes of meaning [8]. Reading a weather card is multimodal in exactly that sense. Colour, drop count, bar height, percentage, word choice and hour labels all speak together. They can support one another, or they can compete. A tall blue bar beside the word drizzle is a visual contradiction. A small bar beside showers may calm a reader before the rate is checked. Teaching should name each mode and its job.\n\nVocabulary support can help when it is placed beside the difficult word. Wang and Lee studied multimedia glosses for learners of English as a foreign language [9]. Definition plus picture or video supported vocabulary gains in their study [9]. A weather app rarely gives a definition for drizzle or showers. A classroom audit can supply that missing gloss. The gloss should not be a one-word translation alone. It should state the dimension: drop size, rate or pattern. That small distinction changes the reading task.\n\nDisplay timing and integration matter as well. Türk and Erçetin compared interactive and simultaneous multimedia glosses in second-language reading [10]. Simultaneous verbal and visual information supported reading and vocabulary performance [10]. On a forecast card, simultaneity is already present. Word, icon and graph appear together in one glance. The problem is not absence of modes. The problem is unclear division of labour among modes. A rate printed far below the label may arrive too late. A definition hidden behind three taps may never arrive.\n\nRain intensity itself is a rate, not a mood. Esirge and Beyaz treat rainfall intensity as amount per unit time and classify rain classes [11]. Their engineering context differs from a phone forecast, but the unit lesson transfers. Millimetres alone describe depth. Millimetres per hour describe intensity. A card that says 3 millimetres may mean a gentle three-hour accumulation. The same depth in twenty minutes is a very different walk to the bus stop. Without the time window, amount can mislead as surely as a word.\n\nOfficial intensity bands also vary by service and purpose. That variation is not a scandal by itself. A road-safety service, a farm service and a consumer app may set thresholds differently. Trouble begins when the threshold stays invisible. Abraham and colleagues showed that public and expert readings of intensity descriptors can diverge [1]. The reader cannot align with a hidden expert scale. A visible scale, even a simplified one, gives the word a public meaning. The audit bands below are therefore declared rather than presented as universal law.\n\nIcons need the same public discipline. Reed and colleagues found that no tested icon was a good illustrator across eight weather phrases [3]. Bad illustrators were clearer than good ones in that study [3]. This result cautions against solving label ambiguity with more drops. Drop count may suggest intensity while the designer intended only precipitation presence. Colour saturation may suggest danger while the rate stays low. A sun behind a shower cloud may suggest brevity even during a heavy burst. Pictures should illustrate a stated dimension, not invent one.\n\nRecent design work still sees value in visual summaries. Correll, Broccolo and Bush tested hazard icons added to a text-heavy mountain forecast [12]. Icons raised perceived risk and helped summarise hazards for visitors [12]. Their caution about literacy, nuance and trust is equally important [12]. A weekend rain card is lower stakes than a mountain summit. The design principle remains similar. Summaries should point back to quantities and time windows. They should not flatten every dimension into one cheerful symbol.\n\nThe theoretical claim can now be stated plainly. English rain labels fail in predictable ways when dimensions are mixed. Drizzle can be misread as a rate promise. Light can be misread as a total-amount promise. Showers can be misread as an intensity promise. Percentages can be misread as amount or duration [2]. Icons can be misread as measurements [3]. A good audit separates those promises before judging agreement. A good redesign keeps them separate on the screen.\n\nThis separation also protects forecast trust. Vaughn and colleagues linked perceived accuracy and consistency with trust in weather apps [2]. A label that seems contradicted by the bar below can damage that consistency. The forecast may have been skilful in probability and rate. The reader still experiences a wording failure. Conversely, a clear label can preserve trust when rain arrives nearby but not overhead. The reader understands chance, place and amount as different claims. Clarity is not decoration added after meteorology. It is part of the forecast product.\n\nRegister adds one more quiet complication. Weather English mixes everyday words with technical habits. Shower is a bathroom word, a social event and a rain pattern. Light can mean brightness, weight or weak intensity. Drizzle is also a cooking verb for pouring a thin stream. A learner may activate the wrong everyday sense before the weather sense settles. Context usually repairs that activation within seconds. On a small card, context is thin and competing signs are loud. The audit therefore treats ordinary familiarity as a risk, not only as help. A word that feels known may escape the checking that an unknown word would trigger."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork on real applications. One hundred forty-four invented weekend forecast cards were constructed for this article. No real app, company, forecast, user, student or weather event was sampled. The cards are teaching constructions with controlled disagreements. Their purpose is to test coding rules and label design. They cannot estimate how often real services mislabel rain. Every count below must be read with that boundary in mind.\n\nThe sample contains three label groups of equal size. Forty-eight cards carry the label drizzle. Forty-eight cards carry the label light rain. Forty-eight cards carry the label showers. Equal groups make label comparisons direct and arithmetic easy to check. Each card refers to one highlighted weekend hour. Neighbouring bars may appear in the imagined graph. Only the highlighted hour enters the coding. This selection rule prevents credit or blame from adjacent hours.\n\nEach card has five coded elements. The first element is the English label. The second is the icon, including the number of visible drops. The third is the rain-rate band for the highlighted hour. The fourth is the percentage chance of precipitation. The fifth is the presence or absence of extra wording. Extra wording includes a millimetre amount, a duration note or a short gloss. The coding sheet records each element separately before any judgement is made.\n\nRate bands were fixed before counting. The lowest band runs up to 0.5 millimetres per hour. The light band runs above 0.5 and up to 2.5 millimetres per hour. The moderate band runs above 2.5 and up to 7.6 millimetres per hour. The heavy band runs above 7.6 millimetres per hour. These are audit bands for this article, not a claim about every service. They give drizzle a low-rate ceiling and light rain a bounded interval. Showers receive no intensity band, because the word names pattern.\n\nThe band choice needs a short defence. A ceiling of 0.5 for drizzle keeps fine-drop language near very low accumulation. A light-rain ceiling of 2.5 separates a wetting rain from a soaking hourly rate. A heavy threshold above 7.6 marks rain that quickly forms puddles and runoff. Other services may choose nearby thresholds for good reasons. The audit conclusion does not depend on worshipping these exact cut points. It depends on declaring cut points before judging words. Hidden thresholds cannot be audited fairly.\n\nCoding used three outcome ideas. A drizzle or light-rain card is concordant when its rate falls inside the declared band. It is difficult when its rate falls outside that band. A showers card is difficult when its rate exceeds the light band. That rule does not call showers wrong as a pattern word. It marks the card as difficult for a reader who treats showers as mild. The distinction is deliberate. Pattern truth and reader risk are related, but they are not identical.\n\nUnderstatement and overstatement were coded separately. Understatement means the label sounds weaker than the rate band. Drizzle above 0.5 and light rain above 2.5 are understatements. Overstatement means the label sounds stronger than the rate. Light rain at or below 0.5 is the overstatement case here. Showers above the light band are treated as pattern-risk cases. They may be meteorologically apt while still surprising a reader. The audit keeps that tension visible.\n\nFeature coding followed a simple protocol. A millimetre amount counts only when visible on the card face. A percentage counts when a chance value appears beside the label or bar. Duration wording counts for phrases such as for twenty minutes or on and off. A gloss counts when a short definition is visible without opening another screen. Icon drops count as drawn, from one to four. These criteria favour what a hurried reader can actually see. Hidden help does not rescue a difficult first glance.\n\nThe analysis compares counts, shares and gaps. It does not use significance tests, because the cards are invented. Percentages are descriptive arithmetic on the composite set. Every percentage can be checked from the tables and equations. Comparisons between difficult and other cards are also descriptive. They show which features accompany difficulty in the construction. They do not prove that adding a feature will fix real readers. That causal claim would need a user study.\n\nSearch and source selection followed the audit dimensions. Sources were chosen for forecast uncertainty, icons, app trust, multimodal English reading and rain intensity. Inclusion required a direct link to one coded dimension. Exclusion removed general weather enthusiasm and unsupported design advice. The reference list therefore mixes meteorology communication with language-learning research. That mixture mirrors the card itself. A weather app in English is both a forecast product and a reading text.\n\nReplication is straightforward within the declared frame. Another teacher can rebuild 144 cards with the same label groups. The rate bands, difficult rules and feature criteria are stated above. New counts would differ if the invented disagreements differ. The method would still expose the same label dimensions. A stronger follow-up would collect real screenshots with permission and date stamps. It would then test readers before and after a three-part label redesign. Until then, the composite audit is a disciplined rehearsal, not evidence about a named service.\n\nA sensitivity note belongs in the protocol. If the drizzle ceiling moved from 0.5 to 1.0 millimetres per hour, some mismatches would soften. If the light ceiling moved from 2.5 to 4.0, several understatements would change class. The showers finding would remain a pattern warning under either shift. Half of that group exceeded 2.5, and seven cards exceeded 7.6. Threshold choice changes borderline counts, not the dimensional problem. Reporting the bands lets readers judge that sensitivity for themselves. It also prevents a false precision contest between services with different purposes. The bands follow the intensity-descriptor problem documented by Abraham and colleagues [1] and the rate definition used by Esirge and Beyaz [11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a modest concordance rate for intensity-like labels. Drizzle matched its low-rate band in 31 of 48 cards. Light rain matched its bounded band in 27 of 48 cards. Together, 58 of 96 cards were concordant, or 60.4%. The remaining 38 cards were mismatched, or 39.6%. That result shows the core risk in miniature. Even familiar words drift away from rates when no scale is shown. The drift is not rare enough to dismiss as a typo.\n\nDrizzle drifted upward more often than a learner might expect. Seventeen drizzle cards exceeded 0.5 millimetres per hour. Twelve sat in the light band, and five reached the moderate band. None reached the heavy band. The word therefore kept a ceiling in this construction. It did not keep its low promise. A reader who leaves glasses, paper or a phone unprotected may still be caught. Fine drops can arrive fast enough to matter. Drop size and accumulation rate must not be fused.\n\nLight rain drifted in both directions. Nine light-rain cards sat at or below 0.5 millimetres per hour. Twenty-seven sat inside the light band. Ten reached the moderate band, and two reached the heavy band. Understatement affected 12 cards, exactly one quarter of the group. Overstatement affected nine cards, or 18.8%. The two errors have different costs. Understatement soaks the unprepared reader. Overstatement teaches the reader that light may mean almost nothing.\n\nShowers hid the widest rate range. Six showers cards sat in the lowest band. Eighteen sat in the light band. Seventeen reached the moderate band, and seven exceeded 7.6 millimetres per hour. Half of the showers group therefore exceeded the light band. The pattern word was not false in those invented cases. Rain could still start and stop abruptly. The reader risk came from an added inference. Many readers hear showers as brief, scattered and probably mild.\n\nThat inference is exactly what icon research would predict. People draw intensity and duration conclusions from forecast symbols and phrases [3]. A sun-and-cloud shower icon strengthens the mild reading. It suggests breaks, brightness and a quick passing cell. The bar below may tell a heavier story. When the bar is tall, the card argues with itself. The reader must decide which sign to believe. A learner may believe the word and picture first. Numbers often arrive later in the reading path.\n\nDifficult cards totalled 62 of 144, or 43.1%. The count combines 17 drizzle mismatches, 21 light-rain mismatches and 24 high-rate showers. The other 82 cards were not difficult under the audit rules. This is a constructed share, not a market estimate. Its value lies in comparison across features. Difficult cards were less likely to show a millimetre amount. Only 16 of 62 difficult cards showed one, or 25.8%. Among other cards, 38 of 82 showed one, or 46.3%. The gap was 20.5 percentage points.\n\nDuration wording showed a similar pattern. Thirteen difficult cards stated duration or intermittency, or 21.0%. Thirty-six other cards did so, or 43.9%. A phrase such as on and off until three gives showers a time shape. A phrase such as steady for two hours gives drizzle a persistence warning. Without that shape, the reader invents a duration. Invented durations tend to follow hope. A picnic reader imagines ten minutes. A seller imagines rain after closing time.\n\nPercentage chance did not separate difficult cards in a helpful way. Forty-eight difficult cards showed a percentage, or 77.4%. Fifty-one other cards showed one, or 62.2%. Chance was common precisely where rate clarity was weak. That pattern matches the app-reading risk reported by Vaughn and colleagues [2]. A high percentage beside drizzle can be read as heavy drizzle. A low percentage beside showers can be read as light showers. The percentage then colonises the missing intensity dimension. It answers the wrong question with confidence.\n\nIcon drops also leaned the wrong way. Thirty-four difficult cards showed at least three drops, or 54.8%. Only 17 other cards did so, or 20.7%. More drops may have been intended as a generic rain marker. Readers can still take them as an intensity scale [3]. In difficult cards, the picture often amplified alarm or contradicted the word. Neither effect is a measurement. A drop count needs a legend if it encodes rate. Without a legend, it should stay visually modest.\n\nShort glosses were uncommon on difficult cards. Seven difficult cards carried a visible gloss, or 11.3%. Eighteen other cards carried one, or 22.0%. The gloss in this construction was brief, such as fine drops or rain at times. Even that small help was rarer where difficulty was higher. Language research suggests that nearby definitions can support vocabulary learning [9]. Simultaneous verbal and visual support can also aid second-language reading [10]. The card face is the right place for that support. A settings page is too far away.\n\nThe findings support a three-part label rather than a new single word. Part one names pattern: steady, intermittent or showery. Part two names intensity: drizzle-rate, light, moderate or heavy. Part three gives amount and window: 1.2 millimetres in the hour. Chance stays separate: 70% chance at this place. An example reads showers, moderate at times, 3.4 millimetres in the hour, 80% chance. The sentence is longer than showers. It is shorter than the repair work after a soaked decision.\n\nA second example protects the low end. Drizzle, steady, 0.4 millimetres in the hour, 90% chance tells a cyclist to expect wet glasses. It does not promise a soaking jacket. A third example corrects overstatement. Light rain, easing, 0.3 millimetres in the hour, 60% chance keeps the plan alive. It also explains why the bar is small. Each example separates pattern, intensity, amount, window and chance. The reader can disagree with the forecast without misunderstanding its grammar.\n\nClassroom use can begin with sorting rather than translation. Students sort label cards by dimension before they sort by strength. Drizzle goes under drop size, light under rate, showers under pattern. They then read the bar and percentage as separate claims. Finally, they rewrite one difficult card in the three-part form. This sequence uses multimodality as an object of study [8]. It also gives vocabulary a function beyond memorised equivalents. The word is learned with its limits attached.\n\nDesign use can begin with a visible scale. A small legend can state the service bands for light, moderate and heavy. Abraham and colleagues show why public and expert scales need alignment [1]. Zabini and colleagues show why precipitation uncertainty needs text and graphics together [4]. Budescu and colleagues show why words improve with numerical anchors [6]. Those three lessons converge on the same card. Word, number, graph and legend should tell one story. If they cannot, the card should admit uncertainty plainly.\n\nLimits remain important. The composite cards were invented to expose dimensions, not to measure a platform. Real screenshots may show better discipline or worse drift. Real readers may use local knowledge that no audit can see. Rain rates also change within an hour, while the card freezes one value. A shower burst can dominate ten minutes and vanish by the next bar. The audit band is therefore a reading tool, not a physical essence. Future work should pair screenshot audits with reader decisions and observed rain.\n\nEven with those limits, the evidence pattern is coherent. Labels that mix dimensions invite confident misreading. Percentages and icons fill missing dimensions in misleading ways [2] [3]. Millimetre amounts and duration wording accompany easier cards in the construction. Numerical anchors improve verbal scales in related uncertainty research [6]. The practical result is a label grammar for English weather reading. Pattern first, intensity second, amount and window third, chance last.\n\nThree worked cards show the grammar under pressure. Card one says drizzle with a 3.1 millimetre hourly rate and a 90% chance. The rewrite is steady fine rain, moderate rate, 3.1 millimetres in the hour, 90% chance. Card two says showers with 8.4 millimetres in the hour and a sun behind the cloud. The rewrite is heavy showers at times, 8.4 millimetres in the hour, 70% chance. Card three says light rain with 0.2 millimetres in the hour and four blue drops. The rewrite is very light rain, easing, 0.2 millimetres in the hour, 50% chance. Each rewrite keeps a familiar anchor while removing the false promise. None needs a paragraph of explanation on the card face.\n\nThe weekend graph adds a neighbouring-hour temptation. A tall bar at four o'clock can make a mild three o'clock label look wrong. A dry bar at five can make a heavy four o'clock shower look brief and harmless. Readers naturally smooth the curve into a story. Forecasters know that convective rain can refuse that story. The highlighted hour therefore needs its own amount and pattern note. Neighbouring bars should support timing, not borrow intensity from one another. A thin divider, a time label and an amount under the selected bar can prevent that borrowing. Small typographic choices carry real semantic weight on a crowded screen."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Drizzle, showers and light rain are useful English words with different jobs. The audit shows why those jobs must stay separate on a weather-app card. In the invented composite set, only 58 of 96 drizzle and light-rain cards matched the declared rate bands. Showers exceeded the light band in half of their cards. Difficult cards showed millimetre amounts and duration wording less often than other cards. Percentages and drop-heavy icons were common where clarity was weakest. Those results support the objective stated at the start. English labels need rate, pattern, amount, time window and chance kept apart.\n\nThe conclusion for teaching is direct. Do not present drizzle, light rain and showers as one ladder of strength. Teach drizzle as drop size, light as intensity and showers as pattern. Then teach the graph as amount over time and the percentage as chance. Students can rewrite difficult cards with a three-part label. That exercise joins vocabulary, number reading and decision-making. It also respects the multimodal nature of the screen [8]. A familiar word becomes safer when its dimension is named.\n\nThe conclusion for design is equally direct. Keep the familiar word, but anchor it. Show the millimetre amount for the highlighted hour. State whether rain is steady or intermittent. Keep chance visually separate from intensity. Publish the intensity scale where readers can find it. Those steps extend the verbal-numerical lesson from uncertainty research [6]. They also answer the app-trust problem without hiding uncertainty [2]. Clarity can preserve trust even when the sky disagrees.\n\nThe contribution is a novel audit frame, not a verdict on real services. Its cards and counts are invented and declared. Its bands are operational choices, open to revision by each service. Its value is the separation it forces before judgement. Pattern, intensity, amount, window and chance each receive a named place. That separation can advance English lessons built around weekend rain graphs. It can also guide a future screenshot study with real readers. Until such a study is done, the safe label is the explicit label.\n\nA short checklist can travel from this article into classrooms and design reviews. Name the pattern before judging strength. State the intensity band in words a learner can repeat. Print the amount with its time window beside the highlighted hour. Keep percentage chance away from the intensity slot. Make icon drops follow a legend or stay neutral. Add a visible gloss when a word names drop size or pattern. Test the card with a cyclist, a seller and a student before release. If those three readers reach different decisions from the same signs, revise the signs. The forecast may still be uncertain, but its English should not be.\n\nThat checklist also gives learners a portable question set for any new screen. What pattern is promised, and over which minutes? What intensity is promised, and against which visible scale? How much water is expected in the highlighted hour? What chance belongs to this place rather than to a wider area? Which picture is decoration, and which picture is measurement? A reader who can ask those five questions in English has learned more than three weather phrases. The reader has learned to audit a multimodal claim before acting on it, which is the durable skill behind the weekend graph [3] [8]."
+    }
+  ],
+  "slug": "english-weather-app-drizzle-shower-light-rain-rate-label-audit",
+  "tables": [
+    {
+      "caption": "English label and rain-rate band in 144 invented composite weekend forecast cards",
+      "rows": [
+        [
+          "Label",
+          "Up to 0.5 mm/h",
+          "0.6-2.5 mm/h",
+          "2.6-7.6 mm/h",
+          "Above 7.6 mm/h",
+          "Difficult"
+        ],
+        [
+          "Drizzle",
+          "31",
+          "12",
+          "5",
+          "0",
+          "17"
+        ],
+        [
+          "Light rain",
+          "9",
+          "27",
+          "10",
+          "2",
+          "21"
+        ],
+        [
+          "Showers",
+          "6",
+          "18",
+          "17",
+          "7",
+          "24"
+        ],
+        [
+          "All labels",
+          "46",
+          "57",
+          "32",
+          "9",
+          "62"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Visible card features by difficult outcome in 144 invented composite weekend forecast cards",
+      "rows": [
+        [
+          "Feature",
+          "Difficult cards (62)",
+          "Other cards (82)",
+          "All cards (144)"
+        ],
+        [
+          "Millimetre amount shown",
+          "16 (25.8%)",
+          "38 (46.3%)",
+          "54"
+        ],
+        [
+          "Percentage chance shown",
+          "48 (77.4%)",
+          "51 (62.2%)",
+          "99"
+        ],
+        [
+          "Duration or intermittency wording",
+          "13 (21.0%)",
+          "36 (43.9%)",
+          "49"
+        ],
+        [
+          "Icon with at least three drops",
+          "34 (54.8%)",
+          "17 (20.7%)",
+          "51"
+        ],
+        [
+          "Visible short gloss",
+          "7 (11.3%)",
+          "18 (22.0%)",
+          "25"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Drizzle, Showers or Light Rain? English Weather-App Labels Against Rain Rates"
+}
