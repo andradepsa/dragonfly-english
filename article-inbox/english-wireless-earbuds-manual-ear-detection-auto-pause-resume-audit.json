@@ -1,0 +1,315 @@
+{
+  "abstract": "A song stops when one earbud leaves the ear, then refuses to restart when the bud goes back. The objective of this article is to audit how short English manuals for wireless earbuds explain ear detection, automatic pause and automatic resume. It asks which wording lets a first-time buyer predict what the device will do before touching a setting. The method coded one hundred invented composite manual entries with declared criteria. Each entry was classed by its state rules, exceptions, diagram, app toggle and troubleshooting route. The results show that a small state table was read most reliably. A simple remove-and-resume pair helped until a call, a pocket or a dirty sensor broke the pattern. A feature name with an icon, or a marketing promise without conditions, invited confident wrong guesses. The conclusion is that ear detection needs conditional English, not a slogan. State, action, exception and recovery belong on the same page.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred earbuds manual entries, readers, devices and all counts are invented composite teaching constructions declared as such in the text, and no real manual or buyer was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 22 + 20 + 20 + 18 + 20 = 100 cases",
+    "Outcome total: 55 + 28 + 17 = 100 cases",
+    "Difficult outcomes by class: 2 + 5 + 10 + 12 + 16 = 45 cases",
+    "Difficult outcomes overall: 45 / 100 = 0.450 = 45.0%",
+    "Class A difficult share: 2 / 22 = 0.091 = 9.1%",
+    "Class E difficult share: 16 / 20 = 0.800 = 80.0%",
+    "Best to worst gap: 80.0% - 9.1% = 70.9 percentage points",
+    "Remove-one rule stated: 62 / 100 = 0.620 = 62.0%",
+    "Replace-one condition stated: 34 / 100 = 0.340 = 34.0%",
+    "Call exception stated: 15 / 100 = 0.150 = 15.0%",
+    "Answerable share: 55 / 100 = 0.550 = 55.0%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "wireless earbuds manual ear detection",
+    "auto pause resume instructions",
+    "procedural instructions comprehension",
+    "instruction manuals pictograms",
+    "simplified technical English manuals",
+    "headphones sensing interaction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:30:50Z",
+  "references": [
+    {
+      "authors": "Sam, S. N.; Dhara, R.",
+      "database": "allsubjectjournal",
+      "source": "International Journal of Multidisciplinary Research and Development",
+      "source_site": "https://www.allsubjectjournal.com/",
+      "title": "Smart earphones v2.0 – with enhanced detection capabilities",
+      "url": "https://www.allsubjectjournal.com/archives/2016/vol3/issue3/3-3-41",
+      "year": 2016
+    },
+    {
+      "authors": "Panda, P.; Nicholas, M. J.; Nguyen, D.; Ofek, E.; Pahud, M.; Rintel, S.; Gonzalez-Franco, M.; Hinckley, K.; Lanier, J.",
+      "database": "acm",
+      "doi": "10.1145/3563657.3596022",
+      "source": "Proceedings of the 2023 ACM Designing Interactive Systems Conference",
+      "source_site": "https://dl.acm.org/",
+      "title": "Beyond Audio: Towards a Design Space of Headphones as a Site for Interaction and Sensing",
+      "url": "https://doi.org/10.1145/3563657.3596022",
+      "year": 2023
+    },
+    {
+      "authors": "Lissermann, R.; Huber, J.; Hadjakos, A.; Nanayakkara, S.; Mühlhäuser, M.",
+      "database": "acm",
+      "doi": "10.1145/2686612.2686655",
+      "source": "Proceedings of the 26th Australian Computer-Human Interaction Conference",
+      "source_site": "https://dl.acm.org/",
+      "title": "EarPut: augmenting ear-worn devices for ear-based interaction",
+      "url": "https://doi.org/10.1145/2686612.2686655",
+      "year": 2014
+    },
+    {
+      "authors": "Wright, P.",
+      "database": "elsevier",
+      "doi": "10.1016/0003-6870(81)90002-8",
+      "source": "Applied Ergonomics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "\"The instructions clearly state.…\": Can't people read?",
+      "url": "https://doi.org/10.1016/0003-6870(81)90002-8",
+      "year": 1981
+    },
+    {
+      "authors": "Guthrie, J. T.; Bennett, S.; Weber, S.",
+      "database": "springer",
+      "doi": "10.1007/BF01320078",
+      "source": "Educational Psychology Review",
+      "source_site": "https://link.springer.com/",
+      "title": "Processing procedural documents: A cognitive model for following written directions",
+      "url": "https://doi.org/10.1007/BF01320078",
+      "year": 1991
+    },
+    {
+      "authors": "Steehouder, M.; Karreman, J.; Ummelen, N.",
+      "database": "ieee",
+      "doi": "10.1109/IPCC.2000.887303",
+      "source": "IPCC/SIGDOC 2000 Technology and Teamwork",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Making sense of step-by-step procedures",
+      "url": "https://doi.org/10.1109/IPCC.2000.887303",
+      "year": 2000
+    },
+    {
+      "authors": "Booher, H. R.",
+      "database": "sage journals",
+      "doi": "10.1177/001872087501700306",
+      "source": "Human Factors",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Relative comprehensibility of pictorial information and printed words in proceduralized instructions",
+      "url": "https://doi.org/10.1177/001872087501700306",
+      "year": 1975
+    },
+    {
+      "authors": "Kovačević, D.; Brozović, M.; Možina, K.",
+      "database": "taylor and francis",
+      "doi": "10.1080/00140139.2016.1142123",
+      "source": "Ergonomics",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Improving visual search in instruction manuals using pictograms",
+      "url": "https://doi.org/10.1080/00140139.2016.1142123",
+      "year": 2016
+    },
+    {
+      "authors": "Irrazabal, N.; Saux, G.; Burin, D.",
+      "database": "wiley",
+      "doi": "10.1002/acp.3299",
+      "source": "Applied Cognitive Psychology",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Procedural multimedia presentations: The effects of working memory and task complexity on instruction time and assembly accuracy",
+      "url": "https://doi.org/10.1002/acp.3299",
+      "year": 2016
+    },
+    {
+      "authors": "Wang, A. W.; Friginal, E.",
+      "database": "elsevier",
+      "doi": "10.1016/j.esp.2025.04.004",
+      "source": "English for Specific Purposes",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The case of English for aviation maintenance: A multi-dimensional analysis of commercial aircraft manuals",
+      "url": "https://doi.org/10.1016/j.esp.2025.04.004",
+      "year": 2025
+    },
+    {
+      "authors": "Wang, A. W.; Friginal, E.",
+      "database": "journal of english and applied linguistics",
+      "doi": "10.59588/2961-3094.1168",
+      "source": "Journal of English and Applied Linguistics",
+      "source_site": "https://ira.lib.polyu.edu.hk/",
+      "title": "From tradition to innovation? A diachronic corpus analysis of simplified technical English in aviation",
+      "url": "https://doi.org/10.59588/2961-3094.1168",
+      "year": 2025
+    },
+    {
+      "authors": "Cowley, J. A.; Wogalter, M. S.",
+      "database": "sage journals",
+      "doi": "10.1177/1071181311551368",
+      "source": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Reading Pages of a Consumer Product Manual Text and Warnings: Effects of Format Salience and Visual Cues on Eye Movements",
+      "url": "https://doi.org/10.1177/1071181311551368",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The music stops in the middle of a chorus. One earbud is in the listener's hand, the other is still in place, and a colleague is waiting for an answer. Nothing has broken. A sensor has noticed the removal and paused the song, exactly as designed. The surprise comes later. The bud goes back into the ear, the colleague walks away, and the chorus does not return. Was the pause meant to end by itself? Did the second bud also need to move? Did a call, a pocket or a fingertip change the rule? A short manual should answer those questions before the buyer starts tapping controls at random.\n\nEar detection sounds like a hardware feature, but for the buyer it is first a reading problem. Smart earphones have long used proximity sensing to trigger pause when an earphone is withdrawn from the ear [1]. Headphones are also a site for sensing and interaction well beyond audio output, so a movement of the hand can become a command the user never meant to give [2]. Ear-worn devices can even treat the ear itself as an interactive surface, which makes placement, touch and removal meaningful signals rather than neutral handling [3]. When those signals act silently, the manual becomes the only place where the invisible rule can be made visible.\n\nThat burden is heavier in a short English manual sold online to readers who may use English as an additional language. The buyer may know words such as pause, resume, remove and replace, yet still miss the condition that joins them. Remove one bud and playback pauses is one rule. Replace that bud and playback resumes only while the other bud remains in the ear is a different, narrower rule. Remove both buds and the device may wait for a deliberate press instead. Put a removed bud in a pocket and a sensor may read cloth, skin or darkness as presence. Each sentence looks simple alone. Together they form a small state machine, and the manual either draws that machine clearly or leaves the buyer to discover it by trial.\n\nConsumer instructions have carried this kind of burden for decades. Wright warned that people do not approach product instructions as obedient readers of a complete text; they search, skim and act under pressure [4]. A wireless earbuds leaflet is read in exactly that spirit. It is unfolded beside a charging case, a phone with a Bluetooth list open, and perhaps a bus that is about to arrive. The reader wants one answer, not a tour of the product. If the answer hides under a feature name such as smart detection, the reader must translate a brand label into behaviour. If it hides under troubleshooting, the reader must first decide that normal behaviour is a fault.\n\nThis article audits that translation. It examines invented composite entries from short English manuals for wireless earbuds, all concerned with one feature: ear detection that pauses audio on removal and may resume it on replacement. The entries differ in how much of the rule they state. Some give a full table of states and exceptions. Some give only the friendly pair, out to pause and in to resume. Some print a feature name and an icon. Some repeat a marketing promise. Some mention the behaviour only when music stops unexpectedly. The question is not which entry sounds most advanced. The question is which entry lets a reader answer practical cases without inventing the missing condition.\n\nFive practical cases run through the audit. A listener removes one bud to hear a platform announcement. A listener removes both buds and holds them in one hand. A listener replaces one bud while the other rests on a table. A bud is slipped into a pocket while music is playing. A call arrives while one bud is out. These cases are ordinary, and that is the point. A manual that handles only the demonstration case, one bud out and the same bud back in, prepares the reader for the advertisement rather than for the day. Ordinary use crosses the boundary between music, conversation, storage and telephony, and each crossing can change what the sensor infers.\n\nThe stakes are modest but real. A wrong guess costs a missed sentence in a podcast, a song restarting during a meeting, or a call answered through a bud that is still in a bag. Repeated surprises teach the buyer to distrust the feature and switch it off, losing a useful protection against playing audio to an empty room. They also generate returns and support messages that blame battery, Bluetooth or fit. Clear conditional English is cheaper than that confusion. It also matters for English teaching, because manuals are among the texts Brazilian learners actually meet outside school, where a conditional clause decides whether a device obeys or appears to misbehave.\n\nThe argument developed here is that ear detection should be written as a contract between body, sensor and sound. The contract names the state of each bud, the action that follows, the exceptions that suspend the rule, and the recovery step when the rule surprises the user. Anything shorter may still be true, yet truth without conditions is what produces confident error. A promise can be accurate in the showroom and misleading on the platform. The audit therefore treats completeness of conditions, not brevity alone, as the measure of a good manual entry."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Procedural reading differs from reading for information because the text must be converted into action. Guthrie, Bennett and Weber described readers of procedural documents as building a conceptual model, encoding steps, testing themselves and repairing mistakes [5]. That model fits the earbuds leaflet closely. The reader forms a picture of two buds, two ears, a case and a phone. The reader then encodes a rule about removal and replacement. Self-testing happens in the hand: take one bud out, listen, put it back, listen again. Repair begins when the result contradicts the picture. A manual that supplies a good initial model reduces the number of repairs, while a slogan forces the reader to build the model from accidents.\n\nStep-by-step form alone does not guarantee that model. Steehouder, Karreman and Ummelen argued that procedures become meaningful when they add functional information, real-life use and some account of how the device works [6]. Ear detection needs all three layers in miniature. The steps say remove and replace. The function says the sensor infers attention from presence in the ear. Real-life use says conversation, storage and calls interrupt that inference. Without the functional layer, the reader treats pause as magic. Without the use layer, the reader expects magic to work in a pocket. Meaningful procedure is therefore not longer for its own sake; each added clause closes a predictable wrong turn.\n\nPictures help only when they carry the same distinctions as the words. Booher found that procedural instructions were comprehended most efficiently when pictorial information and printed words were related or redundant rather than merely present together [7]. An icon of an ear beside a pause symbol repeats the feature name, but it does not show whether one bud or both buds matter. A four-panel diagram can show left bud out, both buds out, one bud back and both buds back, with the sound state under each panel. That picture is redundant in the useful sense: the eye and the sentence deliver the same rule through different routes. A decorative ear, by contrast, adds confidence without adding information.\n\nFinding the right panel is also part of comprehension. Kovačević, Brozović and Možina showed that pictograms can support visual search in instruction manuals, while bold highlighting of relevant information also improved the search process [8]. In a folded leaflet, the reader scans headings while holding the product. A heading that says Ear detection: pause and resume can be found by a reader who knows the feature name. A heading that says Music stops unexpectedly can be found by a reader who knows only the symptom. The strongest entry offers both doors, feature name for the curious and symptom phrase for the annoyed, because those readers arrive with different vocabularies for the same event.\n\nWorking memory limits how many conditions a reader can hold while acting. Irrazabal, Saux and Burin found that procedural presentations interact with verbal and visuospatial working memory, task complexity and format, with multimedia reducing execution errors in their assembly study [9]. The earbuds rule loads both channels at once. Verbally, the reader tracks if, only, unless and while. Spatially, the reader tracks left, right, in, out, case and pocket. A table externalises that load. Rows hold the states still so that memory does not have to. This is why a compact table can be easier than a shorter paragraph: the paragraph saves space on paper by spending the reader's attention.\n\nSimplified technical English offers a discipline for the sentences inside such a table. Wang and Friginal found that aviation maintenance manuals use strategic simplification to support readability and reduce comprehension errors without abandoning informational density [10]. Their diachronic work also warns that simplification can remove cohesion that readers need, so plain wording must preserve the links between condition and result [11]. For earbuds, that means one approved verb for each action, remove rather than take out, pop out and pull away in alternating lines. It also means keeping the condition attached to its result in the same row. Short sentences that sever if from then are not plain; they are merely short.\n\nWarnings and cautions teach a related lesson about placement. Cowley and Wogalter studied how format salience and visual cues affect reading of consumer product manual text and warnings [12]. Ear detection rarely endangers the body, yet its exceptions behave like small warnings. Clean the sensor window. Do not expect resume from a pocket. A call may keep audio routed to the bud in the ear. If those notes sit pages away from the rule, the reader meets them after the surprise, if at all. Placement beside the relevant row turns a warning into part of the rule. Distance turns it into trivia.\n\nThe sensor literature explains why exceptions cannot be treated as footnotes. Smart earphones using proximity and skin conductance sensing were designed to detect withdrawal and trigger pause automatically [1]. Headphone sensing research likewise treats context, gesture and activity as inputs that can be misread when the setting changes [2]. Ear-based interaction adds that touch and placement around the ear are themselves signals, so handling a bud can resemble wearing it [3]. A manual that presents detection as certain therefore misdescribes the technology. Honest wording admits inference: the bud estimates that it is in an ear. That single verb, estimates, prepares the reader for cloth, hair, moisture and angle to matter.\n\nEnglish grammar carries the same honesty. The present simple states a habit: music pauses when you remove one bud. The conditional limits it: music resumes when you replace the bud, if the other bud is still in your ear. The negative exception protects the boundary: music does not resume from the case. Modal verbs mark possibility where the sensor may be fooled. Imperatives belong to recovery: press play, clean the sensor, check the app toggle. A manual that mixes these forms without pattern forces the reader to guess which sentences are promises and which are possibilities. A manual that assigns each form a job teaches the feature and the language at the same time.\n\nGenre expectations complete the background. Buyers expect a short manual to move from contents to diagram, pairing, controls, care, troubleshooting, safety and warranty. Ear detection sits awkwardly between controls and troubleshooting because it is both a control the user did not press and a symptom the user did not cause. Placing it only under controls hides it from the reader with a problem. Placing it only under troubleshooting frames normal behaviour as failure. The theoretical prediction is therefore specific: entries that state the full state table, place exceptions beside rows, offer both feature and symptom headings, and use consistent conditional English should produce the fewest difficult outcomes. Entries that rely on a name, an icon or a promise should produce confident error, because the reader fills the missing conditions with the friendliest possible rule."
+    },
+    {
+      "title": "Approach",
+      "text": "The one hundred cases in this audit are invented composite teaching constructions. No real manual was copied, no buyer was observed, no earbud was tested and no company document was inspected. Each case combines a manual-entry style, a set of stated conditions, a diagram type, a heading type and an outcome judgement. The styles are plausible short-manual treatments of ear detection for wireless earbuds sold online. Declaring the construction matters because the counts compare wording designs under stated criteria; they do not estimate how often any real brand writes well or badly. The value of the audit lies in the criteria and in the pattern across classes, not in a claim about the market.\n\nClass A contains twenty-two entries with a complete state table. Rows cover removing one bud, removing both buds, replacing one bud while the other remains in the ear, replacing one bud while the other is out, and replacing both buds. A short exception column covers calls, pocket or table storage, a dirty sensor window and the app toggle that switches detection off. The heading joins the feature name to the symptom, and a four-panel diagram repeats the rows. Class A is the fullest treatment the audit allows, yet it still fits on a small leaflet panel because each row is one condition and one result.\n\nClass B contains twenty entries with the friendly pair only. The text says that music pauses when a bud is removed and resumes when the bud is replaced. It may show a simple ear icon and a play symbol. It does not state whether one bud or both buds trigger the pause, whether resume needs the other bud in place, what happens during a call, or where the app toggle lives. Class B is not dishonest. Every sentence in it can be true in the demonstration case. Its weakness is silence at exactly the points where ordinary use departs from the demonstration.\n\nClass C contains twenty entries built around a feature name and an icon. Typical wording names ear detection, smart pause or in-ear sensing, shows an ear with sound waves, and states that the feature can be switched on or off in the app. The entry may give the toggle path in careful detail while never stating the behaviour the toggle controls. Class C therefore tests whether naming and locating a feature can substitute for explaining it. A reader can find the switch and still have no rule for predicting the next pause.\n\nClass D contains eighteen entries built around a marketing promise. The wording celebrates effortless listening, music that knows when you stop, or sound that follows your attention. It may appear in a coloured box near the front of the leaflet, far from controls and troubleshooting. Conditions, exceptions and recovery steps are absent because the genre of the box is persuasion rather than instruction. Class D tests the cost of importing advertising grammar into a manual, where the reader reasonably treats every printed claim as a rule for use.\n\nClass E contains twenty entries that mention the behaviour only in troubleshooting. The symptom line says that music stops unexpectedly, pauses by itself or does not restart. The advice tells the reader to check fit, charge the buds, reconnect Bluetooth or restart the phone. Ear detection may be named in one remedy, or not named at all. Class E tests the opposite placement error from Class D. The information exists, but it is framed as repair after failure, so a reader who wants to use the feature deliberately cannot learn its rule before the first surprise.\n\nEach case was judged against five reader questions. What happens when one bud is removed during music? What happens when both buds are removed? When does music resume by itself, and when must the listener press play? What can fool the sensor, and how is the sensor cleaned or switched off? What changes during a call? An entry was answerable when its stated conditions settled all five questions without guessing. It needed a clarification question when one answer was missing but the gap was visible as a gap. It invited a confident wrong answer when its wording implied a broader rule than the device follows, so the reader would act on a false certainty rather than ask.\n\nDifficult outcomes combine the clarification and confident-wrong judgements. The combination is deliberate. Both outcomes mean the manual failed at the moment of use, even though one failure feels like uncertainty and the other feels like knowledge. Keeping the two apart in the second table still matters, because the remedies differ. Uncertainty asks for more stated conditions. Confident error asks for narrower promises. A design team that merges them into a single satisfaction score cannot tell whether to add rows to the table or to delete a slogan from the box.\n\nFeature coding recorded whether an entry stated the remove-one rule, the remove-both rule, the replace-one condition, the replace-both rule, the app toggle location, sensor cleaning, pocket or table false triggers, the call exception, a state diagram and a symptom-based troubleshooting entry. Coding was binary and conservative: a feature counted only when a reader could point to words or a panel that stated it. Implication did not count. This conservatism follows the procedural reading model in which the reader must encode the rule from the document before testing it in the hand [5]. What the document merely suggests, the hand will test at the reader's expense.\n\nThe criteria also reflect the instruction-design literature rather than taste. Related picture and print should outperform a decorative icon [7]. Pictograms and bold highlighting should help the reader find the entry [8]. A table should protect working memory when verbal conditions and spatial states multiply [9]. Simplified wording should keep condition and result joined [10][11]. Exceptions should sit beside the rows they qualify, in the spirit of warning placement research [12]. The audit is theoretical, so these expectations are used as coding reasons, not as measured effects on real buyers. The counts show how the invented entries fare under the stated standard.\n\nThe selection protocol was deliberately narrow. Inclusion required a short manual entry about ear detection, automatic pause or automatic resume for wireless earbuds. Exclusion removed entries about pairing, charging, fit, volume and water resistance, however well written they were. The sample is therefore a sample of wording designs for one feature, not a sample of brands. Analysis compared each class against the same five reader questions and the same feature list, so no class was judged by a friendlier standard than another. This procedure keeps the audit honest about its scope while still letting the classes compete on equal terms.\n\nSeveral limits are declared plainly. The composite entries cannot capture translation quality in any particular market, firmware differences between models, or the help given by a companion app animation. They treat one feature in isolation, although a real leaflet must also cover pairing, charging, fit, volume limits and water resistance. They judge answerability from the text, not speed, pleasure or brand trust. A beautiful entry can still score badly here if it withholds conditions, and a plain table can score well while looking dull. That separation is intentional. The audit asks whether the English carries the rule, and leaves beauty to a different judgement that should follow, not replace, this one."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The clearest result is the distance between the complete state table and every shortcut. Class A produced difficult outcomes in 2 of 22 cases, or 9.1 percent. Class E, which buried the behaviour in troubleshooting, produced difficult outcomes in 16 of 20 cases, or 80.0 percent. The gap is 70.9 percentage points. Between those poles, the friendly pair in Class B reached 25.0 percent difficult outcomes, the feature name and icon in Class C reached 50.0 percent, and the marketing promise in Class D reached 66.7 percent. The order is instructive. Each step away from stated conditions costs the reader, and the cost rises fastest when the wording sounds most confident.\n\nClass A succeeds because it answers the question the hand is about to ask. A reader holding one bud can find the row for one bud out. A reader replacing that bud while the other rests on a table can find the row that refuses automatic resume and directs a press on play. The refusal is as valuable as the promise. It converts a mysterious silence into an expected state with a recovery step. Procedural documents support exactly this cycle of model, encoding, self-test and repair [5]. The table gives the model before the test, so repair is rarely needed and, when needed, the exception column names the likely cause.\n\nThe two difficult Class A cases still matter. Both involved the call exception, where music rules and telephony rules compete. An entry can state that removing a bud pauses music, yet leave unclear whether removing a bud during a call transfers sound to the phone, keeps it in the remaining bud, or ends nothing at all. That ambiguity is not a minor footnote. Calls are the moment when a user most often removes a bud to hear the room, and the cost of a wrong transfer is a sentence spoken to the wrong place. Even the fullest class therefore needs one row that separates media pause from call routing, in words a reader can find while the phone is ringing.\n\nClass B shows why a true pair of sentences can still mislead. Out to pause and in to resume describes the demonstration perfectly, so readers extend it to every case. They expect resume after replacing one bud even when the other bud is in the case. They expect pause only when both buds leave the ears, because the sentence says a bud without saying one is enough. They expect the same behaviour during calls. Five of twenty Class B cases were difficult, and the difficult ones leaned toward confident error rather than visible uncertainty. Meaningful procedure needs functional and real-life layers beyond the step pair [6]. Class B supplies the steps and omits the life.\n\nClass C fails in a quieter way. Naming ear detection and locating its app toggle gives the reader control without comprehension. Ten of twenty cases were difficult. Readers in these composite judgements could switch the feature off, which is a real remedy, but could not predict it while it remained on. The icon did not rescue the entry, because an ear with sound waves repeats the name rather than distinguishing one bud from both. That pattern matches the older finding that picture and print must be related or redundant in content, not merely adjacent on the page [7]. Adjacency feels like explanation. Only shared distinctions actually explain.\n\nClass D is the most dangerous style per word. Twelve of eighteen promise-led entries were difficult, although the boxes were short, warm and easy to read. Music that knows when you stop invites the reader to supply a mind where a sensor sits. Once the device is imagined as knowing, every failure feels like disobedience rather than inference. Sensor research describes estimation from proximity, conductance, touch and context, not knowledge of intention [1][2][3]. Advertising grammar hides that estimation. In a manual, the hiding is costly because the reader has no other page that corrects the metaphor before the first surprise.\n\nClass E produced the worst results, with sixteen of twenty cases difficult, yet its failure is different in kind. Troubleshooting placement waits for the reader to classify normal behaviour as a fault. Many readers will instead blame fit, battery or Bluetooth, because those remedies are listed beside the symptom. Even a reader who finds the ear detection remedy learns a repair, not a rule for deliberate use. Search research suggests that readers need both feature vocabulary and symptom vocabulary to find information in manuals [8]. Class E offers the symptom door while locking the feature door, so the reader who wants to understand before acting has nowhere to enter.\n\nAcross all one hundred cases, fifty-five entries were answerable without another question, twenty-eight needed a clarification question, and seventeen invited a confident wrong answer. The confident-wrong group deserves special attention from editors. A reader who knows that something is missing may search, ask or experiment carefully. A reader who believes a broad promise will act, fail and blame the product or themselves. Narrowing a promise is therefore not negative writing. It is the difference between a rule with edges and a slogan without them. Simplified technical English, properly used, protects those edges by keeping condition and result in one breath [10][11].\n\nFeature counts show which conditions manuals most often withhold. The remove-one rule appeared in sixty-two entries, because it is the demonstration case every writer remembers. The remove-both rule appeared in forty-eight. The replace-one condition, the narrow rule that resume may need the other bud in place, appeared in only thirty-four. Replace-both appeared in twenty-nine. The pattern is a bias toward beginnings over endings. Writers explain how the pause starts and neglect how it ends, although the user's complaint usually concerns the ending: the song that does not come back. A manual audit should therefore read every feature backwards, from recovery to trigger, before approving the entry.\n\nExceptions were withheld even more often. The app toggle location appeared in forty-one entries, sensor cleaning in twenty-six, pocket or table false triggers in eighteen, and the call exception in fifteen. Yet exceptions are where trust is won or lost. A dirty sensor window makes detection erratic in a way that looks like random pausing. A bud in a pocket can be read as present or absent depending on cloth and angle. Warning research shows that placement and salience shape whether such notes are read at all [12]. Burying exceptions in a care section separates them from the rule they qualify, so the reader meets the surprise first and the explanation, if lucky, second.\n\nDiagrams appeared in fifty-seven entries, but only the state diagrams in Class A carried the full distinctions. A single ear icon, a play symbol or a phone screen with a toggle all count as pictures while teaching different amounts. Working memory research explains why the four-panel state diagram helps: it holds spatial states outside the head while the reader processes verbal conditions [9]. Editors should therefore specify diagram content, not merely request an illustration. The brief should name the panels, the sound state under each panel, and the exception symbols. Without that brief, an illustrator will draw the feature name beautifully and leave the rule untaught.\n\nThe English itself can be audited line by line. Remove and replace are stable verbs; take out, pop back and stick in vary the action and burden additional-language readers. One bud and both buds must be explicit, because a bud can mean either. Only is a small word with large consequences in the resume row. Unless introduces the call and toggle exceptions without a new paragraph. May belongs to sensor inference, while will belongs to the designed response once inference is made. These choices are teachable in an English classroom and testable in a leaflet. They also show learners that grammar is not decoration on a technical text; grammar is the mechanism by which the text tells the truth.\n\nA practical rewrite follows from the pattern. Head the panel with both vocabularies: Ear detection: music pauses or does not resume. Print five rows for the states of the two buds. Add one exception line for calls, one for pocket and table storage, and one for cleaning the sensor window. Give the app toggle path in the same panel, not only in an app chapter. End with recovery: if music does not resume, press play and check that both buds are worn or detection is off. That panel is longer than a slogan and shorter than a support conversation. It respects the reader's time by spending a few lines before the surprise instead of many minutes after it.\n\nManufacturers may object that firmware updates change behaviour, making a printed table risky. The objection proves too much. Pairing, gestures and battery claims also change, yet manuals still state them with model and version limits. A table can carry a scope line naming the model and noting that the app shows the current setting. What print must not do is retreat into vagueness because precision has a maintenance cost. Vagueness also has a cost, paid by buyers in confusion and by support teams in repeated explanations. The audit's standard is not perfection across firmware history. It is honesty about the rule the buyer is being asked to trust today.\n\nFor English teaching, the earbuds panel is a compact lesson in conditional reading. Learners can underline conditions, circle results, and test each row against a scenario card. They can rewrite a marketing promise into a state table and discover how much information the promise omitted. They can compare remove one, remove both and replace one until only and unless stop looking like filler. Such work treats the manual as a real genre with consequences, not as a vocabulary list. It also honours the learner's life outside school, where English arrives on packaging, screens and leaflets and must be acted on quickly.\n\nThe limits of the audit return at the end. Composite entries cannot prove that real buyers fail at these rates, and a different feature, such as multipoint switching or transparency mode, would need its own states and exceptions. What the audit does prove, under declared criteria, is that wording design changes answerability in a consistent direction. More stated conditions help. Narrower promises help. Symptom and feature headings together help. Exceptions beside rows help. Those are editorial decisions available before any sensor improves. The cheapest upgrade to ear detection may therefore be a better paragraph, printed where the hand can find it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Ear detection in a short English manual is a small contract with large effects on trust. The audit of one hundred invented composite entries found that a complete state table produced difficult outcomes in 9.1 percent of cases, while troubleshooting-only placement reached 80.0 percent. The friendly remove-and-resume pair, the feature name with an icon and the marketing promise fell between those poles, each withholding conditions that ordinary use soon demands. Answerability followed stated conditions, not warmth, brevity or visual polish alone.\n\nThe practical standard is clear. State what happens with one bud out, both buds out, one bud back and both buds back. Say when resume is automatic and when the listener must press play. Place call, pocket, table, cleaning and app-toggle exceptions beside the rows they qualify. Head the panel with both the feature name and the symptom phrase. Use stable verbs, explicit quantities and honest modal verbs for sensor inference. A reader who can predict the device does not need to forgive it.\n\nThe contribution of this article is a new model for reading a familiar feature: the state table as the unit of manual quality. It extends procedural reading research from assembly steps to sensor inference, where the device acts before the user presses anything. That extension matters because many consumer products now decide from context, presence and movement. Each such product needs the same editorial discipline, whether the sensor watches an ear, a wrist, a room or a road. The model travels because the reading problem travels: a hidden state, a confident promise and a surprised user.\n\nEditors can apply the model without new equipment. They can list the states a feature distinguishes, write one row for each state, and check that every row names its result and its recovery. They can search the draft for quantity words, condition markers and exception markers, then ask whether each one is explicit or merely implied. They can read the entry backwards, from the recovery step to the trigger, because users meet failures in that order. They can test the panel against scenario cards drawn from ordinary life rather than from the demonstration script. None of these steps requires a laboratory. All of them require treating the manual as part of the product rather than as packaging that happens to contain words.\n\nThat standard also serves English learning. Conditional clauses, quantity words and exception markers stop being school grammar and become the difference between music that returns and silence that puzzles. Future work could test the same state-table standard on other silent features, such as transparency mode, multipoint switching and automatic ear tip testing, each with its own states and exceptions. It could also compare readers who meet the table before first use with readers who meet only the promise, measuring prediction rather than satisfaction. Until such work exists, the theoretical claim stands on declared criteria and on the instruction literature cited here. That is enough to act on, because the editorial remedy is cheap, reversible and testable in the next leaflet printing. A panel can be revised faster than a sensor can be redesigned, and readers benefit from the revision immediately.\n\nManuals deserve the same editorial care as the sensors they describe, because for the buyer the text is part of the device. Take one bud out and the song may pause. Put one bud back and the manual, if it has done its work, has already told you clearly, in advance, whether the song will follow or whether your own press must bring it back."
+    }
+  ],
+  "slug": "english-wireless-earbuds-manual-ear-detection-auto-pause-resume-audit",
+  "tables": [
+    {
+      "caption": "Manual entry class and difficult outcomes in one hundred invented composite earbuds ear-detection entries",
+      "rows": [
+        [
+          "Entry class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Complete state table with exceptions",
+          "22",
+          "22.0%",
+          "2"
+        ],
+        [
+          "B Remove and resume pair only",
+          "20",
+          "20.0%",
+          "5"
+        ],
+        [
+          "C Feature name and icon with app toggle",
+          "20",
+          "20.0%",
+          "10"
+        ],
+        [
+          "D Marketing promise without conditions",
+          "18",
+          "18.0%",
+          "12"
+        ],
+        [
+          "E Troubleshooting symptom entry only",
+          "20",
+          "20.0%",
+          "16"
+        ],
+        [
+          "All cases",
+          "100",
+          "100.0%",
+          "45"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and stated features in one hundred invented composite earbuds ear-detection entries",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Answerable without another question",
+          "55",
+          "55.0%"
+        ],
+        [
+          "Clarification question needed",
+          "28",
+          "28.0%"
+        ],
+        [
+          "Confident wrong answer invited",
+          "17",
+          "17.0%"
+        ],
+        [
+          "Remove-one rule stated",
+          "62",
+          "62.0%"
+        ],
+        [
+          "Remove-both rule stated",
+          "48",
+          "48.0%"
+        ],
+        [
+          "Replace-one condition stated",
+          "34",
+          "34.0%"
+        ],
+        [
+          "Replace-both rule stated",
+          "29",
+          "29.0%"
+        ],
+        [
+          "App toggle location stated",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Sensor cleaning stated",
+          "26",
+          "26.0%"
+        ],
+        [
+          "Pocket or table false trigger stated",
+          "18",
+          "18.0%"
+        ],
+        [
+          "Call exception stated",
+          "15",
+          "15.0%"
+        ],
+        [
+          "State diagram stated",
+          "57",
+          "57.0%"
+        ],
+        [
+          "Symptom troubleshooting entry stated",
+          "38",
+          "38.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Take One Out, Put One Back: English Wireless Earbuds Manuals, Ear Detection and Auto-Pause Resume Rules"
+}
