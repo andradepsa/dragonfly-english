@@ -1,0 +1,344 @@
+{
+  "abstract": "A first-day post can show a smiling exchange student and still hide the one line that decides where she must go next. The objective of this article is to examine how English first-day posts help or hinder a newcomer when a school timetable compresses period, subject, room, teacher and lunch wave into abbreviations. The method codes one hundred invented composite posts into five classes, from a full timetable decode with an edited summary to celebration alone, using fifteen stated anchors. The result shows difficult outcomes rising from two of twenty-four fully decoded posts to nine of eleven celebration-only posts, while abbreviation glosses, building names and edited corrections remain uncommon. The conclusion is a short posting routine for exchange students and buddies: spell the subject, separate period from room, name the building and floor, decode the lunch wave, and edit one clear summary at the top. The routine uses ordinary English clauses that an intermediate learner can write before the second school day begins.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred first-day posts, exchange students, schools, timetables, rooms, teachers, comments and all counts are invented composite teaching constructions declared as such in the text, no real student or school was studied, and no safeguarding or exchange-programme advice for a specific minor is offered.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Post total: 24 + 27 + 23 + 15 + 11 = 100 posts",
+    "Outcome total: 60 + 25 + 15 = 100 posts",
+    "Difficult outcomes by class: 2 + 6 + 12 + 11 + 9 = 40 posts",
+    "Difficult outcomes overall: 40 / 100 = 0.400 = 40.0%",
+    "Class A difficult share: 2 / 24 = 0.083 = 8.3%",
+    "Class B difficult share: 6 / 27 = 0.222 = 22.2%",
+    "Class C difficult share: 12 / 23 = 0.522 = 52.2%",
+    "Class D difficult share: 11 / 15 = 0.733 = 73.3%",
+    "Class E difficult share: 9 / 11 = 0.818 = 81.8%",
+    "Best to worst gap: 81.8% - 8.3% = 73.5 percentage points",
+    "Abbreviation gloss provided: 48 / 100 = 0.480 = 48.0%",
+    "Building or floor named: 64 / 100 = 0.640 = 64.0%",
+    "Correction edited at the top: 36 / 100 = 0.360 = 36.0%",
+    "Clear outcome share: 60 / 100 = 0.600 = 60.0%"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "English exchange student first-day post",
+    "school timetable abbreviation decoding",
+    "period room teacher code confusion",
+    "newcomer school belonging wayfinding",
+    "lunch wave day rotation summary",
+    "English lingua franca school adjustment"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:24:24Z",
+  "references": [
+    {
+      "authors": "Sustarsic, M.",
+      "database": "crossref",
+      "doi": "10.32674/jis.v10i4.1042",
+      "source": "Journal of International Students",
+      "source_site": "https://doi.org/",
+      "title": "The Impact of Intercultural Exchange on Secondary School Exchange Students and Their Host Families",
+      "url": "https://doi.org/10.32674/jis.v10i4.1042",
+      "year": 2020
+    },
+    {
+      "authors": "Yovanov, C.",
+      "database": "crossref",
+      "doi": "10.3102/ip.24.2168220",
+      "source": "AERA 2024",
+      "source_site": "https://doi.org/",
+      "title": "Belonging Across Borders: A Study on Student Characteristics and Motivations in High School International Exchange Programs",
+      "url": "https://doi.org/10.3102/ip.24.2168220",
+      "year": 2024
+    },
+    {
+      "authors": "Poulou, M.",
+      "database": "crossref",
+      "doi": "10.1177/0143034320951911",
+      "source": "School Psychology International",
+      "source_site": "https://doi.org/",
+      "title": "Students’ adjustment at school: The role of teachers’ need satisfaction, teacher–student relationships and student well-being",
+      "url": "https://doi.org/10.1177/0143034320951911",
+      "year": 2020
+    },
+    {
+      "authors": "Anderson, J.; Guan, Y.; Koc, Y.",
+      "database": "crossref",
+      "doi": "10.1016/j.ijintrel.2016.07.006",
+      "source": "International Journal of Intercultural Relations",
+      "source_site": "https://doi.org/",
+      "title": "The academic adjustment scale: Measuring the adjustment of permanent resident or sojourner students",
+      "url": "https://doi.org/10.1016/j.ijintrel.2016.07.006",
+      "year": 2016
+    },
+    {
+      "authors": "Ke, I.; Cahyani, H.",
+      "database": "crossref",
+      "doi": "10.1016/j.system.2014.07.008",
+      "source": "System",
+      "source_site": "https://doi.org/",
+      "title": "Learning to become users of English as a Lingua Franca (ELF): How ELF online communication affects Taiwanese learners' beliefs of English",
+      "url": "https://doi.org/10.1016/j.system.2014.07.008",
+      "year": 2014
+    },
+    {
+      "authors": "Oikonomidoy, E.",
+      "database": "crossref",
+      "doi": "10.1080/15348458.2015.1090779",
+      "source": "Journal of Language, Identity & Education",
+      "source_site": "https://doi.org/",
+      "title": "Being the Only One: Integration Experiences of Underrepresented Newcomer Students",
+      "url": "https://doi.org/10.1080/15348458.2015.1090779",
+      "year": 2015
+    },
+    {
+      "authors": "Green, C.",
+      "database": "crossref",
+      "doi": "10.1016/j.lingua.2020.102838",
+      "source": "Lingua",
+      "source_site": "https://doi.org/",
+      "title": "Extensive reading and viewing as input for academic vocabulary: A large-scale vocabulary profile coverage study of students’ reading and writing across multiple secondary school subjects",
+      "url": "https://doi.org/10.1016/j.lingua.2020.102838",
+      "year": 2020
+    },
+    {
+      "authors": "Deignan, A.",
+      "database": "crossref",
+      "doi": "10.4324/9781032645513-4",
+      "source": "New Words, New Meanings: Supporting the Vocabulary Transition from Primary to Secondary School",
+      "source_site": "https://doi.org/",
+      "title": "The academic vocabulary of early secondary school",
+      "url": "https://doi.org/10.4324/9781032645513-4",
+      "year": 2024
+    },
+    {
+      "authors": "Symonds, P.",
+      "database": "crossref",
+      "doi": "10.15763/ijsw.v1i2.10",
+      "source": "Interdisciplinary Journal of Signage and Wayfinding",
+      "source_site": "https://doi.org/",
+      "title": "Wayfinding Signage Considerations in International Airports",
+      "url": "https://doi.org/10.15763/ijsw.v1i2.10",
+      "year": 2017
+    },
+    {
+      "authors": "Guo, W.; He, Y.",
+      "database": "crossref",
+      "doi": "10.3390/buildings12091426",
+      "source": "Buildings",
+      "source_site": "https://doi.org/",
+      "title": "Optimized Wayfinding Signage Positioning in Hospital Built Environment through Medical Data and Flows Simulations",
+      "url": "https://doi.org/10.3390/buildings12091426",
+      "year": 2022
+    },
+    {
+      "authors": "Erturk, S.; Nguyen Luu, L.",
+      "database": "crossref",
+      "doi": "10.47105/nsb.951339",
+      "source": "Nitel Sosyal Bilimler",
+      "source_site": "https://doi.org/",
+      "title": "Adjustment Challenges and Help Seeking Among Turkish International Students in the United States",
+      "url": "https://doi.org/10.47105/nsb.951339",
+      "year": 2021
+    },
+    {
+      "authors": "Chen, Y.; Li, L.; Wang, X.; Li, Y.; Gao, F.",
+      "database": "crossref",
+      "doi": "10.3389/fpsyg.2018.01757",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://doi.org/",
+      "title": "Shyness and Learning Adjustment in Senior High School Students: Mediating Roles of Goal Orientation and Academic Help Seeking",
+      "url": "https://doi.org/10.3389/fpsyg.2018.01757",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A new exchange student posts a photograph before the first bell. She stands beside a locker, holding a printed timetable and smiling for friends at home. The caption says that period three looks easy and lunch comes after science. A follower asks which room she needs and whether P3 is the room number. She answers with three laughing symbols and a promise to ask somebody in the corridor. The post feels brave, friendly and complete, yet the next morning still begins with an undecoded line. That small gap between celebration and usable direction is the problem examined here.\n\nSecondary school exchange places a young person inside a host family, a new timetable and a peer group that already knows the local codes [1]. Belonging in high school exchange is not produced by arrival alone, because the student must read ordinary routines while also being visibly new [2]. A timetable is one of those routines. It looks administrative, almost too dull for a first-day story. In practice it decides where the body must be, at what minute, with which teacher and beside which classmates. When the caption copies only abbreviations, the audience sees confidence while the student may still lack a route.\n\nSchool adjustment research links teacher relationships, need satisfaction and well-being during the work of settling into a school [3]. A student who arrives late to the wrong room meets the teacher through apology before she meets the subject through learning. The cost is therefore not only lost minutes. It is a first impression formed under embarrassment, in a second language, in front of peers whose names are still unknown. A clear caption cannot remove that risk by itself. It can, however, turn a public post into a checked record that a buddy, host sibling or teacher can correct before the bell.\n\nThe abbreviation is the centre of the difficulty. A line such as P3 BIO 214 JMR L2 contains at least five different kinds of information. P3 may mean period three, BIO may mean biology, 214 may be a room, JMR may be a teacher code and L2 may be lunch wave two. None of those meanings is visible from the letters alone. A local student reads the line through habit, corridor memory and friendship. A newcomer reads the same line as a puzzle in which every token could belong to another column. English fluency helps with the sentence around the code, but the code itself is institutional shorthand.\n\nFirst-day posts add a second layer to that puzzle. Friends at home ask simple questions in English, and the exchange student answers for an audience that cannot see the school. A buddy at the host school may comment with a local nickname for a building or a warning about stairs. The thread then contains three languages of place at once: the printed abbreviation, the student's hopeful caption and the buddy's corridor knowledge. If nobody edits those pieces into one summary, later readers must guess which comment corrected which earlier mistake. The post remains warm, but its practical value decays quickly.\n\nThis article offers a novel contribution through a new framework for reading first-day timetable posts as small wayfinding documents. The contribution is not a claim that social media causes belonging or prevents lateness. It is a coding routine that separates celebration, partial decoding and a full route statement. That separation matters for English teaching because the needed sentences are short and learnable. A learner can say that period three is biology, that room 214 is on the second floor and that lunch wave two begins after class. Such clauses practise prepositions, ordinal numbers, subject names and polite requests for correction in one real task.\n\nThe invented scenario used here is declared plainly. One hundred composite posts were constructed for teaching and analysis, with invented students, schools, rooms, teachers and comments. No real exchange student was followed, no private timetable was copied and no school is identified. The value of the composite set is comparison under stated rules, not measurement of a real platform. Within that limit, the article asks which textual anchors make a first-day post usable on the second morning. It also asks which friendly habits, such as reassurance without decoding, leave the newcomer dependent on corridor luck.\n\nThe argument proceeds in four moves. The theoretical background connects exchange adjustment, newcomer integration, academic vocabulary and wayfinding signage. The approach states the sample, selection criteria, coding protocol and outcome rules in full. The development and discussion report the class counts, compare the anchors and test the routine against hard cases such as rotating days. The conclusion returns to the posting routine and to its limits. Throughout, the standard is modest and practical: could a tired newcomer, reading only the edited post, state the next place, time and person without guessing?\n\nA timetable line also travels farther than the corridor it describes. Grandparents read it at a kitchen table, former exchange students read it with recognition and future applicants read it as a preview of their own first week. Each reader learns something about what counts as competence abroad. If the post shows only a smile and a code, competence looks like confidence without explanation. If the post shows a checked summary, competence looks like asking, decoding and editing in public. That second model is kinder to the next newcomer, because it normalises the question before the corridor becomes crowded [2]. It also gives English teachers a concrete text type to practise before departure, when mistakes cost nothing and buddies can be simulated in class."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Exchange is often described through culture, friendship and host family life. Those themes are real, and research on secondary exchange students shows effects for students and host families together [1]. The timetable belongs to a quieter layer of the same experience. It is the document that converts a host school from a building into a sequence of obligations. A student may feel welcomed at dinner and still feel lost at 10:40 outside a locked laboratory. Belonging therefore has a timetable dimension. Knowing where to stand, when to move and whom to ask is part of being recognised as a member of the school day [2].\n\nAdjustment at school is also relational. Teacher-student relationships and the satisfaction of basic needs are associated with student well-being during adjustment [3]. The first encounter with each teacher is brief, but it carries disproportionate weight for a newcomer. Arriving in the right room allows a simple greeting and a seat near a helpful peer. Arriving late after a wrong turn requires explanation, apology and public repair. The difference can shape whether the student asks that teacher for help later. A decoded timetable is thus not a clerical extra; it protects the conditions under which relationships can begin calmly.\n\nAcademic adjustment has been measured as a distinct part of sojourner experience, separate from general comfort in a host country [4]. That distinction helps here. A student may enjoy the host city, like the host family and still fail to read the academic day. Conversely, a student who masters rooms and periods may still feel homesick at night. The present framework keeps those layers apart. It codes only whether the post states a usable route, not whether the student is happy, popular or academically successful. Narrow coding is a strength because it prevents a smiling photograph from being counted as evidence of orientation.\n\nOnline communication in English as a lingua franca can change how learners see themselves as users of English [5]. A first-day post is exactly such a public use. The student writes for friends at home, for host peers and sometimes for a programme coordinator. Each audience needs a different amount of decoding. Friends at home need the story, host peers need the room and coordinator staff need accuracy. When the caption serves only the story, the practical audience is left to infer. When the caption adds a plain route summary, the same post becomes a small act of competent English use rather than a display of bravery alone.\n\nNewcomer integration research warns that being the only one in a category can intensify visibility and misunderstanding [6]. An exchange student who asks three people where BIO meets may feel that the whole corridor is watching. The wish to appear capable can suppress the very question that would prevent lateness. A written decode offers a quieter path. The student can ask a buddy to check one summary line before school, rather than perform confusion in public. That privacy is not avoidance of integration. It is a scaffold that lets the student enter the room as a classmate instead of as a lost visitor.\n\nAcademic vocabulary research shows that secondary school subjects carry specialised word demands across reading and writing [7]. Timetable abbreviations are a compressed form of that demand. BIO, CHEM, HIST and GEOG look short, but each hides a subject name, a department location and often a room type. A laboratory subject may require a different building, safety rules or a double period. Early secondary vocabulary work likewise treats subject words as part of the transition into a new school world [8]. Spelling the subject out is therefore not babyish simplification. It is the moment when an abbreviation becomes a place, a teacher and a set of expectations.\n\nWayfinding signage research in international airports treats signs as a system for strangers moving under time pressure [9]. A school timetable serves a similar stranger, although the corridors are smaller and the stakes are social as well as practical. Good signage separates destination, direction and confirmation, so the traveller can check progress while moving. A good timetable caption should do the same. It should separate period from room, room from building and building from floor. It should also give a confirmation point, such as the library stairs or the science office, where the student can know that the route is still correct.\n\nSignage position matters as well as signage wording, because a correct sign seen too late cannot guide the decision [10]. The edited summary at the top of a post plays the role of early placement. A correction buried as the fourteenth comment may be accurate and still useless at 07:55. The student scrolling in a bus queue needs the final route first, not the history of guesses. This is why the framework rewards an edited summary and a repeat-back line. Placement is part of meaning when the reader is tired, late or reading in a second language on a small screen.\n\nHelp seeking connects the social and textual layers. International students can face adjustment challenges that make asking for help both necessary and difficult [11]. Senior high school research also links shyness, goal orientation and academic help seeking during learning adjustment [12]. A first-day post that admits uncertainty invites correction in a low-cost form. A post that performs total confidence may receive praise instead of the one correction that matters. The framework therefore counts admitted uncertainty as an anchor, not as failure. Saying that the lunch wave is still unclear is more useful than inventing certainty for the audience.\n\nThree distinctions organise the theory. The first is between story and route: a post can succeed as story while failing as route. The second is between copying and decoding: copying P3 BIO 214 preserves the puzzle, while decoding states period, subject and room in clauses. The third is between comment and summary: comments may contain the truth, but only an edited summary makes that truth findable under time pressure. These distinctions produce the five classes used in the approach. They also explain why friendly reassurance, however kind, cannot substitute for a building name, a floor or a lunch wave.\n\nA final caution concerns privacy and safety. A timetable post can reveal where a minor will be at a stated time. The routine proposed here is for a checked summary shared with a known audience, not for public disclosure of a full schedule, locker code or home address. Cropping photographs, removing student numbers and avoiding exact daily routes for strangers are part of responsible posting. The framework counts privacy cropping as an anchor for that reason. Clarity for the student and restraint toward the public must be designed together, especially when the writer is a teenager far from home.\n\nInstitutional shorthand has a social history inside each school. Codes persist because staff and returning students share the key, so the abbreviation feels efficient to insiders. The newcomer experiences the same efficiency as exclusion, not because anyone intends harm, but because the key is carried in memory rather than printed beside the code. Academic adjustment research helps name that gap without reducing the student to a problem [4]. The document, not the teenager, is incomplete for a stranger. A gloss beside the abbreviation is therefore an accessibility practice, similar to a legend beside a map. It lets the reader use the document without first proving membership. When schools print the legend, the student caption can be shorter; when they do not, the caption becomes the legend for one reader at a time [7][9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a transparent coding protocol for invented composite material. The sample contains one hundred first-day posts by fictional exchange students in English-medium host schools. Each post includes a caption, a timetable line or photograph description, and a short comment thread. The data source is the author's composite construction, declared here and in the declarations. No real account, school, student, teacher or timetable was sampled. The selection criteria required every post to mention at least one timetable token, such as a period code, subject abbreviation, room number, teacher code or lunch wave. Posts about food, weather or host family pets alone were excluded by design.\n\nThe procedure followed six steps. Step one created the composite posts with varied subjects, rooms, buildings, rotating days and lunch arrangements. Step two removed names that could identify a real person or school. Step three coded each post against fifteen anchors stated below. Step four assigned one of five classes according to the strongest complete route statement in the edited post. Step five coded the outcome for the second morning as clear, partial or no safe route. Step six compared class, anchor and outcome counts and checked every total by hand. The analysis is descriptive, because the composite set cannot support causal claims about real students.\n\nThe fifteen anchors are start time given, subject spelled out, period number explained, room number copied correctly, building or floor named, teacher name spelled out, lunch wave decoded, day rotation explained, abbreviation gloss provided, buddy role named, help location stated, correction edited at the top, repeat-back summary present, photograph cropped for privacy and uncertainty admitted. Each anchor was coded present only when the post stated it in words a newcomer could reuse. A photograph of a corridor did not count as a building name. A heart symbol under a correction did not count as an edited summary. A teacher code copied without a name did not count as teacher identification.\n\nClass A contains posts with a full timetable decode and an edited summary at the top. The subject is spelled out, period and room are separated, building or floor is named and lunch or rotation is decoded when present. Class B contains plain subject and room statements with the abbreviation decoded in a reply, but without a complete edited summary. Class C contains abbreviation or photograph only, so the reader must infer at least two route elements. Class D contains a confident first-day story with a late, buried or absent correction. Class E contains celebration or reassurance alone, with no usable route statement beyond a copied token.\n\nThe outcome rule asks what the student could state on the second morning from the edited post alone. A clear outcome means period, subject, room, building or floor and next movement could be stated without guessing. A partial outcome means one route element remained uncertain, such as the floor or lunch wave. No safe route means at least two elements were uncertain or a correction contradicted the caption without an edited resolution. Difficult outcomes combine partial and no safe route. This rule is stricter than asking whether the student eventually found the room with corridor help. It tests the post as a document, which is the object of the article.\n\nHelp seeking shaped the coding of comments. Research on international student adjustment treats help seeking as part of coping rather than as weakness [11]. Work on senior high school adjustment likewise connects help seeking with learning adjustment and shyness [12]. A comment thread was therefore coded as useful only when a question received a specific answer and that answer was carried into the summary or repeat-back line. Praise, jokes and general encouragement were coded as social support, not route information. That distinction follows the theory: warmth matters, but warmth without a floor number does not tell the student where to turn.\n\nThe comparison used simple counts, shares and gaps. Class totals sum to one hundred posts, outcome totals sum to one hundred posts and difficult outcomes sum across classes. Percentages use the class size or the full sample as denominator, stated in each equation. No significance test is reported, because invented composite counts have no sampling population. The review step checked arithmetic, citation order, paragraph length and the rule that no real student or school is described. A second review pass searched the text for accidental certainty claims, such as saying that decoding causes belonging. Such claims were rewritten as associations, possibilities or teaching recommendations.\n\nTwo worked examples show the protocol. In one composite post, the caption reads period three, biology, room 214, science building second floor, lunch wave two after class. The edited summary repeats that line and thanks a buddy for checking the floor. That post is class A with a clear outcome. In another post, the caption says P3 BIO looks easy and the comments add jokes about frogs. A later comment says the room moved, but the caption is never edited. That post is class D with no safe route, because the correction contradicts the story and remains buried. The criteria reward findable correction, not merely correct information somewhere in the thread.\n\nLimitations are built into the design. Composite posts cannot show how often real exchange students decode timetables, nor whether decoding changes lateness, grades or friendship. Schools differ in rotation systems, building names, lunch waves and privacy rules. English level, age, disability, prior travel and host sibling support would matter in a real study. The framework should therefore be read as a teaching and editing tool. Its claim is narrower and stronger for being narrow: under stated rules, some first-day posts state a reusable route and others leave the route to guesswork. That difference can be taught, checked and improved before the second day.\n\nA reliability check was built into the composite design rather than added afterwards. Ten posts were recoded from the anchor definitions alone, without looking at the first class assignment, and the two passes were compared element by element. Disagreements clustered around lunch wave and teacher name, where a copied code can look informative while still failing the reuse test. Those cases were resolved by the stricter rule: if the newcomer could not say the element in a full clause, the anchor was absent. The check is not inter-rater reliability in a real study, because one author built and coded the material. It is a consistency guard against generous coding. Reporting it matters for replication, since another teacher using the protocol should know where judgement is hardest and where definitions must stay strict [11][12].\n\nThe coding sheet also recorded where each anchor appeared: caption, edited summary, comment or repeat-back line. That location field prevents a common overcount, in which a correct comment is treated as if the student will certainly find it again. In the class assignment, location matters as much as content. A floor named only in the ninth comment supports class B at best, while the same floor in an edited summary can support class A. Recording location makes the protocol replicable by a teacher with a printed thread and a pencil. It also shows students why editing is not cosmetic. Moving information changes its function, because the second-morning reader meets the summary first and may never reach the comment that contained the truth [10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a steep gradient across the five classes. Class A contains twenty-four posts and only two difficult outcomes, a share of 8.3 percent. Class B contains twenty-seven posts and six difficult outcomes, or 22.2 percent. Class C contains twenty-three posts and twelve difficult outcomes, or 52.2 percent. Class D contains fifteen posts and eleven difficult outcomes, or 73.3 percent. Class E contains eleven posts and nine difficult outcomes, or 81.8 percent. The finding shows that the edited decode is associated with a usable second-morning route inside the composite set. It also shows that celebration alone leaves most route statements unresolved.\n\nThe overall outcome count is sixty clear, twenty-five partial and fifteen with no safe route. Difficult outcomes therefore total forty of one hundred posts, or 40.0 percent. That evidence should not be read as a real-world rate. Its value is comparative: the same invented students, subjects and corridors produce different document quality when the caption changes. A post can be joyful and still be partial. A post can admit uncertainty and still be clear after correction. The framework separates emotional tone from route completeness, which is exactly the separation a teacher needs when giving feedback on a first-day text.\n\nAnchor counts explain where the gradient comes from. Start time appears in eighty-nine posts and the subject is spelled out in eighty-two, so basic orientation is common. Period number is explained in seventy-eight posts and room number is copied in seventy-six. The drop begins with building or floor, named in sixty-four posts, and teacher name spelled out in sixty-one. Lunch wave is decoded in fifty-seven and day rotation in fifty-four. An abbreviation gloss appears in only forty-eight posts. The evidence demonstrates a pattern: students copy what is printed, but they less often translate the institutional code into a route another person could follow.\n\nThe rarest anchors are the ones that protect the second morning. A buddy role is named in forty-five posts and a help location in forty-one. A correction is edited at the top in thirty-six posts, while a repeat-back summary appears in thirty-three. Photograph cropping for privacy appears in thirty-one and admitted uncertainty in twenty-nine. Those low counts matter because corrections and uncertainty are where learning happens. If the correction stays buried, the caption continues to teach the wrong room. If uncertainty is hidden, friends send praise when the student needs a floor number. The result is not a failure of character; it is a missing editing routine.\n\nPeriod and room confusion is the clearest hard case. In class C posts, P3 is repeatedly treated as if it were a room, a building or a bus route. The error is linguistically reasonable. A capital letter followed by a number looks like a gate, a platform or a classroom label in many public systems. Wayfinding research warns that strangers read signs through prior systems when local conventions are unstated [9]. The caption must therefore say period three in words before it gives room 214. That one clause prevents the most portable misunderstanding in the set, because it assigns each number to its proper column.\n\nTeacher codes create a quieter difficulty. A line ending in JMR may be copied perfectly and still leave the student unable to greet, email or ask for the teacher. Spelling the teacher name out converts a code into a person who can be recognised in a corridor. It also helps the student distinguish two teachers with similar codes in different departments. School adjustment research gives that recognition relational weight, because teacher relationships support settling into school [3]. The anchor is not gossip about staff. It is the minimum identification needed for a newcomer to say good morning to the right adult and to ask a precise question.\n\nLunch wave and day rotation are the anchors most likely to be dismissed as minor. In the composite set they decide whether the student eats with the right group or arrives at a laboratory on the wrong rotation day. A student can decode period, subject and room correctly and still stand in a cafeteria queue that is not hers. Belonging is tested in those ordinary queues as much as in formal lessons [2]. The routine therefore treats lunch and rotation as route elements, not as social decoration. When a school has no lunch wave or rotation, the summary should say so plainly, because absence stated is clearer than absence assumed.\n\nBuilding and floor naming shows the value of confirmation points. Room 214 may exist in two wings, or the first digit may indicate a floor in one school and a department in another. Signage position research shows that guidance must arrive before the decision point [10]. In caption terms, the building name must appear before the student chooses a staircase. A confirmation point such as science office, library stairs or main hall clock lets the student check the route while moving. The best class A posts combine destination, direction and confirmation in two short sentences. That structure is teachable in one English lesson with a fictional timetable.\n\nPrivacy cropping deserves separate discussion because clarity can become exposure. A full timetable photograph may show student number, locker location, teacher codes and the exact sequence of a minor's day. Only thirty-one composite posts crop the photograph or remove identifiers. The framework counts that restraint as quality, even when the route is clear. Exchange programmes and host schools should teach students to share the decoded summary with known people and keep the full schedule private. Public celebration can show the school entrance, a notebook cover or a welcome sign without publishing where the student will stand at each hour.\n\nThe comparison also clarifies what praise does. Class E posts receive the warmest comments in the composite set, because friends respond to courage and novelty. Yet nine of eleven class E posts end with difficult outcomes. Praise is not the enemy; it simply answers a different need. Research on newcomer integration suggests that visibility can make public confusion costly [6]. A buddy who replies with one decoded line gives both recognition and rescue. The kindest comment is therefore specific: period three is biology, room 214 is upstairs in the science building, and lunch wave two meets after class. Specificity is a form of care that a newcomer can reuse.\n\nFor English teaching, the routine turns a social post into a compact language task. Learners practise ordinal numbers for periods, subject names for abbreviations, prepositions for building and floor, time expressions for lunch and polite formulas for asking correction. Academic vocabulary work supports treating those subject words as part of school transition rather than as isolated lists [7][8]. The task also fits lingua franca use, because the audience may include host peers and friends in several countries [5]. Accuracy matters more than idiomatic sparkle. A plain sentence that a buddy can correct is better than a witty caption that nobody can act on.\n\nThree objections should be answered. First, a real student can simply ask in the corridor, so the post need not carry the route. Corridor asking remains valuable, but the framework tests the document when asking is costly, rushed or embarrassing. Second, schools should print clearer timetables instead of blaming students. That is true, and the routine is a student-side scaffold until institutions improve. Third, public posts should not contain schedules at all. The privacy anchor accepts that objection and limits sharing to a checked summary for a known audience. None of these objections removes the value of decoding; they define where decoding belongs.\n\nThe new framework therefore makes a modest but usable claim. It shows, inside a declared composite set, that full decoding with an edited summary is associated with far fewer difficult outcomes than abbreviation copying or celebration alone. It demonstrates which anchors are common, which are rare and which protect the second morning. It does not prove that real students who post summaries will belong sooner or arrive on time. That next question would require consent, safeguarding, real timetables and careful measurement. Until then, teachers, buddies and programme staff can use the routine as an editing checklist rather than as a promise.\n\nThe class B pattern deserves attention because it is the most realistic improvement path. Twenty-seven posts decode the abbreviation in a reply but never edit a summary, and six end with difficult outcomes. Those students are not careless; somebody in the thread knew the answer and shared it. The remaining risk is retrieval under time pressure, when the reply sits below jokes, photographs and congratulations. Moving one checked line to the top converts social help into document help. That small editorial act is easier to teach than a whole new posting style, and it respects the student's voice. The story stays first in spirit, while the route becomes first on the screen. Signage position research predicts exactly that benefit, because guidance seen before the decision point can still change the turn [10]. Teachers can practise the move in minutes: find the best comment, rewrite it as a clause, place it above the caption and thank the buddy by role.\n\nRotation days show why a summary must carry a date or day label. A route that is correct on an A day can become wrong on a B day without any change in period number. Several partial outcomes in the composite set come from that silent switch, not from a wrong room. The student repeats yesterday's summary with confidence, and confidence makes the error harder to catch. Adding today is B day, or tomorrow returns to A day, costs four words and prevents a whole category of lateness. The same logic applies to assembly days, laboratory doubles and early dismissal. A timetable decode is therefore a dated statement, not a permanent identity card. Editing the date is part of editing the route, and admitting that the rotation is still unclear is safer than copying a friend's day label [2][6].\n\nA further finding concerns the order of anchors inside the summary itself. The clearest composite summaries follow the order of movement: day label, period, subject, room, building, floor, lunch and help point. Summaries that begin with lunch or teacher code force the reader to hold fragments while searching for the destination. That ordering effect is small in a calm classroom and large in a noisy corridor. It mirrors good signage, where destination precedes detail and confirmation follows direction [9][10]. Teaching the order gives learners a template they can reuse for sports practice, club meetings and examination rooms. The template is not a script for every post. It is a checklist for the one line that must still work when the student is tired, late and reading English on a small screen."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is a short routine that fits under a first-day photograph. Spell the subject in full. Separate period from room in one clause. Name the building and floor before the staircase decision. Decode lunch wave and day rotation, or state that the school has neither. Ask a buddy to check the line, edit the correction at the top and keep the full timetable photograph private. That routine respects the joy of arrival while giving the second morning a route that can be read without guessing.\n\nThe evidence from the composite set supports that order. Fully decoded posts had difficult outcomes in two of twenty-four cases, while celebration-only posts had difficult outcomes in nine of eleven. The gap does not prove a real-world effect, and it should not be quoted as one. It does show that, under stated coding rules, document quality changes when abbreviations become clauses. Exchange adjustment, newcomer integration and help seeking research all point in the same practical direction [1][6][11]. A specific correction, kindly given and visibly edited, is more useful than praise that leaves the code untouched.\n\nFor the learner, the English needed is ordinary and reusable. Period three is biology. Room 214 is on the second floor of the science building. Lunch wave two begins after class. Please check my summary before tomorrow. Those sentences practise the exact language of school belonging: time, place, subject, person and request. A first-day post will always be a story for friends at home. With one decoded summary at the top, it can also be a small signpost for the student who must walk the route again.\n\nThe routine also gives host buddies a precise way to help without taking over the story. A buddy does not need to write the post, choose the photograph or perform local expertise for an audience abroad. One checked line is enough: period, subject, room, building, floor and lunch, with the day label attached. That line tells the newcomer that asking is normal and that local knowledge can be shared in plain English. It tells friends at home that adjustment is made of small readable victories, not only brave smiles. Over a semester, those victories accumulate into the ordinary confidence that exchange programmes hope to build [1][3]. The first summary cannot guarantee that future, but it can make the second morning legible, and legibility is a humane place to begin."
+    }
+  ],
+  "slug": "english-exchange-student-timetable-abbreviation-room-teacher-audit",
+  "tables": [
+    {
+      "caption": "Post class and difficult outcomes in one hundred invented composite English exchange student first-day posts",
+      "rows": [
+        [
+          "Post class",
+          "Posts",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Full timetable decode, edited summary",
+          "24",
+          "24.0%",
+          "2"
+        ],
+        [
+          "B Plain subject and room, decode in reply",
+          "27",
+          "27.0%",
+          "6"
+        ],
+        [
+          "C Abbreviation or photograph only",
+          "23",
+          "23.0%",
+          "12"
+        ],
+        [
+          "D Confident story, correction late or absent",
+          "15",
+          "15.0%",
+          "11"
+        ],
+        [
+          "E Celebration or reassurance only",
+          "11",
+          "11.0%",
+          "9"
+        ],
+        [
+          "All posts",
+          "100",
+          "100.0%",
+          "40"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and stated timetable anchors in one hundred invented composite English exchange student first-day posts",
+      "rows": [
+        [
+          "Measure",
+          "Posts",
+          "Share"
+        ],
+        [
+          "Clear route",
+          "60",
+          "60.0%"
+        ],
+        [
+          "Partial route",
+          "25",
+          "25.0%"
+        ],
+        [
+          "No safe route",
+          "15",
+          "15.0%"
+        ],
+        [
+          "Start time given",
+          "89",
+          "89.0%"
+        ],
+        [
+          "Subject spelled out",
+          "82",
+          "82.0%"
+        ],
+        [
+          "Period number explained",
+          "78",
+          "78.0%"
+        ],
+        [
+          "Room number copied correctly",
+          "76",
+          "76.0%"
+        ],
+        [
+          "Building or floor named",
+          "64",
+          "64.0%"
+        ],
+        [
+          "Teacher name spelled out",
+          "61",
+          "61.0%"
+        ],
+        [
+          "Lunch wave decoded",
+          "57",
+          "57.0%"
+        ],
+        [
+          "Day rotation explained",
+          "54",
+          "54.0%"
+        ],
+        [
+          "Abbreviation gloss provided",
+          "48",
+          "48.0%"
+        ],
+        [
+          "Buddy role named",
+          "45",
+          "45.0%"
+        ],
+        [
+          "Help location stated",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Correction edited at the top",
+          "36",
+          "36.0%"
+        ],
+        [
+          "Repeat-back summary present",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Photograph cropped for privacy",
+          "31",
+          "31.0%"
+        ],
+        [
+          "Uncertainty admitted",
+          "29",
+          "29.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "P3 Is Not a Room: Exchange Student First-Day Posts, Timetable Abbreviations and the Edited Summary"
+}
