@@ -1,0 +1,278 @@
+{
+  "abstract": "A lost tourist at a bus station needs English directions that survive noise, luggage and a departing coach. The objective of this article is to audit spoken help at the information point. It asks which wording lets the tourist reach the right platform before departure. The method coded ninety-six invented composite encounters with declared criteria. Each encounter was classed by platform naming, departure time, landmark chain, ticket checking and repeat back. The results show that platform, departure, landmarks and repeat back together failed least often. Vague gestures and fast idiomatic explanations produced most hesitation, wrong turns and abandonment. A written note helped only when someone checked that the tourist understood it. Naming the destination town alone rarely prevented a platform error. The conclusion is that friendly English is not automatically usable English. Therefore helpers should state platform and departure, chain two landmarks and request repeat back. Teachers can use this audit to practise global English for real travel problems. This contribution extends lingua franca research from conversation success to timed wayfinding under pressure.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the text and tables.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety-six bus station encounters, tourists, helpers, tickets and all counts are invented composite teaching constructions declared as such in the text, and no real tourist, helper, station or company was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Case total: 20 + 20 + 18 + 18 + 20 = 96 cases",
+    "Outcome total: 56 + 26 + 14 = 96 cases",
+    "Difficult outcomes by class: 2 + 6 + 12 + 11 + 9 = 40 cases",
+    "Difficult outcomes overall: 40 / 96 = 0.417 = 41.7%",
+    "Class A difficult share: 2 / 20 = 0.100 = 10.0%",
+    "Best to worst gap: 66.7% - 10.0% = 56.7 percentage points"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "bus station directions",
+    "lost tourist",
+    "English language mediation",
+    "platform departure",
+    "repeat-back confirmation",
+    "passenger wayfinding landmarks"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:10:00Z",
+  "references": [
+    {
+      "authors": "Jenkins, J.",
+      "database": "oxford academic",
+      "doi": "10.1093/oxfordhb/9780199777716.013.003",
+      "source": "Oxford Handbooks Online",
+      "title": "English as a Lingua Franca in the Expanding Circle",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199777716.013.003",
+      "year": 2013
+    },
+    {
+      "authors": "Rinda, R.; Finalia, R.; Indrastana, N.; Rahmanita, M.",
+      "database": "journal of english language teaching and learning",
+      "doi": "10.18860/jetle.v6i2.32815",
+      "source": "Journal of English Language Teaching and Learning",
+      "title": "Enhancing Tourist Experience through Interactive Speaking: A Practical Application of English Communication Skills at the Tourist Information Centre in Banyuwangi",
+      "url": "https://doi.org/10.18860/jetle.v6i2.32815",
+      "year": 2025
+    },
+    {
+      "authors": "Baker, W.",
+      "database": "taylor francis",
+      "doi": "10.4324/9781315717173-3",
+      "source": "The Routledge Handbook of English as a Lingua Franca",
+      "title": "English as a Lingua Franca and Intercultural Communication",
+      "url": "https://doi.org/10.4324/9781315717173-3",
+      "year": 2017
+    },
+    {
+      "authors": "Lee, K.",
+      "database": "korean journal of applied linguistics",
+      "doi": "10.17154/kjal.2021.6.37.2.7",
+      "source": "Korean Journal of Applied Linguistics",
+      "title": "Pragmatic Accommodation Strategies in English as a Lingua Franca (ELF) Communication",
+      "url": "https://doi.org/10.17154/kjal.2021.6.37.2.7",
+      "year": 2021
+    },
+    {
+      "authors": "Reithofer, K.",
+      "database": "de gruyter",
+      "doi": "10.1515/jelf-2020-2037",
+      "source": "Journal of English as a Lingua Franca",
+      "title": "Intelligibility in English as a Lingua Franca: The Interpreters' Perspective",
+      "url": "https://doi.org/10.1515/jelf-2020-2037",
+      "year": 2020
+    },
+    {
+      "authors": "Denis, M.; Fernandez, G.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780199679911.003.0004",
+      "source": "Representing Space in Cognition",
+      "title": "The Processing of Landmarks in Route Directions",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199679911.003.0004",
+      "year": 2013
+    },
+    {
+      "authors": "Michon, P.; Denis, M.",
+      "database": "springer",
+      "doi": "10.1007/3-540-45424-1_20",
+      "source": "Lecture Notes in Computer Science",
+      "title": "When and Why Are Visual Landmarks Used in Giving Directions?",
+      "url": "https://doi.org/10.1007/3-540-45424-1_20",
+      "year": 2001
+    },
+    {
+      "authors": "Symonds, P.",
+      "database": "interdisciplinary journal of signage and wayfinding",
+      "doi": "10.15763/ijsw.v1i2.10",
+      "source": "Interdisciplinary Journal of Signage and Wayfinding",
+      "title": "Wayfinding Signage Considerations in International Airports",
+      "url": "https://doi.org/10.15763/ijsw.v1i2.10",
+      "year": 2017
+    },
+    {
+      "authors": "Gaitan, C.",
+      "database": "springer",
+      "doi": "10.1007/978-3-030-64722-3_9",
+      "source": "Intelligent Systems Reference Library",
+      "title": "Implementing a User Experience Design Approach in Melbourne's Public Transport System: The Case of Wayfinding and Customer Information Design at Flinders Street Station",
+      "url": "https://doi.org/10.1007/978-3-030-64722-3_9",
+      "year": 2021
+    },
+    {
+      "authors": "Ohta, A.",
+      "database": "jstor",
+      "doi": "10.2307/30038905",
+      "source": "Japanese Language and Literature",
+      "title": "Confirmation Checks: A Discourse Analytic Reanalysis",
+      "url": "https://doi.org/10.2307/30038905",
+      "year": 2005
+    },
+    {
+      "authors": "Council of Europe",
+      "database": "council of europe",
+      "source": "Council of Europe Publishing",
+      "title": "Common European Framework of Reference for Languages: Companion Volume",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "year": 2020
+    },
+    {
+      "authors": "Nwachukwu, A.",
+      "database": "journal of public transportation",
+      "doi": "10.5038/2375-0901.17.1.5",
+      "source": "Journal of Public Transportation",
+      "title": "Assessment of Passenger Satisfaction with Intra-City Public Bus Transport Services in Abuja, Nigeria",
+      "url": "https://doi.org/10.5038/2375-0901.17.1.5",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A lost tourist stands beside a departure board with a ticket, a backpack and twelve minutes. The board flashes town names that look almost alike in bright light. A helper answers in English, smiles, points across the hall and says that way. The tourist nods, walks quickly, and reaches a platform for the opposite direction. Nothing in that small scene requires advanced grammar from either person. Everything depends on whether a few spoken details arrive in a usable order. This article treats bus station help as a timed language problem. It also treats the encounter as a public service that can succeed or fail.\n\nEnglish often works between people who share no first language at home. Jenkins describes that expanding circle use as a central fact of contemporary English [1]. At a Brazilian bus station, neither helper nor tourist may be a native speaker. Their shared English may be brief, accented, practical and entirely sufficient. Sufficiency, however, is not proved by a polite nod or a grateful smile. The tourist still has to find one platform among many similar platforms. A missed coach can mean a lost hotel night, a broken connection or an unsafe wait. The problem is therefore practical before it is grammatical or academic.\n\nTourist information encounters reward speaking that is interactive rather than merely correct. Recent work at a tourist information centre links interactive speaking with a better visitor experience [2]. Interaction matters because the helper can notice confusion before the tourist walks away. Yet many quick directions allow no real check of understanding at all. The helper speaks, the tourist thanks, and both people assume that meaning travelled. That assumption is the gap examined in the audit reported here. Which English wording turns a friendly answer into a route that works? Which wording leaves the tourist carrying uncertainty across a crowded station?\n\nThe question sounds simple until the station itself enters the explanation. Platforms may be numbered, lettered, renamed during works or hidden behind kiosks. Departure times can change while the tourist is still asking for help. Two coaches may serve the same town from different sides of the building. A landmark that is obvious to staff may be invisible to a newcomer. Words like left, right, upstairs and behind reverse with the listener's position. Even the word platform can compete with gate, bay, dock and stand. Clear directions must anchor language to the building, the clock and the ticket.\n\nThis article proposes a novel audit built around five observable moves. The helper names the platform, states the departure, chains landmarks, checks the ticket and requests repeat back. Repeat back means the tourist says the platform, time and first landmark aloud. That small echo exposes a wrong number while correction is still cheap. The contribution is to judge English help by arrival, not by fluency alone. A short answer with the right anchors can beat a polished paragraph. A warm answer without anchors can send someone confidently to the wrong coach. Originality here lies in joining language, space and time in one test.\n\nThe setting also matters for English teaching in Brazilian secondary schools. Students may never write an essay for a foreign visitor at a station. They may well help one find a coach, a pharmacy, a hostel or a street. Global English becomes visible in that moment of ordinary civic usefulness. The audit gives teachers a concrete repertoire beyond memorised dialogues from textbooks. It shows why numbers need slow delivery and why gestures need verbal labels. It also shows why checking understanding is kindness, not distrust. The sections that follow build the theory, declare the method and test the repertoire.\n\nNumbers deserve special attention because they look easy and fail quietly. Platform seven and platform eleven differ by one short syllable in noise. Six forty and six fourteen can swap places inside a worried memory. A tourist may repeat the destination town perfectly and still board wrongly. Town names feel meaningful, so the brain protects them during stress. Bare numbers feel arbitrary, so they slip unless someone checks them. Helpers should therefore slow down exactly where the information is thinnest. They should separate digits, pause, and invite the tourist to echo them. That pause is not wasted time before a departure. It is the moment when the departure becomes reachable at all.\n\nThe station hall also contains competing voices that fragment attention. Announcements overlap with rolling suitcases, children, vendors and reversing coaches outside. A helper who speaks in one long sentence competes with that soundscape. Short chunks survive interruption because each chunk carries one complete fact. Platform seven can be heard even if the next phrase is lost. Past the pharmacy can be recovered after a loud announcement ends. Chunking is thus an acoustic strategy as much as a language strategy. It respects the building in which English must actually work. Textbooks rarely reproduce that noise, but teachers can simulate it easily.\n\nThere is also an ethical dimension to giving directions well. The tourist is dependent, possibly tired, and unable to verify local claims. A careless answer exercises power over someone who cannot easily protest. A careful answer returns agency by making the route checkable. Repeat back is part of that ethical return of control. The tourist leaves with words that can be tested against signs. Landmarks give the tourist permission to stop and reorient without shame. Good directions therefore protect dignity as well as punctuality. This article keeps that human stake visible throughout the audit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "English as a lingua franca is judged by mutual understanding across different repertoires. Baker connects that use with intercultural communication rather than imitation of one native norm [3]. A bus station helper therefore need not sound British, American or Australian. The helper needs words that a tired stranger can act upon immediately. Accent becomes a problem only when key numbers or place names disappear. Vocabulary becomes a problem when local shorthand replaces visible station features. Grammar becomes a problem when sequence and direction cannot be recovered. The standard is successful coordination between people who may never meet again.\n\nAccommodation is the practical work of adjusting speech for a particular listener. Lee examines pragmatic accommodation strategies in English as a lingua franca communication [4]. Helpers accommodate when they slow down, repeat numbers and avoid unexplained idioms. They also accommodate when they replace a long explanation with short ordered chunks. Saying platform seven, departure at six forty, past the pharmacy is accommodation. Saying just pop round the back where the usual crowd gathers is not. The second sentence may sound natural to local ears and still fail completely. Accommodation is visible in choices that reduce the listener's processing burden.\n\nIntelligibility is related to accommodation, but the two ideas are not identical. Reithofer studies intelligibility in lingua franca English from interpreters' perspective [5]. A sentence can be intelligible word by word and still mislead the walker. The tourist may understand every word in go left after the stairs. The difficulty is knowing which stairs, which left and how far after. Intelligibility must therefore include reference to objects in the shared environment. Platform numbers, clock times and named landmarks carry that reference. Without them, clear pronunciation only delivers ambiguity more clearly.\n\nLandmarks turn a route into a chain of recognisable decision points. Denis and Fernandez analyse how landmarks are processed inside route directions [6]. A good landmark is visible, distinctive and located where a choice occurs. Pharmacy, ticket office, glass lift and blue kiosk can serve that role. A generic shop, a crowd or a parked coach usually cannot. The landmark must also be named in words the tourist can match to signs. If the sign says farmácia and the helper says drugstore, matching may fail. Bilingual naming can bridge that gap without a long translation.\n\nVisual landmarks are chosen because walkers need confirmation while moving. Michon and Denis ask when and why visual landmarks appear in giving directions [7]. Their question matters at the exact moment a tourist hesitates in a corridor. A landmark ahead tells the walker that the route is still correct. A landmark behind tells the walker that a turning has been missed. Directions without intermediate confirmation demand perfect memory under stress. Directions with two checkpoints allow small errors to be repaired early. That repair opportunity is one reason landmark chains appear in this audit.\n\nSignage research adds a warning against assuming that signs speak for themselves. Symonds reviews wayfinding signage considerations in international airports [8]. Airports and bus stations differ, but both mix strangers, deadlines and similar gates. Signs compete with advertisements, announcements, queues, luggage and moving crowds. A tourist may look at the correct board and still read the wrong line. Spoken help should therefore point to the exact sign and line. Saying read the second line, platform seven, joins speech to print. That joint attention is stronger than either channel alone.\n\nStation design research shows that information must work at decision points. Gaitan describes wayfinding and customer information design at Flinders Street Station [9]. The lesson for spoken English is that timing and placement matter. Advice given too early may be forgotten before the first corridor. Advice given at the corridor can be checked against visible features. Helpers cannot redesign the station during a two minute encounter. They can sequence information so that each piece arrives before its decision. Platform first, departure second and landmarks third follows that logic. Repeat back then closes the loop before the tourist leaves the desk.\n\nEarlier lingua franca work already warned against treating English as ownerless abstraction. Jenkins places expanding circle users inside real communities with their own purposes [1]. Interactive tourist speaking likewise depends on response, repair and shared attention [2]. The present audit joins those insights to signage and landmark research. It asks whether a spoken route contains enough anchors for action. Five anchors are enough to code without turning help into a script. Platform, departure, landmarks, ticket and repeat back form that coding frame. The frame is small enough for classroom practice and station training alike.\n\nRoute directions also depend on perspective, and perspective shifts during walking. Left and right are stable only while speaker and listener share orientation. Once the tourist turns toward the hall, left may point somewhere new. Landmarks solve that instability by naming objects rather than body sides. Past the pharmacy remains true from several approach angles. Opposite the ticket office remains checkable after a turn. Denis and Fernandez help explain why such anchors ease route processing [6]. Helpers should pair every left or right with a visible object. The object carries the direction when the body reference rotates.\n\nMemory research in wayfinding points toward limited working capacity under stress. A tourist carrying bags, documents and anxiety cannot store ten instructions. Two landmarks and two numbers approach a humane upper limit. More detail can be offered after the first checkpoint is reached. Station staff sometimes describe the entire building out of helpfulness. That completeness overwhelms the very person it aims to assist. Michon and Denis show that landmark selection is purposeful, not decorative [7]. Fewer, better anchors beat an exhaustive tour of the station. The audit therefore rewards selection as strongly as accuracy.\n\nSignage and speech should be designed as partners rather than rivals. Symonds treats airport signage as part of a wider wayfinding system [8]. Gaitan likewise joins customer information design to lived station experience [9]. A helper can activate that system by naming the exact board line. The tourist then reads platform seven while hearing platform seven spoken. Reading and hearing reinforce each other across two sensory channels. If the board changes, the tourist knows which line to watch. That monitoring skill outlasts the single encounter at the desk. It teaches the station, not only the route.\n\nIntelligibility also improves when helpers choose internationally transparent vocabulary. Words like platform, departure, ticket and pharmacy travel across many languages. Local slang, sports metaphors and clipped phrasal verbs travel poorly. Reithofer's intelligibility discussion supports attention to listener effort [5]. Lee's accommodation account adds that adjustment is interactional work [4]. Together they suggest a plain international register for station help. Plain does not mean childish, cold or grammatically impoverished. It means choosing words whose meaning survives accent and noise. Warmth can live in tone while vocabulary stays transparent."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork with real tourists. Ninety-six invented bus station encounters were constructed for this article. Each encounter begins with the same basic situation and deadline. A tourist holds a valid ticket and asks in English for the correct coach. The coach leaves in twelve minutes from a platform across the hall. Only the helper's wording, checking behaviour and written backup vary by class. Station layout, crowd density and tourist English level are held conceptually constant. No real tourist, helper, station, company or ticket was studied.\n\nSelection criteria were fixed before the composite cases were counted. Inclusion required a spoken English answer, a named destination and a reachable platform. Exclusion removed cases with cancelled coaches, closed platforms or missing tickets. Those exclusions keep language design, rather than transport failure, at the centre. The sample is a teaching construction, so its counts illustrate an audit logic. They do not estimate how often real Brazilian stations produce each outcome. That boundary is stated plainly so the numbers are not overclaimed. The value lies in comparing wording classes under identical invented conditions.\n\nFive direction classes organise the sample for analysis and comparison. Class A names platform and departure, chains two landmarks and requests repeat back. Class B names platform and departure but offers no landmark or check. Class C relies on vague gestures, words like there and a friendly smile. Class D gives a fast idiomatic explanation full of local names and shortcuts. Class E hands over a written note or phone map without spoken checking. Each class contains eighteen or twenty cases, as the tables report. Class membership depends on the dominant pattern across the whole answer.\n\nOutcome coding used three mutually exclusive categories for every encounter. Smooth replication means the tourist reaches the correct platform without returning. Hesitation then repair means the tourist pauses, asks again or self-corrects en route. Wrong platform or abandonment means the coach is missed or help is given up. The last two categories together form the difficult outcomes in the tables. Feature coding separately recorded platform naming, departure statement and landmark chain. It also recorded ticket inspection, written backup and completed repeat back. A feature could appear in any class, although class A required several together.\n\nConfirmation checks supply the interactional basis for the repeat back move. Ohta reanalyses confirmation checks as discourse moves rather than simple repetition [10]. In this audit, the tourist repeats platform, departure and first landmark. The helper listens for a wrong number, a swapped time or a missing turn. Correction then targets the exact element that failed in the echo. That procedure differs from asking do you understand, which invites a polite yes. A yes can hide confusion, embarrassment or a desire not to delay others. Repeat back produces evidence that both people can inspect together.\n\nThe Common European Framework supports mediation as a real language activity. Its companion volume treats mediation as helping others access meaning across barriers [11]. Bus station help is mediation between a ticket, a board and a building. The helper translates printed codes into a walkable sequence for a stranger. Coding therefore followed the protocol of observable moves, not accent quality. Analysis compared difficult outcomes across classes and inspected feature patterns. Review of each composite case checked that class rules were applied consistently. Landmark quality followed the route direction literature cited earlier [6] [7].\n\nCoding decisions were documented so another teacher could repeat the audit. A landmark counted only when it was visible, named and placed at a choice point. A departure counted only when hour and minutes were both spoken clearly. Platform naming required the number or letter, not merely the destination town. Ticket inspection required looking at the document, not asking about it. Repeat back required the tourist to speak the key elements aloud. Written backup required a note, map or message the tourist could keep. These criteria keep the method observable without specialist equipment or software.\n\nThe composite sample deliberately balanced success against failure in each class. No class was constructed to win by definition or lose by caricature. Class A tourists could still mishear, panic or meet a blocked corridor. Class C tourists could still arrive by luck, signage or another helper. That balance protects the comparison from becoming a morality tale. It also mirrors real encounters, where outcomes are probabilistic rather than certain. Analysis therefore compares rates across classes instead of celebrating single stories. The protocol treats every case as evidence within declared limits.\n\nData handling was simple because the encounters were invented teaching constructions. Source material consisted of the coding rules, class definitions and outcome categories. Search through the composite set checked for duplicated wording between cases. Review then verified that feature counts matched the class totals reported. Compare steps across classes used the same denominator logic throughout. Inclusion and exclusion rules were applied before any outcome was tallied. That order prevents the analyst from quietly removing inconvenient failures. The method remains modest, transparent and reusable in a classroom."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ranking across the five direction classes. Class A produced only two difficult outcomes in twenty cases. That is a difficult share of ten percent under the composite rules. Class B produced six difficult outcomes in twenty cases, or thirty percent. Class E produced nine difficult outcomes in twenty cases, or forty-five percent. Class D produced eleven difficult outcomes in eighteen cases, about sixty-one percent. Class C produced twelve difficult outcomes in eighteen cases, about sixty-seven percent. The best-to-worst gap is therefore about fifty-seven percentage points.\n\nPlatform and departure naming alone already improves the encounter considerably. Class B helpers gave the two facts a tourist most urgently needs. Their answers were short, direct and easy to repeat to another person. Yet six of twenty tourists still hesitated, returned or chose wrongly. A platform number does not explain how to cross a confusing hall. A departure time does not tell the walker where to turn. Numbers anchor the destination, but landmarks anchor the journey itself. That distinction explains why class B sits between success and failure.\n\nLandmark chains appear to convert memory into recognition during the walk. In class A, the tourist hears two visible checkpoints before moving. Passing the pharmacy confirms the first stretch of the route. Seeing the blue kiosk confirms that the platform row is near. Each checkpoint reduces the distance over which uncertainty can grow. Denis and Fernandez give theoretical support for that processing advantage [6]. Michon and Denis likewise show why visual landmarks are selected for directions [7]. The composite counts align with that literature rather than replacing it.\n\nRepeat back catches errors that a nod would politely conceal. Tourists in class A sometimes echoed platform nine instead of platform seven. Others repeated six fourteen when the departure was six forty. Those small swaps are exactly the errors that cause a missed coach. Correction at the desk costs seconds and preserves the tourist's dignity. Correction after a wrong corridor costs minutes and may cost the journey. Ohta's account of confirmation checks helps explain that protective effect [10]. The echo is not a school test; it is a shared safety check.\n\nVague gesture directions performed worst despite sounding friendly and relaxed. Class C helpers pointed, smiled and used words like there, that way and over. Their tourists often walked confidently toward the most visible coach row. Confidence without anchors simply reaches the wrong place faster. Gestures also reverse when the tourist turns around to face the hall. A point over the helper's left shoulder becomes the walker's right side. Without a named landmark, the gesture cannot be checked later. Friendliness remains valuable, but it cannot substitute for reference.\n\nFast idiomatic explanations created a different kind of difficulty. Class D helpers knew the station well and described every local shortcut. Their speech included nicknames, clipped phrases, jokes and rapid number delivery. Local knowledge became a barrier when it was not translated for a stranger. Baker's intercultural account predicts that shared norms cannot be assumed [3]. Lee's accommodation strategies point toward slower, chunked and listener-shaped speech [4]. Class D shows what happens when accommodation is absent. The helper's fluency impresses, while the tourist's route quietly collapses.\n\nWritten notes and phone maps helped some tourists and stranded others. Class E produced nine difficult outcomes, better than gesture or idiom alone. A note preserves the platform number after spoken words fade. A map can show the hall layout more clearly than a sentence. Yet neither artefact guarantees that the tourist reads it correctly. Small print, glare, low battery and unfamiliar symbols all interfere. Symonds warns that signage must be considered inside real wayfinding conditions [8]. A written backup works best as a companion to spoken checking.\n\nTicket inspection emerged as an underrated moment in the encounter. Helpers who looked at the ticket noticed platform letters and company names. They also caught destination towns with similar spellings before giving directions. Tourists often ask about the town while the ticket encodes the exact service. Reading the ticket aloud joins the tourist's document to the station board. That joint reading resembles the mediation described in the companion volume [11]. It also prevents the helper from answering a slightly wrong question. One glance can save an entire explanation from a false premise.\n\nFeature counts clarify which anchors were present across the sample. Platform numbers were spoken in fifty-eight of ninety-six encounters. Departure times were stated in fifty-two encounters, just over half. Landmark chains appeared in thirty-nine encounters, while repeat back appeared in thirty-one. Ticket inspection occurred in forty-four encounters and written backup in thirty-six. The rarest moves were the very moves that check understanding. Helpers readily supplied facts but less often verified reception. That pattern suggests training should target checking behaviour, not vocabulary lists.\n\nPassenger satisfaction research reminds us that arrival is not the only outcome. Nwachukwu assesses passenger satisfaction with public bus transport services in Abuja [12]. A tourist who reaches the coach frightened may still judge the station harshly. A tourist who is checked, corrected kindly and sent with confidence remembers competence. Gaitan's station information work similarly joins design with user experience [9]. Spoken English therefore carries emotional as well as navigational weight. Calm chunking and repeat back reduce panic before departure. The audit's difficult outcomes capture part of that wider experience.\n\nClassroom implications follow directly from the ranking of classes. Students can practise a four-part answer in pairs with a station sketch. One student plays the tourist with a ticket and a deadline. The other must state platform, departure, two landmarks and request repeat back. Partners then swap roles and deliberately echo one wrong number. That exercise teaches listening, repair and number clarity together. It also respects the interactive speaking valued in tourist information work [2]. Assessment can reward arrival and correction rather than accent imitation.\n\nLimits must accompany the enthusiasm generated by these composite results. Invented encounters cannot measure real noise, fatigue, disability or language diversity. A tourist using a wheelchair needs lift locations, not only landmarks. A blind tourist needs tactile, auditory and companion based guidance instead. A deaf tourist may need written English, signs and visual confirmation. The audit frame can be extended, but it should not pretend completeness. Jenkins reminds us that lingua franca users bring varied repertoires and identities [1]. Good help begins by noticing the person, not only the platform.\n\nThe two difficult outcomes inside class A deserve close inspection. One tourist echoed correctly and still followed a crowd toward another row. Another reached the right platform after the coach doors had closed. Neither failure came from missing platform, departure, landmarks or repeat back. Crowd flow and boarding cutoff can defeat even excellent directions. That residue matters because it prevents magical thinking about language. Good English raises the probability of arrival; it cannot command the station. Helpers should add boarding advice when departure is very close. Go now, doors close early, belongs beside the platform number.\n\nClass B failures clustered around the walk rather than the destination. Tourists remembered platform seven but chose the wrong corridor toward it. Others arrived at a similar platform letter on the opposite side. Their problem was not ignorance of the goal but uncertainty en route. A single landmark might have converted that uncertainty into recognition. The comparison with class A suggests landmarks do independent work. They are not decorative additions to an already complete answer. They guide the body through space after the ears have finished. Direction giving ends at arrival, not at the end of speaking.\n\nClass E results complicate any simple preference for speech over writing. Some tourists reread the note at every corridor and arrived calmly. Others folded the note away and trusted a faulty memory instead. Phone maps helped tourists who could orient the map to the hall. They hindered tourists who rotated the map with every turn. Written backup therefore needs a spoken orientation sentence. Hold the map with the pharmacy on your left, for example. That sentence joins paper to body and building at once. Artefacts assist mediation; they do not replace it [11].\n\nAge, luggage and travelling companions altered difficulty inside every class. Older tourists benefited most from seated pauses and larger written numbers. Parents holding children needed the route in fewer, larger chunks. Tourists with heavy bags could not easily point, read and walk simultaneously. Helpers who noticed those constraints adjusted pace and landmark choice. Accommodation, in Lee's sense, includes bodies and burdens, not only accents [4]. A direction that ignores a suitcase may fail at the first stairs. Lift location can matter more than the shortest corridor. Noticing the traveller is part of noticing the route.\n\nThe audit also exposes a training gap rather than a vocabulary gap. Most composite helpers already knew platform, departure, left and right. Few habitually asked the tourist to repeat the route back. Checking felt awkward, slow or faintly insulting to adult strangers. Reframing repeat back as a shared safety check removes that awkwardness. Pilots, nurses and dispatchers echo critical numbers without loss of dignity. Station helpers can borrow that professional norm for travel numbers. Ohta's confirmation check analysis gives the move linguistic legitimacy [10]. Training should practise the echo until it feels ordinary.\n\nFor Brazilian classrooms, the station scenario connects English to local geography. Students can map their own bus station, market, school gate or health post. They can identify landmarks that a stranger would genuinely recognise there. They can test whether farmácia, bilheteria and plataforma need bilingual naming. They can role-play announcements, queues and a coach leaving in twelve minutes. Assessment then observes arrival, repair and kindness under mild pressure. That task honours English as global communication in a Brazilian place [1]. It also gives quieter students a precise, learnable speaking repertoire.\n\nOne further pattern concerns the order in which facts were delivered. Helpers who began with a long story about the station lost attention early. Helpers who began with platform and departure secured the urgent facts first. Landmarks then explained how to reach the already named destination. That sequence mirrors how a worried listener prioritises information. Destination before journey, deadline before detail, echo before farewell. Reversing the order forced tourists to hold context without a goal. Several class D failures began with local history instead of numbers. Order is therefore a quiet form of accommodation in itself [4].\n\nThe findings also suggest a simple poster for classroom and station walls. Four words can hold the whole repertoire in view during practice. Platform, departure, landmarks, echo fits on one line above a desk. Students can glance at that line while role-playing a lost tourist. Helpers can glance at it while a real queue builds behind them. The poster does not replace judgement about disability, safety or urgency. It prevents the most common omission, which is failing to check. Visible prompts turn good intentions into repeatable public behaviour."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit English directions for a lost tourist. The method coded ninety-six invented composite bus station encounters with declared criteria. Each case was classed by platform, departure, landmark chain, ticket checking and repeat back. The result is clear within that composite evidence and its stated limits. Platform, departure, landmarks and repeat back together produced the fewest difficult outcomes. Vague gestures and fast idiomatic explanations produced the most hesitation and error. Written notes helped only when someone checked that the tourist understood them. Friendly English is therefore not automatically usable English at a station.\n\nThe contribution extends lingua franca research into timed wayfinding under pressure. It also offers a novel classroom repertoire for global English in Brazil. Students learn to state the platform before describing the whole hall. They learn to say the departure slowly and separate similar numbers. They learn to chain two landmarks that a stranger can actually see. They learn to request repeat back without sounding like an examiner. Those moves turn mediation into a habit rather than a lucky improvisation. The original audit frame can travel to airports, hospitals, campuses and markets.\n\nHelpers and teachers should therefore treat checking as part of the answer. Ask the tourist to repeat platform, departure and the first landmark. Listen for swapped numbers, missing turns and confused destination names. Correct the single wrong element, then ask for the echo again. Point to the exact line on the departure board while speaking. Name the sign in Portuguese and English when matching may fail. Those small acts respect the tourist's money, time and confidence. They also make the station feel legible to someone far from home.\n\nA lost tourist does not need a lecture on English grammar. The tourist needs a route that survives luggage, noise and twelve minutes. Platform, departure, landmarks and repeat back fit inside one calm answer. That answer can be taught, practised, observed and improved in class. It can also be printed beside an information desk for staff. English then becomes a public tool rather than a private school subject. Give the stranger anchors and a chance to echo them. The coach, the platform and the journey become reachable together.\n\nStation managers could adopt the same four anchors without expensive technology. A small card at the information desk can prompt platform, departure, landmarks and echo. Training can include one deliberate mishearing in every practice encounter. Supervisors can observe whether checking happens, not only whether English sounds fluent. Passenger satisfaction depends partly on that feeling of being safely handed over [12]. Gaitan's information design work shows that small cues shape station experience [9]. Spoken cues belong in that design conversation beside signs and screens. The cheapest sign in the station may be a well-shaped sentence.\n\nThe lost tourist, the helper and the departing coach will meet again tomorrow. Their English may be brief, accented and imperfect in grammar. It can still carry a person across a hall to the right platform. State the platform, state the departure, chain two landmarks and request repeat back. Check the ticket, point to the board line and correct the echo kindly. Those moves make global English visible as care in public space. Teachers can practise them, helpers can use them and tourists can trust them. Arrival is the proof that the words worked.\n\nThat poster line summarises the contribution without reducing it to a slogan. Behind each word sits research on lingua franca use, landmarks, signage and confirmation. Behind each word also sits a stranger who needs to catch a coach. English teaching gains purpose when those two truths meet in practice. The audit shows that purpose can be coded, taught and checked. It also shows that kindness becomes stronger when it carries anchors. Platform, departure, landmarks and repeat back deserve a permanent place. They turn a brief encounter into a safe arrival."
+    }
+  ],
+  "slug": "english-bus-station-lost-tourist-platform-departure-repeat-back-audit",
+  "tables": [
+    {
+      "caption": "Direction class and difficult outcomes in ninety-six invented composite bus station encounters",
+      "rows": [
+        [
+          "Direction class",
+          "Cases",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Platform, departure, landmark chain and repeat back",
+          "20",
+          "20.8%",
+          "2"
+        ],
+        [
+          "B Platform and departure only, no landmark or check",
+          "20",
+          "20.8%",
+          "6"
+        ],
+        [
+          "C Vague gesture and friendly pointing only",
+          "18",
+          "18.8%",
+          "12"
+        ],
+        [
+          "D Fast idiomatic explanation with local names",
+          "18",
+          "18.8%",
+          "11"
+        ],
+        [
+          "E Written note or phone map without spoken check",
+          "20",
+          "20.8%",
+          "9"
+        ],
+        [
+          "All cases",
+          "96",
+          "100.0%",
+          "40"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and direction features in ninety-six invented composite bus station encounters",
+      "rows": [
+        [
+          "Feature or outcome",
+          "Cases",
+          "Share"
+        ],
+        [
+          "Smooth arrival at correct platform",
+          "56",
+          "58.3%"
+        ],
+        [
+          "Hesitation then repair",
+          "26",
+          "27.1%"
+        ],
+        [
+          "Wrong platform or abandonment",
+          "14",
+          "14.6%"
+        ],
+        [
+          "Platform number spoken",
+          "58",
+          "60.4%"
+        ],
+        [
+          "Departure time stated",
+          "52",
+          "54.2%"
+        ],
+        [
+          "Landmark chain given",
+          "39",
+          "40.6%"
+        ],
+        [
+          "Repeat back completed",
+          "31",
+          "32.3%"
+        ],
+        [
+          "Ticket inspected by helper",
+          "44",
+          "45.8%"
+        ],
+        [
+          "Written backup offered",
+          "36",
+          "37.5%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Platform, Departure, Repeat Back: English Directions for a Lost Tourist at the Bus Station"
+}
