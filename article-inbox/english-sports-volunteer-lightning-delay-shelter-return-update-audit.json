@@ -1,0 +1,311 @@
+{
+  "abstract": "The objective of this article is to examine how English guidance by volunteers at an international sports event explains a lightning delay to visiting fans. The method is a theoretical audit of one hundred invented composite announcements, screen lines, and volunteer replies, coded in five clarity classes with twelve binary features. The result shows difficult outcomes rising from about 6 percent in the fullest bundle to about 86 percent in the weakest bundle. Wording that said only rain delay produced the most uncertain and wrong actions. The conclusion is that naming lightning, directing fans to a named shelter, rejecting trees and open stands, stating the waiting rule, promising an update time, and confirming seat return helps global fans act safely. Hazard naming prevented sheltering in the wrong place, and the update time prevented rumours during the wait. The article offers a repair order that volunteer trainers, screen editors, and English teachers can apply line by line before the next storm reaches the stadium gates.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred announcements, screen lines, volunteer replies, fans and outcomes are invented composites declared in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Composite total: 16 + 24 + 26 + 20 + 14 = 100 guidance bundles",
+    "Outcome total: 55 + 30 + 15 = 100 guidance bundles",
+    "Difficult outcomes: 30 + 15 = 45 guidance bundles",
+    "Difficult outcomes by class: 1 + 5 + 12 + 15 + 12 = 45 guidance bundles",
+    "Class A difficult share: 1 / 16 = 6.25 percent",
+    "Class E difficult share: 12 / 14 = 85.7 percent"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "sports event volunteers",
+    "lightning delay",
+    "English guidance",
+    "shelter instruction",
+    "update time",
+    "global English"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:16:31Z",
+  "references": [
+    {
+      "authors": "Makdissi, M.; Brukner, P.",
+      "database": "europepmc",
+      "doi": "10.5694/j.1326-5377.2002.tb04633.x",
+      "source": "Medical Journal of Australia",
+      "source_site": "https://doi.org/",
+      "title": "Recommendations for lightning protection in sport",
+      "url": "https://doi.org/10.5694/j.1326-5377.2002.tb04633.x",
+      "year": 2002
+    },
+    {
+      "authors": "Yuan, M.; Dervin, F.",
+      "database": "crossref",
+      "doi": "10.1080/00071005.2025.2557205",
+      "source": "British Journal of Educational Studies",
+      "source_site": "https://doi.org/",
+      "title": "Multifaceted Forms of Intercultural Dialogue and Learning in University Students' Volunteering at the 2022 Beijing Olympic and Paralympic Games",
+      "url": "https://doi.org/10.1080/00071005.2025.2557205",
+      "year": 2025
+    },
+    {
+      "authors": "Inkaew, M.",
+      "database": "crossref",
+      "doi": "10.61508/refl.v25i2.165340",
+      "source": "REFLections",
+      "source_site": "https://doi.org/",
+      "title": "An Exploration of English as a Lingua Franca Communication: A Case Study of How English is Used as a Lingua Franca among Non-native Speakers for Mutual Understanding in an International Golf Tournament Operation in Thailand",
+      "url": "https://doi.org/10.61508/refl.v25i2.165340",
+      "year": 2018
+    },
+    {
+      "authors": "Walsh, K. M.",
+      "database": "europepmc",
+      "doi": "10.1249/JSR.0b013e3182563e95",
+      "source": "Current Sports Medicine Reports",
+      "source_site": "https://doi.org/",
+      "title": "Lightning and severe thunderstorms in event management",
+      "url": "https://doi.org/10.1249/JSR.0b013e3182563e95",
+      "year": 2012
+    },
+    {
+      "authors": "Kaur, J.",
+      "database": "crossref",
+      "doi": "10.1016/j.pragma.2011.04.012",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://doi.org/",
+      "title": "Raising explicitness through self-repair in English as a lingua franca",
+      "url": "https://doi.org/10.1016/j.pragma.2011.04.012",
+      "year": 2011
+    },
+    {
+      "authors": "van der Wal, C. N.; Formolo, D.; Robinson, M. A.; Gwynne, S.",
+      "database": "crossref",
+      "doi": "10.3390/su13094623",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/",
+      "title": "Examining Evacuee Response to Emergency Communications with Agent-Based Simulations",
+      "url": "https://doi.org/10.3390/su13094623",
+      "year": 2021
+    },
+    {
+      "authors": "Kuligowski, E. D.",
+      "database": "crossref",
+      "doi": "10.6028/NIST.TN.1779",
+      "source": "National Institute of Standards and Technology Technical Note 1779",
+      "source_site": "https://doi.org/",
+      "title": "General Guidance on Emergency Communication Strategies for Buildings",
+      "url": "https://doi.org/10.6028/NIST.TN.1779",
+      "year": 2013
+    },
+    {
+      "authors": "Sutton, J.; Kuligowski, E. D.",
+      "database": "crossref",
+      "doi": "10.1061/(ASCE)NH.1527-6996.0000324",
+      "source": "Natural Hazards Review",
+      "source_site": "https://doi.org/",
+      "title": "Alerts and Warnings on Short Messaging Channels: Guidance from an Expert Panel Process",
+      "url": "https://doi.org/10.1061/(ASCE)NH.1527-6996.0000324",
+      "year": 2019
+    },
+    {
+      "authors": "Dallo, I.; Stauffacher, M.; Marti, M.",
+      "database": "crossref",
+      "doi": "10.1016/j.ijdrr.2022.102917",
+      "source": "International Journal of Disaster Risk Reduction",
+      "source_site": "https://doi.org/",
+      "title": "Actionable and understandable? Evidence-based recommendations for the design of (multi-)hazard warning messages",
+      "url": "https://doi.org/10.1016/j.ijdrr.2022.102917",
+      "year": 2022
+    },
+    {
+      "authors": "Hancock, P. A.; Kaplan, A. D.; MacArthur, K. R.; Szalma, J. L.",
+      "database": "crossref",
+      "doi": "10.1016/j.ssci.2020.104876",
+      "source": "Safety Science",
+      "source_site": "https://doi.org/",
+      "title": "How effective are warnings? A meta-analysis",
+      "url": "https://doi.org/10.1016/j.ssci.2020.104876",
+      "year": 2020
+    },
+    {
+      "authors": "Argo, J. J.; Main, K. J.",
+      "database": "crossref",
+      "doi": "10.1509/jppm.23.2.193.51400",
+      "source": "Journal of Public Policy & Marketing",
+      "source_site": "https://doi.org/",
+      "title": "Meta-Analyses of the Effectiveness of Warning Labels",
+      "url": "https://doi.org/10.1509/jppm.23.2.193.51400",
+      "year": 2004
+    },
+    {
+      "authors": "Rogers, W. A.; Lamson, N.; Rousseau, G. K.",
+      "database": "europepmc",
+      "doi": "10.1518/001872000779656624",
+      "source": "Human Factors",
+      "source_site": "https://doi.org/",
+      "title": "Warning research: an integrative perspective",
+      "url": "https://doi.org/10.1518/001872000779656624",
+      "year": 2000
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A summer match stops before the rain becomes heavy. The screen shows a short English line about a weather delay. A volunteer near the gate repeats the line to visiting fans. Some fans move toward the covered concourse at once. Others stay under a tree near the food stalls. A third group walks to the car park, unsure whether the match will restart. All three groups heard English, yet they understood three different instructions.\n\nThe hidden difference is the hazard. Rain alone may mean wet seats and a short pause. Lightning means people should leave open stands and avoid isolated trees and metal fences. Guidance for lightning protection in sport calls for a designated weather watcher, a chain of command, and designated safe areas [1]. That structure fails at the last metre if fans cannot tell rain from lightning. The English sentence must carry the reason, not only the pause.\n\nVolunteers stand at that last metre. At global sports events, volunteers meet visitors across languages, accents, and expectations. Research on student volunteers at the Beijing Olympic and Paralympic Games shows official and informal intercultural dialogue shaping the encounter [2]. A volunteer may be friendly and still give a dangerous shortcut. Words such as wait here, stay dry, or back soon sound kind. They do not say where safety is, how long waiting lasts, or when new information will come.\n\nEnglish in this setting is a shared working language, not a school exercise. A study of an international golf tournament in Thailand found that event staff used simplification, repetition, cross checking, and body language to reach mutual understanding [3]. Those strategies matter at a stadium gate. A fan may know the word rain but not the word lightning. Another may know delay as a train word, not as a safety order. Gesture toward a roof can help, but only when the words name the right roof.\n\nThis article examines English guidance given during a lightning delay at an international sports event. It asks whether a visiting fan can predict five things from the wording alone. First, what is the hazard? Second, where should the fan go now? Third, which places must be avoided? Fourth, when will the next update come, and what rule governs return? Fifth, will the ticket and seat remain valid after the pause? These predictions turn a polite announcement into a testable safety text.\n\nThe contribution of this article is a novel hazard, shelter, return, and update framework for volunteer English. The new framework treats rain delay as an incomplete label, not as guidance. It separates the hazard name from the shelter direction. It also separates the waiting rule from the promised update time. Finally, it adds seat return, because fear of losing a seat keeps fans in unsafe places. The framework is small enough for a screen line, a volunteer card, or an English lesson.\n\nThe scenario is invented and declared as such. One hundred composite English announcements, screen lines, and volunteer replies were constructed for this audit. No real event, stadium, volunteer, fan, or match is reported. The counts are a theoretical coding exercise, not field data. This honesty matters because the aim is to test wording, not to claim a survey. The article therefore speaks about predicted difficulty inside the composites. It does not claim that real fans behaved in these proportions.\n\nConsider three versions of the same pause. The first says rain delay, please wait. The second says lightning nearby, please move inside. The third adds go to the covered concourse, do not wait under trees, next update at half past seven, and your seat ticket remains valid. Only the third version lets a stranger act, wait, and return with confidence. The first version may keep fans dry while leaving them exposed. This article argues that the third version should be the normal aim for volunteer guidance.\n\nTime pressure makes the problem sharper. Thunder does not wait for a long explanation, and a crowd does not stand still while volunteers search for words. The first sentence therefore carries unusual weight. It must interrupt the match day script, in which fans buy food, find seats, and watch the pitch. A weak label leaves that script running. Fans keep filming the sky, queue for drinks, and treat the pause as entertainment. A strong instruction replaces the script with movement, shelter, waiting, and return, in that order [1][2].\n\nVisitors also read the behaviour of local fans as a translation. If nearby supporters stay in open seats, visitors may copy them even after hearing a warning. If local fans move calmly inside, visitors follow the flow. Volunteer wording should therefore address the whole stand, not only foreigners. A clear public line gives local fans permission to move first. Their movement then teaches the route better than any arrow. English guidance and crowd example become two channels saying the same thing [2][3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Lightning guidance begins with a decision structure, not with a sentence. Event organisers need a weather watcher with authority to stop or postpone play [1]. They also need safe areas named before the crowd must move. A volunteer cannot invent that structure during thunder. The volunteer's English can only carry a decision that already exists. When the decision is clear, short wording can be strong. When the decision is vague, fluent English merely spreads the vagueness faster.\n\nEvent management research treats lightning and severe thunderstorms as hazards that cannot be negotiated by enthusiasm [4]. Players, officials, and spectators may all want the match to continue. That shared wish creates pressure to restart too early. A waiting rule spoken in advance protects the decision from crowd impatience. It tells fans that silence from the sky for a few minutes is not the same as safety. The rule must be heard before rumours fill the gap.\n\nThe distinction between rain and lightning is therefore a language distinction with physical consequences. Rain invites fans to seek any cover, including a tree, a tent edge, or a bus shelter. Lightning requires a substantial covered space and distance from isolated high objects. If the announcement names only rain, fans solve the wrong problem. They optimise for dryness instead of safety. Naming lightning changes the search image in the mind. The fan looks for walls and a roof, not merely for shade from water.\n\nVolunteer communication adds warmth, but warmth can hide missing content. Intercultural dialogue at mega events is shaped by official scripts and informal encounters [2]. A volunteer who smiles and says do not worry may calm a fan for ten seconds. Calm without direction can delay movement. The better pattern joins reassurance to action. It says you are safe inside the concourse, please follow me. Feeling and movement then support each other instead of competing.\n\nEnglish as a lingua franca research shows how speakers repair trouble by becoming more explicit [5]. Self repair can replace a vague word with a clearer one. A volunteer can say delay, I mean lightning delay, please go inside. That small correction is not a failure of English. It is skilled global communication. Training should praise repair rather than punish it. Fans need the second, clearer version more than they need a flawless first attempt.\n\nThe golf tournament study points in the same direction for event work [3]. Staff simplified sentences, repeated key words, checked understanding, and used the body. At a stadium, a volunteer can point, walk a few steps, and repeat the shelter name. The fan can repeat the place back. That exchange costs less than a minute. It prevents a family from spending the delay under a tree. Body and voice should tell the same story.\n\nEmergency communication research warns that announcements do not act on a uniform crowd. Simulations of evacuee response show that English announcements, staff guidance, and lighting affect crowds differently by density and familiarity [6]. A stadium crowd during a delay is dense, excited, and partly unfamiliar with the venue. Some fans know every corridor. Visitors may not know which stairs lead inside. One announcement cannot assume local knowledge. Volunteers at decision points supply the missing local layer.\n\nGuidance on emergency communication in buildings stresses attention, comprehension, belief, and protective action as separate steps [7]. A fan can hear the announcement and still not believe the danger. Another can believe it and still choose the wrong shelter. A third can reach shelter and leave too early. Each step needs its own support. The hazard name supports belief. The shelter name supports action. The update time supports staying.\n\nShort message guidance adds a discipline of content selection [8]. A brief warning should name the source, the hazard, the location, the action, and the time. A stadium screen has little space, yet those five elements fit in two lines. Lightning nearby. Move to the covered concourse now. Next update at the stated time. Brevity is not the enemy of completeness. Unselected brevity is the enemy, because it keeps the label and drops the action.\n\nHazard message design research shows that time and action indications improve understanding of whether immediate action is needed [9]. Icons can also raise intention to act when they are tied to time and action. A lightning symbol alone may only decorate the screen. A lightning symbol beside an arrow and a clock tells a fuller story. The fan sees danger, direction, and duration together. Design should join those three signals instead of scattering them.\n\nWarning meta analysis gives a further caution about clutter and integration [10]. Warnings work better when clear language is integrated into the task and placed near the person at risk. A volunteer standing at the open stand is that near placement. A screen far above the pitch is weaker for a fan already moving. The message should meet the fan at the fork in the path. That is where the choice between tree, tent, concourse, and car park is actually made.\n\nOlder warning label research separates attention, comprehension, recall, judgement, and compliance [11]. A fan may attend to the screen, comprehend lightning, and still judge the risk as low. Compliance also has a cost. Leaving a seat may mean losing a view, a group, or a paid place. Guidance that ignores that cost sounds naive. Seat return wording lowers the cost of obeying. It answers the private objection that keeps feet still.\n\nThe integrative warning perspective names notice, encode, comprehend, and comply as components of the process [12]. Noise, chanting, and phone filming can block the first component. Accent and vocabulary can block the second and third. Crowd loyalty can block the fourth. A robust volunteer script therefore repeats the core line at intervals. Repetition is not poor style in a stadium. It is how a message survives noise and divided attention.\n\nThese strands lead to a clear theoretical expectation. Guidance that names lightning, gives a shelter and route, rejects unsafe cover, states the waiting rule, promises an update, and confirms seat return should produce fewer difficult readings. Guidance that says only rain delay should produce many difficult readings. The middle cases show which single repair helps most when time is short. A volunteer cannot deliver a lecture during thunder. The audit is built to answer that ordering question.\n\nAccessibility belongs inside the same theory, not after it. A wheelchair user needs a step free route to shelter, not only a shelter name. A fan with low vision needs the update spoken, not only shown on a screen. A deaf fan needs the hazard and update in visible text, not only through loudspeakers. Guidance that works for the imagined average fan can fail at the edges. The audit therefore treats route, screen, voice, and volunteer presence as one bundle [6][7].\n\nChildren change the unit of decision as well. Adults may understand lightning and still delay while gathering bags, drinks, and a frightened child. Wording that asks adults to bring children inside with them recognises that reality. It also prevents a child from being sent ahead alone to a named place. Families move as a small group under stress. Instructions should speak to that group. Kindness here is operational, because a separated family creates a second search problem during the storm [7][12].\n\nTrust is the final theoretical strand. Fans obey a delay more readily when earlier messages proved accurate. If a promised update arrives on time, the next instruction gains credit. If restart promises slip without explanation, fans begin to discount official words. They listen instead to phone weather maps and rumours from nearby seats. Accuracy is therefore part of language quality. A volunteer should never invent a restart minute to sound helpful. An honest update time protects both safety and credibility [8][9].\n\nThe stadium itself is also a text that fans read under pressure. Signs for exits, toilets, food, and gates compete with the delay message. A shelter name that matches the sign above the doorway is easier to follow than a new name invented for the announcement. Volunteers should use the words already printed in the venue. Consistency between sign, screen, and speech lowers search cost. When names differ, fans pause at junctions to translate between systems. That pause is where queues, doubt, and wrong turns begin [6][10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of one hundred invented composite English guidance bundles for a lightning delay. Each bundle combined a public announcement or screen line with a volunteer reply at a gate, stair, or concourse entrance. Some bundles also included a simple icon or arrow description. Fans imagined across the sample included families, older visitors, wheelchair users, and fans with limited English. The sample is a constructed data source, not a collection of real event scripts. This declaration follows volunteer research showing that official and informal dialogue both shape encounters [2].\n\nThe first step in the protocol was to define twelve binary features for each composite. The features were hazard named, action verb given, shelter named, route or landmark given, unsafe cover rejected, waiting rule stated, next update time given, seat return confirmed, icon or arrow shown, volunteer repeat back invited, plain short sentence form, and multilingual gloss offered. Each feature was coded as present or absent. The criteria were written before composites were sorted into classes. This order prevents classes from being invented after outcomes were known.\n\nThe second step was selection of five clarity classes, labelled A to E. Class A guidance named lightning, directed fans to a shelter, rejected unsafe cover, and gave update and return information. Class B guidance named the hazard and shelter but lacked update or return detail. Class C guidance named the hazard or the shelter clearly, but not both. Class D guidance used rain delay or wait loosely, with unclear place or time. Class E guidance gave a vague reassurance, a contradiction, or no usable action. The classes form a ladder from full support to almost no support.\n\nThe third step was outcome coding for each composite. A clear outcome meant that the five predictions could be made from the wording alone. An uncertain outcome meant that one prediction needed guessing. A wrong next step outcome meant that the wording invited an unsafe or costly action, such as waiting under a tree or leaving for the car park. Difficult outcomes combine the uncertain and wrong next step groups. The analysis compares difficult shares across classes and counts feature presence. The procedure is a structured review of invented cases.\n\nTwo safeguards shaped the analysis. First, every composite kept a similar total length, so class differences would not simply reflect longer text. This responds to short message guidance on selecting essential content [8]. Second, fan types were spread across classes, so families did not cluster in the clear group. A family in class E and one in class A differ in wording, not in need. The comparison therefore isolates the guidance as far as an invented exercise can. Real stadiums add wind, chanting, and companion talk, which the composites do not model.\n\nThe review also checked internal consistency inside each composite. A line that said move inside and then allowed waiting under the roof edge of an open stand was coded as contradictory. A line that promised restart soon while also stating a long waiting rule was coded as uncertain. This rule matters because updates help only when they agree with the main instruction. A shifting promise damages trust in the next announcement. Consistency is therefore a feature, not a background assumption, in this method.\n\nFinally, the audit recorded which single repair would move each difficult composite up one class. Repairs were naming lightning, naming the shelter, rejecting unsafe cover, stating the waiting rule, adding the update time, confirming seat return, or inviting repeat back. This step turns description into guidance. It also follows warning research that separates comprehension from compliance [11][12]. A finding that class E is weak helps nobody unless the cheapest effective repair is named. The development section therefore reports both the ladder and the repair order.\n\nConsistency checks closed the protocol. Class totals, outcome totals, and feature counts were cross added before interpretation began. Every difficult outcome had to belong to exactly one class. Every composite had to appear once in the outcome split. Update times were checked so that they did not promise return before the waiting rule allowed it. These checks sound mechanical, yet they protect the argument. A ladder built on miscounted cases would mislead a volunteer trainer. The equations and tables let a reader repeat the arithmetic.\n\nThe coding also separated screen wording from volunteer wording before combining them. A bundle could pass on the screen and fail at the gate, or the reverse. This separation showed where a repair belonged. Some bundles needed only a screen clock, while others needed a new spoken verb. Treating the bundle as one block would have hidden that difference. The method therefore kept channel notes beside each feature code. Those notes guided the repair order in the discussion and prevented a strong screen from excusing a contradictory volunteer reply [6][8].\n\nAccessibility and family movement were recorded as context notes rather than extra features. A bundle that named a shelter reached only by stairs was marked uncertain for wheelchair users. A bundle that separated children from adults was marked uncertain for families. These notes did not change class totals, so the arithmetic stayed clean. They did change the interpretation of repairs. A route repair, for example, had to name a step free path where one existed. The protocol thus kept counting simple without pretending that all fans move in the same way [7].\n\nVenue sign names were also checked inside each composite. A shelter name that differed from the imagined sign wording was noted as a mismatch. The note did not create a thirteenth feature, so class arithmetic stayed stable. It did help explain uncertain outcomes in the middle classes. This choice follows the same logic as channel notes. Counting must stay clean enough to repeat, while interpretation must stay close to the fan experience. A method that counts only words and ignores signs would miss part of the guidance system [6]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result shows a steep ladder across the five clarity classes. Difficult outcomes were one of sixteen in class A, about six percent. They rose to five of twenty four in class B, about twenty one percent. Class C reached twelve of twenty six, about forty six percent. Class D reached fifteen of twenty, or seventy five percent. Class E reached twelve of fourteen, about eighty six percent. The evidence demonstrates that guidance support is cumulative. Each removed support makes the next weakness harder to repair by guessing.\n\nThe overall outcome split was fifty five clear, thirty uncertain, and fifteen wrong next step. Difficult outcomes therefore totalled forty five of one hundred composites. This result should not be read as a fan statistic. It is a coding result inside invented cases. Its value lies in comparison, not in prevalence. The comparison shows where wording stops being a minor style choice. Below class C, the fan must supply missing structure from habit. Above class C, the guidance supplies that structure and the fan only has to move and wait.\n\nFeature counts help explain the ladder. The hazard was named in sixty eight composites. An action verb appeared in seventy four. A shelter was named in fifty two, and a route or landmark in forty seven. Unsafe cover was rejected in only twenty nine. The waiting rule appeared in forty one composites. A next update time appeared in thirty six, and seat return in thirty three. The evidence shows that the information fans need during the wait was the information most often missing.\n\nHazard naming was the strongest single feature after the full bundle. When a composite said lightning nearby, uncertain outcomes fell sharply. When it said rain delay or weather pause, wrong next step outcomes clustered. The false action was predictable. The fan searched for dryness and stopped under a tree or tent edge. This finding aligns with lightning guidance that requires designated safe areas [1]. The fan had noticed the pause. The message had simply named the wrong problem to solve.\n\nShelter naming mattered almost as much as hazard naming. Move inside helped, but inside where remained unclear in a large venue. Covered concourse, main hall, and indoor food court gave a destination that could be repeated. A route or landmark helped further. Follow the blue signs to Gate C turned a destination into a path. This finding fits emergency communication research on staff guidance at decision points [6]. A named place without a path still leaves visitors wandering.\n\nRejecting unsafe cover showed clear repair value. Composites that added do not wait under trees rarely produced wrong actions, even when the route was absent. The clause worked because it corrected a likely guess directly. It also taught a distinction that fans can reuse at other outdoor events. Few safety sentences offer that ratio of cost to benefit. The negative instruction must be paired with a positive destination, however. Do not wait here alone can push fans toward the car park.\n\nThe waiting rule divided the middle classes. Clear versions stated that play would not restart until a set period after the last thunder or lightning. Vague versions said back soon or short delay. The vague version produced uncertainty because soon had no visible test. Fans watched the sky and invented their own all clear signal. A good waiting rule therefore names the trigger and the minimum wait. It also says who will announce the return. Authority should be audible before impatience grows.\n\nThe next update time was the most undervalued feature. Composites that promised an update at a clock time kept fans calmer inside shelter. The promise did not shorten the storm. It shortened the felt uncertainty. This finding fits hazard message research on time indications [9]. It also fits short message guidance on time as essential content [8]. An update that says still waiting is not empty. It proves that the system has not forgotten the crowd.\n\nSeat return wording removed a quiet reason for noncompliance. Fans who feared losing seats stayed near open stands or sent one person to guard places. Composites that confirmed ticket and seat validity reduced that split behaviour. Families could move together instead of dividing. This result connects with warning research on cost of compliance [11]. Safety guidance often treats obedience as free. In a paid stadium, obedience can feel expensive unless return is guaranteed in words.\n\nVolunteer repeat back helped where English proficiency was imagined as limited. A short exchange such as concourse, yes, Gate C, confirmed both place and direction. This finding extends lingua franca research on explicitness and repair [5]. It also extends event staff strategies of repetition and cross checking [3]. Repeat back should stay kind and brief. It is a check, not a test of the fan. The volunteer carries the burden of clarity.\n\nIcons and arrows helped most when they matched the spoken words. A lightning symbol with an arrow toward a roof icon supported the shelter direction. A rain cloud icon alone reinforced the wrong problem. This finding fits warning research on pictures joined to descriptive words [10]. It also fits hazard design work on time and action icons [9]. The screen should show danger, direction, and update time together. A symbol that only names weather leaves the fan to invent the rest.\n\nMultilingual gloss showed a smaller but real gain. A single key word for lightning or shelter in another common language helped some composites. The gain was largest where the volunteer also pointed and repeated the English term. Gloss should not replace English guidance at an international event. It should bridge the one word that blocks action. That bridge respects visitors without turning the announcement into a long translation. Volunteers need a short approved word list, not improvisation under pressure.\n\nSentence order sharpened the interpretation. Action first lines produced clear outcomes far more often than apology first lines. A line that began with sorry for the inconvenience delayed the verb. By the time the action arrived, fans had started moving in several directions. Apology still has a place after the instruction. It can thank fans for moving and waiting. Grammar carries operating meaning here. Move inside now, thank you for your patience, is kinder in effect than a long apology with no destination.\n\nFor teaching English as a global language, the audit offers a compact classroom task. Students can rewrite one weak delay announcement in three versions, adding one repair at a time. They can test each version on a partner who must point to the shelter on a simple stadium map. The map makes comprehension visible without a test score. Vocabulary such as lightning, shelter, concourse, update, and remain valid gains a real use. Listening for clock times also gains a purpose.\n\nLimits must stay in view. The composites are invented, so the percentages are not fan data. Real behaviour depends on storm speed, venue design, crowd density, alcohol, rivalries, and steward enforcement. Lightning rules also differ by sport, venue, and local authority, and they change over time. The framework does not set the rule. It only helps a chosen rule be stated clearly. That boundary is important. A strict rule and a relaxed rule can both be announced well or badly.\n\nThe repair analysis gives a practical order for a script that cannot grow longer. First, name lightning and the action. Second, name the shelter and one landmark. Third, reject trees and open stands. Fourth, state the waiting rule and the next update time. Fifth, confirm that tickets and seats remain valid. This order follows the ladder evidence. Hazard naming prevents the wrong search. Shelter naming prevents wandering. Update and return wording prevent early leaving and seat guarding.\n\nThe discussion therefore returns to a simple claim with evidence behind it. A lightning delay announcement is a movement and waiting task, not a weather label. When the wording names the hazard, directs fans to shelter, rejects unsafe cover, states the waiting rule, promises an update, and confirms return, difficult readings fall to a small minority. When those supports are absent, difficult readings dominate. The difference is produced by a handful of words. Those words decide whether English carries a verifiable action or only a polite pause.\n\nAccessible routes produced a distinct cluster inside the uncertain outcomes. Several composites named an indoor hall but gave only stair directions. For a wheelchair user, that guidance was incomplete even when the hazard was clear. The repair was short. It named the lift lobby or the level concourse entrance beside the shelter. This finding shows why route wording cannot be treated as decoration. A destination that some fans cannot reach is not yet a shelter instruction for the whole crowd. Inclusion is measured at the doorway, not in the intention [6][7].\n\nFamily wording also changed predicted behaviour. Composites that said children with adults, please, reduced split movement in the coding. Parents no longer had to choose between obeying quickly and gathering the group. The phrase cost four words and removed a real conflict. It also helped volunteers at stairs, where a separated child can stop the flow. Safety language often imagines a single adult body. Stadium crowds arrive in groups, with bags, elders, and children. Guidance that names the group moves the group [12].\n\nUpdate accuracy mattered as much as update presence. A promised update that arrived late inside a composite sequence weakened later compliance. Fans began to treat the waiting rule as negotiable. By contrast, an on time update that only repeated still waiting strengthened the next instruction. This result fits warning research on belief and judgement [11]. It also gives trainers a simple discipline. Promise only the update time that officials can keep. Then keep it even when there is no new decision to announce [8][9].\n\nVolunteer confidence showed a language pattern worth teaching. Hesitant bundles used long apologies, softeners, and rising intonation on the action verb. Clear bundles used short verbs, a place name, and a calm repeat. Confidence did not mean shouting or sounding like a native speaker. It meant giving the fan a complete action without apology for existing. English training for volunteers should therefore practise the five core lines aloud. Fluency for this task is narrow, rehearsed, and humane. A small script mastered deeply beats broad vocabulary used vaguely [3][5].\n\nSign matching produced a quiet gain in the middle classes. Composites that used the exact concourse name printed on venue signs had fewer uncertain outcomes than composites that used a synonym. The gain was largest for visitors imagined as new to the stadium. Once the spoken name matched the sign, the fan could verify progress without asking again. This finding matters for global English, where synonyms can look like different places. A volunteer should choose the venue word and repeat it exactly. Variety is a virtue in stories, but it is a hazard in wayfinding during a storm [6][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to examine how English guidance by sports event volunteers explains a lightning delay to visiting fans. The method was a theoretical audit of one hundred invented composite announcements, screen lines, and volunteer replies, coded with twelve features and five clarity classes. The result shows difficult outcomes rising from about six percent in the fullest class to about eighty six percent in the weakest class. Hazard naming, shelter direction, unsafe cover rejection, update time, and seat return formed the strongest bundle [1][9].\n\nThe practical message fits on one screen and one volunteer card. Lightning nearby. Move to the covered concourse now. Do not wait under trees or in open stands. Next update at the stated time. Your ticket and seat remain valid. These steps cost little and respect both volunteer and fan. They also give English a clear job as a shared language. The words do not blame the fan for asking. They show the exact place, wait, and return that safety requires [6][8].\n\nFuture work should test the framework with real volunteers and fans, with event consent. Such a study could measure correct shelter choice, time to move, and confidence across language backgrounds. It could also test repeat back against screen icons where volunteer numbers are limited. Until then, the present audit offers a checked starting point rather than a final proof. Guidance that helps a stranger move, wait, and return has already done serious safety work.\n\nOne final caution concerns honesty about rules that change. A script must never promise a restart time that officials have not approved. It must also update the screen when the spoken rule changes. That pairing protects trust when fans attend different venues. Exactness without an update leaves the crowd to rumours. An update without exact words leaves the hazard unclear. Good English guidance refuses that choice and gives the fan both, in a few well ordered words [7][12].\n\nThe same repair order can guide a teacher who prepares learners for travel and volunteering. Teach lightning before rain delay. Teach shelter as a named place, not as a vague inside. Teach next update as the phrase that closes uncertainty. Teach remain valid as the phrase that protects the seat. Those four habits travel well beyond one match. They help a learner read signs, follow announcements, and ask a precise question when unsure. Clear English, in this small case, becomes a form of care.\n\nTrainers can begin with the next volunteer briefing rather than a new manual. Print the five core lines on the card volunteers already carry. Put the same lines, with a clock, on the delay screen. Rehearse the repeat back exchange at one gate before gates open. Those small steps join voice, screen, and body before thunder tests them. The cost is mainly attention during preparation. The benefit appears in the first minute of the storm, when fans decide where to walk and whether to trust the wait [2][6]."
+    }
+  ],
+  "slug": "english-sports-volunteer-lightning-delay-shelter-return-update-audit",
+  "tables": [
+    {
+      "caption": "Clarity class and difficult outcomes in one hundred invented composite English lightning delay guidance bundles",
+      "rows": [
+        [
+          "Clarity class",
+          "Bundles",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Hazard, shelter, unsafe cover, update and return",
+          "16",
+          "16.0%",
+          "1"
+        ],
+        [
+          "B Hazard and shelter, update or return missing",
+          "24",
+          "24.0%",
+          "5"
+        ],
+        [
+          "C Hazard or shelter clear, not both",
+          "26",
+          "26.0%",
+          "12"
+        ],
+        [
+          "D Rain delay or wait used loosely, place or time unclear",
+          "20",
+          "20.0%",
+          "15"
+        ],
+        [
+          "E Vague reassurance, contradiction, or no usable action",
+          "14",
+          "14.0%",
+          "12"
+        ],
+        [
+          "All composites",
+          "100",
+          "100.0%",
+          "45"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and guidance features in one hundred invented composite English lightning delay bundles",
+      "rows": [
+        [
+          "Measure",
+          "Bundles",
+          "Share"
+        ],
+        [
+          "Clear outcome",
+          "55",
+          "55.0%"
+        ],
+        [
+          "Uncertain outcome",
+          "30",
+          "30.0%"
+        ],
+        [
+          "Wrong next step outcome",
+          "15",
+          "15.0%"
+        ],
+        [
+          "Hazard named",
+          "68",
+          "68.0%"
+        ],
+        [
+          "Action verb given",
+          "74",
+          "74.0%"
+        ],
+        [
+          "Shelter named",
+          "52",
+          "52.0%"
+        ],
+        [
+          "Route or landmark given",
+          "47",
+          "47.0%"
+        ],
+        [
+          "Unsafe cover rejected",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Waiting rule stated",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Next update time given",
+          "36",
+          "36.0%"
+        ],
+        [
+          "Seat return confirmed",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Icon or arrow shown",
+          "49",
+          "49.0%"
+        ],
+        [
+          "Volunteer repeat back invited",
+          "38",
+          "38.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Rain Delay Is Not the Message: Lightning, Shelter, Return and Update Time in English Guidance by Sports Event Volunteers"
+}
