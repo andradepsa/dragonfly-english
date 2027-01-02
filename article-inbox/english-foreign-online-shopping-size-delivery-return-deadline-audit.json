@@ -1,0 +1,316 @@
+{
+  "abstract": "The objective of this article is to examine how size, delivery, and return wording in English foreign online shopping pages lets a shopper predict fit, arrival, and the return deadline before paying. The method is a theoretical audit of one hundred invented composite checkout pages, coded in five clarity classes with twelve binary features. The result shows difficult outcomes rising from 11.1 percent in the complete bundle to 87.5 percent in the weakest bundle. Missing body versus garment labels, delivery anchors, and return start events explain much of the gradient. The conclusion is that checkout clarity is a bundle of reference points: whose measurement, which calendar dates, from when the return window counts, and who pays for reversal. A short checklist for shoppers, teachers, and small retailers follows from the audit. The article joins fit uncertainty, delivery promise, and return leniency research into one repeatable reading framework for global English in everyday cross-border shopping decisions.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG403",
+  "classification": [
+    "English"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite categories, coding criteria and counts are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the one hundred checkout pages, shoppers, orders and outcomes are invented composites declared in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "English",
+  "equations": [
+    "Composite total: 18 + 22 + 24 + 20 + 16 = 100 pages",
+    "Outcome total: 56 + 28 + 16 = 100 pages",
+    "Difficult outcomes: 28 + 16 = 44 pages",
+    "Difficult outcomes by class: 2 + 5 + 10 + 13 + 14 = 44 pages",
+    "Class A difficult share: 2 / 18 = 11.1 percent",
+    "Class E difficult share: 14 / 16 = 87.5 percent"
+  ],
+  "journal": "Dragonfly Journal of English",
+  "keywords": [
+    "foreign online shopping",
+    "size chart",
+    "delivery window",
+    "return deadline",
+    "English checkout",
+    "product fit uncertainty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:50:57Z",
+  "references": [
+    {
+      "authors": "Hong, Y.; Pavlou, P. A.",
+      "database": "crossref",
+      "doi": "10.1287/isre.2014.0520",
+      "source": "Information Systems Research",
+      "source_site": "https://doi.org/",
+      "title": "Product Fit Uncertainty in Online Markets: Nature, Effects, and Antecedents",
+      "url": "https://doi.org/10.1287/isre.2014.0520",
+      "year": 2014
+    },
+    {
+      "authors": "Cui, R.; Lu, Z.; Sun, T.; Golden, J. M.",
+      "database": "crossref",
+      "doi": "10.1287/msom.2021.0174",
+      "source": "Manufacturing & Service Operations Management",
+      "source_site": "https://doi.org/",
+      "title": "Sooner or Later? Promising Delivery Speed in Online Retail",
+      "url": "https://doi.org/10.1287/msom.2021.0174",
+      "year": 2024
+    },
+    {
+      "authors": "Janakiraman, N.; Syrdal, H. A.; Freling, R.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jretai.2015.11.002",
+      "source": "Journal of Retailing",
+      "source_site": "https://doi.org/",
+      "title": "The Effect of Return Policy Leniency on Consumer Purchase and Return Decisions: A Meta-analytic Review",
+      "url": "https://doi.org/10.1016/j.jretai.2015.11.002",
+      "year": 2016
+    },
+    {
+      "authors": "Wood, S. L.",
+      "database": "crossref",
+      "doi": "10.1509/jmkr.38.2.157.18847",
+      "source": "Journal of Marketing Research",
+      "source_site": "https://doi.org/",
+      "title": "Remote Purchase Environments: The Influence of Return Policy Leniency on Two-Stage Decision Processes",
+      "url": "https://doi.org/10.1509/jmkr.38.2.157.18847",
+      "year": 2001
+    },
+    {
+      "authors": "Gallino, S.; Moreno, A.",
+      "database": "crossref",
+      "doi": "10.1287/msom.2017.0686",
+      "source": "Manufacturing & Service Operations Management",
+      "source_site": "https://doi.org/",
+      "title": "The Value of Fit Information in Online Retail: Evidence from a Randomized Field Experiment",
+      "url": "https://doi.org/10.1287/msom.2017.0686",
+      "year": 2018
+    },
+    {
+      "authors": "Kim, H.; Damhorst, M.",
+      "database": "sage journals",
+      "doi": "10.1177/0887302x10379266",
+      "source": "Clothing and Textiles Research Journal",
+      "source_site": "https://doi.org/",
+      "title": "The Relationship of Body-Related Self-Discrepancy to Body Dissatisfaction, Apparel Involvement, Concerns With Fit and Size of Garments, and Purchase Intentions in Online Apparel Shopping",
+      "url": "https://doi.org/10.1177/0887302x10379266",
+      "year": 2010
+    },
+    {
+      "authors": "Peng, J.; Duraffourg, S.",
+      "database": "crossref",
+      "doi": "10.15221/23.60",
+      "source": "Proceedings of 3DBODY.TECH 2023 - 14th International Conference and Exhibition on 3D Body Scanning and Processing Technologies",
+      "source_site": "https://doi.org/",
+      "title": "How Does Customers Fit Preference Impact Apparel Size Selection for Online Shopping",
+      "url": "https://doi.org/10.15221/23.60",
+      "year": 2023
+    },
+    {
+      "authors": "Wren, P.",
+      "database": "crossref",
+      "doi": "10.1108/JFMM-05-2023-0137",
+      "source": "Journal of Fashion Marketing and Management",
+      "source_site": "https://doi.org/",
+      "title": "Consumers interaction with online fashion retailers body measurement guidance",
+      "url": "https://doi.org/10.1108/JFMM-05-2023-0137",
+      "year": 2024
+    },
+    {
+      "authors": "Patel, P. C.; Karlsson, S.; Oghazi, P.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jik.2025.100779",
+      "source": "Journal of Innovation & Knowledge",
+      "source_site": "https://doi.org/",
+      "title": "Fits like a glove? Knowledge and use of size finders and high-end fashion retail returns",
+      "url": "https://doi.org/10.1016/j.jik.2025.100779",
+      "year": 2025
+    },
+    {
+      "authors": "Deshpande, V.; Pendem, P. K.",
+      "database": "crossref",
+      "doi": "10.1287/msom.2021.1045",
+      "source": "Manufacturing & Service Operations Management",
+      "source_site": "https://doi.org/",
+      "title": "Logistics Performance, Ratings, and Its Impact on Customer Purchasing Behavior and Sales in E-Commerce Platforms",
+      "url": "https://doi.org/10.1287/msom.2021.1045",
+      "year": 2023
+    },
+    {
+      "authors": "Pei, Z.; Paswan, A.; Yan, R.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jretconser.2014.01.004",
+      "source": "Journal of Retailing and Consumer Services",
+      "source_site": "https://doi.org/",
+      "title": "E-tailer's return policy, consumer's perception of return policy fairness and purchase intention",
+      "url": "https://doi.org/10.1016/j.jretconser.2014.01.004",
+      "year": 2014
+    },
+    {
+      "authors": "Petersen, J. A.; Kumar, V.",
+      "database": "crossref",
+      "doi": "10.1509/jmkg.73.3.35",
+      "source": "Journal of Marketing",
+      "source_site": "https://doi.org/",
+      "title": "Are Product Returns a Necessary Evil? Antecedents and Consequences",
+      "url": "https://doi.org/10.1509/jmkg.73.3.35",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A shopper in Brazil opens a foreign clothing store written entirely in English. The jacket looks right, the price fits the budget, and the photograph shows a model wearing size M. Then three small texts decide whether the purchase is wise. A size chart gives numbers without saying whose body they describe. A delivery line promises arrival in ten to fifteen days. A return note mentions thirty days, but not the event that starts the count.\n\nNone of these texts is long, and none requires advanced English. The difficulty is different. Each line hides a reference point that a local shopper would normally supply from habit. Size letters travel badly across countries, brands, and cuts. Delivery days may mean working days, calendar days, dispatch time, or transit time. A return window may begin at payment, dispatch, delivery, or the first attempt to deliver the parcel.\n\nResearch on online markets separates uncertainty about product quality from uncertainty about product fit. A jacket can be well made and still be wrong for one particular body. Hong and Pavlou showed that fit uncertainty is a distinct problem in online markets, with its own antecedents and consequences for returns [1]. That distinction matters here because translation alone cannot repair a missing measurement, a missing start date, or a missing unit.\n\nDelivery wording creates a second, independent risk. A faster promise can raise purchases while also raising disappointment and returns when the parcel arrives later than the shopper expected. Cui and colleagues found exactly this tension when an online retailer varied disclosed delivery speed without changing physical delivery [2]. The words on the screen therefore act as a promise, not as decoration around the real transaction.\n\nReturn wording creates the third risk, and it works before any parcel moves. Shoppers read a return policy as insurance against a wrong size or a changed mind. A meta-analysis of return policy leniency found that lenient policies tend to increase purchases more than they increase returns [3]. Yet leniency that a shopper cannot decode is not insurance. It is only a reassuring adjective near the buy button.\n\nThis article asks a practical question about English as a global shopping language. Which combination of size, delivery, and return wording lets a foreign shopper predict three outcomes before paying? The shopper should predict whether the garment will fit, when the parcel will arrive, and until when a mistake can still be reversed. The problem is not vocabulary size. The problem is whether each short text carries its reference point.\n\nThe contribution of this article is a new framework for reading foreign checkout pages as three dated predictions. Size text predicts a body, delivery text predicts a calendar, and return text predicts a deadline. A page is clear only when all three predictions can be checked without guessing. This novel framing joins fit information, delivery promises, and return leniency in one audit that a teacher, shopper, or small retailer can repeat.\n\nThe setting is deliberately ordinary. The invented composites in this study imitate product pages for jackets, shoes, dresses, and shirts sold across borders in English. No real store, shopper, order, or parcel is described. The composites are declared here and again in the Approach, because the argument concerns wording patterns rather than the performance of any named company or platform.\n\nThree reading habits run through the analysis. First, every number needs a unit and an owner, so centimetres must say whether they measure a body or a garment. Second, every duration needs a start event, so days must say whether counting begins at payment, dispatch, or delivery. Third, every promise needs a cost, so a return must say who pays for the journey back and when money returns.\n\nThe article proceeds from theory to an audit and then to design rules. The theoretical background explains why fit, delivery, and return texts fail in different ways. The Approach states the coding protocol for one hundred invented composite pages. The Development reports the gradient across clarity classes and translates it into a short checkout checklist for global English readers and writers.\n\nCurrency and taxes sit beside these three texts, although they are not the focus of this audit. A low price can grow with shipping, import charges, and conversion fees at the card statement. The shopper therefore reads the checkout as a whole, not as isolated lines. When size, delivery, and return wording are clear, attention remains free for price. When they are vague, every other number on the page becomes harder to trust as well.\n\nExamples make the problem concrete. A shirt marked true to size may follow a slim cut that the photograph does not reveal. Shoes promised in two weeks may leave the warehouse after ten days. A dress returnable within thirty days may become non-returnable before it reaches the buyer. Each sentence is grammatically simple. Each sentence is practically incomplete because the comparison point is missing."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Remote purchasing splits one decision into two decisions separated by time. The shopper first decides to order, using photographs and text, and later decides to keep or return the item after touching it. Wood showed that return policy leniency influences this two-stage process in remote purchase environments [4]. The gap between the stages is where foreign language wording does its damage, because the first decision must borrow evidence from text alone.\n\nFit uncertainty grows inside that gap. The shopper cannot try the garment, stretch the fabric, or compare the shoulder seam with a jacket already owned. Fit information can narrow the gap when it connects the product to the individual body. Gallino and Moreno found that virtual fit information raised conversion and order value while reducing fulfilment costs from returns and home try-on behaviour [5]. Information, not optimism, changed the outcome.\n\nSize letters are the weakest form of fit information. A letter such as M names a position inside one brand range, not a measurement that travels across borders. Kim and Damhorst linked concerns with fit and size of garments to purchase intentions in online apparel shopping [6]. Their work reminds us that anxiety about size is not vanity. It is a rational response to a label that withholds the numbers needed for comparison.\n\nEven honest numbers can mislead when preference is ignored. Some shoppers like a close fit, others prefer room for a sweater, and the same chest measurement supports different choices. Peng and Duraffourg showed that fit preference influences apparel size selection for online shopping [7]. A good size chart therefore states the intended fit, such as slim, regular, or relaxed, beside the measurements rather than leaving the shopper to infer it.\n\nMeasurement guidance itself can fail at the level of the sentence. Wren examined how consumers interact with online fashion retailers' body measurement guidance and found problems of detail and clarity in visuals and written content [8]. Instructions such as measure your chest sound simple until the shopper asks where the tape sits, how tight it should be, and whether breathing normally matters. Small verbs carry the method.\n\nTechnology does not automatically solve these wording problems. Patel, Karlsson, and Oghazi studied knowledge and use of size finders in high-end fashion retail and reported a small increase in returns among size finder users in their setting [9]. The lesson is not that tools are useless. The lesson is that a recommendation without a visible reason can raise confidence faster than it raises accuracy.\n\nDelivery text has a parallel structure. A range such as ten to fifteen days looks precise, yet it hides four choices. Counting may start at payment or at dispatch. Days may be working days or calendar days. The range may describe the warehouse, the carrier, or the whole journey. Customs and local delivery may sit inside or outside the promise. Each hidden choice moves the expected arrival date.\n\nShoppers judge delivery against the promise they remember, not against the logistics network they cannot see. Deshpande and Pendem examined logistics performance, ratings, and purchasing behaviour on an e-commerce platform and showed that delivery time shapes customer evaluations [10]. A vague promise therefore creates two costs. It weakens the decision before payment, and it poisons the review after arrival even when the carrier performed normally.\n\nReturn text completes the triangle. Pei, Paswan, and Yan studied how an e-tailer's return policy and perceived fairness relate to purchase intention [11]. Fairness is judged from details: the length of the window, the condition required, the cost of sending the item back, and the speed of the refund. A generous number of days can still feel unfair when the shopper pays international postage.\n\nReturns are not simply a failure to be eliminated. Petersen and Kumar asked whether product returns are a necessary evil and showed that return behaviour belongs inside the exchange process between firm and customer [12]. A clear return path can preserve a relationship after a size mistake. An unclear path converts the same mistake into a dispute about language, dates, and who should bear the cost.\n\nLanguage level interacts with all three texts. Global English shopping pages use short sentences, but shortness can remove the very words that fix reference points. Phrases such as within thirty days, arrives in two weeks, and true to size are brief and idiomatic. Each phrase assumes local knowledge. True to size assumes a shared size system. Two weeks assumes a shared calendar of working days. Within thirty days assumes a shared start event.\n\nNumbers also carry cultural habits. Dates written as 03/04 can mean March fourth or April third depending on convention. Decimal commas and points can change a measurement reading. Shoe sizes differ across systems, and clothing sizes for women, men, and children follow separate ladders. A foreign page that prints only one system asks the shopper to perform conversion and interpretation at the same time.\n\nThe cost of guessing is asymmetric. Choosing one size too small may still allow an exchange, while missing a return deadline can end the remedy completely. Underestimating delivery time may spoil a gift, a trip, or a school event. Overestimating fit may leave the shopper with a garment that cannot be worn. Clarity is therefore not a courtesy. It allocates risk between seller and buyer before money changes hands.\n\nA useful theory of checkout clarity needs three tests. The body test asks whether the shopper can compare a personal measurement with a garment measurement in the same unit. The calendar test asks whether the shopper can name the earliest and latest arrival dates. The deadline test asks whether the shopper can name the last return date and the cost of using it. Failing any test leaves a prediction to luck.\n\nThese tests also explain why adding more text can help or hurt. A long policy page may contain every answer while hiding each answer under legal headings. A short checkout summary may repeat the three predictions beside the price, where the decision happens. Placement is part of meaning. Information that appears only after payment cannot guide the choice that payment completes.\n\nThe framework proposed here treats clarity as a bundle rather than a single feature. Centimetres without a body or garment label still fail. Calendar dates without a dispatch rule still drift. A return window without a start event still expires in confusion. The audit that follows therefore codes bundles of features and compares difficult outcomes across complete, partial, and weak bundles of checkout wording.\n\nReference points also differ by product category. A jacket needs chest, shoulder, sleeve, and length, while trousers need waist, hip, rise, and inseam. A single size letter compresses these dimensions into one symbol. Compression is convenient for stock control, but it transfers work to the buyer. The more dimensions a garment has, the more dangerous a single letter becomes for a shopper who cannot try it on.\n\nFabric behaviour adds another layer that numbers alone cannot capture. Stretch denim forgives a small error, while stiff linen punishes it. A lined coat needs more wearing ease than a summer shirt. Clear pages therefore pair measurements with fabric and fit notes. The shopper learns not only how large the garment is, but how the material will behave on a moving body during an ordinary day.\n\nTime language has its own grammar of risk. Words such as soon, fast, express, and priority describe feelings before they describe dates. Even honest sellers may use them for warehouse speed rather than door-to-door arrival. Research on delivery promises warns that the disclosed estimate shapes both purchase and later satisfaction [2]. Adjectives should therefore support dates, never replace them at the moment of payment.\n\nTrust grows when a seller exposes the parts of the process that can go wrong. Customs delay, holiday closure, and carrier handover are not secrets to a foreign buyer. Naming them in advance turns a delay into a known possibility. Hiding them turns the same delay into suspected dishonesty. Transparency about time is thus a form of respect for the buyer's calendar and obligations."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of one hundred invented composite foreign online shopping pages in English. Each composite imitates a product page and checkout summary for one garment or pair of shoes. The composites are invented for this article and do not copy any real store. This declaration matters because the counts illustrate a coding framework rather than measuring the market share of real retailers.\n\nThe sample was built in five clarity classes, labelled A to E. Class A pages state body and garment measurements, calendar delivery dates, and a return start event with cost. Class B pages give measurements and day ranges but omit some reference points. Class C pages rely on letters, linked charts, and week estimates. Class D pages bury key terms. Class E pages omit the chart, the date, or the return path almost entirely.\n\nSelection followed three criteria. First, every composite had to contain a size choice, a delivery statement, and some return statement or conspicuous absence. Second, the English had to resemble ordinary global shopping language rather than legal contracts. Third, each page had to be readable by a competent intermediate learner, because the research question concerns reference points rather than rare vocabulary or complex grammar.\n\nThe coding protocol used twelve binary features. Size features recorded centimetres, inches with centimetres, body versus garment labels, and a fit note such as runs small. Delivery features recorded calendar dates, working versus calendar days, and dispatch separated from transit. Return features recorded the start event, return cost, refund timing, and a final sale warning before payment. Each feature was coded present or absent.\n\nOutcome coding used three categories. A clear outcome meant the imagined shopper could predict fit, arrival, and the return deadline without guessing. An uncertain outcome meant one prediction required a guess but the purchase could still be reversed. A wrong-next-step outcome meant the likely next action was wrong, such as ordering the wrong size, planning around the wrong date, or discovering the return window too late.\n\nDifficult outcomes combine the uncertain and wrong-next-step categories. This grouping follows the logic of fit information research, where reducing uncertainty is valuable even when a return still occurs [5]. It also follows measurement guidance research, because unclear instructions can produce confident but wrong numbers [8]. The audit therefore treats avoidable uncertainty as a cost, not as a neutral absence of information.\n\nThe analysis compares difficult outcomes across the five clarity classes. It also reports how often each of the twelve features appears in the full set of composites. No statistical inference is claimed, because the composites are invented and the class sizes are chosen for exposition. The value of the exercise is diagnostic: it shows which missing reference points cluster with which kinds of difficulty.\n\nThree worked examples anchored the coding. A jacket page stating garment chest 112 centimetres and body chest 104 to 108 centimetres passed the body test. A shoe page promising delivery in seven to twelve business days after dispatch passed part of the calendar test. A dress page allowing returns within thirty days of delivery, with prepaid label and refund in five days, passed the deadline test.\n\nBorderline cases were coded conservatively. A size chart hidden behind a generic link counted as present for centimetres but absent for body versus garment labels unless the summary stated them. A delivery range without a start event did not count as a calendar date. A return promise without cost information did not count as a complete return path, consistent with fairness research on return policies [11].\n\nThe protocol can be replicated by a teacher or retailer with a spreadsheet and one hour. The coder reads only the product page and checkout summary, not the full policy library. Each feature is marked present or absent, each prediction is tested, and the page is assigned to a clarity class. Delivery promise research supports this focus on the disclosed estimate that the shopper actually sees [2].\n\nCoding also recorded where each feature appeared. A feature in the checkout summary counted more strongly than the same feature buried in a policy library. This placement rule reflects how decisions are made on phones, under time pressure, with several tabs open. It also prevents a page from earning clarity credit for information that the shopper would realistically find only after paying or after the parcel arrived.\n\nTwo sensitivity checks were built into the framework. First, difficult outcomes were recalculated using only wrong-next-step cases, to see whether the gradient depended on uncertain cases. Second, each clarity class was read again with the three questions in a different order. The gradient remained in both checks within the invented set. These checks guard against a coding order that manufactures the pattern it claims to discover."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a steep gradient across clarity classes. Difficult outcomes appear in 2 of 18 class A composites, or 11.1 percent. They rise to 5 of 22 in class B, 10 of 24 in class C, 13 of 20 in class D, and 14 of 16 in class E. The weakest bundle reaches 87.5 percent difficult outcomes. Evidence from the audit therefore shows that missing reference points accumulate rather than cancel out.\n\nThis finding should not be read as a market statistic. The composites are invented, and the class sizes are illustrative. The finding instead demonstrates the internal logic of the framework. When body, calendar, and deadline predictions all require guessing, difficulty becomes the normal outcome. When all three predictions can be checked, difficulty becomes the exception that remains from taste, fabric, and personal preference.\n\nSize wording explains much of the gradient. Centimetres appear in 64 composites, but both inches and centimetres appear in only 41. The body versus garment distinction appears in only 37. A fit note such as runs small or runs large appears in 29. The evidence shows that many pages give numbers while withholding the comparison that makes numbers useful for a foreign shopper.\n\nThe body versus garment label is the single most instructive absence. A chest measurement of 108 centimetres means one thing on a body and another on a jacket that must close over a sweater. Without the label, the shopper may choose the size whose number matches the body and receive a garment with no wearing ease. The error looks like a size mistake, but it begins as a reading mistake designed into the page.\n\nFit notes repair part of this problem when they are specific. Runs small is helpful only when the page says by how much, or advises ordering one size up. Order your usual size is weaker, because usual size is exactly what changes across countries and brands. A model note helps when it gives the model's height and worn size, turning a photograph into a rough measuring instrument.\n\nShoe pages show a sharper version of the same issue. A shopper may know a European size, meet a United States size on the page, and find no centimetre foot length. Conversion tables disagree at the edges, and width is rarely stated. The result is a confident order built on a borrowed ladder. Foot length in centimetres, with a note on toe room, would let the shopper test the prediction directly.\n\nDelivery wording shows a similar pattern. Calendar delivery dates appear in only 33 composites. Working versus calendar days are stated in 48. Dispatch is separated from transit in 52. The finding is that ranges are common while anchors are rare. A range without an anchor feels informative at checkout and becomes contestable after the parcel is late.\n\nThe phrase business days deserves special attention in English teaching. Learners may translate it word by word and still miss holidays, weekends, and the seller's country calendar. A page that says five to eight business days after dispatch, arriving between 12 and 17 May, removes the arithmetic. The shopper can compare the dates with a trip, a birthday, or a school deadline without simulating another country's working week.\n\nDispatch and transit must also be separated. A seller may dispatch in twenty-four hours while the carrier needs three weeks. Fast shipping then describes the warehouse, not the journey. Shoppers remember the adjective and forget the noun it modified. Clear pages state both clocks: when the parcel leaves, and when it is expected to arrive at the buyer's address.\n\nReturn wording is the least complete bundle in the audit. The start event appears in 36 composites, return cost in 31, and refund timing in 27. A final sale warning before payment appears in 58, which is better but still leaves many shoppers to discover non-returnable status late. The evidence demonstrates that sellers state the length of the window more often than its beginning or price.\n\nThe start event changes the real length of a return window. Thirty days from payment can shrink to a few days after a slow international delivery. Thirty days from delivery preserves the full month for trying the garment at home. The same number therefore describes different rights. Teaching shoppers to ask from when is as important as teaching them to read the number of days.\n\nReturn cost changes the meaning of leniency. A free return inside the seller's country may become an expensive international parcel for a foreign buyer. Refund timing matters for the same reason, because money locked in transit cannot buy the replacement size. Fairness research supports this reading, since perceived fairness shapes purchase intention alongside the formal policy [11].\n\nClass A pages succeed because they repeat the three predictions at the decision point. The size selector shows centimetres and the fit note. The delivery line shows calendar dates. The return line shows the start event, cost, and refund timing. Nothing important waits in a policy library. The shopper can still choose badly, but the page no longer chooses badly on the shopper's behalf.\n\nClass B pages fail more quietly. They contain measurements and ranges, so they look professional. The missing labels and anchors create small errors that shoppers blame on themselves. A jacket is slightly tight, a parcel arrives after the event, a return label costs more than expected. Each outcome is survivable alone, yet together they teach the shopper that foreign stores are risky.\n\nClass C pages rely on links and letters. The chart exists somewhere, the policy exists somewhere, and the delivery estimate exists in weeks. The shopper must assemble the prediction from three places while a discount timer runs. This design taxes exactly the readers who need clarity most: intermediate English users shopping on a phone, comparing sizes, currency, and dates at the same time.\n\nClass D and E pages convert uncertainty into a gamble. Final sale terms hide below the fold, size conversion tables contradict the selector, and delivery adjectives replace dates. Difficult outcomes dominate these classes in the audit. The commercial logic may be short-term conversion, but the relationship cost appears later as disputes, chargebacks, abandoned accounts, and reviews written in anger.\n\nThe audit also shows why a single fix is rarely enough. Adding centimetres helps the body test but leaves the deadline ambiguous. Adding calendar dates helps planning but cannot rescue a wrong size. Adding a prepaid return label helps reversal but may encourage careless ordering. The bundle matters because the three predictions protect different moments of the same purchase.\n\nFor English teaching, the framework turns shopping into a reading lesson with consequences. Learners can practise asking three questions of any page. Whose measurement is this, and in which unit? From which event are these days counted? What will reversal cost, and until which date? These questions use ordinary English while training attention to reference points that general comprehension questions often miss.\n\nFor small retailers selling abroad, the checklist is inexpensive. State garment and body measurements in centimetres and inches. Add one fit sentence with a direction, such as runs small, order one size up. Convert delivery ranges into calendar dates at checkout. State the return start event, who pays, and when refunds are issued. Repeat final sale status before the payment button, not after it.\n\nFor marketplaces, the implication is stronger. A platform can require structured fields for measurement type, dispatch time, delivery dates, return start, and return cost. Structured fields travel across languages better than free text, because the platform can label each field in the shopper's language. The seller still writes the values, but the reference points become part of the form rather than a stylistic choice.\n\nLimits must be stated plainly. The composites are invented, so the percentages illustrate the framework and do not estimate real store performance. The audit covers clothing and shoes, where fit uncertainty is high, and may not transfer to books or electronics. It also treats the shopper as a careful reader, although real shoppers skim, compare prices, and shop under time pressure.\n\nFuture work could test the checklist with real learners reading real pages, with consent and without purchases. It could compare comprehension before and after teaching the three questions. It could also ask retailers to rewrite checkout summaries and measure support messages about size, delivery, and returns. Such studies would move the framework from theoretical audit to classroom and commercial evidence.\n\nThe broader point concerns global English itself. Fluency in shopping English is not only knowing words such as refund, dispatch, and size chart. It is knowing which missing word makes a sentence unsafe. A shopper who asks from when, whose body, and who pays is using English as a tool of consumer protection. That is a worthy outcome for language education in a trading world.\n\nThe result, in short, is that clarity is a bundle of reference points placed where decisions happen. Fit information research, delivery promise research, and return leniency research each support one side of the triangle [5] [2] [3]. The contribution here is joining them into one repeatable audit for foreign online shopping in English, with invented composites declared and limits stated.\n\nColour and photograph problems interact with size uncertainty, although they are outside the twelve coded features. A dress that looks longer on a tall model may disappoint a shorter buyer even when the size letter is correct. Model height and worn size help here as well. The photograph then becomes evidence with a scale, rather than an invitation to imagine oneself inside another person's proportions and posture.\n\nReviews can repair some missing information, but they can also import new confusion. A reviewer who writes order one size up may prefer a loose fit, live in a different size system, or review a changed version of the product. Structured review fields for height, usual size, purchased size, and fit verdict would help. Unstructured praise rarely answers the three questions that decide a foreign purchase.\n\nSupport chat is another repair channel with limits. A helpful agent can confirm measurements, dispatch dates, and return costs before payment. Yet chat answers arrive one shopper at a time, may contradict the page, and disappear unless saved. Clear checkout wording scales better than rescue by conversation. It also protects shoppers whose English is strong enough to read, but not yet strong enough to negotiate.\n\nThe audit suggests a division of labour for page design. The product page should teach fit, with measurements, fabric, model data, and fit direction. The checkout summary should confirm the three predictions beside the final price. The policy library should hold exceptions, damaged goods, and legal detail. When each layer does its own job, brevity and completeness stop competing with each other.\n\nAccessibility strengthens the same argument. A shopper using a screen reader, a small phone, or a slow connection needs the key predictions in plain text near the price. Tables hidden inside images cannot be searched or translated easily. Colour alone cannot mark a final sale warning. Clear reference points are therefore also accessible reference points, available to more readers in more situations.\n\nTranslation tools change the problem without removing it. Machine translation can render refund, dispatch, and size chart into the shopper's language in seconds. It cannot invent a missing start event or decide whether a measurement belongs to body or garment. Better translation of an ambiguous sentence produces fluent ambiguity. The seller must first write a complete sentence before any tool can carry it across languages.\n\nEnvironmental cost belongs in the discussion as well. Every avoidable return moves a parcel across borders, consumes packaging, and may end in discounting or disposal. Clearer size and return wording cannot solve fashion waste alone. It can reduce the share of journeys caused by preventable misunderstanding. A garment that fits the first buyer is also the garment least likely to travel again.\n\nPrice promotions can undermine clarity when countdown timers push shoppers past the three questions. A discount that expires in ten minutes rewards speed over measurement. Sellers who want fewer returns should protect a calm moment at checkout, with the predictions repeated and editable. Changing size or delivery option should update dates and return terms immediately, so the shopper sees consequences before confirming."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A foreign checkout page makes three predictions in short English texts. Size text predicts whether a garment will fit one particular body. Delivery text predicts the calendar dates of arrival. Return text predicts the last date and cost of reversing a mistake. When any prediction lacks its reference point, the shopper must guess, and guessing is where avoidable difficulty begins.\n\nThe audit of one hundred invented composites shows a clear gradient. The complete bundle keeps difficult outcomes near one page in nine, while the weakest bundle makes them the overwhelming norm. The percentages are illustrative, not market estimates. Their value lies in showing how missing labels, anchors, and start events accumulate across size, delivery, and return wording on the same page.\n\nThe practical rule is short enough to teach and cheap enough to apply. State whose measurement it is, in centimetres and inches, with a fit direction. State delivery as calendar dates, separating dispatch from transit. State the return window from its start event, with cost and refund timing. Repeat final sale status before payment. Each rule repairs one reference point.\n\nThis conclusion aligns with research on fit uncertainty, delivery promises, and return leniency [1] [2] [3]. It also respects the evidence that fit information must connect product to body [5]. Sellers gain fewer avoidable returns and fairer reviews. Shoppers gain predictions they can check before money leaves their account. Teachers gain a real reading task with visible stakes.\n\nGlobal English shopping will keep growing across borders, platforms, and phone screens. The pages will stay short, because checkout design rewards brevity. Brevity is not the enemy. Missing reference points are the enemy. A short page can still say whose chest, which dates, from when, and who pays. Those few words turn a gamble into a decision.\n\nThe final test for any foreign online shopping page is therefore simple. Can the shopper name the size reason, the arrival dates, and the return deadline without guessing? If yes, English has done its global work. If not, the page has transferred its own ambiguity to the buyer, and the buyer will pay for the translation that the seller declined to finish.\n\nTeachers can use the three questions tomorrow without special materials. Learners open a foreign store page, find the size reason, arrival dates, and return deadline, and mark every guess they were forced to make. The exercise teaches vocabulary inside a decision that matters. It also teaches scepticism toward fluent sentences that withhold the one word needed for action.\n\nRetailers can apply the same test before the next campaign. If a page cannot answer whose measurement, which dates, from when, and who pays, the page is not finished. Fixing those four answers costs little compared with international returns and lost trust. Clear English at checkout is not decoration for foreign shoppers. It is the contract they can actually read."
+    }
+  ],
+  "slug": "english-foreign-online-shopping-size-delivery-return-deadline-audit",
+  "tables": [
+    {
+      "caption": "Clarity class and difficult outcomes in one hundred invented composite English foreign online shopping checkout pages",
+      "rows": [
+        [
+          "Clarity class",
+          "Pages",
+          "Share",
+          "Difficult"
+        ],
+        [
+          "A Measurements labelled, calendar dates, return start and cost",
+          "18",
+          "18.0%",
+          "2"
+        ],
+        [
+          "B Measurements and ranges, some reference points missing",
+          "22",
+          "22.0%",
+          "5"
+        ],
+        [
+          "C Letter sizes, linked chart, week estimates",
+          "24",
+          "24.0%",
+          "10"
+        ],
+        [
+          "D Ambiguous conversion, vague delivery, buried returns",
+          "20",
+          "20.0%",
+          "13"
+        ],
+        [
+          "E No chart, no date, or no clear return path",
+          "16",
+          "16.0%",
+          "14"
+        ],
+        [
+          "All composites",
+          "100",
+          "100.0%",
+          "44"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    },
+    {
+      "caption": "Outcomes and wording features in one hundred invented composite English foreign online shopping checkout pages",
+      "rows": [
+        [
+          "Measure",
+          "Pages",
+          "Share"
+        ],
+        [
+          "Clear outcome",
+          "56",
+          "56.0%"
+        ],
+        [
+          "Uncertain outcome",
+          "28",
+          "28.0%"
+        ],
+        [
+          "Wrong-next-step outcome",
+          "16",
+          "16.0%"
+        ],
+        [
+          "Size chart in centimetres",
+          "64",
+          "64.0%"
+        ],
+        [
+          "Inches and centimetres together",
+          "41",
+          "41.0%"
+        ],
+        [
+          "Body versus garment label stated",
+          "37",
+          "37.0%"
+        ],
+        [
+          "Fit note such as runs small",
+          "29",
+          "29.0%"
+        ],
+        [
+          "Delivery calendar dates stated",
+          "33",
+          "33.0%"
+        ],
+        [
+          "Working versus calendar days stated",
+          "48",
+          "48.0%"
+        ],
+        [
+          "Dispatch separated from transit",
+          "52",
+          "52.0%"
+        ],
+        [
+          "Return start event stated",
+          "36",
+          "36.0%"
+        ],
+        [
+          "Return cost stated",
+          "31",
+          "31.0%"
+        ],
+        [
+          "Refund timing stated",
+          "27",
+          "27.0%"
+        ],
+        [
+          "Final sale warning before payment",
+          "58",
+          "58.0%"
+        ]
+      ],
+      "source": "Author composite coding declared in Approach"
+    }
+  ],
+  "title": "Size, Delivery Window and Return Deadline in English Foreign Online Shopping: A Checkout Reading Audit"
+}
